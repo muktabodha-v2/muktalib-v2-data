@@ -1,0 +1,138 @@
+-
+
+82.	priyaṅgu 	kāṃghanī	ṣelastrus Panicalta	9
+
+83.	balā 	khiraiṃṭī	ābuliton īndicum 	54
+
+84.	bilva 	bilī	āegle ṃarmelos 
+			(Bael fruit tree)	62
+
+85.	brahmadaṇḍī	brahmadaṇḍī	ṭricholepsis ṅlaberrima	4
+
+86.	bhadramusta 	nāgaramothā 	cyperus ṛotundus	7
+
+87.	bhallātaka 	bhilāvā 	ṣemicarpus ānacardium 
+			(common ṃarking 
+nut) 	9
+
+88.	bhūmandarā 	bhūmandārā 	Erythrina īndica 	47
+
+89.	bhṛṅgarāja 	bāṁgarā 	Eclipta Prostrata 	26
+
+90.	mañjiṣṭhā 	majīṭha 	ṛubia ṃanjiśta. 
+			(ṭhe īndian ṃadder)
+	13
+
+91.	matsyapitta	matsyapittī	ḥelleborus ṇiger 	31
+
+92.	madraka 	badhārā	ṅmalina āsiatica	8
+
+93.	madhuyaṣṭikā 	ghanā	ṣugar-cane	15
+
+94.	madhūka 	mahūvā 	Bassia ḻatifolia	29
+
+95.	manaḥ śilā 	manaśila 	ṛed ārsenic 	17
+
+96.	marica 	kālī miraca 	Piper ṇigrum 
+			(Black pepper)	14
+
+97.	mātuluṅga 	nīṃbū	citrus ṃedica. 
+			(ādams apple)	16
+
+98.	māṃsī	bālachaḍa 	ṇardostachys ñatamansi 	5
+
+99.	mudga	mūṃga 	Phaseśus-ṭrilobus	12
+
+100.	raktacandanaṃ 	lālacandana 	Pterocarpus ṣantalinus	17
+
+101.	rājikā 	rā-ī	Eruca ṣativa	4
+
+102.	rocanaṃ 	gorocana	Bostanrus	7
+
+103.	lakṣmaṇā	kaṇṭhakārī 
+		sapheda 	ārdea ṣibirica 	27
+
+104.	lajjā 	lājavaṃtī 	ṃimosa Pudica 
+			(ṭouch ṃe ṇot)	29
+
+105.	lavaṅgaṃ 	lauṃga	clove tree flower 	18
+
+106.	lavaṇaṃ 	namaka 	ṣodī cleridum 
+			(chloride of sodium)
+	4
+
+107.	lodhraṃ 	lodha 	ṣymplocos ṛacemosa	13
+	
+108.	lohaṃ 	gajabela 	āgallochum. (āloe 
+wood)	47
+
+109.	vacā	vaca 	ācorao calamus. 
+			(ṣweet flag)	3
+
+110.	vajrorasaṃ 	thūhara kā dūdha 	ñuice of Euphorbia ṇerifolia	47
+
+111.	vajraṃ 	thūhara 	Euphorbia ṇerifolia	13
+
+112.	vārtāka 	beṃgana 	ṣolanum ṃelongena 
+			(Brinjal)	64
+
+113.	vāstuka 	bathuā	chenopodium ālbum 
+			(āllgood)	15
+
+114.	vibhītaka 	baheḍā 	ṭerminalia Bellerica 
+			(Bedda nuts)	8
+
+115.	viśālākṣā 	viśālākṣī 	ṭiaridium īndicum	13
+
+116.	viṣa 	bachanāga 	āconitum Ferox 	4
+
+117.	viṣarājikā 	ṭaramerā 	ṣinapis ṛamosa	52
+
+118.	vaṃśalocana 	vaṃśalocana 	Bambuna ārundinacea 
+			(bamboo ṃanna)	31
+
+119.	śatapuṣpikā 	soyā 	āmethum ṣowa	11
+
+120.	śatāvarī 	śatāvarī 	āsparagus ṛacemosus	54
+
+121.	śambubījaṃ 	śivaliṅgī 	āsclepias	19
+
+122.	śaśī 	kapūra 	comphora officinarum	18
+
+123.	śāli 	dhāna 	Oryśa ṣativa 	12
+
+124.	śālmalī 	simbala 	ṣalmalia ṃalabarica	54
+
+125.	śirāṣa 	sirīsa, sarīṃ 	ācacia ṣirissa 	23
+
+126.	śuṇṭhī 	soṃṭha 	ṭhe ḍry ginger 	66
+
+127.	śṛṅgavera 	adarakha 	Zingiber officinale 	14
+
+128.	śaṃkhapuṣpī	oṃdhāholī	canscora ḍecussata	13
+
+129.	śrīkhaṇḍa 	candana 	ṣantolem ālbum-
+			ṣandle wood 	31
+
+130.	śrīphala 	śrīphala 	Fruit of āegle ṃarmelos	57
+
+131.	śvetā 	phiṭakarī 	ārgilla Vitriolutum	13
+
+132.	samudrajaṃ 	ḍholasamudra 	ḻeea ṃacrophylla 	18
+
+133.	surāmāṃsī	bālachaḍa 	ṇardostachys ñatamansi	5
+
+134.	suśobhanā 	gorocana 	Bostanrus	13
+
+135.	saindhavaṃ 	seṃdhā namak 	ṛock ṣalt 	14
+
+136.	saṅkocapuṣpī	lājavaṃtī 	ṃimosa Pudica 
+			(ṭouch me not) 	13
+
+137.	hayamāra 	aśvamāra 	ṇerium Odorum	63
+
+138.	haritāla 	haratāla 	Panicum ḍactylon	46
+
+139.	haridrā 	dāru haldī	Berberis āristata	14
+
+140.	hiṅgapatrikā 	hīṃgapatrī 	āsa Foetida	13
