@@ -1,38 +1,34 @@
 import os
+import json
+
+METADATA_JSON_PATH = 'metadata.json'
 
 # Define the directories
-metadata_dir = "metadata"
-content_dir = "content"
-output_dir = "combined"
+METADATA_DIR = "metadata"
+CONTENT_DIR = "content"
+OUTPUT_DIR = "combined"
 
-# Ensure the output directory exists
-os.makedirs(output_dir, exist_ok=True)
+with open(METADATA_JSON_PATH, "r", encoding="utf-8") as json_file:
+    records = json.load(json_file)
 
-# Get a list of filenames in both metadata and content directories
-metadata_files = set(os.listdir(metadata_dir))
-content_files = set(os.listdir(content_dir))
+for scheme in ['HK', 'IAST', 'DEV', 'VH']:
 
-# Find common filenames in both directories
-common_files = metadata_files.intersection(content_files)
+    os.makedirs(os.path.join(OUTPUT_DIR, scheme), exist_ok=True)
 
-# Process each common file
-for filename in common_files:
-    # Read metadata
-    metadata_path = os.path.join(metadata_dir, filename)
-    with open(metadata_path, 'r', encoding='utf-8') as meta_file:
-        metadata = meta_file.read().strip()
+    for record in records.values():
+        filename = record['content_filename']
 
-    # Read content
-    content_path = os.path.join(content_dir, filename)
-    with open(content_path, 'r', encoding='utf-8') as content_file:
-        content = content_file.read().strip()
+        metadata_path = os.path.join(METADATA_DIR, filename)
+        with open(metadata_path, 'r', encoding='utf-8') as meta_file:
+            metadata_str = meta_file.read().strip()
 
-    # Combine with a few newlines in between
-    combined_data = f"{metadata}\n\n\n{content}"
+        content_path = os.path.join(CONTENT_DIR, scheme, filename)
+        with open(content_path, 'r', encoding='utf-8') as content_file:
+            content_str = content_file.read().strip()
 
-    # Write the combined data to the new_combined directory
-    output_path = os.path.join(output_dir, filename)
-    with open(output_path, 'w', encoding='utf-8') as output_file:
-        output_file.write(combined_data)
+        combined_str = f"{metadata_str}\n\n\n{content_str}"
 
-print(f"Combining complete! Files are saved in the `{output_dir}` directory.")
+        output_path = os.path.join(OUTPUT_DIR, scheme, filename)
+        with open(output_path, 'w', encoding='utf-8') as output_file:
+            output_file.write(combined_str)
+
