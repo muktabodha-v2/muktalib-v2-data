@@ -72,7 +72,8 @@
         "Uniform title": "cinmayadīkṣāvidhāna",
         "content_filename": "E00004 - cinmayadīkṣāvidhāna.htm",
         "file_size": 64.8,
-        "metadata_filename": "E00004.htm"
+        "metadata_filename": "E00004.htm",
+        "Genre": "Paddhati"
     },
     "E00005": {
         "Catalog number": "E00005",
@@ -429,7 +430,8 @@
         "Uniform title": "śivasahasranāmastotra, uttarapiṭhiā ādityapurāṇa",
         "content_filename": "I00007 - śivasahasranāmastotra, uttarapiṭhiā ādityapurāṇa.htm",
         "file_size": 40.9,
-        "metadata_filename": "I00007.htm"
+        "metadata_filename": "I00007.htm",
+        "Genre": "Stotra"
     },
     "I00008": {
         "Catalog number": "I00008",
@@ -496,7 +498,8 @@
         "Uniform title": "śivajñānasiddhisvapakṣadṛṣṭāntasaṅgraha, saptalakṣana samānasandhivyākhyādi",
         "content_filename": "I00010 - śivajñānasiddhisvapakṣadṛṣṭāntasaṅgraha, saptalakṣana samānasandhivyākhyādi.htm",
         "file_size": 288.3,
-        "metadata_filename": "I00010.htm"
+        "metadata_filename": "I00010.htm",
+        "Genre": "Paddhati"
     },
     "I00011": {
         "Catalog number": "I00011",
@@ -632,7 +635,8 @@
         "Uniform title": "śatarudriyabhāṣya",
         "content_filename": "I00016 - śatarudriyabhāṣya.htm",
         "file_size": 191.8,
-        "metadata_filename": "I00016.htm"
+        "metadata_filename": "I00016.htm",
+        "Genre": "Scriptural commentary"
     },
     "I00017": {
         "Catalog number": "I00017",
@@ -679,7 +683,8 @@
         "Uniform title": "ātmārpaṇastava",
         "content_filename": "I00018 - ātmārpaṇastava.htm",
         "file_size": 403.3,
-        "metadata_filename": "I00018.htm"
+        "metadata_filename": "I00018.htm",
+        "Genre": "Stotra"
     },
     "I00019": {
         "Author": "ṣeṣaśāstrī",
@@ -749,7 +754,8 @@
         "Uniform title": "śivotsavavidhi",
         "content_filename": "I00021 - śivotsavavidhi.htm",
         "file_size": 390.0,
-        "metadata_filename": "I00021.htm"
+        "metadata_filename": "I00021.htm",
+        "Genre": "Paddhati"
     },
     "I00022": {
         "Author": "anantaśambhu",
@@ -846,7 +852,8 @@
         "Uniform title": "śrīcakranavāvaraṇapūjā",
         "content_filename": "I00025 - śrīcakranavāvaraṇapūjā.htm",
         "file_size": 71.6,
-        "metadata_filename": "I00025.htm"
+        "metadata_filename": "I00025.htm",
+        "Genre": "Paddhati"
     },
     "I00026": {
         "Catalog number": "I00026",
@@ -941,7 +948,8 @@
         "Uniform title": "ekāmranāthāṣṭatakam and ekāmranāthaśatakam",
         "content_filename": "I00029 - ekāmranāthāṣṭatakam and ekāmranāthaśatakam.htm",
         "file_size": 64.3,
-        "metadata_filename": "I00029.htm"
+        "metadata_filename": "I00029.htm",
+        "Genre": "Stotra"
     },
     "I00030": {
         "Catalog number": "I00030",
@@ -1530,7 +1538,8 @@
         "Uniform title": "cidgaganacandrikā",
         "content_filename": "M00014 - śrīvatsa - cidgaganacandrikā.htm",
         "file_size": 51.3,
-        "metadata_filename": "M00014.htm"
+        "metadata_filename": "M00014.htm",
+        "Genre": "Stotra"
     },
     "M00015": {
         "Author": "raghunandanaprasāda śukla",
@@ -1584,7 +1593,8 @@
         "Uniform title": "īśānaśivagurudevapaddhati Volume 1",
         "content_filename": "M00016 - īśānaśivagurudeva - īśānaśivagurudevapaddhati Volume 1.htm",
         "file_size": 237.3,
-        "metadata_filename": "M00016.htm"
+        "metadata_filename": "M00016.htm",
+        "Genre": "Paddhati"
     },
     "M00017": {
         "Alternate name": "īśānaśiva",
@@ -1612,7 +1622,8 @@
         "Uniform title": "īśānaśivagurudevapaddhati Volume 2",
         "content_filename": "M00017 - īśānaśivagurudeva - īśānaśivagurudevapaddhati Volume 2.htm",
         "file_size": 659.0,
-        "metadata_filename": "M00017.htm"
+        "metadata_filename": "M00017.htm",
+        "Genre": "Paddhati"
     },
     "M00018": {
         "Alternate name": "īśānaśiva",
@@ -1640,7 +1651,8 @@
         "Uniform title": "īśānaśivagurudevapaddhati Volume 3",
         "content_filename": "M00018 - īśānaśivagurudeva - īśānaśivagurudevapaddhati Volume 3.htm",
         "file_size": 527.7,
-        "metadata_filename": "M00018.htm"
+        "metadata_filename": "M00018.htm",
+        "Genre": "Paddhati"
     },
     "M00019": {
         "Author": "abhinavagupta",
@@ -1965,7 +1977,8 @@
         "Uniform title": "kramadīpikā",
         "content_filename": "M00029 - śrīrasikamohana caṭṭopādhyāya - kramadīpikā.htm",
         "file_size": 106.7,
-        "metadata_filename": "M00029.htm"
+        "metadata_filename": "M00029.htm",
+        "Genre": "Paddhati"
     },
     "M00030": {
         "Catalog number": "M00030",
@@ -2047,7 +2060,8 @@
         "Uniform title": "lalleśvarīvākyāni",
         "content_filename": "M00032 - lalleśvarī - lalleśvarīvākyāni.htm",
         "file_size": 20.8,
-        "metadata_filename": "M00032.htm"
+        "metadata_filename": "M00032.htm",
+        "Genre": "Stotra"
     },
     "M00033": {
         "Author": "śitikaṇṭha",
@@ -2201,7 +2215,8 @@
         "Uniform title": "mṛgendrāgama",
         "content_filename": "M00037 - mṛgendrāgama.htm",
         "file_size": 568.1,
-        "metadata_filename": "M00037.htm"
+        "metadata_filename": "M00037.htm",
+        "Genre": "Scriptural commentary"
     },
     "M00038": {
         "Catalog number": "M00038",
@@ -2222,17 +2237,13 @@
         "Publication year": "2007",
         "Publisher": "Electronic publisher Muktabodha Indological Research Institu",
         "Subjects": [
-            "tantric / āgamic literature",
-            "tantra / āgama",
-            "śaiva"
-        ],
-        "Subjects": [
             "Bhairava Tantras"
         ],
         "Uniform title": "netratantra",
         "content_filename": "M00038 - netratantra.htm",
         "file_size": 454.9,
-        "metadata_filename": "M00038.htm"
+        "metadata_filename": "M00038.htm",
+        "Genre": "Scriptural commentary"
     },
     "M00039": {
         "Author": "sadyojyoti",
@@ -2355,7 +2366,8 @@
         "Uniform title": "parātrīśikālaghuvṛtti",
         "content_filename": "M00042 - parātrīśikālaghuvṛtti.htm",
         "file_size": 50.6,
-        "metadata_filename": "M00042.htm"
+        "metadata_filename": "M00042.htm",
+        "Genre": "Scriptural commentary"
     },
     "M00043": {
         "Author": "somānanda II",
@@ -2420,7 +2432,8 @@
         "Uniform title": "parātriśikāvivṛti",
         "content_filename": "M00044 - rājānakalakṣmirāma - parātriśikāvivṛti.htm",
         "file_size": 29.1,
-        "metadata_filename": "M00044.htm"
+        "metadata_filename": "M00044.htm",
+        "Genre": "Scriptural commentary"
     },
     "M00045": {
         "Catalog number": "M00045",
@@ -2636,7 +2649,8 @@
         "Uniform title": "nityāṣoḍaśikārṇavatantra with the commentary called setubandha",
         "content_filename": "M00052 - nityāṣoḍaśikārṇavatantra with the commentary called setubandha.htm",
         "file_size": 772.7,
-        "metadata_filename": "M00052.htm"
+        "metadata_filename": "M00052.htm",
+        "Genre": "Scriptural commentary"
     },
     "M00053": {
         "Author": "bhaṭṭāraka sundara",
@@ -2741,7 +2755,8 @@
         "Uniform title": "lalitaasahasranaama",
         "content_filename": "M00057 - lalitaasahasranaama.htm",
         "file_size": 740.0,
-        "metadata_filename": "M00057.htm"
+        "metadata_filename": "M00057.htm",
+        "Genre": "Stotra"
     },
     "M00058": {
         "Author": "jñānaprakāśa - śālivāṭipuranivāsi",
@@ -2791,7 +2806,8 @@
         "Uniform title": "vyomavyāpistava",
         "content_filename": "M00059 - bhaṭṭarāmakaṇṭha - vyomavyāpistava.htm",
         "file_size": 55.9,
-        "metadata_filename": "M00059.htm"
+        "metadata_filename": "M00059.htm",
+        "Genre": "Stotra"
     },
     "M00060": {
         "Author": "rāmatoṣaṇa compiler",
@@ -3215,7 +3231,8 @@
         "Uniform title": "sāmbapañcāśikā",
         "content_filename": "M00076 - sāmbapañcāśikā.htm",
         "file_size": 71.3,
-        "metadata_filename": "M00076.htm"
+        "metadata_filename": "M00076.htm",
+        "Genre": "Stotra"
     },
     "M00077": {
         "Alternate name": "Woodroffe, John",
@@ -3296,7 +3313,8 @@
         "Uniform title": "śivārcanacandrikā",
         "content_filename": "M00079 - appayadīkṣita - śivārcanacandrikā.htm",
         "file_size": 263.1,
-        "metadata_filename": "M00079.htm"
+        "metadata_filename": "M00079.htm",
+        "Genre": "Paddhati"
     },
     "M00080": {
         "Author": "utpaladeva",
@@ -3579,7 +3597,8 @@
         "Uniform title": "stavacintāmaṇi",
         "content_filename": "M00089 - bhaṭṭanārayaṇa - stavacintāmaṇi.htm",
         "file_size": 119.3,
-        "metadata_filename": "M00089.htm"
+        "metadata_filename": "M00089.htm",
+        "Genre": "Stotra"
     },
     "M00090": {
         "Catalog number": "M00090",
@@ -3638,7 +3657,8 @@
         "Uniform title": "svacchandatantra",
         "content_filename": "M00091 - svacchandatantra.htm",
         "file_size": 1432.2,
-        "metadata_filename": "M00091.htm"
+        "metadata_filename": "M00091.htm",
+        "Genre": "Scriptural commentary"
     },
     "M00092": {
         "Author": "abhinavagupta",
@@ -3831,7 +3851,8 @@
         "Uniform title": "vāmakeśvarīmata",
         "content_filename": "M00097 - vāmakeśvarīmata.htm",
         "file_size": 190.7,
-        "metadata_filename": "M00097.htm"
+        "metadata_filename": "M00097.htm",
+        "Genre": "Scriptural commentary"
     },
     "M00098": {
         "Author": "bhaskarāya",
@@ -3946,7 +3967,8 @@
         "Uniform title": "advayatārakopaniṣat",
         "content_filename": "M00102 - advayatārakopaniṣat.htm",
         "file_size": 14.4,
-        "metadata_filename": "M00102.htm"
+        "metadata_filename": "M00102.htm",
+        "Genre": "Scriptural commentary"
     },
     "M00103": {
         "Alternate name": "śrī upaniṣad brahmayogin",
@@ -3977,7 +3999,8 @@
         "Uniform title": "amṛtabindūpaniṣat",
         "content_filename": "M00103 - amṛtabindūpaniṣat.htm",
         "file_size": 17.7,
-        "metadata_filename": "M00103.htm"
+        "metadata_filename": "M00103.htm",
+        "Genre": "Scriptural commentary"
     },
     "M00104": {
         "Alternate name": "śrī upaniṣad brahmayogin",
@@ -4008,7 +4031,8 @@
         "Uniform title": "amṛtanādopaniṣat",
         "content_filename": "M00104 - amṛtanādopaniṣat.htm",
         "file_size": 22.5,
-        "metadata_filename": "M00104.htm"
+        "metadata_filename": "M00104.htm",
+        "Genre": "Scriptural commentary"
     },
     "M00105": {
         "Alternate name": "śrī upaniṣad brahmayogin",
@@ -4039,7 +4063,8 @@
         "Uniform title": "brahmavidyopaniṣat",
         "content_filename": "M00105 - brahmavidyopaniṣat.htm",
         "file_size": 36.4,
-        "metadata_filename": "M00105.htm"
+        "metadata_filename": "M00105.htm",
+        "Genre": "Scriptural commentary"
     },
     "M00106": {
         "Alternate name": "śrī upaniṣad brahmayogin",
@@ -4070,7 +4095,8 @@
         "Uniform title": "dhyānabindūpaniṣat",
         "content_filename": "M00106 - dhyānabindūpaniṣat.htm",
         "file_size": 44.7,
-        "metadata_filename": "M00106.htm"
+        "metadata_filename": "M00106.htm",
+        "Genre": "Scriptural commentary"
     },
     "M00107": {
         "Alternate name": "śrī upaniṣad brahmayogin",
@@ -4101,7 +4127,8 @@
         "Uniform title": "haṃsopaniṣat",
         "content_filename": "M00107 - haṃsopaniṣat.htm",
         "file_size": 23.3,
-        "metadata_filename": "M00107.htm"
+        "metadata_filename": "M00107.htm",
+        "Genre": "Scriptural commentary"
     },
     "M00108": {
         "Alternate name": "śrī upaniṣad brahmayogin",
@@ -4132,7 +4159,8 @@
         "Uniform title": "kṣurikopaniṣat",
         "content_filename": "M00108 - kṣurikopaniṣat.htm",
         "file_size": 17.5,
-        "metadata_filename": "M00108.htm"
+        "metadata_filename": "M00108.htm",
+        "Genre": "Scriptural commentary"
     },
     "M00109": {
         "Alternate name": "śrī upaniṣad brahmayogin",
@@ -4163,7 +4191,8 @@
         "Uniform title": "mahāvākyopaniṣat",
         "content_filename": "M00109 - mahāvākyopaniṣat.htm",
         "file_size": 13.5,
-        "metadata_filename": "M00109.htm"
+        "metadata_filename": "M00109.htm",
+        "Genre": "Scriptural commentary"
     },
     "M00110": {
         "Alternate name": "śrī upaniṣad brahmayogin",
@@ -4194,7 +4223,8 @@
         "Uniform title": "maṇḍalabrāhmaṇopaniṣat",
         "content_filename": "M00110 - maṇḍalabrāhmaṇopaniṣat.htm",
         "file_size": 41.9,
-        "metadata_filename": "M00110.htm"
+        "metadata_filename": "M00110.htm",
+        "Genre": "Scriptural commentary"
     },
     "M00111": {
         "Alternate name": "śrī upaniṣad brahmayogin",
@@ -4225,7 +4255,8 @@
         "Uniform title": "nādabindūpaniṣat",
         "content_filename": "M00111 - nādabindūpaniṣat.htm",
         "file_size": 21.7,
-        "metadata_filename": "M00111.htm"
+        "metadata_filename": "M00111.htm",
+        "Genre": "Scriptural commentary"
     },
     "M00112": {
         "Alternate name": "śrī upaniṣad brahmayogin",
@@ -4256,7 +4287,8 @@
         "Uniform title": "pāśupatabrahmopaniṣat",
         "content_filename": "M00112 - pāśupatabrahmopaniṣat.htm",
         "file_size": 35.7,
-        "metadata_filename": "M00112.htm"
+        "metadata_filename": "M00112.htm",
+        "Genre": "Scriptural commentary"
     },
     "M00113": {
         "Alternate name": "śrī upaniṣad brahmayogin",
@@ -4287,7 +4319,8 @@
         "Uniform title": "śāṇḍilyopaniṣat",
         "content_filename": "M00113 - śāṇḍilyopaniṣat.htm",
         "file_size": 57.0,
-        "metadata_filename": "M00113.htm"
+        "metadata_filename": "M00113.htm",
+        "Genre": "Scriptural commentary"
     },
     "M00114": {
         "Alternate name": "śrī upaniṣad brahmayogin",
@@ -4318,7 +4351,8 @@
         "Uniform title": "tejobindūpaniṣat",
         "content_filename": "M00114 - tejobindūpaniṣat.htm",
         "file_size": 97.4,
-        "metadata_filename": "M00114.htm"
+        "metadata_filename": "M00114.htm",
+        "Genre": "Scriptural commentary"
     },
     "M00115": {
         "Catalog number": "M00115",
@@ -4346,7 +4380,8 @@
         "Uniform title": "yoginīhṛdaya",
         "content_filename": "M00115 - yoginīhṛdaya.htm",
         "file_size": 323.8,
-        "metadata_filename": "M00115.htm"
+        "metadata_filename": "M00115.htm",
+        "Genre": "Scriptural commentary"
     },
     "M00116": {
         "Catalog number": "M00116",
@@ -4527,7 +4562,8 @@
         "Uniform title": "tantrarājatantra",
         "content_filename": "M00122 - tantrarājatantra.htm",
         "file_size": 1537.9,
-        "metadata_filename": "M00122.htm"
+        "metadata_filename": "M00122.htm",
+        "Genre": "Scriptural commentary"
     },
     "M00123": {
         "Catalog number": "M00123",
@@ -4631,7 +4667,8 @@
         "Uniform title": "krīyakramādyotikā",
         "content_filename": "M00126 - aghorāśiva - krīyakramādyotikā.htm",
         "file_size": 441.9,
-        "metadata_filename": "M00126.htm"
+        "metadata_filename": "M00126.htm",
+        "Genre": "Paddhati"
     },
     "M00127": {
         "Catalog number": "M00127",
@@ -4757,7 +4794,8 @@
         "Uniform title": "mahotsavavidhikrama",
         "content_filename": "M00131 - aghoraśiva - mahotsavavidhikrama.htm",
         "file_size": 65.7,
-        "metadata_filename": "M00131.htm"
+        "metadata_filename": "M00131.htm",
+        "Genre": "Paddhati"
     },
     "M00132": {
         "Catalog number": "M00132",
@@ -4917,7 +4955,8 @@
         "Uniform title": "parātriśikāvivṛtī",
         "content_filename": "M00154 - abhinavagupta - parātriśikāvivṛtī.htm",
         "file_size": 288.5,
-        "metadata_filename": "M00154.htm"
+        "metadata_filename": "M00154.htm",
+        "Genre": "Scriptural commentary"
     },
     "M00155": {
         "Author": "vāmadeva",
@@ -5096,7 +5135,8 @@
         "Uniform title": "bhagavadgītā",
         "content_filename": "M00167 - bhagavadgītā.htm",
         "file_size": 524.4,
-        "metadata_filename": "M00167.htm"
+        "metadata_filename": "M00167.htm",
+        "Genre": "Scriptural commentary"
     },
     "M00169": {
         "Catalog number": "M00169",
@@ -5183,7 +5223,8 @@
         "Uniform title": "bodhapañcadaśikā",
         "content_filename": "M00173 - abhinavagupta - bodhapañcadaśikā.htm",
         "file_size": 35.3,
-        "metadata_filename": "M00173.htm"
+        "metadata_filename": "M00173.htm",
+        "Genre": "Stotra"
     },
     "M00181": {
         "Catalog number": "M00181",
@@ -5298,7 +5339,8 @@
         "Uniform title": "svacchandapaddhati",
         "content_filename": "M00194 - cidānandanātha - svacchandapaddhati.htm",
         "file_size": 307.1,
-        "metadata_filename": "M00194.htm"
+        "metadata_filename": "M00194.htm",
+        "Genre": "Paddhati"
     },
     "M00195": {
         "Catalog number": "M00195",
@@ -5349,7 +5391,8 @@
         "Uniform title": "pauṣkaravṛtti",
         "content_filename": "M00196 - jñānaprakāśācārya - pauṣkaravṛtti.htm",
         "file_size": 671.8,
-        "metadata_filename": "M00196.htm"
+        "metadata_filename": "M00196.htm",
+        "Genre": "Scriptural commentary"
     },
     "M00197": {
         "Catalog number": "M00197",
@@ -5444,7 +5487,8 @@
         "Uniform title": "dviśatikālottara",
         "content_filename": "M00200 - dviśatikālottara.htm",
         "file_size": 121.2,
-        "metadata_filename": "M00200.htm"
+        "metadata_filename": "M00200.htm",
+        "Genre": "Scriptural commentary"
     },
     "M00201": {
         "Catalog number": "M00201",
@@ -5514,7 +5558,8 @@
         "Uniform title": "tridaśaḍāmaratantre siddhikaalīstotra",
         "content_filename": "M00203 - tridaśaḍāmaratantre siddhikaalīstotra.htm",
         "file_size": 78.2,
-        "metadata_filename": "M00203.htm"
+        "metadata_filename": "M00203.htm",
+        "Genre": "Stotra"
     },
     "M00204": {
         "Catalog number": "M00204",
@@ -5610,7 +5655,8 @@
         "Uniform title": "siddhāntaśikhāmaṇi",
         "content_filename": "M00207 - śivayogiśivācārya - siddhāntaśikhāmaṇi.htm",
         "file_size": 591.7,
-        "metadata_filename": "M00207.htm"
+        "metadata_filename": "M00207.htm",
+        "Genre": "Scriptural commentary"
     },
     "M00208": {
         "Catalog number": "M00208",
@@ -5730,7 +5776,8 @@
         "Uniform title": "mṛgendrapaddhatiṭīkā",
         "content_filename": "M00212 - mṛgendrapaddhatiṭīkā.htm",
         "file_size": 272.9,
-        "metadata_filename": "M00212.htm"
+        "metadata_filename": "M00212.htm",
+        "Genre": "Paddhati"
     },
     "M00213": {
         "Catalog number": "M00213",
@@ -5783,7 +5830,8 @@
         "Uniform title": "paraśurāmakalpasūtra",
         "content_filename": "M00214 - paraśurāmakalpasūtra.htm",
         "file_size": 1282.9,
-        "metadata_filename": "M00214.htm"
+        "metadata_filename": "M00214.htm",
+        "Genre": "Scriptural commentary"
     },
     "M00215": {
         "Catalog number": "M00215",
@@ -5827,7 +5875,8 @@
         "Uniform title": "gurustutiratnāvalī",
         "content_filename": "M00216 - govindakaula - gurustutiratnāvalī.htm",
         "file_size": 13.3,
-        "metadata_filename": "M00216.htm"
+        "metadata_filename": "M00216.htm",
+        "Genre": "Stotra"
     },
     "M00217": {
         "Author": "śrīvidyāraṇyayati",
@@ -5918,7 +5967,8 @@
         "Uniform title": "somaśambhupaddhativyākhyā",
         "content_filename": "M00220 - somaśambhupaddhativyākhyā.htm",
         "file_size": 241.2,
-        "metadata_filename": "M00220.htm"
+        "metadata_filename": "M00220.htm",
+        "Genre": "Paddhati"
     },
     "M00221": {
         "Catalog number": "M00221",
@@ -5963,7 +6013,8 @@
         "Uniform title": "jñānaratnāvalī",
         "content_filename": "M00222 - jñānaśiva - jñānaratnāvalī.htm",
         "file_size": 787.3,
-        "metadata_filename": "M00222.htm"
+        "metadata_filename": "M00222.htm",
+        "Genre": "Paddhati"
     },
     "M00223": {
         "Author": "varuṇaśivācārya",
@@ -5986,7 +6037,8 @@
         "Uniform title": "vāruṇapaddhati",
         "content_filename": "M00223 - varuṇaśivācārya - vāruṇapaddhati.htm",
         "file_size": 453.9,
-        "metadata_filename": "M00223.htm"
+        "metadata_filename": "M00223.htm",
+        "Genre": "Paddhati"
     },
     "M00225": {
         "Catalog number": "M00225",
@@ -6053,7 +6105,8 @@
         "Uniform title": "sarvajñānottaravṛttiḥ",
         "content_filename": "M00227 - aghoraśivācārya - sarvajñānottaravṛttiḥ.htm",
         "file_size": 12.6,
-        "metadata_filename": "M00227.htm"
+        "metadata_filename": "M00227.htm",
+        "Genre": "Scriptural commentary"
     },
     "M00228": {
         "Author": "jñānaprakāśa",
@@ -6121,7 +6174,8 @@
         "Uniform title": "kuladīpikā",
         "content_filename": "M00230 - tryambakabhaṭṭaraka - kuladīpikā.htm",
         "file_size": 265.3,
-        "metadata_filename": "M00230.htm"
+        "metadata_filename": "M00230.htm",
+        "Genre": "Paddhati"
     },
     "M00231": {
         "Author": "jñānānandaparamahaṃsa",
@@ -6193,7 +6247,8 @@
         "Uniform title": "īśānaśivagurudevapaddhati Volume 4",
         "content_filename": "M00233 - īśānaśivagurudeva - īśānaśivagurudevapaddhati Volume 4.htm",
         "file_size": 555.5,
-        "metadata_filename": "M00233.htm"
+        "metadata_filename": "M00233.htm",
+        "Genre": "Paddhati"
     },
     "M00234": {
         "Author": "vedajñāna",
@@ -6260,7 +6315,8 @@
         "Uniform title": "karpūrādistotra",
         "content_filename": "M00236 - karpūrādistotra.htm",
         "file_size": 69.2,
-        "metadata_filename": "M00236.htm"
+        "metadata_filename": "M00236.htm",
+        "Genre": "Stotra"
     },
     "M00237": {
         "Author": "vedajñāna",
@@ -6282,7 +6338,8 @@
         "Uniform title": "āśaucyadiipikaa",
         "content_filename": "M00237 - vedajñāna - āśaucyadiipikaa.htm",
         "file_size": 95.2,
-        "metadata_filename": "M00237.htm"
+        "metadata_filename": "M00237.htm",
+        "Genre": "Paddhati"
     },
     "M00238": {
         "Author": "kṛṣṇarāja vodeyar",
@@ -6353,7 +6410,8 @@
         "Uniform title": "varuṇpaddhativyākhyā",
         "content_filename": "M00240 - varuṇpaddhativyākhyā.htm",
         "file_size": 120.0,
-        "metadata_filename": "M00240.htm"
+        "metadata_filename": "M00240.htm",
+        "Genre": "Paddhati"
     },
     "M00241": {
         "Catalog number": "M00241",
@@ -6376,7 +6434,8 @@
         "Uniform title": "vāruṇapaddhativyākhyānam",
         "content_filename": "M00241 - vāruṇapaddhativyākhyānam.htm",
         "file_size": 78.7,
-        "metadata_filename": "M00241.htm"
+        "metadata_filename": "M00241.htm",
+        "Genre": "Paddhati"
     },
     "M00242": {
         "Catalog number": "M00242",
@@ -6449,7 +6508,8 @@
         "Uniform title": "bhagavadgītā",
         "content_filename": "M00244 - bhagavadgītā.htm",
         "file_size": 223.5,
-        "metadata_filename": "M00244.htm"
+        "metadata_filename": "M00244.htm",
+        "Genre": "Scriptural commentary"
     },
     "M00245": {
         "Catalog number": "M00245",
@@ -6471,7 +6531,8 @@
         "Uniform title": "dīkṣāpaddhati",
         "content_filename": "M00245 - dīkṣāpaddhati.htm",
         "file_size": 268.0,
-        "metadata_filename": "M00245.htm"
+        "metadata_filename": "M00245.htm",
+        "Genre": "Paddhati"
     },
     "M00246": {
         "Catalog number": "M00246",
@@ -6496,7 +6557,8 @@
         "Uniform title": "agnikāryapaddhati",
         "content_filename": "M00246 - agnikāryapaddhati.htm",
         "file_size": 281.6,
-        "metadata_filename": "M00246.htm"
+        "metadata_filename": "M00246.htm",
+        "Genre": "Paddhati"
     },
     "M00247": {
         "Catalog number": "M00247",
@@ -6711,7 +6773,8 @@
         "Uniform title": "mṛgendravṛttidīpikā",
         "content_filename": "M00255 - aghoraśivācārya - mṛgendravṛttidīpikā.htm",
         "file_size": 20.5,
-        "metadata_filename": "M00255.htm"
+        "metadata_filename": "M00255.htm",
+        "Genre": "Paddhati"
     },
     "M00256": {
         "Catalog number": "M00256",
@@ -6761,7 +6824,8 @@
         "Uniform title": "siddhalakṣṃīpūjāpaddhati",
         "content_filename": "M00257 - siddhalakṣṃīpūjāpaddhati.htm",
         "file_size": 58.1,
-        "metadata_filename": "M00257.htm"
+        "metadata_filename": "M00257.htm",
+        "Genre": "Paddhati"
     },
     "M00258": {
         "Catalog number": "M00258",
@@ -6834,7 +6898,8 @@
         "Uniform title": "stutikusumāñjali",
         "content_filename": "M00260 - jagaddhara bhaṭṭa - stutikusumāñjali.htm",
         "file_size": 616.3,
-        "metadata_filename": "M00260.htm"
+        "metadata_filename": "M00260.htm",
+        "Genre": "Stotra"
     },
     "M00261": {
         "Catalog number": "M00261",
@@ -6854,7 +6919,8 @@
         "Uniform title": "ṣaṭcakranirṇaya",
         "content_filename": "M00261 - ṣaṭcakranirṇaya.htm",
         "file_size": 16.8,
-        "metadata_filename": "M00261.htm"
+        "metadata_filename": "M00261.htm",
+        "Genre": "Paddhati"
     },
     "M00262": {
         "Catalog number": "M00262",
@@ -7189,7 +7255,8 @@
         "Uniform title": "bhāvacūḍāmaṇi",
         "content_filename": "M00277 - vidyākaṇṭha - bhāvacūḍāmaṇi.htm",
         "file_size": 34.0,
-        "metadata_filename": "M00277.htm"
+        "metadata_filename": "M00277.htm",
+        "Genre": "Scriptural commentary"
     },
     "M00278": {
         "Catalog number": "M00278",
@@ -7502,7 +7569,8 @@
         "Uniform title": "tattvaratnāvalī",
         "content_filename": "M00290 - vimalaśiva - tattvaratnāvalī.htm",
         "file_size": 46.6,
-        "metadata_filename": "M00290.htm"
+        "metadata_filename": "M00290.htm",
+        "Genre": "Paddhati"
     },
     "M00291": {
         "Author": "gorakṣanātha",
@@ -7571,7 +7639,8 @@
         "Uniform title": "kālīkalpalatā",
         "content_filename": "M00293 - vimarśānandanātha - kālīkalpalatā.htm",
         "file_size": 121.9,
-        "metadata_filename": "M00293.htm"
+        "metadata_filename": "M00293.htm",
+        "Genre": "Paddhati"
     },
     "M00294": {
         "Catalog number": "M00294",
@@ -7619,7 +7688,8 @@
         "Uniform title": "vimalāvatītantra",
         "content_filename": "M00295 - vimalaśiva - vimalāvatītantra.htm",
         "file_size": 306.6,
-        "metadata_filename": "M00295.htm"
+        "metadata_filename": "M00295.htm",
+        "Genre": "Paddhati"
     },
     "M00296": {
         "Alternate name": "śrī upaniṣad brahmayogin",
@@ -7650,7 +7720,8 @@
         "Uniform title": "darśanopaniṣat",
         "content_filename": "M00296 - darśanopaniṣat.htm",
         "file_size": 38.3,
-        "metadata_filename": "M00296.htm"
+        "metadata_filename": "M00296.htm",
+        "Genre": "Scriptural commentary"
     },
     "M00297": {
         "Alternate name": "śrī upaniṣad brahmayogin",
@@ -7681,7 +7752,8 @@
         "Uniform title": "triśikhibrāhmaṇopaniṣat",
         "content_filename": "M00297 - triśikhibrāhmaṇopaniṣat.htm",
         "file_size": 49.9,
-        "metadata_filename": "M00297.htm"
+        "metadata_filename": "M00297.htm",
+        "Genre": "Scriptural commentary"
     },
     "M00298": {
         "Alternate name": "śrī upaniṣad brahmayogin",
@@ -7712,7 +7784,8 @@
         "Uniform title": "vārāhopaniṣat",
         "content_filename": "M00298 - vārāhopaniṣat.htm",
         "file_size": 70.7,
-        "metadata_filename": "M00298.htm"
+        "metadata_filename": "M00298.htm",
+        "Genre": "Scriptural commentary"
     },
     "M00299": {
         "Alternate name": "śrī upaniṣad brahmayogin",
@@ -7743,7 +7816,8 @@
         "Uniform title": "yogacūḍāmaṇyupaniṣat",
         "content_filename": "M00299 - yogacūḍāmaṇyupaniṣat.htm",
         "file_size": 37.2,
-        "metadata_filename": "M00299.htm"
+        "metadata_filename": "M00299.htm",
+        "Genre": "Scriptural commentary"
     },
     "M00300": {
         "Alternate name": "śrī upaniṣad brahmayogin",
@@ -7774,7 +7848,8 @@
         "Uniform title": "yogakuṇḍalyupaniṣat",
         "content_filename": "M00300 - yogakuṇḍalyupaniṣat.htm",
         "file_size": 39.3,
-        "metadata_filename": "M00300.htm"
+        "metadata_filename": "M00300.htm",
+        "Genre": "Scriptural commentary"
     },
     "M00301": {
         "Alternate name": "śrī upaniṣad brahmayogin",
@@ -7805,7 +7880,8 @@
         "Uniform title": "yogaśikhopaniṣat",
         "content_filename": "M00301 - yogaśikhopaniṣat.htm",
         "file_size": 98.8,
-        "metadata_filename": "M00301.htm"
+        "metadata_filename": "M00301.htm",
+        "Genre": "Scriptural commentary"
     },
     "M00302": {
         "Alternate name": "śrī upaniṣad brahmayogin",
@@ -7836,7 +7912,8 @@
         "Uniform title": "yogatattvopaniṣat",
         "content_filename": "M00302 - yogatattvopaniṣat.htm",
         "file_size": 36.2,
-        "metadata_filename": "M00302.htm"
+        "metadata_filename": "M00302.htm",
+        "Genre": "Scriptural commentary"
     },
     "M00303": {
         "Catalog number": "M00303",
@@ -7861,7 +7938,8 @@
         "Uniform title": "prāyaścittasamuccaya",
         "content_filename": "M00303 - prāyaścittasamuccaya.htm",
         "file_size": 181.5,
-        "metadata_filename": "M00303.htm"
+        "metadata_filename": "M00303.htm",
+        "Genre": "Paddhati"
     },
     "M00304": {
         "Catalog number": "M00304",
@@ -7939,7 +8017,8 @@
         "Uniform title": "laghustava",
         "content_filename": "M00306 - laghustava.htm",
         "file_size": 183.5,
-        "metadata_filename": "M00306.htm"
+        "metadata_filename": "M00306.htm",
+        "Genre": "Stotra"
     },
     "M00307": {
         "Catalog number": "M00307",
@@ -7967,7 +8046,8 @@
         "Uniform title": "carcāstava",
         "content_filename": "M00307 - carcāstava.htm",
         "file_size": 101.2,
-        "metadata_filename": "M00307.htm"
+        "metadata_filename": "M00307.htm",
+        "Genre": "Stotra"
     },
     "M00308": {
         "Catalog number": "M00308",
@@ -7989,7 +8069,8 @@
         "Uniform title": "parākramapūjā",
         "content_filename": "M00308 - parākramapūjā.htm",
         "file_size": 224.1,
-        "metadata_filename": "M00308.htm"
+        "metadata_filename": "M00308.htm",
+        "Genre": "Paddhati"
     },
     "M00309": {
         "Author": "pṛthavīdharācārya",
@@ -8017,7 +8098,8 @@
         "Uniform title": "bhuvaneśvarīmahāstotra",
         "content_filename": "M00309 - pṛthavīdharācārya - bhuvaneśvarīmahāstotra.htm",
         "file_size": 339.4,
-        "metadata_filename": "M00309.htm"
+        "metadata_filename": "M00309.htm",
+        "Genre": "Stotra"
     },
     "M00310": {
         "Catalog number": "M00310",
@@ -8284,7 +8366,8 @@
         "Uniform title": "kalasaṃkarṣinīmatatantraṭippaṇī",
         "content_filename": "M00320 - kalasaṃkarṣinīmatatantraṭippaṇī.htm",
         "file_size": 52.6,
-        "metadata_filename": "M00320.htm"
+        "metadata_filename": "M00320.htm",
+        "Genre": "Scriptural commentary"
     },
     "M00321": {
         "Author": "<ramAramaNadeva",
@@ -8331,7 +8414,8 @@
         "Uniform title": "śaktisūtra",
         "content_filename": "M00322 - śaktisūtra.htm",
         "file_size": 105.8,
-        "metadata_filename": "M00322.htm"
+        "metadata_filename": "M00322.htm",
+        "Genre": "Scriptural commentary"
     },
     "M00323": {
         "Author": "brahmānanda",
@@ -8377,7 +8461,8 @@
         "Uniform title": "kriyakramadyotikavyākhyā",
         "content_filename": "M00324 - kacchapeśvaraśivācārya - kriyakramadyotikavyākhyā.htm",
         "file_size": 289.6,
-        "metadata_filename": "M00324.htm"
+        "metadata_filename": "M00324.htm",
+        "Genre": "Paddhati"
     },
     "M00326": {
         "Catalog number": "M00326",
@@ -8489,7 +8574,8 @@
         "Uniform title": "bhagavadgītā",
         "content_filename": "M00330 - siddapparadhya ḍr.t. g. - bhagavadgītā.htm",
         "file_size": 666.8,
-        "metadata_filename": "M00330.htm"
+        "metadata_filename": "M00330.htm",
+        "Genre": "Scriptural commentary"
     },
     "M00331": {
         "Author": "pūrṇānanda",
@@ -8586,7 +8672,8 @@
         "Uniform title": "saṃnyāsa upaniṣads",
         "content_filename": "M00334 - saṃnyāsa upaniṣads.htm",
         "file_size": 406.8,
-        "metadata_filename": "M00334.htm"
+        "metadata_filename": "M00334.htm",
+        "Genre": "Scriptural commentary"
     },
     "M00335": {
         "Author": "valmiki",
@@ -8937,7 +9024,8 @@
         "Uniform title": "śivastotravalī",
         "content_filename": "M00348 - utpaladeva - śivastotravalī.htm",
         "file_size": 230.4,
-        "metadata_filename": "M00348.htm"
+        "metadata_filename": "M00348.htm",
+        "Genre": "Stotra"
     },
     "M00349": {
         "Author": "vasugupta author śivasūtra",
@@ -9099,7 +9187,8 @@
         "Uniform title": "laghustuti with commentary by rāgavānanda",
         "content_filename": "M00355 - laghubhaṭṭāraka - laghustuti with commentary by rāgavānanda.htm",
         "file_size": 87.0,
-        "metadata_filename": "M00355.htm"
+        "metadata_filename": "M00355.htm",
+        "Genre": "Stotra"
     },
     "M00357": {
         "Author": "parānanda muni",
@@ -9147,7 +9236,8 @@
         "Uniform title": "paraśambhumahimnastava",
         "content_filename": "M00358 - alias krodhabhaṭṭāraka - paraśambhumahimnastava.htm",
         "file_size": 42.3,
-        "metadata_filename": "M00358.htm"
+        "metadata_filename": "M00358.htm",
+        "Genre": "Stotra"
     },
     "M00359": {
         "Catalog number": "M00359",
@@ -9436,7 +9526,8 @@
         "Uniform title": "mahāguhyakālīvidhānam",
         "content_filename": "M00403 - mahāguhyakālīvidhānam.htm",
         "file_size": 32.5,
-        "metadata_filename": "M00403.htm"
+        "metadata_filename": "M00403.htm",
+        "Genre": "Paddhati"
     },
     "M00404": {
         "Catalog number": "M00404",
@@ -9458,7 +9549,8 @@
         "Uniform title": "mahālakṣmīdīpadānavidhiḥ",
         "content_filename": "M00404 - mahālakṣmīdīpadānavidhiḥ.htm",
         "file_size": 62.4,
-        "metadata_filename": "M00404.htm"
+        "metadata_filename": "M00404.htm",
+        "Genre": "Paddhati"
     },
     "M00405": {
         "Catalog number": "M00405",
@@ -9503,7 +9595,8 @@
         "Uniform title": "mahālakṣmīpūjāvidhiḥ",
         "content_filename": "M00407 - mahālakṣmīpūjāvidhiḥ.htm",
         "file_size": 23.7,
-        "metadata_filename": "M00407.htm"
+        "metadata_filename": "M00407.htm",
+        "Genre": "Paddhati"
     },
     "M00408": {
         "Catalog number": "M00408",
@@ -9523,7 +9616,8 @@
         "Uniform title": "mahādānavidhiḥ",
         "content_filename": "M00408 - mahādānavidhiḥ.htm",
         "file_size": 3.3,
-        "metadata_filename": "M00408.htm"
+        "metadata_filename": "M00408.htm",
+        "Genre": "Paddhati"
     },
     "M00409": {
         "Catalog number": "M00409",
@@ -9549,7 +9643,8 @@
         "Uniform title": "parātriṃśikāvivaraṇa",
         "content_filename": "M00409 - parātriṃśikāvivaraṇa.htm",
         "file_size": 287.6,
-        "metadata_filename": "M00409.htm"
+        "metadata_filename": "M00409.htm",
+        "Genre": "Scriptural commentary"
     },
     "M00410": {
         "Catalog number": "M00410",
@@ -9570,7 +9665,8 @@
         "Uniform title": "kālāgniyajñavidhi",
         "content_filename": "M00410 - kālāgniyajñavidhi.htm",
         "file_size": 106.6,
-        "metadata_filename": "M00410.htm"
+        "metadata_filename": "M00410.htm",
+        "Genre": "Paddhati"
     },
     "M00413": {
         "Catalog number": "M00413",
@@ -9590,7 +9686,8 @@
         "Uniform title": "mṛtyuñjayakalpa",
         "content_filename": "M00413 - mṛtyuñjayakalpa.htm",
         "file_size": 166.6,
-        "metadata_filename": "M00413.htm"
+        "metadata_filename": "M00413.htm",
+        "Genre": "Paddhati"
     },
     "M00414": {
         "Catalog number": "M00414",
@@ -9611,7 +9708,8 @@
         "Uniform title": "pheṭakapratiṣṭhācaṇḍikāgnividhi",
         "content_filename": "M00414 - pheṭakapratiṣṭhācaṇḍikāgnividhi.htm",
         "file_size": 163.0,
-        "metadata_filename": "M00414.htm"
+        "metadata_filename": "M00414.htm",
+        "Genre": "Paddhati"
     },
     "M00415": {
         "Catalog number": "M00415",
@@ -9632,7 +9730,8 @@
         "Uniform title": "siddhilakṣmī ārāmika",
         "content_filename": "M00415 - siddhilakṣmī ārāmika.htm",
         "file_size": 79.3,
-        "metadata_filename": "M00415.htm"
+        "metadata_filename": "M00415.htm",
+        "Genre": "Paddhati"
     },
     "M00416": {
         "Catalog number": "M00416",
@@ -9653,7 +9752,8 @@
         "Uniform title": "siddhilakṣmīdevyārcana",
         "content_filename": "M00416 - siddhilakṣmīdevyārcana.htm",
         "file_size": 24.7,
-        "metadata_filename": "M00416.htm"
+        "metadata_filename": "M00416.htm",
+        "Genre": "Paddhati"
     },
     "M00417": {
         "Catalog number": "M00417",
@@ -9674,7 +9774,8 @@
         "Uniform title": "siddhilakṣmīkoṭyāhutidinakṛtya",
         "content_filename": "M00417 - siddhilakṣmīkoṭyāhutidinakṛtya.htm",
         "file_size": 173.1,
-        "metadata_filename": "M00417.htm"
+        "metadata_filename": "M00417.htm",
+        "Genre": "Paddhati"
     },
     "M00418": {
         "Catalog number": "M00418",
@@ -9695,7 +9796,8 @@
         "Uniform title": "siddhilakṣmīkyutākṣaramālāmantra",
         "content_filename": "M00418 - siddhilakṣmīkyutākṣaramālāmantra.htm",
         "file_size": 37.8,
-        "metadata_filename": "M00418.htm"
+        "metadata_filename": "M00418.htm",
+        "Genre": "Paddhati"
     },
     "M00419": {
         "Catalog number": "M00419",
@@ -9716,7 +9818,8 @@
         "Uniform title": "ucchiṣṭacāṇḍālinīkalpa",
         "content_filename": "M00419 - ucchiṣṭacāṇḍālinīkalpa.htm",
         "file_size": 11.6,
-        "metadata_filename": "M00419.htm"
+        "metadata_filename": "M00419.htm",
+        "Genre": "Paddhati"
     },
     "M00420": {
         "Catalog number": "M00420",
@@ -9738,7 +9841,8 @@
         "Uniform title": "ugracaṇḍapūjāpaddhati",
         "content_filename": "M00420 - ugracaṇḍapūjāpaddhati.htm",
         "file_size": 32.3,
-        "metadata_filename": "M00420.htm"
+        "metadata_filename": "M00420.htm",
+        "Genre": "Paddhati"
     },
     "M00421": {
         "Catalog number": "M00421",
@@ -9760,7 +9864,8 @@
         "Uniform title": "ūrddhvāmnāya damanārohaṇapaddhati",
         "content_filename": "M00421 - ūrddhvāmnāya damanārohaṇapaddhati.htm",
         "file_size": 38.7,
-        "metadata_filename": "M00421.htm"
+        "metadata_filename": "M00421.htm",
+        "Genre": "Paddhati"
     },
     "M00422": {
         "Catalog number": "M00422",
@@ -9781,7 +9886,8 @@
         "Uniform title": "ūrddhvāmnāyapūjāvidhi",
         "content_filename": "M00422 - ūrddhvāmnāyapūjāvidhi.htm",
         "file_size": 68.3,
-        "metadata_filename": "M00422.htm"
+        "metadata_filename": "M00422.htm",
+        "Genre": "Paddhati"
     },
     "M00424": {
         "Catalog number": "M00424",
@@ -9930,7 +10036,8 @@
         "Uniform title": "bhairavastava",
         "content_filename": "M00505 - abhinavagupta - bhairavastava.htm",
         "file_size": 3.4,
-        "metadata_filename": "M00505.htm"
+        "metadata_filename": "M00505.htm",
+        "Genre": "Stotra"
     },
     "M00506": {
         "Catalog number": "M00506",
@@ -10177,7 +10284,8 @@
         "Uniform title": "mahāguhyakālīvidhāna",
         "content_filename": "M00516 - mahāguhyakālīvidhāna.htm",
         "file_size": 32.6,
-        "metadata_filename": "M00516.htm"
+        "metadata_filename": "M00516.htm",
+        "Genre": "Paddhati"
     },
     "M00517": {
         "Author": "ādinātha",
@@ -10431,7 +10539,8 @@
         "Uniform title": "prāsādaṣaṭślokīvyākhyā",
         "content_filename": "M00529 - prāsādaṣaṭślokīvyākhyā.htm",
         "file_size": 59.7,
-        "metadata_filename": "M00529.htm"
+        "metadata_filename": "M00529.htm",
+        "Genre": "Scriptural commentary"
     },
     "M00530": {
         "Catalog number": "M00530",
@@ -10479,7 +10588,8 @@
         "Uniform title": "siddhāntasārapaddhati",
         "content_filename": "M00531 - bhojadeva ascribed to - siddhāntasārapaddhati.htm",
         "file_size": 181.8,
-        "metadata_filename": "M00531.htm"
+        "metadata_filename": "M00531.htm",
+        "Genre": "Paddhati"
     },
     "M00532": {
         "Author": "bhagavatutpala",
@@ -10687,7 +10797,8 @@
         "Uniform title": "aṣṭamātṛkāpūjā",
         "content_filename": "M00540 - aṣṭamātṛkāpūjā.htm",
         "file_size": 126.8,
-        "metadata_filename": "M00540.htm"
+        "metadata_filename": "M00540.htm",
+        "Genre": "Paddhati"
     },
     "M00541": {
         "Catalog number": "M00541",
@@ -10709,7 +10820,8 @@
         "Uniform title": "dakṣiṇakālīpūjāpaddhati",
         "content_filename": "M00541 - dakṣiṇakālīpūjāpaddhati.htm",
         "file_size": 99.6,
-        "metadata_filename": "M00541.htm"
+        "metadata_filename": "M00541.htm",
+        "Genre": "Paddhati"
     },
     "M00542": {
         "Catalog number": "M00542",
@@ -10731,7 +10843,8 @@
         "Uniform title": "dhvajārohaṇavarṣavarddhanavidhi",
         "content_filename": "M00542 - dhvajārohaṇavarṣavarddhanavidhi.htm",
         "file_size": 624.1,
-        "metadata_filename": "M00542.htm"
+        "metadata_filename": "M00542.htm",
+        "Genre": "Paddhati"
     },
     "M00543": {
         "Catalog number": "M00543",
@@ -10753,7 +10866,8 @@
         "Uniform title": "dīkṣāvidhi",
         "content_filename": "M00543 - dīkṣāvidhi.htm",
         "file_size": 45.5,
-        "metadata_filename": "M00543.htm"
+        "metadata_filename": "M00543.htm",
+        "Genre": "Paddhati"
     },
     "M00544": {
         "Catalog number": "M00544",
@@ -10775,7 +10889,8 @@
         "Uniform title": "dīpayādavidhi",
         "content_filename": "M00544 - dīpayādavidhi.htm",
         "file_size": 27.3,
-        "metadata_filename": "M00544.htm"
+        "metadata_filename": "M00544.htm",
+        "Genre": "Paddhati"
     },
     "M00545": {
         "Catalog number": "M00545",
@@ -10797,7 +10912,8 @@
         "Uniform title": "durgānityārcanakrama",
         "content_filename": "M00545 - durgānityārcanakrama.htm",
         "file_size": 22.3,
-        "metadata_filename": "M00545.htm"
+        "metadata_filename": "M00545.htm",
+        "Genre": "Paddhati"
     },
     "M00546": {
         "Catalog number": "M00546",
@@ -10841,7 +10957,8 @@
         "Uniform title": "kubjikāguhyeśvarīpūjāpaddhati",
         "content_filename": "M00547 - kubjikāguhyeśvarīpūjāpaddhati.htm",
         "file_size": 57.8,
-        "metadata_filename": "M00547.htm"
+        "metadata_filename": "M00547.htm",
+        "Genre": "Paddhati"
     },
     "M00548": {
         "Catalog number": "M00548",
@@ -10863,7 +10980,8 @@
         "Uniform title": "kubjikāgurumaṇḍalapūjā",
         "content_filename": "M00548 - kubjikāgurumaṇḍalapūjā.htm",
         "file_size": 12.6,
-        "metadata_filename": "M00548.htm"
+        "metadata_filename": "M00548.htm",
+        "Genre": "Paddhati"
     },
     "M00549": {
         "Catalog number": "M00549",
@@ -10885,7 +11003,8 @@
         "Uniform title": "kubjikāpūjā",
         "content_filename": "M00549 - kubjikāpūjā.htm",
         "file_size": 25.1,
-        "metadata_filename": "M00549.htm"
+        "metadata_filename": "M00549.htm",
+        "Genre": "Paddhati"
     },
     "M00550": {
         "Catalog number": "M00550",
@@ -10907,7 +11026,8 @@
         "Uniform title": "kubjikāsamayanirvāṇadīkṣāvidhi",
         "content_filename": "M00550 - kubjikāsamayanirvāṇadīkṣāvidhi.htm",
         "file_size": 98.9,
-        "metadata_filename": "M00550.htm"
+        "metadata_filename": "M00550.htm",
+        "Genre": "Paddhati"
     },
     "M00551": {
         "Catalog number": "M00551",
@@ -10929,7 +11049,8 @@
         "Uniform title": "kubjikāṣṭāviṃśatikarmārcana",
         "content_filename": "M00551 - kubjikāṣṭāviṃśatikarmārcana.htm",
         "file_size": 136.7,
-        "metadata_filename": "M00551.htm"
+        "metadata_filename": "M00551.htm",
+        "Genre": "Paddhati"
     },
     "M00552": {
         "Catalog number": "M00552",
@@ -10969,7 +11090,8 @@
         "Uniform title": "mṛtyuṇjayanityārcanavidhi",
         "content_filename": "M00553 - mṛtyuṇjayanityārcanavidhi.htm",
         "file_size": 12.6,
-        "metadata_filename": "M00553.htm"
+        "metadata_filename": "M00553.htm",
+        "Genre": "Paddhati"
     },
     "M00554": {
         "Catalog number": "M00554",
@@ -10991,7 +11113,8 @@
         "Uniform title": "mṛtyuṇjayapūjāpaddhati",
         "content_filename": "M00554 - mṛtyuṇjayapūjāpaddhati.htm",
         "file_size": 11.1,
-        "metadata_filename": "M00554.htm"
+        "metadata_filename": "M00554.htm",
+        "Genre": "Paddhati"
     },
     "M00555": {
         "Catalog number": "M00555",
@@ -11013,7 +11136,8 @@
         "Uniform title": "navapīṭhāṣṭamātṛkārādhanavidhi",
         "content_filename": "M00555 - navapīṭhāṣṭamātṛkārādhanavidhi.htm",
         "file_size": 80.7,
-        "metadata_filename": "M00555.htm"
+        "metadata_filename": "M00555.htm",
+        "Genre": "Paddhati"
     },
     "M00556": {
         "Catalog number": "M00556",
@@ -11035,7 +11159,8 @@
         "Uniform title": "ṣaḍāmnāyapūjāvidhi",
         "content_filename": "M00556 - ṣaḍāmnāyapūjāvidhi.htm",
         "file_size": 99.1,
-        "metadata_filename": "M00556.htm"
+        "metadata_filename": "M00556.htm",
+        "Genre": "Paddhati"
     },
     "M00557": {
         "Catalog number": "M00557",
@@ -11057,7 +11182,8 @@
         "Uniform title": "nirvāṇaguhyakālīpūjā",
         "content_filename": "M00557 - nirvāṇaguhyakālīpūjā.htm",
         "file_size": 106.6,
-        "metadata_filename": "M00557.htm"
+        "metadata_filename": "M00557.htm",
+        "Genre": "Paddhati"
     },
     "M00558": {
         "Catalog number": "M00558",
@@ -11079,7 +11205,8 @@
         "Uniform title": "paścimāmnāyāṣṭāviṃśatikramārcana",
         "content_filename": "M00558 - paścimāmnāyāṣṭāviṃśatikramārcana.htm",
         "file_size": 90.7,
-        "metadata_filename": "M00558.htm"
+        "metadata_filename": "M00558.htm",
+        "Genre": "Paddhati"
     },
     "M00559": {
         "Catalog number": "M00559",
@@ -11101,7 +11228,8 @@
         "Uniform title": "pīṭhapūjāvidhi",
         "content_filename": "M00559 - pīṭhapūjāvidhi.htm",
         "file_size": 81.8,
-        "metadata_filename": "M00559.htm"
+        "metadata_filename": "M00559.htm",
+        "Genre": "Paddhati"
     },
     "M00560": {
         "Catalog number": "M00560",
@@ -11123,7 +11251,8 @@
         "Uniform title": "paścimāmnāyasamayadīkṣāvidhi",
         "content_filename": "M00560 - paścimāmnāyasamayadīkṣāvidhi.htm",
         "file_size": 12.6,
-        "metadata_filename": "M00560.htm"
+        "metadata_filename": "M00560.htm",
+        "Genre": "Paddhati"
     },
     "M00561": {
         "Catalog number": "M00561",
@@ -11145,7 +11274,8 @@
         "Uniform title": "pratyaṃgirāpūjāvidhi",
         "content_filename": "M00561 - pratyaṃgirāpūjāvidhi.htm",
         "file_size": 10.2,
-        "metadata_filename": "M00561.htm"
+        "metadata_filename": "M00561.htm",
+        "Genre": "Paddhati"
     },
     "M00562": {
         "Catalog number": "M00562",
@@ -11167,7 +11297,8 @@
         "Uniform title": "pūrvāmnāyanityadevārcanavidhi",
         "content_filename": "M00562 - pūrvāmnāyanityadevārcanavidhi.htm",
         "file_size": 18.6,
-        "metadata_filename": "M00562.htm"
+        "metadata_filename": "M00562.htm",
+        "Genre": "Paddhati"
     },
     "M00563": {
         "Catalog number": "M00563",
@@ -11189,7 +11320,8 @@
         "Uniform title": "revantapūjā",
         "content_filename": "M00563 - revantapūjā.htm",
         "file_size": 135.8,
-        "metadata_filename": "M00563.htm"
+        "metadata_filename": "M00563.htm",
+        "Genre": "Paddhati"
     },
     "M00564": {
         "Catalog number": "M00564",
@@ -11211,7 +11343,8 @@
         "Uniform title": "samayadīkṣādhivāsanavidhi",
         "content_filename": "M00564 - samayadīkṣādhivāsanavidhi.htm",
         "file_size": 33.0,
-        "metadata_filename": "M00564.htm"
+        "metadata_filename": "M00564.htm",
+        "Genre": "Paddhati"
     },
     "M00565": {
         "Catalog number": "M00565",
@@ -11255,7 +11388,8 @@
         "Uniform title": "paścimajyeṣṭhāmnāyakarmārcanapaddhati",
         "content_filename": "M00566 - paścimajyeṣṭhāmnāyakarmārcanapaddhati.htm",
         "file_size": 185.4,
-        "metadata_filename": "M00566.htm"
+        "metadata_filename": "M00566.htm",
+        "Genre": "Paddhati"
     },
     "M00567": {
         "Catalog number": "M00567",
@@ -11472,7 +11606,8 @@
         "Uniform title": "saravatīstotram mantrabhāsyam aṣṭādaśajātinirṇaya",
         "content_filename": "M00576 - saravatīstotram mantrabhāsyam aṣṭādaśajātinirṇaya.htm",
         "file_size": 46.2,
-        "metadata_filename": "M00576.htm"
+        "metadata_filename": "M00576.htm",
+        "Genre": "Stotra"
     },
     "M00577": {
         "Catalog number": "M00577",
@@ -11493,7 +11628,8 @@
         "Uniform title": "saubhāgyaratnākara",
         "content_filename": "M00577 - saubhāgyaratnākara.htm",
         "file_size": 424.9,
-        "metadata_filename": "M00577.htm"
+        "metadata_filename": "M00577.htm",
+        "Genre": "Paddhati"
     },
     "M00578": {
         "Catalog number": "M00578",
@@ -11719,7 +11855,8 @@
         "Uniform title": "vīraśaivācārapradīpikā",
         "content_filename": "M00609 - vīraśaivācārapradīpikā.htm",
         "file_size": 342.9,
-        "metadata_filename": "M00609.htm"
+        "metadata_filename": "M00609.htm",
+        "Genre": "Paddhati"
     },
     "M00610": {
         "Catalog number": "M00610",
@@ -11938,10 +12075,6 @@
         "Publication year": "1906",
         "Publisher": "vīraśaivaliṅgibrahmaṇagranthamala",
         "Subjects": [
-            "śaiva",
-            "vīraśaiva"
-        ],
-        "Subjects": [
             "Vīraśaiva"
         ],
         "Uniform title": "viraktotpattikriyālakṣaṇa",
@@ -12057,7 +12190,8 @@
         "Uniform title": "ānandeśvarapaddhatiḥ",
         "content_filename": "M00624 - ānandeśvarapaddhatiḥ.htm",
         "file_size": 404.2,
-        "metadata_filename": "M00624.htm"
+        "metadata_filename": "M00624.htm",
+        "Genre": "Paddhati"
     },
     "M00625": {
         "Catalog number": "M00625",
@@ -12208,7 +12342,8 @@
         "Uniform title": "kātyāyanītantraṭīka",
         "content_filename": "M00631 - nīlakaṇṭha - kātyāyanītantraṭīka.htm",
         "file_size": 39.1,
-        "metadata_filename": "M00631.htm"
+        "metadata_filename": "M00631.htm",
+        "Genre": "Scriptural commentary"
     },
     "M00632": {
         "Catalog number": "M00632",
@@ -12251,7 +12386,8 @@
         "Uniform title": "kaulārcanadīpikā śrījñānatantra",
         "content_filename": "M00633 - totakaula - kaulārcanadīpikā śrījñānatantra.htm",
         "file_size": 88.2,
-        "metadata_filename": "M00633.htm"
+        "metadata_filename": "M00633.htm",
+        "Genre": "Paddhati"
     },
     "M00634": {
         "Catalog number": "M00634",
@@ -12359,7 +12495,8 @@
         "Uniform title": "tārāsahasranāmavyākhyābhidhārthacintāmaṇi",
         "content_filename": "M00638 - tārāsahasranāmavyākhyābhidhārthacintāmaṇi.htm",
         "file_size": 298.1,
-        "metadata_filename": "M00638.htm"
+        "metadata_filename": "M00638.htm",
+        "Genre": "Stotra"
     },
     "M00639": {
         "Catalog number": "M00639",
@@ -12566,7 +12703,8 @@
         "Uniform title": "saubhāgyakalpadrūma",
         "content_filename": "M00648 - saubhāgyakalpadrūma.htm",
         "file_size": 73.6,
-        "metadata_filename": "M00648.htm"
+        "metadata_filename": "M00648.htm",
+        "Genre": "Paddhati"
     },
     "M00649": {
         "Catalog number": "M00649",
@@ -12608,7 +12746,8 @@
         "Uniform title": "śivajīvadaśakam",
         "content_filename": "M00650 - sahib kaul - śivajīvadaśakam.htm",
         "file_size": 140.5,
-        "metadata_filename": "M00650.htm"
+        "metadata_filename": "M00650.htm",
+        "Genre": "Stotra"
     },
     "M00651": {
         "Catalog number": "M00651",
@@ -12692,7 +12831,8 @@
         "Uniform title": "śrīvidyānityapaddhati",
         "content_filename": "M00654 - sahib kaul - śrīvidyānityapaddhati.htm",
         "file_size": 310.1,
-        "metadata_filename": "M00654.htm"
+        "metadata_filename": "M00654.htm",
+        "Genre": "Paddhati"
     },
     "M00655": {
         "Catalog number": "M00655",
@@ -12934,7 +13074,8 @@
         "Uniform title": "ramārcanacandrikā",
         "content_filename": "M00665 - ānandavanaḥ mukundavanaśiṣyaḥ - ramārcanacandrikā.htm",
         "file_size": 241.4,
-        "metadata_filename": "M00665.htm"
+        "metadata_filename": "M00665.htm",
+        "Genre": "Paddhati"
     },
     "M00666": {
         "Catalog number": "M00666",
@@ -13092,6 +13233,7 @@
         "Uniform title": "saundaryalaharī",
         "content_filename": "M00672 - śaṃkarācārya attributed to - saundaryalaharī.htm",
         "file_size": 450.0,
-        "metadata_filename": "M00672.htm"
+        "metadata_filename": "M00672.htm",
+        "Genre": "Stotra"
     }
 }
