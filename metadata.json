@@ -16,7 +16,7 @@
         "Subjects": [
             "tantric / āgamic literature"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śrīvidyā"
         ],
         "Uniform title": "cinmantramālinī",
@@ -40,7 +40,7 @@
             "tantric / āgamic literature",
             "yoga"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Yoga"
         ],
         "Uniform title": "dattātreyabodha",
@@ -65,7 +65,7 @@
             "śaiva",
             "yoga"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Vīraśaiva",
             "Yoga"
         ],
@@ -90,7 +90,7 @@
         "Subjects": [
             "tantric / āgamic literature"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Late Śaiva Siddhānta"
         ],
         "Uniform title": "jñānadīkṣā",
@@ -115,7 +115,7 @@
             "śaiva",
             "śaiva-siddhānta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Late Śaiva Siddhānta"
         ],
         "Uniform title": "jñānasiddhyāgama",
@@ -140,7 +140,7 @@
             "tantric / āgamic literature",
             "śaiva"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Vīraśaiva"
         ],
         "Uniform title": "kriyāsāra",
@@ -164,7 +164,7 @@
             "tantric / āgamic literature",
             "śaiva"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Tantranibandha"
         ],
         "Uniform title": "dhyānaratnāvali",
@@ -188,7 +188,7 @@
         "Subjects": [
             "tantric / āgamic literature"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Late South Indian Tantra"
         ],
         "Uniform title": "matatrayaikyaprakāśikā",
@@ -214,7 +214,7 @@
             "śaiva",
             "śaiva-siddhānta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Late Śaiva Siddhānta"
         ],
         "Uniform title": "vijayottaratantra",
@@ -238,7 +238,7 @@
             "tantric / āgamic literature",
             "śaiva-siddhānta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śaiva Siddhānta"
         ],
         "Uniform title": "kāllotara",
@@ -265,7 +265,7 @@
             "śaiva",
             "śaiva-siddhānta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śaiva Siddhānta"
         ],
         "Uniform title": "kāllotara",
@@ -288,7 +288,7 @@
             "śaiva",
             "śaiva-siddhānta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Late Śaiva Siddhānta"
         ],
         "Uniform title": "kriyādīpikā",
@@ -312,7 +312,7 @@
             "śaiva-siddhānta",
             "Paddhati"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śaiva Siddhānta"
         ],
         "Uniform title": "varuṇapaddhati",
@@ -335,7 +335,7 @@
             "śaiva-siddhānta",
             "Paddhati"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Late Śaiva Siddhānta"
         ],
         "Uniform title": "parārthapūjāvidhi",
@@ -358,7 +358,7 @@
             "śaiva-siddhānta",
             "Paddhati"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Late Śaiva Siddhānta"
         ],
         "Uniform title": "mahotsavavidhi kriyākramadyotikā",
@@ -380,7 +380,7 @@
             "śaiva",
             "śaiva-siddhānta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Late Śaiva Siddhānta"
         ],
         "Uniform title": "āśīrvādaparamparā, samudrasnānavidhi, kālaprakāśikā, sudhivilocana",
@@ -403,7 +403,7 @@
             "śaiva-siddhānta",
             "Paddhati"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Late Śaiva Siddhānta"
         ],
         "Uniform title": "śrādhakārikā",
@@ -424,7 +424,7 @@
             "śaiva",
             "śaiva-siddhānta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śaiva General"
         ],
         "Uniform title": "śivasahasranāmastotra, uttarapiṭhiā ādityapurāṇa",
@@ -448,7 +448,7 @@
             "śaiva-siddhānta",
             "Paddhati"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Late Śaiva Siddhānta"
         ],
         "Uniform title": "candrajñāna nityārchanavidhiḥ mantravāsam",
@@ -469,7 +469,7 @@
             "śaiva",
             "śaiva-siddhānta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Late Śaiva Siddhānta"
         ],
         "Uniform title": "bheritāḍana, cūrṇikā devatāvāhana, sandhyāvāhana, ekkāmranāthālaya",
@@ -492,7 +492,7 @@
             "śaiva",
             "śaiva-siddhānta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Late Śaiva Siddhānta"
         ],
         "Uniform title": "śivajñānasiddhisvapakṣadṛṣṭāntasaṅgraha, saptalakṣana samānasandhivyākhyādi",
@@ -515,7 +515,7 @@
             "śaiva-siddhānta",
             "Paddhati"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śākta General"
         ],
         "Uniform title": "bhadrakālipratiṣṭhāvidhi yāmalatantra",
@@ -538,7 +538,7 @@
             "śaiva",
             "śaiva-siddhānta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Late Śaiva Siddhānta"
         ],
         "Uniform title": "vātulāgama",
@@ -560,7 +560,7 @@
             "śaiva",
             "śaiva-siddhānta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Late Śaiva Siddhānta"
         ],
         "Uniform title": "bhaktavilāsa",
@@ -583,7 +583,7 @@
             "śaiva",
             "śaiva-siddhānta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Late Śaiva Siddhānta"
         ],
         "Uniform title": "nīlakaṇṭhaṣaṭkarmaprayoga",
@@ -606,7 +606,7 @@
             "śaiva",
             "śaiva-siddhānta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Late Śaiva Siddhānta"
         ],
         "Uniform title": "yogajāgama",
@@ -629,7 +629,7 @@
             "śaiva",
             "śaiva-siddhānta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Smārta"
         ],
         "Uniform title": "śatarudriyabhāṣya",
@@ -653,7 +653,7 @@
             "śaiva",
             "śaiva-siddhānta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Vedic Literature"
         ],
         "Uniform title": "bodhāyanaprayoga",
@@ -677,7 +677,7 @@
             "śaiva",
             "śaiva-siddhānta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Smārta"
         ],
         "Uniform title": "ātmārpaṇastava",
@@ -702,7 +702,7 @@
             "śaiva",
             "śaiva-siddhānta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Smārta"
         ],
         "Uniform title": "ṇatvabādhāvidhūnanam with commentary tat(t)vamālāvyākhyā",
@@ -725,7 +725,7 @@
             "śaiva",
             "śaiva-siddhānta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Late Śaiva Siddhānta"
         ],
         "Uniform title": "āgamavacanasaṅgrahaḥ",
@@ -748,7 +748,7 @@
             "śaiva",
             "śaiva-siddhānta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Late Śaiva Siddhānta"
         ],
         "Uniform title": "śivotsavavidhi",
@@ -773,7 +773,7 @@
             "śaiva",
             "śaiva-siddhānta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śaiva Siddhānta"
         ],
         "Uniform title": "siddhāntasārāvali with the commentary of anantaśambhu",
@@ -796,7 +796,7 @@
             "śaiva",
             "śaiva-siddhānta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Late Śaiva Siddhānta"
         ],
         "Uniform title": "nitārcanavidhi vāsanārcanavidhi from vātulatantra",
@@ -821,7 +821,7 @@
             "śaiva",
             "śaiva-siddhānta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Late Śaiva Siddhānta"
         ],
         "Uniform title": "āgamavacanasaṅgraha",
@@ -846,7 +846,7 @@
             "śaiva",
             "śaiva-siddhānta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śrīvidyā"
         ],
         "Uniform title": "śrīcakranavāvaraṇapūjā",
@@ -871,7 +871,7 @@
             "tantric / āgamic literature",
             "śaiva"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Late Śaiva Siddhānta"
         ],
         "Uniform title": "navagrahadhyānam",
@@ -895,7 +895,7 @@
             "tantric / āgamic literature",
             "śākta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śrīvidyā"
         ],
         "Uniform title": "śrīvidyāpūjākramaḥ and devīdhyānam",
@@ -919,7 +919,7 @@
         "Subjects": [
             "tantric / āgamic literature"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Pratiṣṭhā"
         ],
         "Uniform title": "jirṇoddhāraḥ",
@@ -942,7 +942,7 @@
         "Subjects": [
             "tantric / āgamic literature"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Smārta"
         ],
         "Uniform title": "ekāmranāthāṣṭatakam and ekāmranāthaśatakam",
@@ -968,7 +968,7 @@
             "śaiva",
             "Paddhati"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Late Śaiva Siddhānta"
         ],
         "Uniform title": "bṛhattālavidhi",
@@ -993,7 +993,7 @@
             "śaiva",
             "Paddhati"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Late Śaiva Siddhānta"
         ],
         "Uniform title": "jñānapūjāvidhi from the vātulāgama",
@@ -1016,7 +1016,7 @@
         "Subjects": [
             "tantric / āgamic literature"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Late Śaiva Siddhānta"
         ],
         "Uniform title": "liṅgalakṣaṇam",
@@ -1039,7 +1039,7 @@
         "Subjects": [
             "tantric / āgamic literature"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Late Śaiva Siddhānta"
         ],
         "Uniform title": "śaivabhuṣaṇam",
@@ -1064,7 +1064,7 @@
             "śaiva",
             "Paddhati"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Late Śaiva Siddhānta"
         ],
         "Uniform title": "mannāthaśyamalāpratiṣṭhāvidhi and cāmuṇḍāpūjāvidhi",
@@ -1087,7 +1087,7 @@
         "Subjects": [
             "tantric / āgamic literature"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Late Śaiva Siddhānta"
         ],
         "Uniform title": "ṣoḍaśasubhrahmanyadhyānam",
@@ -1115,7 +1115,7 @@
             "vaiṣṇava",
             "pāñcarātra"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Pāñcarātra"
         ],
         "Uniform title": "āgamaprāmāṇya",
@@ -1141,7 +1141,7 @@
             "vaiṣṇava",
             "pāñcarātra"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Pāñcarātra"
         ],
         "Uniform title": "ahirbudhnya saṃhita Volume 1",
@@ -1167,7 +1167,7 @@
             "vaiṣṇava",
             "pāñcarātra"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Pāñcarātra"
         ],
         "Uniform title": "ahirbudhnya saṃhita Volume 2",
@@ -1197,7 +1197,7 @@
             "kaula",
             "kaula early pre   1100 AD"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Kaula General"
         ],
         "Uniform title": "akulavīratantra",
@@ -1228,7 +1228,7 @@
             "śaiva",
             "non-dual  śaivism of Kashmir"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Kaula General"
         ],
         "Uniform title": "anuttaraprakāśapañcāśikā",
@@ -1259,7 +1259,7 @@
             "śaiva-siddhānta",
             "śaiva-siddhānta post  1100 AD"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śaiva Siddhānta"
         ],
         "Uniform title": "āṣṭaprakaraṇa bhogakārikā",
@@ -1290,7 +1290,7 @@
             "śaiva-siddhānta",
             "śaiva-siddhānta post  1100 AD"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śaiva Siddhānta"
         ],
         "Uniform title": "āṣṭaprakaraṇa mokṣakārikā",
@@ -1321,7 +1321,7 @@
             "śaiva-siddhānta",
             "śaiva-siddhānta post  1100 AD"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śaiva Siddhānta"
         ],
         "Uniform title": "āṣṭaprakaraṇa nādakārikā",
@@ -1352,7 +1352,7 @@
             "śaiva-siddhānta",
             "śaiva-siddhānta post  1100 AD"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śaiva Siddhānta"
         ],
         "Uniform title": "āṣṭaprakaraṇa paramokṣanirāsakārikā",
@@ -1383,7 +1383,7 @@
             "śaiva-siddhānta",
             "śaiva-siddhānta post  1100 AD"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śaiva Siddhānta"
         ],
         "Uniform title": "āṣṭaprakaraṇa ratnatrayaparīkṣā",
@@ -1414,7 +1414,7 @@
             "śaiva-siddhānta",
             "śaiva-siddhānta post  1100 AD"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śaiva Siddhānta"
         ],
         "Uniform title": "āṣṭaprakaraṇa tattvaprakāśa",
@@ -1445,7 +1445,7 @@
             "śaiva-siddhānta",
             "śaiva-siddhānta post  1100 AD"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śaiva Siddhānta"
         ],
         "Uniform title": "āṣṭaprakaraṇa tattvasaṃgraha",
@@ -1476,7 +1476,7 @@
             "śaiva-siddhānta",
             "śaiva-siddhānta post  1100 AD"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śaiva Siddhānta"
         ],
         "Uniform title": "āṣṭaprakaraṇa tattvatrayanirṇaya",
@@ -1504,7 +1504,7 @@
             "tantric / āgamic literature",
             "compendium"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Northeast Indian Tantra"
         ],
         "Uniform title": "bṛhattantrasāra",
@@ -1532,7 +1532,7 @@
             "śaiva",
             "kālīkula / krama"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Kālīkula Krama"
         ],
         "Uniform title": "cidgaganacandrikā",
@@ -1559,7 +1559,7 @@
             "śaiva",
             "śaiva-siddhānta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Tantranibandha"
         ],
         "Uniform title": "dīkṣāprakāśa",
@@ -1587,7 +1587,7 @@
             "tantric / āgamic literature",
             "Paddhati"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Tantranibandha"
         ],
         "Uniform title": "īśānaśivagurudevapaddhati Volume 1",
@@ -1616,7 +1616,7 @@
             "tantric / āgamic literature",
             "Paddhati"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Tantranibandha"
         ],
         "Uniform title": "īśānaśivagurudevapaddhati Volume 2",
@@ -1645,7 +1645,7 @@
             "tantric / āgamic literature",
             "Paddhati"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Tantranibandha"
         ],
         "Uniform title": "īśānaśivagurudevapaddhati Volume 3",
@@ -1679,7 +1679,7 @@
             "non-dual  śaivism of Kashmir",
             "pratyabhijñā"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ],
         "Uniform title": "īśvarapratyabhijñāvimarśinī",
@@ -1709,7 +1709,7 @@
             "non-dual  śaivism of Kashmir",
             "pratyabhijñā"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ],
         "Uniform title": "īśvarapratyabhijñāvivṛtivimarśinī Volume 1",
@@ -1739,7 +1739,7 @@
             "non-dual  śaivism of Kashmir",
             "pratyabhijñā"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ],
         "Uniform title": "īśvarapratyabhijñāvivṛtivimarśinī Volume 2",
@@ -1769,7 +1769,7 @@
             "non-dual  śaivism of Kashmir",
             "pratyabhijñā"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ],
         "Uniform title": "īśvarapratyabhijñāvivṛtivimarśinī Volume 3",
@@ -1801,7 +1801,7 @@
             "non-dual  śaivism of Kashmir",
             "pratyabhijñā"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ],
         "Uniform title": "īśvarasiddhi",
@@ -1830,7 +1830,7 @@
             "kaula",
             "kaula early pre   1100 AD"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Kaula General"
         ],
         "Uniform title": "jñānakārikā",
@@ -1863,7 +1863,7 @@
             "śākta",
             "śrī-vidyā"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śrīvidyā"
         ],
         "Uniform title": "kāmakalāvilāsa",
@@ -1889,7 +1889,7 @@
             "tantra / āgama",
             "kālīkula / krama"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Kālīkula Krama"
         ],
         "Uniform title": "kaṅkālamālinītantra",
@@ -1918,7 +1918,7 @@
             "kaula",
             "kaula early pre   1100 AD"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Kaula General"
         ],
         "Uniform title": "kaulajñānanirṇaya",
@@ -1946,7 +1946,7 @@
             "kaulopaniṣad",
             "kaulopaniṣad"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Kaula General"
         ],
         "Uniform title": "kaulopaniṣad",
@@ -1971,7 +1971,7 @@
             "tantric / āgamic literature",
             "kālīkula / krama"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Pāñcarātra"
         ],
         "Uniform title": "kramadīpikā",
@@ -1998,7 +1998,7 @@
             "śākta",
             "kubjikā"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Kubjikā"
         ],
         "Uniform title": "kubjikātantra",
@@ -2025,7 +2025,7 @@
             "kaula",
             "kaula later post  1100 AD"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Kaula General"
         ],
         "Uniform title": "kulārṇavatantra",
@@ -2054,7 +2054,7 @@
         "Subjects": [
             "śaiva"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ],
         "Uniform title": "lalleśvarīvākyāni",
@@ -2087,7 +2087,7 @@
             "non-dual  śaivism of Kashmir",
             "kālīkula / krama"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Kālīkula Krama"
         ],
         "Uniform title": "mahānayaprakāśa",
@@ -2116,7 +2116,7 @@
             "non-dual  śaivism of Kashmir",
             "kālīkula / krama"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Kālīkula Krama"
         ],
         "Uniform title": "mahānayaprakāśa",
@@ -2148,7 +2148,7 @@
             "non-dual  śaivism of Kashmir",
             "kālīkula / krama"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Kālīkula Krama"
         ],
         "Uniform title": "mahārthamañjarī",
@@ -2176,7 +2176,7 @@
             "śaiva",
             "śaiva-siddhānta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Late Śaiva Siddhānta"
         ],
         "Uniform title": "makuṭāgama",
@@ -2209,7 +2209,7 @@
             "śaiva",
             "śaiva-siddhānta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śaiva Siddhānta"
         ],
         "Uniform title": "mṛgendrāgama",
@@ -2270,7 +2270,7 @@
             "śaiva-siddhānta",
             "śaiva-siddhānta post  1100 AD"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śaiva Siddhānta"
         ],
         "Uniform title": "nareśvaraparīkṣā",
@@ -2297,7 +2297,7 @@
             "vaiṣṇava",
             "pāñcarātra"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Pāñcarātra"
         ],
         "Uniform title": "pāñcarātrarakṣā",
@@ -2329,7 +2329,7 @@
             "śaiva",
             "non-dual  śaivism of Kashmir"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ],
         "Uniform title": "paramārthasāra",
@@ -2360,7 +2360,7 @@
             "non-dual  śaivism of Kashmir",
             "kaula"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ],
         "Uniform title": "parātrīśikālaghuvṛtti",
@@ -2394,7 +2394,7 @@
             "non-dual  śaivism of Kashmir",
             "śākta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ],
         "Uniform title": "parātriśikātātparyadīpikā and śāktavijñāna",
@@ -2426,7 +2426,7 @@
             "śaiva",
             "kaula"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ],
         "Uniform title": "parātriśikāvivṛti",
@@ -2454,7 +2454,7 @@
             "tantric / āgamic literature",
             "śaiva"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Tantranibandha"
         ],
         "Uniform title": "puraścaryārṇava volume 1",
@@ -2481,7 +2481,7 @@
             "tantric / āgamic literature",
             "śaiva"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Tantranibandha"
         ],
         "Uniform title": "puraścaryārṇava volume 2",
@@ -2508,7 +2508,7 @@
             "tantric / āgamic literature",
             "śaiva"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Tantranibandha"
         ],
         "Uniform title": "puraścaryārṇava volume 3",
@@ -2537,7 +2537,7 @@
             "śaiva",
             "non-dual  śaivism of Kashmir"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ],
         "Uniform title": "parāprāveśikā",
@@ -2565,7 +2565,7 @@
             "tantric / āgamic literature",
             "tantra / āgama"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Northeast Indian Tantra"
         ],
         "Uniform title": "mahānirvānatantra",
@@ -2591,7 +2591,7 @@
         "Subjects": [
             "tantric / āgamic literature"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Vīraśaiva"
         ],
         "Uniform title": "kriyāsāra volume 2",
@@ -2614,7 +2614,7 @@
         "Subjects": [
             "tantric / āgamic literature"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ],
         "Uniform title": "kalpavṛkṣa",
@@ -2643,7 +2643,7 @@
             "śākta",
             "śrī-vidyā"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śrīvidyā"
         ],
         "Uniform title": "nityāṣoḍaśikārṇavatantra with the commentary called setubandha",
@@ -2669,7 +2669,7 @@
             "non-dual  śaivism of Kashmir",
             "pratyabhijñā"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ],
         "Uniform title": "īśvarapratyabhijñākaumudī",
@@ -2693,7 +2693,7 @@
         "Subjects": [
             "tantric / āgamic literature"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Tantranibandha"
         ],
         "Uniform title": "śāktapramoda",
@@ -2722,7 +2722,7 @@
             "tantric / āgamic literature",
             "śākta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Northeast Indian Tantra"
         ],
         "Uniform title": "tārābhaktisudhārṇava",
@@ -2749,7 +2749,7 @@
             "tantric / āgamic literature",
             "śākta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śrīvidyā"
         ],
         "Uniform title": "lalitaasahasranaama",
@@ -2775,7 +2775,7 @@
             "śaiva",
             "śaiva-siddhānta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Late Śaiva Siddhānta"
         ],
         "Uniform title": "śivāgamādimāhātmya",
@@ -2800,7 +2800,7 @@
             "śaiva",
             "śaiva-siddhānta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śaiva Siddhānta"
         ],
         "Uniform title": "vyomavyāpistava",
@@ -2825,7 +2825,7 @@
             "compendium",
             "tantric / āgamic literature"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Tantranibandha"
         ],
         "Uniform title": "prāṇatoṣiṇī bhaktikāṇḍa",
@@ -2849,7 +2849,7 @@
             "compendium",
             "tantric / āgamic literature"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Tantranibandha"
         ],
         "Uniform title": "prāṇatoṣiṇī part 6",
@@ -2871,7 +2871,7 @@
             "tantric / āgamic literature",
             "tantra / āgama"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Nepalese Sarvāmnāya"
         ],
         "Uniform title": "parātantra",
@@ -2895,7 +2895,7 @@
             "śaiva",
             "śaiva-siddhānta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Tantranibandha"
         ],
         "Uniform title": "sakalāgamasārasaṅgraha",
@@ -2919,7 +2919,7 @@
             "tantric / āgamic literature",
             "tantra / āgama"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śākta General"
         ],
         "Uniform title": "yoginiitantra",
@@ -2940,7 +2940,7 @@
         "Subjects": [
             "tantric / āgamic literature"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Pratiṣṭhā"
         ],
         "Uniform title": "pratiṣṭhālakṣaṇasārasamuccaya",
@@ -2966,7 +2966,7 @@
             "tantric / āgamic literature",
             "tantra / āgama"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śrīvidyā"
         ],
         "Uniform title": "ānandatantra",
@@ -2999,7 +2999,7 @@
             "non-dual  śaivism of Kashmir",
             "spanda"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ],
         "Uniform title": "spandakārikā",
@@ -3025,7 +3025,7 @@
             "tantric / āgamic literature",
             "kaula"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śrīvidyā"
         ],
         "Uniform title": "kulapradīpa",
@@ -3050,7 +3050,7 @@
             "tantric / āgamic literature",
             "tantra / āgama"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śrīvidyā"
         ],
         "Uniform title": "jñānārṇavatantra",
@@ -3074,7 +3074,7 @@
             "compendium",
             "tantric / āgamic literature"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Tantranibandha"
         ],
         "Uniform title": "prāṇatoṣiṇī sargakāṇḍa",
@@ -3098,7 +3098,7 @@
             "compendium",
             "tantric / āgamic literature"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Tantranibandha"
         ],
         "Uniform title": "prāṇatoṣiṇī dharmakāṇḍa",
@@ -3122,7 +3122,7 @@
             "compendium",
             "tantric / āgamic literature"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Tantranibandha"
         ],
         "Uniform title": "prāṇatoṣiṇī arthakāṇḍa",
@@ -3146,7 +3146,7 @@
             "compendium",
             "tantric / āgamic literature"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Tantranibandha"
         ],
         "Uniform title": "prāṇatoṣiṇī kamyakāṇḍa",
@@ -3172,7 +3172,7 @@
             "kaula",
             "kaula later post  1100 AD"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Bhairava Tantras"
         ],
         "Uniform title": "rudrayamalatantra uttarakāṇḍa",
@@ -3198,7 +3198,7 @@
             "tantric / āgamic literature",
             "śaiva-siddhānta post  1100 AD"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Late Śaiva Siddhānta"
         ],
         "Uniform title": "śaivasiddhāntaparibhāṣā",
@@ -3225,7 +3225,7 @@
             "śaiva",
             "non-dual  śaivism of Kashmir"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ],
         "Uniform title": "sāmbapañcāśikā",
@@ -3254,7 +3254,7 @@
             "compendium",
             "tantric / āgamic literature"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Smārta"
         ],
         "Uniform title": "śāradātilaka",
@@ -3280,7 +3280,7 @@
             "śaiva",
             "śaiva-siddhānta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Late Śaiva Siddhānta"
         ],
         "Uniform title": "śataratnasaṃgraha",
@@ -3307,7 +3307,7 @@
             "śaiva-siddhānta",
             "śaiva-siddhānta post  1100 AD"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Smārta"
         ],
         "Uniform title": "śivārcanacandrikā",
@@ -3338,7 +3338,7 @@
             "śaiva",
             "non-dual  śaivism of Kashmir"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ],
         "Uniform title": "sambandhasiddhi",
@@ -3370,7 +3370,7 @@
             "śaiva",
             "non-dual  śaivism of Kashmir"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ],
         "Uniform title": "śivadṛṣṭi",
@@ -3394,7 +3394,7 @@
             "śaiva",
             "yoga"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Yoga"
         ],
         "Uniform title": "śivasaṃhita",
@@ -3426,7 +3426,7 @@
             "śaiva",
             "non-dual  śaivism of Kashmir"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ],
         "Uniform title": "śivasūtravārttika",
@@ -3459,7 +3459,7 @@
             "non-dual  śaivism of Kashmir",
             "spanda"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ],
         "Uniform title": "spandasandoha",
@@ -3484,7 +3484,7 @@
             "compendium",
             "tantric / āgamic literature"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śrīvidyā"
         ],
         "Uniform title": "tattvacintāmaṇi chapters 01 thru 05",
@@ -3509,7 +3509,7 @@
             "compendium",
             "tantric / āgamic literature"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śrīvidyā"
         ],
         "Uniform title": "tattvacintāmaṇi chapters 06 thru 10",
@@ -3534,7 +3534,7 @@
             "compendium",
             "tantric / āgamic literature"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śrīvidyā"
         ],
         "Uniform title": "tattvacintāmaṇi chapters 11 thru 15",
@@ -3559,7 +3559,7 @@
             "compendium",
             "tantric / āgamic literature"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śrīvidyā"
         ],
         "Uniform title": "tattvacintāmaṇi chapters 16 thru end",
@@ -3591,7 +3591,7 @@
             "śaiva",
             "non-dual  śaivism of Kashmir"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ],
         "Uniform title": "stavacintāmaṇi",
@@ -3617,7 +3617,7 @@
             "tantric / āgamic literature",
             "tantra / āgama"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Late Śaiva Siddhānta"
         ],
         "Uniform title": "suprabhedāgama",
@@ -3651,7 +3651,7 @@
             "tantric / āgamic literature",
             "tantra / āgama"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Bhairava Tantras"
         ],
         "Uniform title": "svacchandatantra",
@@ -3696,7 +3696,7 @@
             "kaula",
             "trika"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ],
         "Uniform title": "tantrāloka chapters 1 thru 14",
@@ -3740,7 +3740,7 @@
             "kaula",
             "trika"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ],
         "Uniform title": "tantrāloka chapters 15 thru 38",
@@ -3762,7 +3762,7 @@
             "tantric / āgamic literature",
             "tantra / āgama"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Northeast Indian Tantra"
         ],
         "Uniform title": "tāratantra",
@@ -3786,7 +3786,7 @@
         "Subjects": [
             "śākta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Northeast Indian Tantra"
         ],
         "Uniform title": "tārārahasya",
@@ -3812,7 +3812,7 @@
             "tantric / āgamic literature",
             "śākta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Northeast Indian Tantra"
         ],
         "Uniform title": "tārārahasyavṛttikā",
@@ -3845,7 +3845,7 @@
             "śākta",
             "śrī-vidyā"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śrīvidyā"
         ],
         "Uniform title": "vāmakeśvarīmata",
@@ -3874,7 +3874,7 @@
             "tantric / āgamic literature",
             "śākta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śrīvidyā"
         ],
         "Uniform title": "varivasyārahasya",
@@ -3906,7 +3906,7 @@
             "tantric / āgamic literature",
             "non-dual  śaivism of Kashmir"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Kālīkula Krama"
         ],
         "Uniform title": "vātūlanāthasūtra",
@@ -3930,7 +3930,7 @@
             "tantric / āgamic literature",
             "tantra / āgama"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Northeast Indian Tantra"
         ],
         "Uniform title": "visvasāratantra",
@@ -3961,7 +3961,7 @@
             "yogopaniṣad",
             "yogopaniṣad"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Smārta"
         ],
         "Uniform title": "advayatārakopaniṣat",
@@ -3993,7 +3993,7 @@
             "yogopaniṣad",
             "yogopaniṣad"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Smārta"
         ],
         "Uniform title": "amṛtabindūpaniṣat",
@@ -4025,7 +4025,7 @@
             "yogopaniṣad",
             "yogopaniṣad"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Smārta"
         ],
         "Uniform title": "amṛtanādopaniṣat",
@@ -4057,7 +4057,7 @@
             "yogopaniṣad",
             "yogopaniṣad"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Smārta"
         ],
         "Uniform title": "brahmavidyopaniṣat",
@@ -4089,7 +4089,7 @@
             "yogopaniṣad",
             "yogopaniṣad"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Smārta"
         ],
         "Uniform title": "dhyānabindūpaniṣat",
@@ -4121,7 +4121,7 @@
             "yogopaniṣad",
             "yogopaniṣad"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Smārta"
         ],
         "Uniform title": "haṃsopaniṣat",
@@ -4153,7 +4153,7 @@
             "yogopaniṣad",
             "yogopaniṣad"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Smārta"
         ],
         "Uniform title": "kṣurikopaniṣat",
@@ -4185,7 +4185,7 @@
             "yogopaniṣad",
             "yogopaniṣad"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Smārta"
         ],
         "Uniform title": "mahāvākyopaniṣat",
@@ -4217,7 +4217,7 @@
             "yogopaniṣad",
             "yogopaniṣad"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Smārta"
         ],
         "Uniform title": "maṇḍalabrāhmaṇopaniṣat",
@@ -4249,7 +4249,7 @@
             "yogopaniṣad",
             "yogopaniṣad"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Smārta"
         ],
         "Uniform title": "nādabindūpaniṣat",
@@ -4281,7 +4281,7 @@
             "yogopaniṣad",
             "yogopaniṣad"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Smārta"
         ],
         "Uniform title": "pāśupatabrahmopaniṣat",
@@ -4313,7 +4313,7 @@
             "yogopaniṣad",
             "yogopaniṣad"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Smārta"
         ],
         "Uniform title": "śāṇḍilyopaniṣat",
@@ -4345,7 +4345,7 @@
             "yogopaniṣad",
             "yogopaniṣad"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Smārta"
         ],
         "Uniform title": "tejobindūpaniṣat",
@@ -4374,7 +4374,7 @@
             "śākta",
             "śrī-vidyā"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śrīvidyā"
         ],
         "Uniform title": "yoginīhṛdaya",
@@ -4398,7 +4398,7 @@
             "tantric / āgamic literature",
             "tantra / āgama"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Northeast Indian Tantra"
         ],
         "Uniform title": "bṛhannīlatantra",
@@ -4425,7 +4425,7 @@
             "śaiva",
             "śākta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Tantranibandha"
         ],
         "Uniform title": "āgamakalpalatā",
@@ -4451,7 +4451,7 @@
         "Subjects": [
             "tantric / āgamic literature"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Vīraśaiva"
         ],
         "Uniform title": "kriyāsāra volume 1",
@@ -4477,7 +4477,7 @@
             "tantra / āgama",
             "śākta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Northeast Indian Tantra"
         ],
         "Uniform title": "śaktisaṃgamatantra tārākhanda",
@@ -4501,7 +4501,7 @@
             "tantric / āgamic literature",
             "tantra / āgama"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Northeast Indian Tantra"
         ],
         "Uniform title": "sarvollasatantra",
@@ -4530,7 +4530,7 @@
             "kaula",
             "kaula early pre   1100 AD"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Kaula General"
         ],
         "Uniform title": "yogaviṣaya",
@@ -4556,7 +4556,7 @@
             "tantric / āgamic literature",
             "śākta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śrīvidyā"
         ],
         "Uniform title": "tantrarājatantra",
@@ -4583,7 +4583,7 @@
             "vaiṣṇava",
             "pāñcarātra"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Pāñcarātra"
         ],
         "Uniform title": "jayākhyasaṃhitā",
@@ -4609,7 +4609,7 @@
             "śaiva-siddhānta",
             "śaiva-siddhānta pre   1100 AD"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Late Śaiva Siddhānta"
         ],
         "Uniform title": "kamikāgama pūrvabhāga",
@@ -4635,7 +4635,7 @@
             "śaiva-siddhānta",
             "śaiva-siddhānta pre   1100 AD"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Late Śaiva Siddhānta"
         ],
         "Uniform title": "kamikāgama uttarabhāga",
@@ -4661,7 +4661,7 @@
             "śaiva-siddhānta",
             "śaiva-siddhānta post  1100 AD"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śaiva Siddhānta"
         ],
         "Uniform title": "krīyakramādyotikā",
@@ -4686,7 +4686,7 @@
             "tantric / āgamic literature",
             "tantra / āgama"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śākta General",
             "Kaula General"
         ],
@@ -4713,7 +4713,7 @@
             "tantra / āgama",
             "śākta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Northeast Indian Tantra"
         ],
         "Uniform title": "śaktisaṃgamatantra kālīkhanda",
@@ -4738,7 +4738,7 @@
             "tantra / āgama",
             "śākta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Northeast Indian Tantra"
         ],
         "Uniform title": "śaktisaṃgamatantra sundarīkhanda",
@@ -4762,7 +4762,7 @@
             "tantric / āgamic literature",
             "tantra / āgama"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Kaula General"
         ],
         "Uniform title": "bhūtaśuddhitantra",
@@ -4788,7 +4788,7 @@
             "śaiva-siddhānta",
             "śaiva-siddhānta post  1100 AD"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śaiva Siddhānta"
         ],
         "Uniform title": "mahotsavavidhikrama",
@@ -4812,7 +4812,7 @@
             "tantric / āgamic literature",
             "tantra / āgama"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Northeast Indian Tantra"
         ],
         "Uniform title": "kāmākhyātantra",
@@ -4835,7 +4835,7 @@
             "tantric / āgamic literature",
             "tantra / āgama"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śrīvidyā"
         ],
         "Uniform title": "kāmadhenutantra",
@@ -4858,7 +4858,7 @@
         "Subjects": [
             "tantric / āgamic literature"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Northeast Indian Tantra"
         ],
         "Uniform title": "śāktānandataraṅgiṇī",
@@ -4889,7 +4889,7 @@
             "śaiva",
             "non-dual  śaivism of Kashmir"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ],
         "Uniform title": "ṣaṭtriṃśāttattvasandoha",
@@ -4918,7 +4918,7 @@
             "śaiva",
             "non-dual  śaivism of Kashmir"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ],
         "Uniform title": "tantrasāra",
@@ -4949,7 +4949,7 @@
             "śaiva",
             "non-dual  śaivism of Kashmir"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ],
         "Uniform title": "parātriśikāvivṛtī",
@@ -4979,7 +4979,7 @@
             "śaiva",
             "non-dual  śaivism of Kashmir"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ],
         "Uniform title": "janmamaṛanavicāra",
@@ -5008,7 +5008,7 @@
             "śaiva",
             "non-dual  śaivism of Kashmir"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ],
         "Uniform title": "mālinīvijayavārtika",
@@ -5037,7 +5037,7 @@
             "tantric / āgamic literature",
             "tantra / āgama"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Trika"
         ],
         "Uniform title": "mālinīvijayottaratantra",
@@ -5071,7 +5071,7 @@
             "non-dual  śaivism of Kashmir",
             "spanda"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ],
         "Uniform title": "spandanirṇaya",
@@ -5100,7 +5100,7 @@
             "tantric / āgamic literature",
             "śākta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ],
         "Uniform title": "devīnāmavilāsa",
@@ -5129,7 +5129,7 @@
             "tantric / āgamic literature",
             "śaiva"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ],
         "Uniform title": "bhagavadgītā",
@@ -5158,7 +5158,7 @@
             "tantric / āgamic literature",
             "tantra / āgama"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śākta General"
         ],
         "Uniform title": "uḍḍāmeśvaratantra",
@@ -5186,7 +5186,7 @@
         "Subjects": [
             "tantric / āgamic literature"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Pratiṣṭhā"
         ],
         "Uniform title": "prāsādamaṇḍana",
@@ -5217,7 +5217,7 @@
             "śaiva",
             "non-dual  śaivism of Kashmir"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ],
         "Uniform title": "bodhapañcadaśikā",
@@ -5244,7 +5244,7 @@
             "śaiva",
             "śaiva-siddhānta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Smārta"
         ],
         "Uniform title": "śaivakalāviveka",
@@ -5266,7 +5266,7 @@
         "Subjects": [
             "tantric / āgamic literature"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Northeast Indian Tantra"
         ],
         "Uniform title": "phetkāriṇītantra",
@@ -5287,7 +5287,7 @@
         "Subjects": [
             "tantric / āgamic literature"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Kaula General"
         ],
         "Uniform title": "jñānasaṅkalinītantra",
@@ -5309,7 +5309,7 @@
             "tantra / āgama",
             "śaiva"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Kubjikā"
         ],
         "Uniform title": "kālānalatantra",
@@ -5333,7 +5333,7 @@
             "śaiva",
             "Paddhati"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śrīvidyā"
         ],
         "Uniform title": "svacchandapaddhati",
@@ -5359,7 +5359,7 @@
             "tantra / āgama",
             "śaiva"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śrīvidyā"
         ],
         "Uniform title": "merutantra",
@@ -5385,7 +5385,7 @@
             "śaiva",
             "śaiva-siddhānta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Late Śaiva Siddhānta"
         ],
         "Uniform title": "pauṣkaravṛtti",
@@ -5409,7 +5409,7 @@
             "śaiva",
             "śaiva-siddhānta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ],
         "Uniform title": "īśvarapratyabhijñāvimarśinīvyākhyā",
@@ -5433,7 +5433,7 @@
             "śaiva",
             "śaiva-siddhānta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Late Śaiva Siddhānta"
         ],
         "Uniform title": "aṃśumatkāśyapāgama",
@@ -5456,7 +5456,7 @@
             "tantra / āgama",
             "śaiva"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Kālīkula Krama"
         ],
         "Uniform title": "kiñcitatantra",
@@ -5481,7 +5481,7 @@
             "śaiva",
             "śaiva-siddhānta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śaiva Siddhānta"
         ],
         "Uniform title": "dviśatikālottara",
@@ -5506,7 +5506,7 @@
         "Subjects": [
             "śaiva"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Vīraśaiva"
         ],
         "Uniform title": "candrajñānāgama vīraśaiva rescension",
@@ -5531,7 +5531,7 @@
             "tantric / āgamic literature",
             "tantra / āgama"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Vīraśaiva"
         ],
         "Uniform title": "makuṭāgama vīraśaiva rescension",
@@ -5552,7 +5552,7 @@
             "tantric / āgamic literature",
             "śākta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Kālīkula Krama"
         ],
         "Uniform title": "tridaśaḍāmaratantre siddhikaalīstotra",
@@ -5574,7 +5574,7 @@
             "tantric / āgamic literature",
             "śākta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Kālīkula Krama"
         ],
         "Uniform title": "tridaśaḍāmarāpratyaṅgirāviśayakanānātantra",
@@ -5597,7 +5597,7 @@
         "Subjects": [
             "tantric / āgamic literature"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śrīvidyā"
         ],
         "Uniform title": "mahāyāgakrama",
@@ -5623,7 +5623,7 @@
             "tantra / āgama",
             "pāñcarātra"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Pāñcarātra"
         ],
         "Uniform title": "lakṣmītantra",
@@ -5649,7 +5649,7 @@
         "Subjects": [
             "śaiva"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Vīraśaiva"
         ],
         "Uniform title": "siddhāntaśikhāmaṇi",
@@ -5674,7 +5674,7 @@
         "Subjects": [
             "śaiva"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Late Śaiva Siddhānta"
         ],
         "Uniform title": "karaṇāgama",
@@ -5697,7 +5697,7 @@
         "Subjects": [
             "śaiva"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śivadharma"
         ],
         "Uniform title": "śivadharma",
@@ -5720,7 +5720,7 @@
         "Subjects": [
             "śaiva"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śivadharma"
         ],
         "Uniform title": "śivadharma nandiprokta",
@@ -5743,7 +5743,7 @@
         "Subjects": [
             "śaiva"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śivadharma"
         ],
         "Uniform title": "śivadharmottara",
@@ -5770,7 +5770,7 @@
             "śaiva-siddhānta",
             "Paddhati"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śaiva Siddhānta"
         ],
         "Uniform title": "mṛgendrapaddhatiṭīkā",
@@ -5798,7 +5798,7 @@
             "śaiva-siddhānta",
             "yoga"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Kaula General"
         ],
         "Uniform title": "yogasārasaṃgraha",
@@ -5824,7 +5824,7 @@
         "Subjects": [
             "tantric / āgamic literature"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śrīvidyā"
         ],
         "Uniform title": "paraśurāmakalpasūtra",
@@ -5847,7 +5847,7 @@
             "tantric / āgamic literature",
             "non-dual  śaivism of Kashmir"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ],
         "Uniform title": "parātriśikāvivṛti",
@@ -5869,7 +5869,7 @@
             "compendium",
             "tantric / āgamic literature"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ],
         "Uniform title": "gurustutiratnāvalī",
@@ -5896,7 +5896,7 @@
             "śākta",
             "śrī-vidyā"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śrīvidyā"
         ],
         "Uniform title": "śrīvidyārṇavatantra",
@@ -5917,7 +5917,7 @@
             "tantric / āgamic literature",
             "śākta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Kubjikā"
         ],
         "Uniform title": "parameśvarīmatatantra",
@@ -5939,7 +5939,7 @@
             "śaiva",
             "śaiva-siddhānta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Vīraśaiva"
         ],
         "Uniform title": "vatullotarāgama",
@@ -5961,7 +5961,7 @@
             "śaiva-siddhānta",
             "Paddhati"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śaiva Siddhānta"
         ],
         "Uniform title": "somaśambhupaddhativyākhyā",
@@ -5984,7 +5984,7 @@
             "tantric / āgamic literature",
             "śākta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śrīvidyā"
         ],
         "Uniform title": "tripurārahasya māhatmyakaṇḍham",
@@ -6007,7 +6007,7 @@
             "śaiva",
             "śaiva-siddhānta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śaiva Siddhānta"
         ],
         "Uniform title": "jñānaratnāvalī",
@@ -6031,7 +6031,7 @@
             "śaiva",
             "Paddhati"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śaiva Siddhānta"
         ],
         "Uniform title": "vāruṇapaddhati",
@@ -6055,7 +6055,7 @@
         "Subjects": [
             "tantra / āgama"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śākta General"
         ],
         "Uniform title": "māheśvaratantra",
@@ -6078,7 +6078,7 @@
             "tantra / āgama",
             "śaiva-siddhānta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Late Śaiva Siddhānta"
         ],
         "Uniform title": "śivajñānasiddhi",
@@ -6099,7 +6099,7 @@
         "Subjects": [
             "tantric / āgamic literature"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śaiva Siddhānta"
         ],
         "Uniform title": "sarvajñānottaravṛttiḥ",
@@ -6123,7 +6123,7 @@
             "tantric / āgamic literature",
             "śaiva-siddhānta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Late Śaiva Siddhānta"
         ],
         "Uniform title": "śaivāgamādimāhātmya",
@@ -6146,7 +6146,7 @@
         "Subjects": [
             "tantric / āgamic literature"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Tantranibandha"
         ],
         "Uniform title": "mantrakaumudī",
@@ -6168,7 +6168,7 @@
         "Subjects": [
             "tantric / āgamic literature"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śrīvidyā"
         ],
         "Uniform title": "kuladīpikā",
@@ -6192,7 +6192,7 @@
         "Subjects": [
             "tantric / āgamic literature"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Kaula General"
         ],
         "Uniform title": "kaulāvalīnirṇaya",
@@ -6213,7 +6213,7 @@
         "Subjects": [
             "tantric / āgamic literature"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Vīraśaiva"
         ],
         "Uniform title": "kriyāsāratattvaprakāśinīvyākhyā",
@@ -6241,7 +6241,7 @@
             "tantric / āgamic literature",
             "Paddhati"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Tantranibandha"
         ],
         "Uniform title": "īśānaśivagurudevapaddhati Volume 4",
@@ -6265,7 +6265,7 @@
             "śaiva",
             "śaiva-siddhānta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Late Śaiva Siddhānta"
         ],
         "Uniform title": "dīkṣādarśa",
@@ -6286,7 +6286,7 @@
             "śaiva",
             "śaiva-siddhānta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Smārta"
         ],
         "Uniform title": "kālahastīśavilāsa",
@@ -6309,7 +6309,7 @@
         "Subjects": [
             "tantric / āgamic literature"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Kālīkula Krama"
         ],
         "Uniform title": "karpūrādistotra",
@@ -6332,7 +6332,7 @@
             "śaiva",
             "śaiva-siddhānta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Late Śaiva Siddhānta"
         ],
         "Uniform title": "āśaucyadiipikaa",
@@ -6356,7 +6356,7 @@
         "Subjects": [
             "tantric / āgamic literature"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Tantranibandha"
         ],
         "Uniform title": "śrītattvanidhiḥ",
@@ -6379,7 +6379,7 @@
         "Subjects": [
             "tantra / āgama"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śrīvidyā"
         ],
         "Uniform title": "kāmaratnatantra",
@@ -6404,7 +6404,7 @@
             "śaiva-siddhānta",
             "Paddhati"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śaiva Siddhānta"
         ],
         "Uniform title": "varuṇpaddhativyākhyā",
@@ -6428,7 +6428,7 @@
             "tantric / āgamic literature",
             "Paddhati"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śaiva Siddhānta"
         ],
         "Uniform title": "vāruṇapaddhativyākhyānam",
@@ -6451,7 +6451,7 @@
             "śaiva",
             "śaiva-siddhānta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Kālīkula Krama"
         ],
         "Uniform title": "kālikārahasya",
@@ -6475,7 +6475,7 @@
         "Subjects": [
             "yoga"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Yoga"
         ],
         "Uniform title": "haṭhayogapradīpikā",
@@ -6502,7 +6502,7 @@
         "Subjects": [
             "tantric / āgamic literature"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ],
         "Uniform title": "bhagavadgītā",
@@ -6525,7 +6525,7 @@
             "śaiva",
             "Paddhati"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ],
         "Uniform title": "dīkṣāpaddhati",
@@ -6551,7 +6551,7 @@
             "śākta",
             "Paddhati"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ],
         "Uniform title": "agnikāryapaddhati",
@@ -6577,7 +6577,7 @@
         "Subjects": [
             "tantric / āgamic literature"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Tantranibandha"
         ],
         "Uniform title": "uddhārakośa",
@@ -6599,7 +6599,7 @@
             "tantric / āgamic literature",
             "śaiva-siddhānta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śaiva Siddhānta"
         ],
         "Uniform title": "kālottara",
@@ -6622,7 +6622,7 @@
             "śaiva",
             "śaiva-siddhānta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śaiva Siddhānta"
         ],
         "Uniform title": "ṣatṣahasrakālottarāgama",
@@ -6645,7 +6645,7 @@
             "śaiva",
             "śaiva-siddhānta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Late Śaiva Siddhānta"
         ],
         "Uniform title": "yogajāgama",
@@ -6669,7 +6669,7 @@
             "śaiva",
             "śaiva-siddhānta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śaiva Siddhānta"
         ],
         "Uniform title": "niśvāsakārikā",
@@ -6694,7 +6694,7 @@
             "śaiva",
             "śaiva-siddhānta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Late Śaiva Siddhānta"
         ],
         "Uniform title": "lalitāgama",
@@ -6718,7 +6718,7 @@
             "śaiva",
             "śaiva-siddhānta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Late Śaiva Siddhānta"
         ],
         "Uniform title": "vīrāgama",
@@ -6743,7 +6743,7 @@
             "śaiva",
             "śaiva-siddhānta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Late Śaiva Siddhānta"
         ],
         "Uniform title": "śaivasiddhāntaparibhāṣāmañjarī",
@@ -6767,7 +6767,7 @@
             "śaiva",
             "śaiva-siddhānta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śaiva Siddhānta"
         ],
         "Uniform title": "mṛgendravṛttidīpikā",
@@ -6792,7 +6792,7 @@
             "śaiva",
             "śaiva-siddhānta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Late Śaiva Siddhānta"
         ],
         "Uniform title": "prodgītāgama",
@@ -6818,7 +6818,7 @@
             "compendium",
             "Paddhati"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Nepalese Sarvāmnāya"
         ],
         "Uniform title": "siddhalakṣṃīpūjāpaddhati",
@@ -6841,7 +6841,7 @@
             "tantra / āgama",
             "śaiva"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Kaula General"
         ],
         "Uniform title": "timirodhghāṭatantra",
@@ -6867,7 +6867,7 @@
             "vaiṣṇava",
             "pāñcarātra"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Pāñcarātra"
         ],
         "Uniform title": "pauṣkara saṃhitā",
@@ -6892,7 +6892,7 @@
         "Subjects": [
             "śaiva"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ],
         "Uniform title": "stutikusumāñjali",
@@ -6913,7 +6913,7 @@
         "Subjects": [
             "tantric / āgamic literature"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Kubjikā"
         ],
         "Uniform title": "ṣaṭcakranirṇaya",
@@ -6934,7 +6934,7 @@
         "Subjects": [
             "tantric / āgamic literature"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Kaula General"
         ],
         "Uniform title": "brahmasandhāna",
@@ -6954,7 +6954,7 @@
         "Subjects": [
             "tantric / āgamic literature"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Late Śaiva Siddhānta"
         ],
         "Uniform title": "candrajñānāgama",
@@ -6974,7 +6974,7 @@
         "Subjects": [
             "tantric / āgamic literature"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Bhairava Tantras"
         ],
         "Uniform title": "haṃsasāra",
@@ -6994,7 +6994,7 @@
         "Subjects": [
             "tantric / āgamic literature"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Yoga"
         ],
         "Uniform title": "jñānasāra",
@@ -7014,7 +7014,7 @@
         "Subjects": [
             "tantric / āgamic literature"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Kaula General"
         ],
         "Uniform title": "niruttaravāda",
@@ -7034,7 +7034,7 @@
         "Subjects": [
             "tantric / āgamic literature"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Yoga"
         ],
         "Uniform title": "nirvāṇayogottara",
@@ -7054,7 +7054,7 @@
         "Subjects": [
             "tantric / āgamic literature"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Vedic Literature"
         ],
         "Uniform title": "prāṇāgnihotra",
@@ -7074,7 +7074,7 @@
         "Subjects": [
             "tantric / āgamic literature"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Kālīkula Krama"
         ],
         "Uniform title": "subodhamañjarī",
@@ -7094,7 +7094,7 @@
         "Subjects": [
             "tantric / āgamic literature"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Yoga"
         ],
         "Uniform title": "śukavākya",
@@ -7114,7 +7114,7 @@
         "Subjects": [
             "tantric / āgamic literature"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ],
         "Uniform title": "vijñānabhairava",
@@ -7136,7 +7136,7 @@
             "śaiva",
             "śaiva-siddhānta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Late Śaiva Siddhānta"
         ],
         "Uniform title": "acintyaviśvasādākhyam",
@@ -7159,7 +7159,7 @@
             "śaiva",
             "śaiva-siddhānta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Late Śaiva Siddhānta"
         ],
         "Uniform title": "candrajñānāgama",
@@ -7181,7 +7181,7 @@
             "tantric / āgamic literature",
             "śaiva"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Late South Indian Tantra"
         ],
         "Uniform title": "kulālaśāstra",
@@ -7203,7 +7203,7 @@
             "tantric / āgamic literature",
             "śaiva"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Bhairava Tantras"
         ],
         "Uniform title": "unmattabhairava",
@@ -7226,7 +7226,7 @@
         "Subjects": [
             "vaiṣṇava"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śākta General"
         ],
         "Uniform title": "umāsaṃhitā",
@@ -7249,7 +7249,7 @@
             "śaiva",
             "śaiva-siddhānta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Pratiṣṭhā"
         ],
         "Uniform title": "bhāvacūḍāmaṇi",
@@ -7272,7 +7272,7 @@
             "tantric / āgamic literature",
             "śaiva early"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śākta General"
         ],
         "Uniform title": "kriyākālaguṇottara",
@@ -7296,7 +7296,7 @@
             "śaiva",
             "śaiva-siddhānta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śaiva Siddhānta"
         ],
         "Uniform title": "dīkṣottara",
@@ -7319,7 +7319,7 @@
             "śaiva",
             "śaiva-siddhānta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śaiva Siddhānta"
         ],
         "Uniform title": "nisvāsakārikā",
@@ -7344,7 +7344,7 @@
             "kaula",
             "kaula early pre   1100 AD"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Kaula General"
         ],
         "Uniform title": "yogapīṭhakramodaya",
@@ -7377,7 +7377,7 @@
             "śākta",
             "śrī-vidyā"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śrīvidyā"
         ],
         "Uniform title": "kāmakalāvilāsa",
@@ -7400,7 +7400,7 @@
             "tantra / āgama",
             "śākta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Kālīkula Krama"
         ],
         "Uniform title": "hāhārāvatantra",
@@ -7424,7 +7424,7 @@
             "kaula",
             "śākta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Kaula General"
         ],
         "Uniform title": "kulānandādi",
@@ -7448,7 +7448,7 @@
             "kaula",
             "kaula later post  1100 AD"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Kaula General"
         ],
         "Uniform title": "kulasāra",
@@ -7473,7 +7473,7 @@
         "Subjects": [
             "tantric / āgamic literature"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śākta General"
         ],
         "Uniform title": "āścaryayogamālā",
@@ -7494,7 +7494,7 @@
         "Subjects": [
             "tantric / āgamic literature"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śākta General"
         ],
         "Uniform title": "kākacaṇḍeśvarīmata",
@@ -7518,7 +7518,7 @@
             "tantric / āgamic literature",
             "yoga"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Kaula General"
         ],
         "Uniform title": "gorakṣayogaśāstram",
@@ -7540,7 +7540,7 @@
         "Subjects": [
             "tantric / āgamic literature"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Kaula General"
         ],
         "Uniform title": "gorakṣamudgara",
@@ -7563,7 +7563,7 @@
             "tantric / āgamic literature",
             "śaiva-siddhānta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śaiva Siddhānta"
         ],
         "Uniform title": "tattvaratnāvalī",
@@ -7587,7 +7587,7 @@
             "tantric / āgamic literature",
             "yoga"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Kaula General"
         ],
         "Uniform title": "gorakṣaguṭikā",
@@ -7609,7 +7609,7 @@
         "Subjects": [
             "tantric / āgamic literature"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Tantranibandha"
         ],
         "Uniform title": "mantrakoṣa",
@@ -7633,7 +7633,7 @@
             "tantric / āgamic literature",
             "śākta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Kālīkula Krama"
         ],
         "Uniform title": "kālīkalpalatā",
@@ -7657,7 +7657,7 @@
             "śaiva",
             "kaula early pre   1100 AD"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Kaula General"
         ],
         "Uniform title": "kulasāra",
@@ -7682,7 +7682,7 @@
             "śaiva-siddhānta",
             "śaiva-siddhānta post  1100 AD"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śaiva Siddhānta"
         ],
         "Uniform title": "vimalāvatītantra",
@@ -7714,7 +7714,7 @@
             "yogopaniṣad",
             "yogopaniṣad"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Smārta"
         ],
         "Uniform title": "darśanopaniṣat",
@@ -7746,7 +7746,7 @@
             "yogopaniṣad",
             "yogopaniṣad"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Smārta"
         ],
         "Uniform title": "triśikhibrāhmaṇopaniṣat",
@@ -7778,7 +7778,7 @@
             "yogopaniṣad",
             "yogopaniṣad"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Smārta"
         ],
         "Uniform title": "vārāhopaniṣat",
@@ -7810,7 +7810,7 @@
             "yogopaniṣad",
             "yogopaniṣad"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Smārta"
         ],
         "Uniform title": "yogacūḍāmaṇyupaniṣat",
@@ -7842,7 +7842,7 @@
             "yogopaniṣad",
             "yogopaniṣad"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Smārta"
         ],
         "Uniform title": "yogakuṇḍalyupaniṣat",
@@ -7874,7 +7874,7 @@
             "yogopaniṣad",
             "yogopaniṣad"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Smārta"
         ],
         "Uniform title": "yogaśikhopaniṣat",
@@ -7906,7 +7906,7 @@
             "yogopaniṣad",
             "yogopaniṣad"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Smārta"
         ],
         "Uniform title": "yogatattvopaniṣat",
@@ -7932,7 +7932,7 @@
             "compendium",
             "tantric / āgamic literature"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śaiva Siddhānta"
         ],
         "Uniform title": "prāyaścittasamuccaya",
@@ -7957,7 +7957,7 @@
             "compendium",
             "śaiva"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śaiva Siddhānta"
         ],
         "Uniform title": "mohacūḍottara",
@@ -7984,7 +7984,7 @@
             "trika",
             "śākta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Pratiṣṭhā"
         ],
         "Uniform title": "piṅgalāmata",
@@ -8011,7 +8011,7 @@
         "Subjects": [
             "śākta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śrīvidyā"
         ],
         "Uniform title": "laghustava",
@@ -8040,7 +8040,7 @@
             "tantric / āgamic literature",
             "śākta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śrīvidyā"
         ],
         "Uniform title": "carcāstava",
@@ -8063,7 +8063,7 @@
             "tantric / āgamic literature",
             "śākta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Trika"
         ],
         "Uniform title": "parākramapūjā",
@@ -8092,7 +8092,7 @@
             "śākta",
             "Paddhati"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śrīvidyā"
         ],
         "Uniform title": "bhuvaneśvarīmahāstotra",
@@ -8119,7 +8119,7 @@
             "tantric / āgamic literature",
             "śākta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ],
         "Uniform title": "devīrahasya",
@@ -8144,7 +8144,7 @@
             "compendium",
             "Paddhati"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śrīvidyā"
         ],
         "Uniform title": "aśeṣakulavallarī",
@@ -8168,7 +8168,7 @@
             "śākta",
             "Paddhati"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śrīvidyā"
         ],
         "Uniform title": "saubhāgyataraṅgiṇī",
@@ -8191,7 +8191,7 @@
             "tantra / āgama",
             "śākta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śākta General"
         ],
         "Uniform title": "troṭalātantra",
@@ -8216,7 +8216,7 @@
             "compendium",
             "tantric / āgamic literature"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Tantranibandha"
         ],
         "Uniform title": "tantracintāmaṇi",
@@ -8241,7 +8241,7 @@
             "tantric / āgamic literature",
             "śākta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Kubjikā"
         ],
         "Uniform title": "mokṣasopāna",
@@ -8266,7 +8266,7 @@
             "kaula",
             "śākta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śrīvidyā"
         ],
         "Uniform title": "nityākaulatantra",
@@ -8290,7 +8290,7 @@
             "tantra / āgama",
             "śākta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śrīvidyā"
         ],
         "Uniform title": "vārāhītantra",
@@ -8316,7 +8316,7 @@
             "compendium",
             "Paddhati"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Tantranibandha"
         ],
         "Uniform title": "kulamuktikallolinī",
@@ -8338,7 +8338,7 @@
             "tantra / āgama",
             "śaiva"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Bhairava Tantras"
         ],
         "Uniform title": "brahmayāmala",
@@ -8360,7 +8360,7 @@
             "tantric / āgamic literature",
             "śākta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Kālīkula Krama"
         ],
         "Uniform title": "kalasaṃkarṣinīmatatantraṭippaṇī",
@@ -8386,7 +8386,7 @@
             "kaula",
             "kaula later post  1100 AD"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Tantranibandha"
         ],
         "Uniform title": "nigamasāranirṇaya",
@@ -8408,7 +8408,7 @@
             "tantric / āgamic literature",
             "śākta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Kubjikā"
         ],
         "Uniform title": "śaktisūtra",
@@ -8432,7 +8432,7 @@
             "tantric / āgamic literature",
             "śākta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Northeast Indian Tantra"
         ],
         "Uniform title": "tārārahasyavṛtti 2",
@@ -8455,7 +8455,7 @@
             "tantric / āgamic literature",
             "śaiva"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śaiva Siddhānta"
         ],
         "Uniform title": "kriyakramadyotikavyākhyā",
@@ -8479,7 +8479,7 @@
             "tantric / āgamic literature",
             "kaula"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Kaula General"
         ],
         "Uniform title": "kaularahasya",
@@ -8500,7 +8500,7 @@
             "tantric / āgamic literature",
             "śaiva-siddhānta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śaiva Siddhānta"
         ],
         "Uniform title": "sarvajñānottara",
@@ -8522,7 +8522,7 @@
             "tantric / āgamic literature",
             "śaiva-siddhānta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Late Śaiva Siddhānta"
         ],
         "Uniform title": "siddhāntārthasamuccaya",
@@ -8543,7 +8543,7 @@
         "Subjects": [
             "tantra / āgama"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Late Śaiva Siddhānta"
         ],
         "Uniform title": "sūkṣmāgama",
@@ -8568,7 +8568,7 @@
         "Subjects": [
             "śaiva"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Vīraśaiva"
         ],
         "Uniform title": "bhagavadgītā",
@@ -8595,7 +8595,7 @@
             "kaula",
             "kaula later post  1100 AD"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śrīvidyā"
         ],
         "Uniform title": "kulavṛtti",
@@ -8618,7 +8618,7 @@
             "vaiṣṇava",
             "pāñcarātra"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Pāñcarātra"
         ],
         "Uniform title": "lakṣmītantra",
@@ -8642,7 +8642,7 @@
         "Subjects": [
             "śaiva"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Vīraśaiva"
         ],
         "Uniform title": "liṅgadhāraṇacandrikā",
@@ -8666,7 +8666,7 @@
         "Subjects": [
             "upaniṣad"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Smārta"
         ],
         "Uniform title": "saṃnyāsa upaniṣads",
@@ -8692,7 +8692,7 @@
         "Subjects": [
             "tantric / āgamic literature"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Mokṣopāya and the Yogavāsiṣṭha"
         ],
         "Uniform title": "yogavāsiṣṭha part 1 with commentary tātparyaprakāśa",
@@ -8717,7 +8717,7 @@
         "Subjects": [
             "tantric / āgamic literature"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Mokṣopāya and the Yogavāsiṣṭha"
         ],
         "Uniform title": "yogavāsiṣṭha part 2 with commentary tātparyaprakāśa",
@@ -8742,7 +8742,7 @@
         "Subjects": [
             "tantric / āgamic literature"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Mokṣopāya and the Yogavāsiṣṭha"
         ],
         "Uniform title": "yogavāsiṣṭha part 3 with commentary tātparyaprakāśa",
@@ -8767,7 +8767,7 @@
         "Subjects": [
             "tantric / āgamic literature"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Mokṣopāya and the Yogavāsiṣṭha"
         ],
         "Uniform title": "yogavāsiṣṭha part 4 with commentary tātparyaprakāśa",
@@ -8792,7 +8792,7 @@
         "Subjects": [
             "tantric / āgamic literature"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Mokṣopāya and the Yogavāsiṣṭha"
         ],
         "Uniform title": "yogavāsiṣṭha part 5 with commentary tātparyaprakāśa",
@@ -8816,7 +8816,7 @@
             "tantric / āgamic literature",
             "śākta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śākta General"
         ],
         "Uniform title": "durgārcanaṣṛti",
@@ -8841,7 +8841,7 @@
         "Subjects": [
             "tantric / āgamic literature"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śrīvidyā"
         ],
         "Uniform title": "mātṛkācakraviveka",
@@ -8865,7 +8865,7 @@
         "Subjects": [
             "tantric / āgamic literature"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Pratiṣṭhā"
         ],
         "Uniform title": "sādhanamālā Vol. 1",
@@ -8889,7 +8889,7 @@
         "Subjects": [
             "tantric / āgamic literature"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Pratiṣṭhā"
         ],
         "Uniform title": "sādhanamālā Vol. 2",
@@ -8913,7 +8913,7 @@
             "śākta",
             "śrī-vidyā"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śrīvidyā"
         ],
         "Uniform title": "tripurārahasya jñānakhaṇḍa",
@@ -8938,7 +8938,7 @@
         "Subjects": [
             "tantric / āgamic literature"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Mokṣopāya and the Yogavāsiṣṭha"
         ],
         "Uniform title": "yogavāsiṣṭha part 6 with commentary tātparyaprakāśa",
@@ -8965,7 +8965,7 @@
         "Subjects": [
             "śaiva"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Vīraśaiva"
         ],
         "Uniform title": "śrīkarabhāsya",
@@ -8993,7 +8993,7 @@
         "Subjects": [
             "non-dual  śaivism of Kashmir"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ],
         "Uniform title": "vijñānabhairava with commentary Kaumadi",
@@ -9018,7 +9018,7 @@
         "Subjects": [
             "śaiva"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ],
         "Uniform title": "śivastotravalī",
@@ -9051,7 +9051,7 @@
             "śaiva",
             "non-dual  śaivism of Kashmir"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ],
         "Uniform title": "śivasūtravimarśinī text version",
@@ -9081,7 +9081,7 @@
             "śaiva",
             "non-dual  śaivism of Kashmir"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ],
         "Uniform title": "pratyabhijñahṛdaya Text version",
@@ -9103,7 +9103,7 @@
         "Subjects": [
             "tantric / āgamic literature"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Mokṣopāya and the Yogavāsiṣṭha"
         ],
         "Uniform title": "laghuyogavāsiṣṭha with commentary vāsiṣṭhacandrikā",
@@ -9134,7 +9134,7 @@
             "non-dual  śaivism of Kashmir",
             "spanda"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ],
         "Uniform title": "spandakārikā with vivṛtti by rāmakaṇṭha",
@@ -9157,7 +9157,7 @@
         "Subjects": [
             "pāñcarātra"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Pāñcarātra"
         ],
         "Uniform title": "aniruddhasaṃhitā",
@@ -9181,7 +9181,7 @@
         "Subjects": [
             "śākta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śrīvidyā"
         ],
         "Uniform title": "laghustuti with commentary by rāgavānanda",
@@ -9207,7 +9207,7 @@
         "Subjects": [
             "tantric / āgamic literature"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śākta General"
         ],
         "Uniform title": "parānandasūtra",
@@ -9230,7 +9230,7 @@
         "Subjects": [
             "tantric / āgamic literature"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Kubjikā"
         ],
         "Uniform title": "paraśambhumahimnastava",
@@ -9257,7 +9257,7 @@
         "Subjects": [
             "tantric / āgamic literature"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Literary Works"
         ],
         "Uniform title": "nāṭyaśāstram Vol. 1",
@@ -9281,7 +9281,7 @@
         "Subjects": [
             "tantra / āgama"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Bauddha"
         ],
         "Uniform title": "guhyasamājatantra",
@@ -9307,7 +9307,7 @@
         "Subjects": [
             "tantric / āgamic literature"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Literary Works"
         ],
         "Uniform title": "nāṭyaśāstram Vol. 2",
@@ -9333,7 +9333,7 @@
         "Subjects": [
             "tantric / āgamic literature"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Literary Works"
         ],
         "Uniform title": "nāṭyaśāstram Vol. 3",
@@ -9356,7 +9356,7 @@
         "Subjects": [
             "tantric / āgamic literature"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Bauddha"
         ],
         "Uniform title": "āryamañjuśrīmūlakalpam Part 1",
@@ -9380,7 +9380,7 @@
         "Subjects": [
             "tantric / āgamic literature"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Bauddha"
         ],
         "Uniform title": "āryamañjuśrīmūlakalpam Part 2",
@@ -9404,7 +9404,7 @@
         "Subjects": [
             "tantric / āgamic literature"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Bauddha"
         ],
         "Uniform title": "āryamañjuśrīmūlakalpam Part 3",
@@ -9428,7 +9428,7 @@
         "Subjects": [
             "tantric / āgamic literature"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Tantranibandha"
         ],
         "Uniform title": "tantrābhidhāna",
@@ -9451,7 +9451,7 @@
         "Subjects": [
             "śākta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śrīvidyā"
         ],
         "Uniform title": "kāmyakarmakamalā",
@@ -9476,7 +9476,7 @@
         "Subjects": [
             "pāñcarātra"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Pāñcarātra"
         ],
         "Uniform title": "hayaśirṣsapañcarātra",
@@ -9500,7 +9500,7 @@
             "tantric / āgamic literature",
             "tantra / āgama"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Kālīkula Krama"
         ],
         "Uniform title": "kulacūḍāmaṇi nigama",
@@ -9520,7 +9520,7 @@
         "Subjects": [
             "tantric / āgamic literature"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Kālīkula Krama"
         ],
         "Uniform title": "mahāguhyakālīvidhānam",
@@ -9543,7 +9543,7 @@
             "tantric / āgamic literature",
             "śākta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Nepalese Sarvāmnāya"
         ],
         "Uniform title": "mahālakṣmīdīpadānavidhiḥ",
@@ -9567,7 +9567,7 @@
         "Subjects": [
             "tantric / āgamic literature"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śākta General"
         ],
         "Uniform title": "kālikāpurāṇam",
@@ -9589,7 +9589,7 @@
             "tantric / āgamic literature",
             "śākta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Nepalese Sarvāmnāya"
         ],
         "Uniform title": "mahālakṣmīpūjāvidhiḥ",
@@ -9610,7 +9610,7 @@
         "Subjects": [
             "tantric / āgamic literature"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Tantranibandha"
         ],
         "Uniform title": "mahādānavidhiḥ",
@@ -9637,7 +9637,7 @@
             "tantric / āgamic literature",
             "non-dual  śaivism of Kashmir"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ],
         "Uniform title": "parātriṃśikāvivaraṇa",
@@ -9659,7 +9659,7 @@
             "tantric / āgamic literature",
             "śākta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Nepalese Sarvāmnāya"
         ],
         "Uniform title": "kālāgniyajñavidhi",
@@ -9680,7 +9680,7 @@
         "Subjects": [
             "tantra / āgama"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Bhairava Tantras"
         ],
         "Uniform title": "mṛtyuñjayakalpa",
@@ -9702,7 +9702,7 @@
             "tantra / āgama",
             "śākta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Kālīkula Krama"
         ],
         "Uniform title": "pheṭakapratiṣṭhācaṇḍikāgnividhi",
@@ -9724,7 +9724,7 @@
             "tantra / āgama",
             "śākta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Nepalese Sarvāmnāya"
         ],
         "Uniform title": "siddhilakṣmī ārāmika",
@@ -9746,7 +9746,7 @@
             "tantra / āgama",
             "śākta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Nepalese Sarvāmnāya"
         ],
         "Uniform title": "siddhilakṣmīdevyārcana",
@@ -9768,7 +9768,7 @@
             "tantra / āgama",
             "śākta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Nepalese Sarvāmnāya"
         ],
         "Uniform title": "siddhilakṣmīkoṭyāhutidinakṛtya",
@@ -9790,7 +9790,7 @@
             "tantra / āgama",
             "śākta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Nepalese Sarvāmnāya"
         ],
         "Uniform title": "siddhilakṣmīkyutākṣaramālāmantra",
@@ -9812,7 +9812,7 @@
             "tantra / āgama",
             "śākta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Smārta"
         ],
         "Uniform title": "ucchiṣṭacāṇḍālinīkalpa",
@@ -9835,7 +9835,7 @@
             "śākta",
             "Paddhati"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Kālīkula Krama"
         ],
         "Uniform title": "ugracaṇḍapūjāpaddhati",
@@ -9858,7 +9858,7 @@
             "śākta",
             "Paddhati"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Kālīkula Krama"
         ],
         "Uniform title": "ūrddhvāmnāya damanārohaṇapaddhati",
@@ -9880,7 +9880,7 @@
             "tantra / āgama",
             "śākta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Kālīkula Krama"
         ],
         "Uniform title": "ūrddhvāmnāyapūjāvidhi",
@@ -9903,7 +9903,7 @@
             "tantra / āgama",
             "śaiva"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Late Śaiva Siddhānta"
         ],
         "Uniform title": "mukuṭāgama",
@@ -9928,7 +9928,7 @@
             "tantra / āgama",
             "kaula later post  1100 AD"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Kaula General"
         ],
         "Uniform title": "ācārasāratantra",
@@ -9959,7 +9959,7 @@
             "śaiva",
             "pratyabhijñā"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ],
         "Uniform title": "ājaḍapramātṛsiddhi",
@@ -9983,7 +9983,7 @@
         "Subjects": [
             "yoga"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Kaula General"
         ],
         "Uniform title": "yogasārasamuccaya",
@@ -10007,7 +10007,7 @@
         "Subjects": [
             "tantra / āgama"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Bhairava Tantras"
         ],
         "Uniform title": "amṛteśatantra",
@@ -10030,7 +10030,7 @@
         "Subjects": [
             "śaiva"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ],
         "Uniform title": "bhairavastava",
@@ -10052,7 +10052,7 @@
         "Subjects": [
             "yoga"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Kaula General"
         ],
         "Uniform title": "candrāvalocakana",
@@ -10074,7 +10074,7 @@
         "Subjects": [
             "tantric / āgamic literature"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śākta General"
         ],
         "Uniform title": "devīpūjā",
@@ -10099,7 +10099,7 @@
         "Subjects": [
             "paśupata"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śaiva General"
         ],
         "Uniform title": "gaṇakārikā",
@@ -10123,7 +10123,7 @@
         "Subjects": [
             "tantra / āgama"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śākta General"
         ],
         "Uniform title": "gaurīkāñcalikātantra",
@@ -10147,7 +10147,7 @@
         "Subjects": [
             "tantric / āgamic literature"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Bauddha"
         ],
         "Uniform title": "advayavajrasaṃgraha",
@@ -10168,7 +10168,7 @@
         "Subjects": [
             "tantric / āgamic literature"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Nepalese Sarvāmnāya"
         ],
         "Uniform title": "kalaśārcanavidhi",
@@ -10191,7 +10191,7 @@
         "Subjects": [
             "tantra / āgama"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śākta General"
         ],
         "Uniform title": "kriyoḍḍīśamahātantrarāja",
@@ -10216,7 +10216,7 @@
         "Subjects": [
             "tantra / āgama"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Kaula General"
         ],
         "Uniform title": "kulānanda",
@@ -10237,7 +10237,7 @@
         "Subjects": [
             "tantra / āgama"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śaiva General"
         ],
         "Uniform title": "liṅgārcanatantra",
@@ -10257,7 +10257,7 @@
         "Subjects": [
             "tantric / āgamic literature"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Kubjikā"
         ],
         "Uniform title": "madhyapīṭhapūjāvidhi",
@@ -10278,7 +10278,7 @@
             "tantric / āgamic literature",
             "śaiva"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Kālīkula Krama"
         ],
         "Uniform title": "mahāguhyakālīvidhāna",
@@ -10302,7 +10302,7 @@
             "śaiva",
             "non-dual  śaivism of Kashmir"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Kaula General"
         ],
         "Uniform title": "anuttaraprakāśapañcāśikā",
@@ -10326,7 +10326,7 @@
             "śaiva",
             "vīraśaiva"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Vīraśaiva"
         ],
         "Uniform title": "basavapurāṇa",
@@ -10348,7 +10348,7 @@
             "tantric / āgamic literature",
             "vaiṣṇava"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Vaiṣṇava General"
         ],
         "Uniform title": "dāśarathīyatantram",
@@ -10371,7 +10371,7 @@
         "Subjects": [
             "yoga"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Yoga"
         ],
         "Uniform title": "gorakṣaśataka",
@@ -10393,7 +10393,7 @@
             "śākta",
             "Paddhati"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śrīvidyā"
         ],
         "Uniform title": "kamalānāmnī tripurasundarīpaddhati",
@@ -10416,7 +10416,7 @@
             "śaiva",
             "Paddhati"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Bhairava Tantras"
         ],
         "Uniform title": "mahābhairavapūjā",
@@ -10440,7 +10440,7 @@
             "tantric / āgamic literature",
             "śaiva"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Late Śaiva Siddhānta"
         ],
         "Uniform title": "makuṭottararahasya",
@@ -10462,7 +10462,7 @@
             "tantric / āgamic literature",
             "yoga"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Yoga"
         ],
         "Uniform title": "nādānusandhāna",
@@ -10488,7 +10488,7 @@
             "śaiva",
             "Paddhati"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Vedic Literature"
         ],
         "Uniform title": "nityakarmavidhi",
@@ -10512,7 +10512,7 @@
             "śaiva",
             "śaiva-siddhānta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Yoga"
         ],
         "Uniform title": "prāsādacandrikā",
@@ -10533,7 +10533,7 @@
         "Subjects": [
             "tantric / āgamic literature"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Yoga"
         ],
         "Uniform title": "prāsādaṣaṭślokīvyākhyā",
@@ -10558,7 +10558,7 @@
             "tantra / āgama",
             "vaiṣṇava"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Vaiṣṇava General"
         ],
         "Uniform title": "sanatkumāratantra",
@@ -10582,7 +10582,7 @@
             "śaiva",
             "Paddhati"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śaiva Siddhānta"
         ],
         "Uniform title": "siddhāntasārapaddhati",
@@ -10609,7 +10609,7 @@
             "śaiva",
             "spanda"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ],
         "Uniform title": "spandapradīpikā",
@@ -10631,7 +10631,7 @@
         "Subjects": [
             "non-dual  śaivism of Kashmir"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ],
         "Uniform title": "svātantrayadīpikā",
@@ -10653,7 +10653,7 @@
         "Subjects": [
             "tantra / āgama"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śākta General"
         ],
         "Uniform title": "troṭalottara",
@@ -10681,7 +10681,7 @@
             "non-dual  śaivism of Kashmir",
             "pratyabhijñā"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ],
         "Uniform title": "virūpākṣapaṇcaśikā",
@@ -10703,7 +10703,7 @@
         "Subjects": [
             "yoga"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Yoga"
         ],
         "Uniform title": "yogacintāmaṇi",
@@ -10725,7 +10725,7 @@
         "Subjects": [
             "tantra / āgama"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śākta General"
         ],
         "Uniform title": "muṇḍamālātantram 1",
@@ -10747,7 +10747,7 @@
         "Subjects": [
             "tantra / āgama"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śākta General"
         ],
         "Uniform title": "muṇḍamālātantram 2",
@@ -10769,7 +10769,7 @@
             "tantric / āgamic literature",
             "Paddhati"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Bhairava Tantras"
         ],
         "Uniform title": "amṛteśvaradikṣāvidhi",
@@ -10791,7 +10791,7 @@
             "tantric / āgamic literature",
             "Paddhati"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Kubjikā"
         ],
         "Uniform title": "aṣṭamātṛkāpūjā",
@@ -10814,7 +10814,7 @@
             "tantric / āgamic literature",
             "Paddhati"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Northeast Indian Tantra"
         ],
         "Uniform title": "dakṣiṇakālīpūjāpaddhati",
@@ -10837,7 +10837,7 @@
             "tantric / āgamic literature",
             "Paddhati"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Nepalese Sarvāmnāya"
         ],
         "Uniform title": "dhvajārohaṇavarṣavarddhanavidhi",
@@ -10860,7 +10860,7 @@
             "tantric / āgamic literature",
             "Paddhati"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śaiva General"
         ],
         "Uniform title": "dīkṣāvidhi",
@@ -10883,7 +10883,7 @@
             "tantric / āgamic literature",
             "Paddhati"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Nepalese Sarvāmnāya"
         ],
         "Uniform title": "dīpayādavidhi",
@@ -10906,7 +10906,7 @@
             "tantric / āgamic literature",
             "Paddhati"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śākta General"
         ],
         "Uniform title": "durgānityārcanakrama",
@@ -10929,7 +10929,7 @@
             "tantric / āgamic literature",
             "Paddhati"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śrīvidyā"
         ],
         "Uniform title": "kāmeśvarīpūjā",
@@ -10951,7 +10951,7 @@
             "tantric / āgamic literature",
             "Paddhati"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Kubjikā"
         ],
         "Uniform title": "kubjikāguhyeśvarīpūjāpaddhati",
@@ -10974,7 +10974,7 @@
             "tantric / āgamic literature",
             "Paddhati"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Kubjikā"
         ],
         "Uniform title": "kubjikāgurumaṇḍalapūjā",
@@ -10997,7 +10997,7 @@
             "tantric / āgamic literature",
             "Paddhati"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Kubjikā"
         ],
         "Uniform title": "kubjikāpūjā",
@@ -11020,7 +11020,7 @@
             "tantric / āgamic literature",
             "Paddhati"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Kubjikā"
         ],
         "Uniform title": "kubjikāsamayanirvāṇadīkṣāvidhi",
@@ -11043,7 +11043,7 @@
             "tantric / āgamic literature",
             "Paddhati"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Kubjikā"
         ],
         "Uniform title": "kubjikāṣṭāviṃśatikarmārcana",
@@ -11062,7 +11062,7 @@
         "Manuscript": "NGMCP manuscript4-346 Reel no: B 107/13",
         "Notes": "Manuscript selected by Dr. Mark S.G. Dyczkowski . \nData-entered by the staff of Muktabodha under the supervision of Dr. Anirban Dash.\n\nRevision 0: Sept. 26, 2021",
         "Publication country": "United States",
-        "Subjects2": [
+        "Traditions": [
             "Bauddha"
         ],
         "Uniform title": "mahāpratyaṅgīrā",
@@ -11084,7 +11084,7 @@
             "tantra / āgama",
             "Paddhati"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Bhairava Tantras"
         ],
         "Uniform title": "mṛtyuṇjayanityārcanavidhi",
@@ -11107,7 +11107,7 @@
             "tantra / āgama",
             "Paddhati"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Bhairava Tantras"
         ],
         "Uniform title": "mṛtyuṇjayapūjāpaddhati",
@@ -11130,7 +11130,7 @@
             "tantra / āgama",
             "Paddhati"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Kubjikā"
         ],
         "Uniform title": "navapīṭhāṣṭamātṛkārādhanavidhi",
@@ -11153,7 +11153,7 @@
             "tantra / āgama",
             "Paddhati"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Nepalese Sarvāmnāya"
         ],
         "Uniform title": "ṣaḍāmnāyapūjāvidhi",
@@ -11176,7 +11176,7 @@
             "tantra / āgama",
             "Paddhati"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Kālīkula Krama"
         ],
         "Uniform title": "nirvāṇaguhyakālīpūjā",
@@ -11199,7 +11199,7 @@
             "tantra / āgama",
             "Paddhati"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Kubjikā"
         ],
         "Uniform title": "paścimāmnāyāṣṭāviṃśatikramārcana",
@@ -11222,7 +11222,7 @@
             "tantra / āgama",
             "Paddhati"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Kubjikā"
         ],
         "Uniform title": "pīṭhapūjāvidhi",
@@ -11245,7 +11245,7 @@
             "tantra / āgama",
             "Paddhati"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Kubjikā"
         ],
         "Uniform title": "paścimāmnāyasamayadīkṣāvidhi",
@@ -11268,7 +11268,7 @@
             "tantra / āgama",
             "Paddhati"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śākta General"
         ],
         "Uniform title": "pratyaṃgirāpūjāvidhi",
@@ -11291,7 +11291,7 @@
             "tantra / āgama",
             "Paddhati"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Nepalese Sarvāmnāya"
         ],
         "Uniform title": "pūrvāmnāyanityadevārcanavidhi",
@@ -11314,7 +11314,7 @@
             "tantra / āgama",
             "Paddhati"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Nepalese Sarvāmnāya"
         ],
         "Uniform title": "revantapūjā",
@@ -11337,7 +11337,7 @@
             "tantra / āgama",
             "Paddhati"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śaiva Siddhānta"
         ],
         "Uniform title": "samayadīkṣādhivāsanavidhi",
@@ -11360,7 +11360,7 @@
             "tantra / āgama",
             "Paddhati"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Nepalese Sarvāmnāya"
         ],
         "Uniform title": "siddhilakṣmyadhivāsanasthaṇḍilārcanavidhi",
@@ -11382,7 +11382,7 @@
             "tantra / āgama",
             "Paddhati"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Kubjikā"
         ],
         "Uniform title": "paścimajyeṣṭhāmnāyakarmārcanapaddhati",
@@ -11405,7 +11405,7 @@
             "tantra / āgama",
             "Paddhati"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Nepalese Sarvāmnāya"
         ],
         "Uniform title": "siddhilakṣmīkavaca",
@@ -11427,7 +11427,7 @@
             "tantra / āgama",
             "Paddhati"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Nepalese Sarvāmnāya"
         ],
         "Uniform title": "siddhilakṣmīkramārcanā",
@@ -11449,7 +11449,7 @@
             "tantra / āgama",
             "Paddhati"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Nepalese Sarvāmnāya"
         ],
         "Uniform title": "siddhilakṣmīkramasthaṇḍilārcanavidhi",
@@ -11471,7 +11471,7 @@
             "tantra / āgama",
             "Paddhati"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Nepalese Sarvāmnāya"
         ],
         "Uniform title": "siddhilakṣmīmantroddhara",
@@ -11493,7 +11493,7 @@
             "tantra / āgama",
             "Paddhati"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Nepalese Sarvāmnāya"
         ],
         "Uniform title": "siddhilakṣmīnityapūjāpaddhati",
@@ -11515,7 +11515,7 @@
             "tantra / āgama",
             "Paddhati"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Nepalese Sarvāmnāya"
         ],
         "Uniform title": "siddhilakṣmīvidhāna",
@@ -11537,7 +11537,7 @@
             "tantra / āgama",
             "Paddhati"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Nepalese Sarvāmnāya"
         ],
         "Uniform title": "siddhilakṣmyayutākṣarī",
@@ -11557,7 +11557,7 @@
         "Subjects": [
             "tantric / āgamic literature"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Vaiṣṇava General"
         ],
         "Uniform title": "agastyasaṃhitā",
@@ -11579,7 +11579,7 @@
             "tantric / āgamic literature",
             "tantra / āgama"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Pratiṣṭhā"
         ],
         "Uniform title": "bhāvacūḍāmaṇi",
@@ -11600,7 +11600,7 @@
             "tantric / āgamic literature",
             "tantra / āgama"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ],
         "Uniform title": "saravatīstotram mantrabhāsyam aṣṭādaśajātinirṇaya",
@@ -11622,7 +11622,7 @@
             "tantric / āgamic literature",
             "tantra / āgama"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śrīvidyā"
         ],
         "Uniform title": "saubhāgyaratnākara",
@@ -11643,7 +11643,7 @@
         "Subjects": [
             "tantric / āgamic literature"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Vedānta"
         ],
         "Uniform title": "siddhāntaleśasaṃgrahaṭīkā",
@@ -11664,7 +11664,7 @@
         "Subjects": [
             "vīraśaiva"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śaiva General"
         ],
         "Uniform title": "caturvedārthatātparyasaṃgraha",
@@ -11687,7 +11687,7 @@
             "śaiva",
             "vīraśaiva"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Vīraśaiva"
         ],
         "Uniform title": "kaivalyasāra",
@@ -11709,7 +11709,7 @@
             "śaiva",
             "vīraśaiva"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Vīraśaiva"
         ],
         "Uniform title": "pañcaratnavyākhyā",
@@ -11733,7 +11733,7 @@
             "vīraśaiva",
             "Paddhati"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Vīraśaiva"
         ],
         "Uniform title": "vīraśaivasiddhāntottarakaumudī",
@@ -11757,7 +11757,7 @@
             "vīraśaiva",
             "Paddhati"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Vīraśaiva"
         ],
         "Uniform title": "vīraśaivasiddhāntottarakaumudī",
@@ -11779,7 +11779,7 @@
             "śaiva",
             "vīraśaiva"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Vīraśaiva"
         ],
         "Uniform title": "śivādvaitadarpaṇa",
@@ -11803,7 +11803,7 @@
             "śaiva",
             "vīraśaiva"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Vīraśaiva"
         ],
         "Uniform title": "śivādvaitimañjarī",
@@ -11826,7 +11826,7 @@
             "śaiva",
             "vīraśaiva"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Late Śaiva Siddhānta"
         ],
         "Uniform title": "vīrāgama",
@@ -11849,7 +11849,7 @@
             "śaiva",
             "vīraśaiva"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Vīraśaiva"
         ],
         "Uniform title": "vīraśaivācārapradīpikā",
@@ -11871,7 +11871,7 @@
             "tantra / āgama",
             "vīraśaiva"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Vīraśaiva"
         ],
         "Uniform title": "vīraśaivāgama",
@@ -11895,7 +11895,7 @@
             "śaiva",
             "vīraśaiva"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Vīraśaiva"
         ],
         "Uniform title": "vīraśaivānandacandrikā",
@@ -11918,7 +11918,7 @@
             "śaiva",
             "vīraśaiva"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Vīraśaiva"
         ],
         "Uniform title": "vīraśaivotkarṣapradīpikā",
@@ -11939,7 +11939,7 @@
             "tantra / āgama",
             "vīraśaiva"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Vīraśaiva"
         ],
         "Uniform title": "vīratantra",
@@ -11962,7 +11962,7 @@
             "śaiva",
             "vīraśaiva"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Vīraśaiva"
         ],
         "Uniform title": "viśeṣārthaprakāśikā",
@@ -11985,7 +11985,7 @@
             "śaiva",
             "vīraśaiva"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Vīraśaiva"
         ],
         "Uniform title": "anādivīraśaivasaṅgraha",
@@ -12009,7 +12009,7 @@
             "śaiva",
             "vīraśaiva"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śaiva General"
         ],
         "Uniform title": "hariharatāratamya",
@@ -12032,7 +12032,7 @@
             "śaiva",
             "vīraśaiva"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Vīraśaiva"
         ],
         "Uniform title": "śivasiddhāntacandrikā",
@@ -12055,7 +12055,7 @@
             "śaiva",
             "vīraśaiva"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Vīraśaiva"
         ],
         "Uniform title": "vedāntasāravīraśaivacintāmaṇi",
@@ -12097,7 +12097,7 @@
             "śaiva",
             "vīraśaiva"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Vīraśaiva"
         ],
         "Uniform title": "vivekacintāmaṇi",
@@ -12120,7 +12120,7 @@
             "śaiva",
             "vīraśaiva"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Vīraśaiva"
         ],
         "Uniform title": "prabhuliṅgalila",
@@ -12142,7 +12142,7 @@
         "Subjects": [
             "śaiva"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ],
         "Uniform title": "ajñānadhvāntadīpikā",
@@ -12163,7 +12163,7 @@
         "Subjects": [
             "śaiva"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śākta General"
         ],
         "Uniform title": "bagalāmukhīpañcāṅgam",
@@ -12184,7 +12184,7 @@
         "Subjects": [
             "śaiva"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ],
         "Uniform title": "ānandeśvarapaddhatiḥ",
@@ -12206,7 +12206,7 @@
         "Subjects": [
             "śaiva"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śrīvidyā"
         ],
         "Uniform title": "dakṣiṇāmūrtisaṃhitā",
@@ -12228,7 +12228,7 @@
         "Subjects": [
             "śaiva"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śākta General"
         ],
         "Uniform title": "mātṛkārṇanighaṇṭu",
@@ -12249,7 +12249,7 @@
         "Subjects": [
             "śaiva"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Kaula General"
         ],
         "Uniform title": "mudrāprakāśa",
@@ -12270,7 +12270,7 @@
         "Subjects": [
             "śaiva"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śākta General"
         ],
         "Uniform title": "navārṇavacaṇḍipañjāṅga",
@@ -12291,7 +12291,7 @@
         "Subjects": [
             "śaiva"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śrīvidyā"
         ],
         "Uniform title": "parāmbārcanacandrikā",
@@ -12313,7 +12313,7 @@
             "tantric / āgamic literature",
             "śākta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śākta General"
         ],
         "Uniform title": "bhuvaneśvarī pañcāṅgam rudrayāmale",
@@ -12336,7 +12336,7 @@
             "tantric / āgamic literature",
             "tantra / āgama"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śākta General"
         ],
         "Uniform title": "kātyāyanītantraṭīka",
@@ -12358,7 +12358,7 @@
             "tantric / āgamic literature",
             "tantra / āgama"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śākta General"
         ],
         "Uniform title": "dattātreyatantra",
@@ -12380,7 +12380,7 @@
             "tantric / āgamic literature",
             "tantra / āgama"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Kaula General"
         ],
         "Uniform title": "kaulārcanadīpikā śrījñānatantra",
@@ -12403,7 +12403,7 @@
             "tantric / āgamic literature",
             "tantra / āgama"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śākta General"
         ],
         "Uniform title": "mātṛkātantra",
@@ -12425,7 +12425,7 @@
             "tantric / āgamic literature",
             "tantra / āgama"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Smārta"
         ],
         "Uniform title": "mantracandrikā",
@@ -12447,7 +12447,7 @@
             "tantric / āgamic literature",
             "tantra / āgama"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Northeast Indian Tantra"
         ],
         "Uniform title": "tārābhaktitaraṅgiṇī",
@@ -12468,7 +12468,7 @@
             "tantric / āgamic literature",
             "tantra / āgama"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śrīvidyā"
         ],
         "Uniform title": "tripurabhairavīpañcāṅga",
@@ -12489,7 +12489,7 @@
             "tantric / āgamic literature",
             "tantra / āgama"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Northeast Indian Tantra"
         ],
         "Uniform title": "tārāsahasranāmavyākhyābhidhārthacintāmaṇi",
@@ -12511,7 +12511,7 @@
             "tantric / āgamic literature",
             "tantra / āgama"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śrīvidyā"
         ],
         "Uniform title": "tripurasundarīsahasranāmastotra",
@@ -12532,7 +12532,7 @@
             "tantric / āgamic literature",
             "tantra / āgama"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Kaula General"
         ],
         "Uniform title": "ūrdhvāmnāya",
@@ -12553,7 +12553,7 @@
             "tantric / āgamic literature",
             "tantra / āgama"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śrīvidyā"
         ],
         "Uniform title": "vāñchākalpalatā",
@@ -12573,7 +12573,7 @@
         "Subjects": [
             "tantric / āgamic literature"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śākta General"
         ],
         "Uniform title": "ḍākinīkalpa",
@@ -12593,7 +12593,7 @@
         "Subjects": [
             "tantra / āgama"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śākta General"
         ],
         "Uniform title": "sāvaratantramantrasaṃgraha",
@@ -12614,7 +12614,7 @@
         "Subjects": [
             "tantra / āgama"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ],
         "Uniform title": "mṛtitatvānusandhāndarśanam",
@@ -12634,7 +12634,7 @@
         "Subjects": [
             "tantra / āgama"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Smārta"
         ],
         "Uniform title": "śabdārthacintāmaṇi",
@@ -12657,7 +12657,7 @@
         "Subjects": [
             "tantra / āgama"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Northeast Indian Tantra"
         ],
         "Uniform title": "gandharvatantra",
@@ -12677,7 +12677,7 @@
         "Subjects": [
             "tantra / āgama"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Vaiṣṇava General"
         ],
         "Uniform title": "gautamatantra",
@@ -12697,7 +12697,7 @@
         "Subjects": [
             "tantra / āgama"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śrīvidyā"
         ],
         "Uniform title": "saubhāgyakalpadrūma",
@@ -12718,7 +12718,7 @@
         "Subjects": [
             "tantra / āgama"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śrīvidyā"
         ],
         "Uniform title": "saubhāgyatantra",
@@ -12740,7 +12740,7 @@
         "Subjects": [
             "tantric / āgamic literature"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ],
         "Uniform title": "śivajīvadaśakam",
@@ -12762,7 +12762,7 @@
         "Subjects": [
             "tantric / āgamic literature"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ],
         "Uniform title": "śivanirvāṇa",
@@ -12782,7 +12782,7 @@
         "Subjects": [
             "tantric / āgamic literature"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śrīvidyā"
         ],
         "Uniform title": "śrīcakrasādhanam",
@@ -12803,7 +12803,7 @@
         "Subjects": [
             "tantric / āgamic literature"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ],
         "Uniform title": "śrīgurustutiratnāvalī",
@@ -12825,7 +12825,7 @@
             "tantric / āgamic literature",
             "Paddhati"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ],
         "Uniform title": "śrīvidyānityapaddhati",
@@ -12846,7 +12846,7 @@
         "Subjects": [
             "tantric / āgamic literature"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śrīvidyā"
         ],
         "Uniform title": "tatvaśodhanam",
@@ -12866,7 +12866,7 @@
         "Subjects": [
             "tantric / āgamic literature"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Vīraśaiva"
         ],
         "Uniform title": "vīracūḍāmaṇi",
@@ -12887,7 +12887,7 @@
         "Subjects": [
             "tantric / āgamic literature"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Smārta"
         ],
         "Uniform title": "yantracintāmaṇi",
@@ -12910,7 +12910,7 @@
             "tantric / āgamic literature",
             "non-dual  śaivism of Kashmir"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ],
         "Uniform title": "ajaḍapramātṛsiddhiḥ",
@@ -12930,7 +12930,7 @@
         "Subjects": [
             "tantric / āgamic literature"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Tantranibandha"
         ],
         "Uniform title": "āgamakalpalatā",
@@ -12953,7 +12953,7 @@
             "tantric / āgamic literature",
             "non-dual  śaivism of Kashmir"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ],
         "Uniform title": "īśvarasiddhiḥ",
@@ -12977,7 +12977,7 @@
             "vaiṣṇava",
             "pāñcarātra"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śākta General"
         ],
         "Uniform title": "kaumārasaṃhitā",
@@ -13000,7 +13000,7 @@
         "Subjects": [
             "tantric / āgamic literature"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śākta General"
         ],
         "Uniform title": "mātṛkābhedatantra",
@@ -13022,7 +13022,7 @@
         "Subjects": [
             "tantric / āgamic literature"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śaiva Siddhānta"
         ],
         "Uniform title": "mṛgendravṛtti",
@@ -13045,7 +13045,7 @@
             "śaiva",
             "Paddhati"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Smārta"
         ],
         "Uniform title": "paramahaṃsapaddati",
@@ -13068,7 +13068,7 @@
             "tantric / āgamic literature",
             "vaiṣṇava"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Vaiṣṇava General"
         ],
         "Uniform title": "ramārcanacandrikā",
@@ -13091,7 +13091,7 @@
         "Subjects": [
             "śaiva"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śaiva General"
         ],
         "Uniform title": "śivarahasya part 1",
@@ -13112,7 +13112,7 @@
         "Subjects": [
             "śaiva"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ],
         "Uniform title": "śivasūtravṛtti",
@@ -13134,7 +13134,7 @@
         "Subjects": [
             "tantric / āgamic literature"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ],
         "Uniform title": "svātantryadīpikā",
@@ -13160,7 +13160,7 @@
             "tantric / āgamic literature",
             "śākta"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śrīvidyā"
         ],
         "Uniform title": "tripurāsārasamuccaya",
@@ -13181,7 +13181,7 @@
         "Subjects": [
             "tantric / āgamic literature"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śākta General"
         ],
         "Uniform title": "navarṇacaṇḍīpañcaṅga",
@@ -13204,7 +13204,7 @@
         "Subjects": [
             "tantric / āgamic literature"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śaiva General"
         ],
         "Uniform title": "kedārakalpa",
@@ -13227,7 +13227,7 @@
         "Subjects": [
             "tantric / āgamic literature"
         ],
-        "Subjects2": [
+        "Traditions": [
             "Śrīvidyā"
         ],
         "Uniform title": "saundaryalaharī",
