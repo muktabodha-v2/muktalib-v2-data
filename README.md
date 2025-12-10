@@ -1,10 +1,10 @@
-# v2 Muktabodha E-Text Library Data Repository
+# v2 Muktabodha E-Text Library: Data Repository
 
 This repository contains the core text corpus, metadata, and configuration files for the **v2 Muktabodha E-Text Library**. It serves as the data source for the web app (see separate repo).
 
-## Relation to v1 E-Text Library
+## Relation to v1 E-Text Library Collection
 
-This repository's files were initially scraped from the [v1 site](https://muktalib7.com/DL_CATALOG_ROOT/DL_CATALOG/DL_CATALOG_USER_INTERFACE/dl_user_interface_frameset.htm), but over time they will become the ground truth for both versions of the site.
+This repository's files were initially scraped from the [v1 site](https://muktalib7.com/DL_CATALOG_ROOT/DL_CATALOG/DL_CATALOG_USER_INTERFACE/dl_user_interface_frameset.htm), but over time they will become the ground truth for both versions of the site. Whereas the v1 site relies on a MySQL database for the approximately 1 MB of metadata, this has been parsed into a simpler, human-readable JSON file in the v2 data repo.
 
 ## Directory Structure
 
@@ -43,13 +43,15 @@ Contains the actual text data. To support fast switching between transliteration
 - **IAST:** International Alphabet of Sanskrit Transliteration
 - **VH:** Velthuis
 
-Files inside these directories are HTML fragments that are minimally modified by the application during serving of individual files in the following way: Default `<pre>` tags, which preserve whitespace and are found in cumulative-download files, are replaced by `<p>` and `<br>` tags for smoother in-browser reading.
+Files inside these directories are HTML fragments that are minimally modified by the application during serving:
+- **Web Viewing:** Default `<pre>` tags (which preserve whitespace) are replaced by `<p>` and `<br>` tags for better responsiveness and reading flow.
+- **Downloads:** The original `<pre>` tags are preserved in the generated ZIP bundles.
 
 ### 3. Metadata Headers (`metadata/`)
 Contains HTML fragments representing the header information (Title, Author, Catalog Number, etc.) for each text. These are combined with the content files by the application to form the full viewable text.
 
 ### 4. Auxiliary Files
-- `genre_descriptions.json` & `tradition_descriptions.json`: Provide human-readable descriptions for the two classification used in the application's UI filters.
+- `genre_descriptions.json` & `tradition_descriptions.json`: Provide human-readable descriptions for the two classifications used in the application's UI filters.
 - `VERSION`: Contains a datestamp string (e.g., `2025-12-09`) used by the app to cache download bundles and also inform the user of when data was last updated.
 
 ## Integration with Application
