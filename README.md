@@ -1,4 +1,4 @@
-# v2 Muktabodha E-Text Library
+# v2 Muktabodha E-Text Library Data Repository
 
 This repository contains the core text corpus, metadata, and configuration files for the **v2 Muktabodha E-Text Library**. It serves as the data source for the web app (see separate repo).
 
