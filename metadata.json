@@ -2349,7 +2349,7 @@
     "M00032": {
         "Catalog number": "M00032",
         "Uniform title": "lalleśvarīvākyāni with the commentary of bhāskara",
-        "Author": "lalleśvarī/ lal ded, bhāskara",
+        "Author": "lalleśvarī / lal ded, bhāskara",
         "Alternate name": "lal ded",
         "Commentator": "bhāskara",
         "Subjects": [
@@ -2683,7 +2683,7 @@
             "Non-dual Śaivism of Kashmir"
         ],
         "Genre": "Scriptural commentary",
-        "Author": "ascribed to abhinavagupta"
+        "Author": "abhinavagupta attributed to"
     },
     "M00043": {
         "Catalog number": "M00043",
@@ -2777,7 +2777,7 @@
         "Traditions": [
             "Tantranibandha"
         ],
-        "Author": "pratāpasiṁha"
+        "Author": "pratāpasiṃha"
     },
     "M00046": {
         "Catalog number": "M00046",
@@ -2805,7 +2805,7 @@
         "Traditions": [
             "Tantranibandha"
         ],
-        "Author": "pratāpasiṁha"
+        "Author": "pratāpasiṃha"
     },
     "M00047": {
         "Catalog number": "M00047",
@@ -2833,7 +2833,7 @@
         "Traditions": [
             "Tantranibandha"
         ],
-        "Author": "pratāpasiṁha"
+        "Author": "pratāpasiṃha"
     },
     "M00048": {
         "Catalog number": "M00048",
@@ -4684,7 +4684,7 @@
     },
     "M00114": {
         "Catalog number": "M00114",
-        "Uniform title": "tejobindūpaniṣad, with commentary",
+        "Uniform title": "tejobindūpaniṣad with commentary",
         "Main title": "yoga upaniṣads with the commentary of śrī upaniṣad brahmayogin",
         "Secondary title": "tejobindu upaniṣat",
         "Commentator": "brahmayogin",
@@ -4879,7 +4879,7 @@
         "Catalog number": "M00121",
         "Uniform title": "yogaviṣaya",
         "Secondary title": "kaulajñānanirṇaya and some minor texts of the school of matsyendrānātha",
-        "Author": "matsyendrānātha",
+        "Author": "matsyendranātha",
         "Alternate name": "macchagnapāda",
         "Editor": "Bagchi, P. C.",
         "Subjects": [
@@ -5477,7 +5477,7 @@
     },
     "M00167": {
         "Catalog number": "M00167",
-        "Uniform title": "bhagavadgītā",
+        "Uniform title": "bhagavadgītā and sarvatobhadravivaraṇa",
         "Main title": "bhagavadgītā with commentary sarvatobhadra",
         "Commentator": "ramakaṇṭha",
         "Editor": "śāstrī kṛṣṇa",
@@ -5504,7 +5504,7 @@
             "Non-dual Śaivism of Kashmir"
         ],
         "Genre": "Scriptural commentary",
-        "Author": "NEED TO SEE WHOSE, we have three"
+        "Author": "unknown, rāmakaṇṭha"
     },
     "M00169": {
         "Catalog number": "M00169",
@@ -6888,7 +6888,7 @@
     },
     "M00244": {
         "Catalog number": "M00244",
-        "Uniform title": "bhagavadgītā",
+        "Uniform title": "bhagavadgītā and gītārthasaṃgraha",
         "Main title": "bhagavadgītārthasaṃgraha",
         "Secondary title": "Bhagavadgīta with the Commentary of Abhinavagupta",
         "Commentator": "abhinavagupta",
@@ -6913,7 +6913,7 @@
             "Non-dual Śaivism of Kashmir"
         ],
         "Genre": "Scriptural commentary",
-        "Author": "WHICH ONE"
+        "Author": "unknown, abhinavagupta"
     },
     "M00245": {
         "Catalog number": "M00245",
@@ -9302,7 +9302,6 @@
     "M00342": {
         "Catalog number": "M00342",
         "Uniform title": "sādhanamālā Vol. 1",
-        "Author": "bhattacharya benoytosh",
         "Subjects": [
             "tantric / āgamic literature"
         ],
@@ -9326,7 +9325,6 @@
     "M00343": {
         "Catalog number": "M00343",
         "Uniform title": "sādhanamālā Vol. 2",
-        "Author": "bhattacharya benoytosh",
         "Subjects": [
             "tantric / āgamic literature"
         ],
@@ -10394,7 +10392,7 @@
         "Uniform title": "ācārasāratantra",
         "Main title": "ācārasāratantram",
         "Secondary title": "samayācāra",
-        "Author": "-",
+        "Author": "svātmārāma",
         "Subjects": [
             "tantra / āgama",
             "kaula later post 1100 AD"
@@ -10795,7 +10793,6 @@
     "M00520": {
         "Catalog number": "M00520",
         "Uniform title": "basavapurāṇa",
-        "Author": "unknown",
         "Subjects": [
             "śaiva",
             "vīraśaiva"
