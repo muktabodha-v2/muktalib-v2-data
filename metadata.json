@@ -301,7 +301,7 @@
         "Catalog number": "I00002",
         "Uniform title": "vāruṇapaddhati",
         "Main title": "varuṇapaddhati with commentary vilocana by nigamajñānadeva",
-        "Author": "nigamajñānadeva",
+        "Author": "varuṇaśiva alias nigamajñānadeva",
         "Subjects": [
             "śaiva",
             "śaiva-siddhānta",
@@ -767,7 +767,7 @@
     "I00022": {
         "Catalog number": "I00022",
         "Uniform title": "siddhāntasārāvali with the commentary of anantaśambhu",
-        "Author": "anantaśambhu",
+        "Author": "trilocanaśiva, anantaśambhu",
         "Subjects": [
             "tantric / āgamic literature",
             "śaiva",
@@ -5012,7 +5012,7 @@
     },
     "M00126": {
         "Catalog number": "M00126",
-        "Uniform title": "krīyakramādyotikā (inc)",
+        "Uniform title": "krīyakramādyotikā (incomplete)",
         "Author": "aghorāśiva",
         "Subjects": [
             "tantric / āgamic literature",
@@ -5479,7 +5479,7 @@
         "Catalog number": "M00167",
         "Uniform title": "bhagavadgītā and sarvatobhadravivaraṇa",
         "Main title": "bhagavadgītā with commentary sarvatobhadra",
-        "Commentator": "ramakaṇṭha",
+        "Author": "unknown, rāmakaṇṭha",
         "Editor": "śāstrī kṛṣṇa",
         "Subjects": [
             "tantric / āgamic literature",
@@ -6012,7 +6012,7 @@
         "Catalog number": "M00207",
         "Uniform title": "siddhāntaśikhāmaṇi",
         "Main title": "siddhāntaśikhāmaṇi with commentary tattvapradīpika chapters 1-15",
-        "Author": "śivayogiśivācārya",
+        "Author": "śivayogi alias śivayogiśivācārya",
         "Commentator": "maritoṇḍadārya",
         "Subjects": [
             "śaiva"
@@ -6891,7 +6891,7 @@
         "Uniform title": "bhagavadgītā and gītārthasaṃgraha",
         "Main title": "bhagavadgītārthasaṃgraha",
         "Secondary title": "Bhagavadgīta with the Commentary of Abhinavagupta",
-        "Commentator": "abhinavagupta",
+        "Author": "unknown, abhinavagupta",
         "Editor": "lakṣmaṇa ṛaina Brahmacārī",
         "Subjects": [
             "tantric / āgamic literature"
@@ -9674,7 +9674,7 @@
     "M00358": {
         "Catalog number": "M00358",
         "Uniform title": "paraśambhumahimnastava",
-        "Author": "alias krodhabhaṭṭāraka",
+        "Author": "durvāsa alias krodhabhaṭṭāraka",
         "Subjects": [
             "tantric / āgamic literature"
         ],
@@ -10389,10 +10389,10 @@
     },
     "M00501": {
         "Catalog number": "M00501",
-        "Uniform title": "ācārasāratantra",
+        "Uniform title": "haṭhapradīpakā, ācārasāratantra, samayācāra, etc.",
         "Main title": "ācārasāratantram",
         "Secondary title": "samayācāra",
-        "Author": "svātmārāma",
+        "Author": "svātmārāma, unknown, unknown",
         "Subjects": [
             "tantra / āgama",
             "kaula later post 1100 AD"
@@ -10611,7 +10611,7 @@
     "M00510": {
         "Catalog number": "M00510",
         "Uniform title": "advayavajrasaṃgraha",
-        "Author": "advayavajra",
+        "Author": "maitrīpāda alias advayavajra",
         "Subjects": [
             "tantric / āgamic literature"
         ],
