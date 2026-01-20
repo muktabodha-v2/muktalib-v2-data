@@ -30,7 +30,7 @@ The `metadata.json` file is the central database for the library. It is a JSON o
 **Key Fields:**
 - `Catalog number`: Unique identifier.
 - `Uniform title`: The display title of the text.
-- `content_filename`: The filename used to locate the text in `content/` and `metadata/` directories.
+- `filename`: The filename used to locate the text in `content/` and `metadata/` directories.
 - `Author` / `Commentator`: Attribution details.
 - `Traditions`: List of associated traditions.
 - `Genre`: The genre of the text.
@@ -77,5 +77,5 @@ ln -s /path/to/muktalib-v2-data /path/to/muktalib-v2-app/static/data/text_data
 ## Updating Data
 
 1. **Add/Edit Text:** Update files in `content/` (ensure all 4 schemes are updated) and `metadata/`.
-2. **Update Index:** Add or modify the entry in `metadata.json` ensuring `content_filename` matches the new files.
+2. **Update Index:** Add or modify the entry in `metadata.json` ensuring `filename` matches the new files.
 3. **Bump Version:** Increment the datestamp in the `VERSION` file to invalidate application caches.
