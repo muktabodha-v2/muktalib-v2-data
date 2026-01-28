@@ -15,11 +15,10 @@ muktalib-v2-data/
 │   ├── HK/               # Harvard-Kyoto
 │   ├── IAST/             # International Alphabet of Sanskrit Transliteration
 │   └── VH/               # Velthuis
-├── metadata/             # Metadata headers for each text (HTML fragments)
+├── descriptions/         # Expert descriptions of genres, traditions, and the overall library
+├── metadata/             # Metadata headers for each text (HTML fragments + some Markdown)
 ├── metadata.json         # Master index of all texts
-├── genre_descriptions.json       # Descriptions of Genres used for filtering
-├── tradition_descriptions.json   # Descriptions for Traditions used for filtering
-└── VERSION               # Current version of the data release
+└── VERSION               # Current version of data (content, metadata, descriptions) and code (.py scripts)
 ```
 
 ## Data Components
@@ -51,7 +50,7 @@ Files inside these directories are HTML fragments that are minimally modified by
 Contains HTML fragments representing the header information (Title, Author, Catalog Number, etc.) for each text. These are combined with the content files by the application to form the full viewable text.
 
 ### 4. Auxiliary Files
-- `genre_descriptions.json` & `tradition_descriptions.json`: Provide human-readable descriptions for the two classifications used in the application's UI filters.
+- `descriptions/`: Contains JSON files with human-readable descriptions for genres and traditions — used in the application's UI filters — and for the library itself.
 - `VERSION`: Contains a datestamp string (e.g., `2025-12-09`) used by the app to cache download bundles and also inform the user of when data was last updated.
 
 ## Integration with Application
