@@ -7,41 +7,13 @@ from skrutable.transliteration import Transliterator
 T = Transliterator(from_scheme='HK', to_scheme='IAST')
 
 def parse_custom_markdown(content):
-    lines = content.splitlines()
+    """Parse # Header\n\nValue format, returning list of (key, value) tuples."""
+    parts = re.split(r'^# (.+)$', content, flags=re.MULTILINE)
     fields = []
-    current_key = None
-    current_value_lines = []
-    
-    # Regex to identify a key. 
-    # Matches "Key :" or "Key:" at the start of a line.
-    # Must start with a non-space character to avoid matching indented lines.
-    key_pattern = re.compile(r"^([a-zA-Z0-9][a-zA-Z0-9 ]*?)\s?:\s*(.*)$")
-
-    for line in lines:
-        match = key_pattern.match(line)
-        if match:
-            # Start of new key
-            new_key = match.group(1).strip()
-            rest = match.group(2).strip()
-            
-            # Save previous field if it exists
-            if current_key:
-                fields.append((current_key, "\n".join(current_value_lines).strip()))
-            
-            current_key = new_key
-            current_value_lines = []
-            if rest:
-                current_value_lines.append(rest)
-        else:
-            # Continuation of previous value
-            if current_key:
-                # We strip the line to remove indentation (like for Revision 0)
-                current_value_lines.append(line.strip())
-
-    # Append the last field
-    if current_key:
-        fields.append((current_key, "\n".join(current_value_lines).strip()))
-        
+    for i in range(1, len(parts), 2):
+        key = parts[i].strip()
+        value = parts[i + 1].strip()
+        fields.append((key, value))
     return fields
 
 def render_markdown_value(value_text):
@@ -70,7 +42,7 @@ def render_markdown_value(value_text):
 def main(root_folder='.'):
     project_root = Path(root_folder).resolve()
     markdown_in_dir = project_root / 'metadata' / 'markdown'
-    html_out_dir = project_root / 'metadata' / 'html'
+    html_out_dir = project_root / 'metadata'
 
     html_out_dir.mkdir(parents=True, exist_ok=True)
 

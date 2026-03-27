@@ -8,36 +8,13 @@ from skrutable.transliteration import Transliterator
 T = Transliterator(from_scheme="HK", to_scheme="IAST")
 
 def parse_custom_markdown(content):
-    lines = content.splitlines()
+    """Parse # Header\n\nValue format, returning a dict."""
+    parts = re.split(r'^# (.+)$', content, flags=re.MULTILINE)
     fields = {}
-    current_key = None
-    current_value_lines = []
-    
-    # Regex to identify a key. 
-    key_pattern = re.compile(r"^([a-zA-Z0-9][a-zA-Z0-9 ]*?)\s?:\s*(.*)$")
-
-    def flush():
-        if current_key:
-            fields[current_key] = "\n".join(current_value_lines).strip()
-
-    for line in lines:
-        match = key_pattern.match(line)
-        if match:
-            flush()
-            current_key = match.group(1).strip()
-            rest = match.group(2).strip()
-            current_value_lines = []
-            if rest:
-                current_value_lines.append(rest)
-        else:
-            if current_key:
-                stripped = line.strip()
-                if not line.strip() and not line: 
-                     current_value_lines.append("")
-                else:
-                     current_value_lines.append(stripped)
-    
-    flush()
+    for i in range(1, len(parts), 2):
+        key = parts[i].strip()
+        value = parts[i + 1].strip()
+        fields[key] = value
     return fields
 
 def main(folder='.'):
