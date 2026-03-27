@@ -53,3 +53,7 @@ venv*/
 
 # macOS
 .DS_Store
+
+# cumulative metadata produced on server startup
+muktabodha_metadata.csv
+muktabodha_metadata.json
