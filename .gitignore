@@ -57,6 +57,3 @@ venv*/
 # cumulative metadata produced on server startup
 muktabodha_metadata.csv
 muktabodha_metadata.json
-
-# temporary
-hansel_metadata
