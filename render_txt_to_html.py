@@ -62,7 +62,7 @@ def dev_to_iast(root):
         raw = txt_file.read_text(encoding='utf-8')
         # Strip BOM if present
         raw = raw.lstrip('\ufeff')
-        transliterated = T_dev_iast.transliterate(raw)
+        transliterated = T_dev_iast.transliterate(raw, preserve_anunasika=True)
         stem = iast_stem(txt_file.stem, T_hk_iast)
         out_file = out_dir / (stem + '.htm')
         out_file.write_text(wrap_content(transliterated), encoding='utf-8')
@@ -113,7 +113,7 @@ def iast_to_schemes(root):
         for scheme, T in targets.items():
             out_dir = root / 'content' / scheme
             out_dir.mkdir(parents=True, exist_ok=True)
-            transliterated_body = T.transliterate(body)
+            transliterated_body = T.transliterate(body, preserve_anunasika=True)
             out_file = out_dir / (stem + '.htm')
             out_file.write_text(prefix + transliterated_body + suffix, encoding='utf-8')
             print(f'iast-to-schemes: {stem}.htm -> content/{scheme}/')
