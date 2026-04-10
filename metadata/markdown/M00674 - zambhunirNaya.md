@@ -24,7 +24,10 @@ As discussed the colophons and commentary, its twenty-six chapters in sequence c
 
 Data-entered by the staff of Muktabodha under the supervision of Anirban Dash.
 
-Revision 0: Mar 27, 2026
+Varanasi team metadata:
+R. 3203 (C)
+
+Revision 0: Apr 9, 2026
 
 # Publication year
 

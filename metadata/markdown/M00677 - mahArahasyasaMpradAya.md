@@ -27,7 +27,6 @@ In this manuscript bundle, the Mahārahasyasampradāya is immediately preceded b
 Data-entered by the staff of Muktabodha under the supervision of Anirban Dash.
 
 Varanasi team metadata:
-
 pa"scimardhana paddhati & mahaarahasya sa.mpradaaya
 Ms. No. 79
 Reel No.: C-6/15
@@ -37,7 +36,7 @@ Size in cm: 5 x 20
 Script: Newari
 Remarks: palm leaf, damaged by worms – rats
 
-Revision 0: Mar 27, 2026
+Revision 0: Apr 9, 2026
 
 # Publication year
 

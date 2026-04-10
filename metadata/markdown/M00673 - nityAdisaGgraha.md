@@ -34,7 +34,7 @@ Next (f.105b-114a) follows a lengthy discussion of the caru, the puroḍaśa, an
 
 Data-entered by the staff of Muktabodha under the supervision of Anirban Dash.
 
-Revision 0: Mar 27, 2026
+Revision 0: Apr 9, 2026
 
 # Publication year
 
