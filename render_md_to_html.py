@@ -59,7 +59,9 @@ def main(root_folder='.'):
         
         output_lines = []
         output_lines.append("###########################################################################")
-        output_lines.append('<br /><span><br /><br /></span>MUKTABODHA INDOLOGICAL RESEARCH INSTITUTE and INSTITUT FRANCAIS DE PONDICHERY<br /><span><br /><br /></span>')
+        ifp_insert = "and INSTITUT FRANCAIS DE PONDICHERY" if fields[0][1].startswith('I') else ""
+        header_line = f'<br /><span><br /><br /></span>MUKTABODHA INDOLOGICAL RESEARCH INSTITUTE{ifp_insert}<br />Use of this material (e-texts) is covered by Creative Commons license BY-NC 4.0.<span><br /><br /><br /></span>'
+        output_lines.append(header_line)
         
         for key, raw_val in fields:
             html_val = render_markdown_value(raw_val)
