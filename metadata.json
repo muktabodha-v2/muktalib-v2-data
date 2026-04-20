@@ -13919,7 +13919,8 @@
         "Publication year": "2026",
         "Publication country": "India",
         "filename": "M00673 - nityādisaṅgraha.htm",
-        "legacy_catalog_scrape_filename": "M00673.htm"
+        "legacy_catalog_scrape_filename": "M00673.htm",
+        "curator_overview": true
     },
     "M00674": {
         "Catalog number": "M00674",
@@ -13931,7 +13932,8 @@
         "Publication year": "2026",
         "Publication country": "India",
         "filename": "M00674 - śambhunirṇaya.htm",
-        "legacy_catalog_scrape_filename": "M00674.htm"
+        "legacy_catalog_scrape_filename": "M00674.htm",
+        "curator_overview": true
     },
     "M00675": {
         "Catalog number": "M00675",
@@ -13943,7 +13945,8 @@
         "Publication year": "2026",
         "Publication country": "India",
         "filename": "M00675 - śambhunirṇayadīpaka.htm",
-        "legacy_catalog_scrape_filename": "M00675.htm"
+        "legacy_catalog_scrape_filename": "M00675.htm",
+        "curator_overview": true
     },
     "M00676": {
         "Catalog number": "M00676",
@@ -13955,7 +13958,8 @@
         "Publication year": "2026",
         "Publication country": "India",
         "filename": "M00676 - padyavāhinī.htm",
-        "legacy_catalog_scrape_filename": "M00676.htm"
+        "legacy_catalog_scrape_filename": "M00676.htm",
+        "curator_overview": true
     },
     "M00677": {
         "Catalog number": "M00677",
@@ -13967,7 +13971,8 @@
         "Publication year": "2026",
         "Publication country": "India",
         "filename": "M00677 - mahārahasyasaṃpradāya.htm",
-        "legacy_catalog_scrape_filename": "M00677.htm"
+        "legacy_catalog_scrape_filename": "M00677.htm",
+        "curator_overview": true
     },
     "M00678": {
         "Catalog number": "M00678",
@@ -13979,7 +13984,8 @@
         "Publication year": "2026",
         "Publication country": "India",
         "filename": "M00678 - paścimārcanapaddhati.htm",
-        "legacy_catalog_scrape_filename": "M00678.htm"
+        "legacy_catalog_scrape_filename": "M00678.htm",
+        "curator_overview": true
     },
     "M00679": {
         "Catalog number": "M00679",
@@ -13990,7 +13996,8 @@
         "Publication year": "2026",
         "Publication country": "India",
         "filename": "M00679 - pāśupatagurukrama.htm",
-        "legacy_catalog_scrape_filename": "M00679.htm"
+        "legacy_catalog_scrape_filename": "M00679.htm",
+        "curator_overview": true
     },
     "M00680": {
         "Catalog number": "M00680",
@@ -14001,7 +14008,8 @@
         "Publication year": "2026",
         "Publication country": "India",
         "filename": "M00680 - jayadrathayāmala ṣaṭka 3.htm",
-        "legacy_catalog_scrape_filename": "M00680.htm"
+        "legacy_catalog_scrape_filename": "M00680.htm",
+        "curator_overview": true
     },
     "M00681": {
         "Catalog number": "M00681",
@@ -14012,6 +14020,7 @@
         "Publication year": "2026",
         "Publication country": "India",
         "filename": "M00681 - jayadrathayāmala ṣaṭka 4.htm",
-        "legacy_catalog_scrape_filename": "M00681.htm"
+        "legacy_catalog_scrape_filename": "M00681.htm",
+        "curator_overview": true
     }
 }
