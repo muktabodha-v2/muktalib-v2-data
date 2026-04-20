@@ -13920,6 +13920,13 @@
         "Publication country": "India",
         "filename": "M00673 - nityādisaṅgraha.htm",
         "legacy_catalog_scrape_filename": "M00673.htm",
+        "Traditions": [
+          "Non-dual Śaivism of Kashmir",
+          "Bhairava Tantras",
+          "Śaiva Siddhānta",
+          "Kaula General"
+        ],
+        "Genre": "Paddhati",
         "curator_overview": true
     },
     "M00674": {
@@ -13933,6 +13940,11 @@
         "Publication country": "India",
         "filename": "M00674 - śambhunirṇaya.htm",
         "legacy_catalog_scrape_filename": "M00674.htm",
+        "Traditions": [
+            "Śāmbhava",
+            "Bhairava Tantras",
+            "Kubjikā"
+        ],
         "curator_overview": true
     },
     "M00675": {
@@ -13946,6 +13958,12 @@
         "Publication country": "India",
         "filename": "M00675 - śambhunirṇayadīpaka.htm",
         "legacy_catalog_scrape_filename": "M00675.htm",
+        "Traditions": [
+            "Śāmbhava",
+            "Śrīvidyā",
+            "Non-dual Śaivism of Kashmir"
+        ],
+        "Genre": "Scriptural Commentary",
         "curator_overview": true
     },
     "M00676": {
@@ -13959,6 +13977,14 @@
         "Publication country": "India",
         "filename": "M00676 - padyavāhinī.htm",
         "legacy_catalog_scrape_filename": "M00676.htm",
+        "Traditions": [
+            "Śāmbhava",
+            "Śrīvidyā",
+            "Non-dual Śaivism of Kashmir",
+            "Kubjikā",
+            "Kālīkulakrama"
+        ],
+        "Genre": "Paddhati",
         "curator_overview": true
     },
     "M00677": {
@@ -13972,6 +13998,10 @@
         "Publication country": "India",
         "filename": "M00677 - mahārahasyasaṃpradāya.htm",
         "legacy_catalog_scrape_filename": "M00677.htm",
+        "Traditions": [
+            "Kubjikā"
+        ],
+        "Genre": "Paddhati",
         "curator_overview": true
     },
     "M00678": {
@@ -13985,6 +14015,11 @@
         "Publication country": "India",
         "filename": "M00678 - paścimārcanapaddhati.htm",
         "legacy_catalog_scrape_filename": "M00678.htm",
+        "Traditions": [
+            "Śāmbhava",
+            "Kubjikā"
+        ],
+        "Genre": "Paddhati",
         "curator_overview": true
     },
     "M00679": {
@@ -13997,6 +14032,13 @@
         "Publication country": "India",
         "filename": "M00679 - pāśupatagurukrama.htm",
         "legacy_catalog_scrape_filename": "M00679.htm",
+        "Traditions": [
+            "Śaiva General",
+            "Śrīvidyā",
+            "Smārta",
+            "Kaula General"
+        ],
+        "Genre": "Stotra",
         "curator_overview": true
     },
     "M00680": {
@@ -14009,6 +14051,13 @@
         "Publication country": "India",
         "filename": "M00680 - jayadrathayāmala ṣaṭka 3.htm",
         "legacy_catalog_scrape_filename": "M00680.htm",
+        "Traditions": [
+            "Kālīkulakrama",
+            "Trika",
+            "Bhairava Tantras",
+            "Śākta General",
+            "Kaula General"
+        ],
         "curator_overview": true
     },
     "M00681": {
@@ -14021,6 +14070,13 @@
         "Publication country": "India",
         "filename": "M00681 - jayadrathayāmala ṣaṭka 4.htm",
         "legacy_catalog_scrape_filename": "M00681.htm",
+        "Traditions": [
+            "Kālīkulakrama",
+            "Trika",
+            "Bhairava Tantras",
+            "Śākta General",
+            "Kaula General"
+        ],
         "curator_overview": true
     }
 }
