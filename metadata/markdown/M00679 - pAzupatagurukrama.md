@@ -8,7 +8,7 @@ pāśupatagurukrama
 
 # Manuscript
 
-(??..)
+Kaiser Library ms #257, C 28B, Newari script; 48 pages
 
 # Description
 

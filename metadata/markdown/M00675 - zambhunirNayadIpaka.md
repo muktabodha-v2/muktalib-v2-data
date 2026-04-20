@@ -12,7 +12,7 @@ M00675
 
 # Manuscript
 
-(??...)
+GOML ms # R3203 c; paper; Nagari Script, 33 pages (132-165)
 
 # Description
 

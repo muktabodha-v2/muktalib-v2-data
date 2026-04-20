@@ -12,7 +12,7 @@ padyavāhinī
 
 # Manuscript
 
-[???...]
+GOML Chennai, ms # R3203 a, paper; Nagari script; 75 pages (1-75)
 
 # Description
 

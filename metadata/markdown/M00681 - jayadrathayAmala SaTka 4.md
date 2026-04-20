@@ -8,7 +8,7 @@ jayadrathayāmala ṣaṭka 4
 
 # Manuscript
 
-(??...)
+NAK 1.1468, NGMPP b122/4; paper; Newari script; 237 folios; scribed in A.D. 1626/7
 
 # Description
 

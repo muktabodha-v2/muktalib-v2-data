@@ -8,7 +8,7 @@ jayadrathayāmala ṣaṭka 3
 
 # Manuscript
 
-(??...)
+NAK 5-1975, NGMPP A152/9, paper; Newari script; 236 folios; scribed in A.D. 1686/7 
 
 # Description
 
