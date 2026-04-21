@@ -11,6 +11,7 @@ On each run:
 - records whose .md file was removed have curator_overview removed
 """
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -27,8 +28,18 @@ def catalog_number_from_stem(stem: str) -> str:
     return stem.split(" - ")[0].strip()
 
 
+def normalize_list_markers(md_text: str) -> str:
+    # "7-8." at line start → "7."
+    md_text = re.sub(r'^(\s*)(\d+)-\d+\.', r'\1\2.', md_text, flags=re.MULTILINE)
+    # "N.\n\n\tcontent" → "N. content"
+    # Collapses bare list markers separated from their tab-indented body by a blank line,
+    # which markdown would otherwise misparse as a paragraph + code block.
+    md_text = re.sub(r'^(\d+\.)\s*\n\n\t', r'\1 ', md_text, flags=re.MULTILINE)
+    return md_text
+
+
 def render_md_to_html_body(md_text: str) -> str:
-    return markdown.markdown(md_text, extensions=["extra"])
+    return markdown.markdown(normalize_list_markers(md_text), extensions=["extra"])
 
 
 def wrap_in_html(title: str, body_html: str) -> str:
