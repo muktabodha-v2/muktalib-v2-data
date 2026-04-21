@@ -14,6 +14,7 @@ import json
 import re
 import sys
 from pathlib import Path
+from validate_metadata import validate_curator_catalog_number
 
 import markdown
 from skrutable.transliteration import Transliterator
@@ -74,9 +75,7 @@ def main(folder="."):
 
     for md_file in md_files:
         cat_num = catalog_number_from_stem(md_file.stem)
-        if cat_num not in data:
-            print(f"WARNING: {md_file.name} — catalog number '{cat_num}' not found in metadata.json, skipping.")
-            continue
+        validate_curator_catalog_number(md_file, cat_num, data)
 
         md_text = md_file.read_text(encoding="utf-8")
         body_html = render_md_to_html_body(md_text)

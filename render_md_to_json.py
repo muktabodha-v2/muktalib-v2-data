@@ -4,6 +4,7 @@ import re
 import sys
 from pathlib import Path
 from skrutable.transliteration import Transliterator
+from validate_metadata import validate, validate_catalog_number
 
 T = Transliterator(from_scheme="HK", to_scheme="IAST")
 
@@ -38,10 +39,8 @@ def main(folder='.'):
         content = md_file.read_text(encoding='utf-8')
         record = parse_custom_markdown(content)
         
+        validate_catalog_number(md_file, record)
         catalog_number = record.get('Catalog number')
-        if not catalog_number:
-            print(f"Skipping {md_file.name}: No Catalog number found.")
-            continue
         
         # Calculate full descriptive filename (for 'filename' field)
         if " - " in md_file.stem:
@@ -78,6 +77,9 @@ def main(folder='.'):
     # Write
     metadata_json_path.write_text(json.dumps(sorted_data, ensure_ascii=False, indent=4), encoding='utf-8')
     print(f'Wrote {metadata_json_path} (Processed {count} markdown files, Total {len(sorted_data)} records).')
+
+    if not validate(root):
+        sys.exit(1)
 
 if __name__ == '__main__':
     main(sys.argv[1] if len(sys.argv) > 1 else '.')
