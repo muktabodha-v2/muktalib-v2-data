@@ -1,0 +1,29 @@
+# Catalog number
+
+M00675
+
+# Uniform title
+
+śambhunirṇayadīpaka
+
+# Author
+
+śivānandanātha
+
+# Manuscript
+
+GOML ms # R3203 c; paper; Nagari Script, 33 pages (132-165)
+
+# Notes
+
+Data-entered by the staff of Muktabodha under the supervision of Anirban Dash.
+
+Revision 0: Apr 9, 2026
+
+# Publication year
+
+2026
+
+# Publication country
+
+India

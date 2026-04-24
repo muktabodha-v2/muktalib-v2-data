@@ -1,10 +1,17 @@
-Catalog number : I00052
+# Catalog number
 
-Uniform title: devatādhyānavacanāni
+I00052
 
-Manuscript : IFP manuscript bundle RE32402
+# Uniform title
 
-Description:
+devatādhyānavacanāni
+
+# Manuscript
+
+IFP manuscript bundle RE32402
+
+# Description
+
 RE32402 Devatādhyānavacanāni. The bundle RE32402, which is titled Devatādhyānavacanāni, is a text that focuses on the art of Dhyana (meditation), which in the Vedic and Agamic traditions involves the precise mental reconstruction of a deity’s form to invite their presence into a ritual space.
 
 The text begins with the fundamental elements of ritual preparation. One of its more practical and unique sections concerns the Nālikera (coconut). The coconut is treated not merely as an offering but as a ritual instrument whose physical characteristics—shape, water content, and the pattern of lines on its shell—are analysed to determine the success or failure of a ceremony.
@@ -15,7 +22,8 @@ The text is inclusive of multiple sectarian traditions, featuring deities from t
 
 The document is a transcription of a physical manuscript, likely palm-leaf (Grantha or Devanagari script). The transcriber has meticulously noted the original folio numbers (e.g., P. 4b, P. 57a) and used a system of brackets and dots to indicate areas where the original material was damaged or illegible. This suggests the text is part of a preservation effort to digitise or record fragile traditional knowledge. The text is incomplete, and the size is 3.4x26.5 cm. There are 59 folios and 5 to 7 lines per folio:
 
-Notes:
+# Notes
+
 This e-text&nbsp;was produced under an agreement between the IFP (Institut Francais de Pondichery) and The Muktabodha Indological Research Institute, India.
 
 The e-text was prepared by the team of Indology scholars at the IFP, under the supervision of Dr. Deviprasad Mishra (Project Co-ordinator).
@@ -24,10 +32,16 @@ The project was funded by the Muktabodha Indological Research Institute, India.
 
 &copy;2023 Institut Francais de Pondichery, Muktabodha Indological Research Institute India, Muktabodha Indological Research Institute, USA,&nbsp;All Rights Reserved.
 
-    Revision 0: Jan 20, 2026
+Revision 0: Jan 20, 2026
 
-Internet publisher : Internet publisher IFP and Muktabodha
+# Internet publisher
 
-Publication year : 2026
+Internet publisher IFP and Muktabodha
 
-Publication country : No place, unknown or undetermined
+# Publication year
+
+2026
+
+# Publication country
+
+No place, unknown or undetermined
