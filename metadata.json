@@ -1415,7 +1415,8 @@
         "Publication year": "2026",
         "Publication country": "No place, unknown or undetermined",
         "filename": "I00049 - antyeṣṭividhi.htm",
-        "legacy_catalog_scrape_filename": "I00049.htm"
+        "legacy_catalog_scrape_filename": "I00049.htm",
+        "file_size": 123
     },
     "I00050": {
         "Catalog number": "I00050",
@@ -1427,7 +1428,8 @@
         "Publication year": "2026",
         "Publication country": "No place, unknown or undetermined",
         "filename": "I00050 - aṣṭottaraśatanāmāni.htm",
-        "legacy_catalog_scrape_filename": "I00050.htm"
+        "legacy_catalog_scrape_filename": "I00050.htm",
+        "file_size": 70
     },
     "I00051": {
         "Catalog number": "I00051",
@@ -1439,7 +1441,8 @@
         "Publication year": "2026",
         "Publication country": "No place, unknown or undetermined",
         "filename": "I00051 - kuṇḍasaṃskāravidhi.htm",
-        "legacy_catalog_scrape_filename": "I00051.htm"
+        "legacy_catalog_scrape_filename": "I00051.htm",
+        "file_size": 23
     },
     "I00052": {
         "Catalog number": "I00052",
@@ -1451,7 +1454,8 @@
         "Publication year": "2026",
         "Publication country": "No place, unknown or undetermined",
         "filename": "I00052 - devatādhyānavacanāni.htm",
-        "legacy_catalog_scrape_filename": "I00052.htm"
+        "legacy_catalog_scrape_filename": "I00052.htm",
+        "file_size": 60.3
     },
     "I00053": {
         "Catalog number": "I00053",
