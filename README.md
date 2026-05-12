@@ -11,6 +11,7 @@ This repository's files were initially scraped from the [v1 site](https://muktal
 ```text
 muktalib-v2-data/
 ├── content/              # The text content in various transliteration schemes (HTML fragments)
+│   ├── txt_DEV/          # Canonical source for new-pipeline texts (Devanagari plain text)
 │   ├── DEV/              # Devanagari
 │   ├── HK/               # Harvard-Kyoto
 │   ├── IAST/             # International Alphabet of Sanskrit Transliteration
@@ -41,6 +42,12 @@ Contains the actual text data. To support fast switching between transliteration
 - **HK:** Harvard-Kyoto
 - **IAST:** International Alphabet of Sanskrit Transliteration
 - **VH:** Velthuis
+
+The corpus has two strata:
+
+**Old stratum (legacy):** `DEV/`, `HK/`, `IAST/`, and `VH/` were each independently scraped from the v1 site. In the case of all by I- items, the HK was the source, and others were derived. In the case of I- items in this stratum, DEV is prepared separately rather than derived from HK. They are not derived from one another. These files are not actively maintained due to inherent transliteration inconsistencies in the source data.
+
+**New stratum (pipeline):** Canonical source lives in `txt_DEV/` as plain Devanagari `.txt` files. Running `render_txt_to_html.py` generates all four scheme directories from this single source. New texts should always be added via this pipeline.
 
 Files inside these directories are HTML fragments that are minimally modified by the application during serving:
 - **Web Viewing:** Default `<pre>` tags (which preserve whitespace) are replaced by `<p>` and `<br>` tags for better responsiveness and reading flow.
@@ -75,6 +82,10 @@ ln -s /path/to/muktalib-v2-data /path/to/muktalib-v2-app/static/data/text_data
 
 ## Updating Data
 
-1. **Add/Edit Text:** Update files in `content/` (ensure all 4 schemes are updated) and `metadata/`.
-2. **Update Index:** Add or modify the entry in `metadata.json` ensuring `filename` matches the new files.
-3. **Bump Version:** Increment the datestamp in the `VERSION` file to invalidate application caches.
+**New texts (pipeline):**
+1. Add a `.txt` file in `content/txt_DEV/` (filename in IAST, content in Devanagari).
+2. Run `python render_txt_to_html.py` to regenerate all four scheme directories.
+3. Add/update the entry in `metadata.json` and the corresponding header in `metadata/`.
+4. Bump the datestamp in `VERSION` so the app regenerates its cached ZIP download bundles.
+
+**Old-stratum edits:** Edit the relevant `.htm` file(s) directly in each of the four scheme directories. Changes to one scheme do not propagate to the others.
