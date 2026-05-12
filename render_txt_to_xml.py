@@ -6,13 +6,13 @@ Converts content/txt_DEV/*.txt to content/xml_DEV/*.xml.
 
 Sigil markup recognized in source .txt files:
 
-  {Title}          Standalone line. TOC/structural section marker.
+  <Title>          Standalone line. TOC/structural section marker.
                    → <section n="Title"/>  (self-closing; text follows as siblings)
 
-  {{...}}          Inline English span (may span lines).
+  <<...>>          Inline English span (may span lines).
                    → <en>...</en>
 
-  {{{...}}}        Block English (multiline editorial note, etc.).
+  <<<...>>>        Block English (multiline editorial note, etc.).
                    → <en type="block">...</en>
 
 Everything else is treated as Sanskrit (Devanagari) and passed through verbatim.
@@ -36,13 +36,13 @@ from tqdm import tqdm
 # Token types: ('section', title) | ('en_block', text) | ('en_inline', text) | ('text', text)
 
 _SIGIL_RE = re.compile(
-    r'\{\{\{(.*?)\}\}\}'   # triple: block english
-    r'|\{\{(.*?)\}\}'      # double: inline english
-    r'|\{([^{}]+)\}',      # single: section marker
+    r'<<<(.*?)>>>'   # triple: block english
+    r'|<<(.*?)>>'    # double: inline english
+    r'|<([^<>]+)>',  # single: section marker
     re.DOTALL,
 )
 
-_SECTION_LINE_RE = re.compile(r'^\s*\{([^{}]+)\}\s*$')
+_SECTION_LINE_RE = re.compile(r'^\s*<([^<>]+)>\s*$')
 
 
 def tokenize(src: str) -> list:
@@ -68,7 +68,7 @@ def tokenize(src: str) -> list:
             if _SECTION_LINE_RE.match(line):
                 tokens.append(('section', raw.strip()))
             else:
-                # Not a standalone line — treat as literal text (not yet a defined inline sigil)
+                # Not a standalone line — treat as literal text
                 tokens.append(('text', m.group(0)))
         pos = m.end()
     if pos < len(src):
