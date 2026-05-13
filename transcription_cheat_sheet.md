@@ -16,11 +16,11 @@ Always on own line.
 - **Folio numbers**:
   - Policy doc requests: `४७अ)` (recto) / `४७ब्)` (verso).
   - Varanasi team is doing `पृ0 47अ)`
-  - I want `47a` (eventually `<<47a>>`)
+  - I want `47a)` (by way of `<<47a>>`)
 - **Patra-numbered MSS**: own line
   - Policy doc requests: `प्. ४७)`
   - Varanasi team is doing `पृ0 47)`
-  - I want `p.47` (eventually `<<p.47>>`)
+  - I want `p.47)` (by way of `<<p.47>>`)
 
 ## Lacunae, edits, illegibility
 

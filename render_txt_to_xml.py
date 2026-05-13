@@ -10,10 +10,10 @@ Sigil markup recognized in source .txt files:
                    → <section n="Title"/>  (self-closing; text follows as siblings)
 
   <<...>>          Inline English span (may span lines).
-                   → <en>...</en>
+                   → <en>...)</en>
 
   <<<...>>>        Block English (multiline editorial note, etc.).
-                   → <en type="block">...</en>
+                   → <en type="block">...)</en>
 
 Everything else is treated as Sanskrit (Devanagari) and passed through verbatim.
 
@@ -87,10 +87,10 @@ def build_xml(tokens: list, stem: str) -> ET.Element:
             _append_text(root, content)
         elif kind == 'en_inline':
             en = ET.SubElement(root, 'en')
-            en.text = content
+            en.text = content + ')'
         elif kind == 'en_block':
             en = ET.SubElement(root, 'en', type='block')
-            en.text = content
+            en.text = content + ')'
         elif kind == 'section':
             ET.SubElement(root, 'section', n=content)
     return root
