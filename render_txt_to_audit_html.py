@@ -1,15 +1,24 @@
 #!/usr/bin/env python3
 """
-render_txt_to_html.py
+render_txt_to_audit_html.py
 
-Deprecated v1 pipeline — do not use for new texts.
-  content/IAST/*.htm → content/DEV/, HK/, VH/
+Audit tool for promoting old-stratum texts to the v2 pipeline.
 
-Not used because the old bulk corpus data has inherent transliteration problems.
-The v2 pipeline uses render_txt_to_xml.py + render_xml_to_html.py instead.
+Reads content/IAST/*.htm, transliterates via skrutable, and overwrites
+content/DEV/, HK/, VH/. The output will NOT be correct (English spans are
+mangled, no XML markup awareness), but diffing it against the original
+old-stratum HTML reveals three categories of discrepancy useful for review:
+
+  (a) Mangled English — expected; ignorable.
+  (b) Transliteration differences between the old v1 system and skrutable.
+  (c) Differences from inconsistent handling of asterisk-prefixed lines in
+      the old transliteration system.
+
+Once a text has been audited and a txt_DEV source prepared, promote it to
+the v2 pipeline (render_txt_to_xml.py + render_xml_to_html.py) instead.
 
 Usage:
-  python render_txt_to_html.py [--verbose] [root_folder]
+  python render_txt_to_audit_html.py [--verbose] [root_folder]
 """
 
 import argparse

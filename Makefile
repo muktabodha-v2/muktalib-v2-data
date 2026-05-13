@@ -14,4 +14,4 @@ text_data:
 # content/IAST/*.htm → content/DEV/ HK/ VH/
 # DO NOT USE: old data has inherent transliteration problems
 # text_data_v1:
-#	python3 render_txt_to_html.py
+#	python3 render_txt_to_audit_html.py
