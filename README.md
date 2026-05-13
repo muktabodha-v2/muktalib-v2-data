@@ -2,79 +2,103 @@
 
 This repository contains the core text corpus, metadata, and configuration files for the **v2 Muktabodha E-Text Library**. It serves as the data source for the web app (see separate repo).
 
-## Relation to v1 E-Text Library Collection
+## Relation to v1
 
-This repository's files were initially scraped from the [v1 site](https://muktalib7.com/DL_CATALOG_ROOT/DL_CATALOG/DL_CATALOG_USER_INTERFACE/dl_user_interface_frameset.htm), but over time they will become the ground truth for both versions of the site. Whereas the v1 site relies on a MySQL database for the approximately 1 MB of metadata, this has been parsed into a simpler, human-readable JSON file in the v2 data repo.
+This repository's files were initially scraped from the v1 site, but are becoming the canonical source of truth. Whereas v1 uses a MySQL database for metadata, v2 stores it as a human-readable JSON file.
 
 ## Directory Structure
 
 ```text
 muktalib-v2-data/
-├── content/              # The text content in various transliteration schemes (HTML fragments)
-│   ├── DEV/              # Devanagari
-│   ├── HK/               # Harvard-Kyoto
-│   ├── IAST/             # International Alphabet of Sanskrit Transliteration
-│   └── VH/               # Velthuis
-├── descriptions/         # Expert descriptions of genres, traditions, and the overall library
-├── metadata/             # Metadata headers for each text (HTML fragments + some Markdown)
-├── metadata.json         # Master index of all texts
-└── VERSION               # Current version of data (content, metadata, descriptions) and code (.py scripts)
+├── content/
+│   ├── txt_DEV/    # Canonical source: Devanagari plain text with markup sigils
+│   ├── xml_DEV/    # Intermediate: structured XML (ephemeral output of render_txt_to_xml.py)
+│   ├── DEV/        # Devanagari HTML fragments   ↑
+│   ├── HK/         # Harvard-Kyoto HTML fragments  | output of render_xml_to_html.py
+│   ├── IAST/       # IAST HTML fragments            |
+│   └── VH/         # Velthuis HTML fragments      ↓
+├── descriptions/   # JSON descriptions of genres, traditions, and the library
+├── metadata/       # Per-text HTML header fragments
+├── metadata.json   # Master index of all texts
+└── VERSION         # Datestamp; bump this to invalidate the app's ZIP cache
 ```
+
+## Pipeline
+
+V2 texts flow through a two-stage pipeline:
+
+```
+txt_DEV/*.txt  →  render_txt_to_xml.py  →  xml_DEV/*.xml
+                                                 ↓
+               DEV/ HK/ IAST/ VH/  ←  render_xml_to_html.py
+```
+
+Run both stages with:
+
+```bash
+make text_data
+```
+
+The XML stage tokenizes source text into Sanskrit runs, English spans (`<<...>>` and `<<<...>>>`), and section markers (`<Title>`). The HTML stage transliterates only the Sanskrit runs and section markers, leaving English spans untouched.
+
+### Future direction
+
+Because the pipeline can now distinguish Sanskrit from non-Sanskrit content, it is in principle no longer necessary to pre-render four static copies of each text. The long-term goal is to store texts in a single scheme and generate per-scheme ZIP bundles at server startup (then serve from cache), eliminating the four-directory layout entirely. V1 texts will gradually be updated to participate in this flow, as well.
 
 ## Data Components
 
-### 1. Master Index (`metadata.json`)
-The `metadata.json` file is the central database for the library. It is a JSON object where keys are **Catalog Numbers** (e.g., "M00001") and values are objects containing text details.
+### Master Index (`metadata.json`)
 
-**Key Fields:**
-- `Catalog number`: Unique identifier.
-- `Uniform title`: The display title of the text.
-- `filename`: The filename used to locate the text in `content/` and `metadata/` directories.
-- `Author` / `Commentator`: Attribution details.
-- `Traditions`: List of associated traditions.
-- `Genre`: The genre of the text.
-- `KSTS vols`: Associated volume numbers for Kashmir Series of Texts and Studies (if applicable).
+Central metadata for all texts. Keys are catalog numbers (e.g. `M00001`); values contain:
 
-### 2. Content (`content/`)
-Contains the actual text data. To support fast switching between transliteration schemes without on-the-fly computation, texts are pre-transliterated into four subdirectories:
-- **DEV:** Devanagari
-- **HK:** Harvard-Kyoto
-- **IAST:** International Alphabet of Sanskrit Transliteration
-- **VH:** Velthuis
+- `Catalog number`, `Uniform title`, `filename`
+- `Author`, `Commentator`
+- `Traditions` (list), `Genre`
+- `KSTS vols` — Kashmir Series of Texts and Studies volume numbers, if applicable
 
-Files inside these directories are HTML fragments that are minimally modified by the application during serving:
-- **Web Viewing:** Default `<pre>` tags (which preserve whitespace) are replaced by `<p>` and `<br>` tags for better responsiveness and reading flow.
-- **Downloads:** The original `<pre>` tags are preserved in the generated ZIP bundles.
+### Content (`content/`)
 
-### 3. Metadata Headers (`metadata/`)
-Contains HTML fragments representing the header information (Title, Author, Catalog Number, etc.) for each text. These are combined with the content files by the application to form the full viewable text.
+Two strata:
 
-### 4. Auxiliary Files
-- `descriptions/`: Contains JSON files with human-readable descriptions for genres and traditions — used in the application's UI filters — and for the library itself.
-- `VERSION`: Contains a datestamp string (e.g., `2025-12-09`) used by the app to cache download bundles and also inform the user of when data was last updated.
+**V2 (structured, pipeline):** Canonical source in `txt_DEV/`. Run `make text_data` to regenerate all four HTML scheme directories. All new texts should be added here, and they must be prepared according to the transcription policy assumed by pipeline.
 
-## Integration with Application
+**V1 (legacy, static):** `DEV/`, `HK/`, `IAST/`, `VH/` were each independently scraped from v1 and are not derived from one another. Not actively maintained due to inherent transliteration inconsistencies in the source data. Therefore, if needed, edit `.htm` files in each scheme directory directly; changes do not propagate between schemes.
 
-This repository is designed to be decoupled from the code. It should be mounted into the `muktalib-v2-app` container at runtime.
+To part of the audit process to understand a text on the way to promoting it to v2, prepare a `txt_DEV` source and run `render_txt_to_audit_html.py` to overwrite the four scheme directories. The output will not be correct (English spans are mangled, no XML markup awareness), but diffing it against the original reveals transliteration disagreements between the old v1 system and skrutable, and inconsistencies in the old system's handling of asterisk-prefixed lines. After making use of these insights, add the sigil markup and run it through `make text_data` instead.
 
-**Expected Path in App:** `/app/static/data/text_data`
+Content files are HTML fragments. The app makes two minor transformations at serve time:
+- **Web viewing:** `<pre>` tags replaced by `<p>`/`<br>` for responsive layout.
+- **Downloads:** Original `<pre>` tags preserved in ZIP bundles.
 
-### Docker Usage
-When running the `muktalib-v2-app`, this folder is typically mounted as a volume:
+### Metadata Headers (`metadata/`)
+
+HTML fragments with title, author, catalog number, etc. Combined with content files at serve time to produce a complete viewable text.
+
+### Auxiliary Files
+
+- `descriptions/` — JSON descriptions for genres, traditions, and the library; used in the UI sidebar.
+- `VERSION` — Datestamp string (e.g. `2025-12-09`). Bump this when updating data so the app regenerates cached ZIP bundles.
+
+## Integration with the App
+
+Mount this repo into the app container at `/app/static/data/text_data`:
 
 ```bash
 docker run -v /path/to/muktalib-v2-data:/app/static/data/text_data ...
 ```
 
-### Local Development
-For local development, you can also symlink this directory into the app's static folder:
+For local development, symlink it instead:
 
 ```bash
 ln -s /path/to/muktalib-v2-data /path/to/muktalib-v2-app/static/data/text_data
 ```
 
-## Updating Data
+## Adding or Updating Texts
 
-1. **Add/Edit Text:** Update files in `content/` (ensure all 4 schemes are updated) and `metadata/`.
-2. **Update Index:** Add or modify the entry in `metadata.json` ensuring `filename` matches the new files.
-3. **Bump Version:** Increment the datestamp in the `VERSION` file to invalidate application caches.
+**New text (pipeline):**
+1. Add a `.txt` file to `content/txt_DEV/` (filename in IAST, content in Devanagari with sigil markup).
+2. Run `make text_data` to regenerate XML and all four scheme HTML directories.
+3. Add the entry to `metadata.json` and add the corresponding header to `metadata/`.
+4. Bump `VERSION`.
+
+**Old-stratum edit:** Edit the `.htm` directly in each of the four scheme directories.

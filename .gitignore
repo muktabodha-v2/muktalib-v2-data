@@ -60,3 +60,6 @@ muktabodha_metadata.json
 
 # claude
 settings.local.json
+
+# generated pipeline output
+content/xml_DEV/
