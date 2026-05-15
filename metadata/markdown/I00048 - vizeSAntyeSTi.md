@@ -36,6 +36,14 @@ Internet publisher IFP and Muktabodha
 
 2025
 
+# Traditions
+
+- Late Śaiva Siddhānta
+
+# Genre
+
+Paddhati
+        
 # Publication country
 
 No place, unknown or undetermined

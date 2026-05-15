@@ -28,6 +28,17 @@ Revision 0: Apr 9, 2026
 
 India
 
+# Traditions
+
+- Non-dual Śaivism of Kashmir
+- Bhairava Tantras
+- Śaiva Siddhānta
+- Kaula General
+
+# Genre
+
+Paddhati
+
 # What's New Timeframe
 
 2026-05-15 - 2026-07-15

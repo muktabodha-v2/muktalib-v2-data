@@ -44,6 +44,14 @@ No place, unknown or undetermined
 
 102
 
+# Traditions
+
+- Śaiva General
+
+# Genre
+
+Paddhati
+
 # What's New Timeframe
 
 2026-05-15 - 2026-07-15

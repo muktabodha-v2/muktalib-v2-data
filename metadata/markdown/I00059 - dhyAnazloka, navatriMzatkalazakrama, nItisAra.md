@@ -44,6 +44,14 @@ No place, unknown or undetermined
 
 39
 
+# Traditions
+
+- Late Śaiva Siddhānta
+
+# Genre
+
+Paddhati
+
 # What's New Timeframe
 
 2026-05-15 - 2026-07-15

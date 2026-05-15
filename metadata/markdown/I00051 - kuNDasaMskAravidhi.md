@@ -40,6 +40,14 @@ Internet publisher IFP and Muktabodha
 
 No place, unknown or undetermined
 
+# Traditions
+
+- Late Śaiva Siddhānta
+
+# Genre
+
+Paddhati
+
 # What's New Timeframe
 
 2026-05-15 - 2026-07-15

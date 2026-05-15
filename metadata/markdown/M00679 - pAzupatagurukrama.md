@@ -39,6 +39,17 @@ Revision 0: Apr 9, 2026
 
 India
 
+# Traditions
+
+- Śaiva General
+- Śrīvidyā
+- Smārta
+- Kaula General
+
+# Genre
+
+Stotra
+
 # What's New Timeframe
 
 2026-05-15 - 2026-07-15

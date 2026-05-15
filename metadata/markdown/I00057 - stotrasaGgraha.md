@@ -44,6 +44,14 @@ No place, unknown or undetermined
 
 51
 
+# Traditions
+
+- Smārta
+
+# Genre
+
+Stotra
+
 # What's New Timeframe
 
 2026-05-15 - 2026-07-15

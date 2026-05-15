@@ -40,6 +40,14 @@ Internet publisher IFP and Muktabodha
 
 No place, unknown or undetermined
 
+# Traditions
+
+- Late Śaiva Siddhānta
+
+# Genre
+
+Scriptural Commentary
+
 # file_size
 
 26
