@@ -39,6 +39,9 @@ def render_markdown_value(value_text):
     
     return h.strip()
 
+_EXCLUDED_FROM_HTM = {"What's New Timeframe"}
+
+
 def main(root_folder='.'):
     project_root = Path(root_folder).resolve()
     markdown_in_dir = project_root / 'metadata' / 'markdown'
@@ -64,6 +67,8 @@ def main(root_folder='.'):
         output_lines.append(header_line)
         
         for key, raw_val in fields:
+            if key in _EXCLUDED_FROM_HTM:
+                continue
             html_val = render_markdown_value(raw_val)
             
             # Formatting logic to match target HTML quirks
