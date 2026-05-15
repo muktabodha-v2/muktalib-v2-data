@@ -59,6 +59,8 @@ def main(folder='.'):
             data[catalog_number] = {}
         
         # Update record
+        if 'file_size' in record:
+            record['file_size'] = float(record['file_size'])
         data[catalog_number].update(record)
         
         # Set new field names

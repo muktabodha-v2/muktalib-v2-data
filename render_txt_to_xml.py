@@ -87,10 +87,10 @@ def build_xml(tokens: list, stem: str) -> ET.Element:
             _append_text(root, content)
         elif kind == 'en_inline':
             en = ET.SubElement(root, 'en')
-            en.text = content + ')'
+            en.text = content
         elif kind == 'en_block':
             en = ET.SubElement(root, 'en', type='block')
-            en.text = content + ')'
+            en.text = content
         elif kind == 'section':
             ET.SubElement(root, 'section', n=content)
     return root
