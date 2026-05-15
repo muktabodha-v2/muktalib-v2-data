@@ -2,42 +2,27 @@ import re
 import markdown
 from pathlib import Path
 import sys
-from skrutable.transliteration import Transliterator
+from utils import transliterate_stem
 
-T = Transliterator(from_scheme='HK', to_scheme='IAST')
+def _parse_list_value(text):
+    """If value is a hyphen-bullet list, return list of strings; otherwise return None."""
+    lines = text.strip().splitlines()
+    if lines and all(line.strip().startswith('- ') for line in lines if line.strip()):
+        return [line.strip()[2:].strip() for line in lines if line.strip()]
+    return None
 
 def parse_custom_markdown(content):
-    """Parse # Header\n\nValue format, returning list of (key, value) tuples."""
+    """Parse # Header\n\nValue format, returning list of (key, value) tuples.
+    Values that are hyphen-bullet lists are returned as comma-separated strings."""
     parts = re.split(r'^# (.+)$', content, flags=re.MULTILINE)
     fields = []
     for i in range(1, len(parts), 2):
         key = parts[i].strip()
-        value = parts[i + 1].strip()
+        raw = parts[i + 1].strip()
+        as_list = _parse_list_value(raw)
+        value = ', '.join(as_list) if as_list is not None else raw
         fields.append((key, value))
     return fields
-
-def render_markdown_value(value_text):
-    if not value_text:
-        return ""
-
-    # Convert value text (markdown) to HTML
-    # We avoid BeautifulSoup here because it decodes HTML entities like &rsquo;
-    # markdown.markdown preserves them.
-    raw_html = markdown.markdown(value_text)
-
-    # Simple regex-based transformation to mimic the joining behavior
-    # without decoding entities.
-    # 1. Remove <p> tags at start
-    # 2. Replace </p>\n<p> or </p><p> with <br /><br />
-    # 3. Remove final </p>
-
-    # Normalize newlines and tag spacing
-    h = raw_html.replace('\n', ' ')
-    h = re.sub(r'</p>\s*<p>', r'<br /><br />', h)
-    h = re.sub(r'^\s*<p>', '', h)
-    h = re.sub(r'</p>\s*$', '', h)
-
-    return h.strip()
 
 _EXCLUDED_FROM_HTM = {"What's New Timeframe"}
 
@@ -45,6 +30,22 @@ _EXCLUDED_FROM_HTM = {"What's New Timeframe"}
 _RENAMED_IN_HTM = {
     "file_size": ("File Size", " KB"),
 }
+
+
+def render_markdown_value(value_text):
+    if not value_text:
+        return ""
+
+    # We avoid BeautifulSoup here because it decodes HTML entities like &rsquo;
+    # markdown.markdown preserves them.
+    raw_html = markdown.markdown(value_text)
+
+    h = raw_html.replace('\n', ' ')
+    h = re.sub(r'</p>\s*<p>', r'<br /><br />', h)
+    h = re.sub(r'^\s*<p>', '', h)
+    h = re.sub(r'</p>\s*$', '', h)
+
+    return h.strip()
 
 
 def main(root_folder='.'):
@@ -93,14 +94,7 @@ def main(root_folder='.'):
 
         final_html = "\n".join(output_lines)
 
-        # Transliterate filename
-        if " - " in md_file.stem:
-            parts = md_file.stem.split(" - ", 1)
-            new_stem = f"{parts[0]} - {T.transliterate(parts[1])}"
-        else:
-            new_stem = T.transliterate(md_file.stem)
-
-        out_file = html_out_dir / (new_stem + ".htm")
+        out_file = html_out_dir / (transliterate_stem(md_file.stem) + ".htm")
         out_file.write_text(final_html, encoding="utf-8")
         print(f"Rendered {md_file.relative_to(project_root)} -> {out_file.relative_to(project_root)}")
 
