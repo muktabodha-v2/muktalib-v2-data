@@ -1,30 +1,9 @@
 #!/usr/bin/env python3
 import json
-import re
 import sys
 from pathlib import Path
-from utils import transliterate_stem
+from utils import parse_markdown_fields_as_dict, transliterate_stem
 from validate_metadata import validate, validate_catalog_number
-
-
-def _parse_list_value(text):
-    """If value is a hyphen-bullet list, return list of strings; otherwise return None."""
-    lines = text.strip().splitlines()
-    if lines and all(line.strip().startswith('- ') for line in lines if line.strip()):
-        return [line.strip()[2:].strip() for line in lines if line.strip()]
-    return None
-
-def parse_custom_markdown(content):
-    """Parse # Header\n\nValue format, returning a dict.
-    Values that are hyphen-bullet lists are returned as Python lists."""
-    parts = re.split(r'^# (.+)$', content, flags=re.MULTILINE)
-    fields = {}
-    for i in range(1, len(parts), 2):
-        key = parts[i].strip()
-        raw = parts[i + 1].strip()
-        as_list = _parse_list_value(raw)
-        fields[key] = as_list if as_list is not None else raw
-    return fields
 
 
 def main(folder='.'):
@@ -46,7 +25,7 @@ def main(folder='.'):
     count = 0
     for md_file in md_files:
         content = md_file.read_text(encoding='utf-8')
-        record = parse_custom_markdown(content)
+        record = parse_markdown_fields_as_dict(content)
 
         validate_catalog_number(md_file, record)
         catalog_number = record.get('Catalog number')

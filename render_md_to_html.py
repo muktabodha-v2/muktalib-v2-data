@@ -2,27 +2,7 @@ import re
 import markdown
 from pathlib import Path
 import sys
-from utils import transliterate_stem
-
-def _parse_list_value(text):
-    """If value is a hyphen-bullet list, return list of strings; otherwise return None."""
-    lines = text.strip().splitlines()
-    if lines and all(line.strip().startswith('- ') for line in lines if line.strip()):
-        return [line.strip()[2:].strip() for line in lines if line.strip()]
-    return None
-
-def parse_custom_markdown(content):
-    """Parse # Header\n\nValue format, returning list of (key, value) tuples.
-    Values that are hyphen-bullet lists are returned as comma-separated strings."""
-    parts = re.split(r'^# (.+)$', content, flags=re.MULTILINE)
-    fields = []
-    for i in range(1, len(parts), 2):
-        key = parts[i].strip()
-        raw = parts[i + 1].strip()
-        as_list = _parse_list_value(raw)
-        value = ', '.join(as_list) if as_list is not None else raw
-        fields.append((key, value))
-    return fields
+from utils import parse_markdown_fields_as_tuples, transliterate_stem
 
 _EXCLUDED_FROM_HTM = {"What's New Timeframe"}
 
@@ -64,7 +44,7 @@ def main(root_folder='.'):
         with md_file.open(encoding="utf-8") as f:
             content = f.read()
 
-        fields = parse_custom_markdown(content)
+        fields = parse_markdown_fields_as_tuples(content)
 
         output_lines = []
         output_lines.append("###########################################################################")
