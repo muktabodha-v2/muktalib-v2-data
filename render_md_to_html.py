@@ -19,27 +19,32 @@ def parse_custom_markdown(content):
 def render_markdown_value(value_text):
     if not value_text:
         return ""
-    
+
     # Convert value text (markdown) to HTML
     # We avoid BeautifulSoup here because it decodes HTML entities like &rsquo;
     # markdown.markdown preserves them.
     raw_html = markdown.markdown(value_text)
-    
-    # Simple regex-based transformation to mimic the joining behavior 
+
+    # Simple regex-based transformation to mimic the joining behavior
     # without decoding entities.
     # 1. Remove <p> tags at start
     # 2. Replace </p>\n<p> or </p><p> with <br /><br />
     # 3. Remove final </p>
-    
+
     # Normalize newlines and tag spacing
     h = raw_html.replace('\n', ' ')
     h = re.sub(r'</p>\s*<p>', r'<br /><br />', h)
     h = re.sub(r'^\s*<p>', '', h)
     h = re.sub(r'</p>\s*$', '', h)
-    
+
     return h.strip()
 
 _EXCLUDED_FROM_HTM = {"What's New Timeframe"}
+
+# (display_label, value_suffix)
+_RENAMED_IN_HTM = {
+    "file_size": ("File Size", " KB"),
+}
 
 
 def main(root_folder='.'):
@@ -57,34 +62,35 @@ def main(root_folder='.'):
     for md_file in md_files:
         with md_file.open(encoding="utf-8") as f:
             content = f.read()
-        
+
         fields = parse_custom_markdown(content)
-        
+
         output_lines = []
         output_lines.append("###########################################################################")
         ifp_insert = "and INSTITUT FRANCAIS DE PONDICHERY" if fields[0][1].startswith('I') else ""
         header_line = f'<br /><span><br /><br /></span>MUKTABODHA INDOLOGICAL RESEARCH INSTITUTE{ifp_insert}<br />Use of this material (e-texts) is covered by Creative Commons license BY-NC 4.0.<br /><span><br /><br /></span>'
         output_lines.append(header_line)
-        
+
         for key, raw_val in fields:
             if key in _EXCLUDED_FROM_HTM:
                 continue
-            html_val = render_markdown_value(raw_val)
-            
+            display_key, suffix = _RENAMED_IN_HTM.get(key, (key, ""))
+            html_val = render_markdown_value(raw_val) + suffix
+
             # Formatting logic to match target HTML quirks
-            if key in ["Description", "Notes"]:
-                 label_html = f'{key}: <br />'
-            elif key == "Uniform title":
-                 label_html = f'{key}: ' # No space before colon
+            if display_key in ["Description", "Notes"]:
+                label_html = f'{display_key}: <br />'
+            elif display_key == "Uniform title":
+                label_html = f'{display_key}: '
             else:
-                label_html = f'{key} : ' # Space before colon
-            
+                label_html = f'{display_key} : '
+
             line = f'<span class = "listItemName">{label_html}</span><span class="listItem">{html_val}</span><br />'
             output_lines.append(line)
 
         output_lines.append("")
         output_lines.append("###########################################################################")
-        
+
         final_html = "\n".join(output_lines)
 
         # Transliterate filename
@@ -93,7 +99,7 @@ def main(root_folder='.'):
             new_stem = f"{parts[0]} - {T.transliterate(parts[1])}"
         else:
             new_stem = T.transliterate(md_file.stem)
-        
+
         out_file = html_out_dir / (new_stem + ".htm")
         out_file.write_text(final_html, encoding="utf-8")
         print(f"Rendered {md_file.relative_to(project_root)} -> {out_file.relative_to(project_root)}")
