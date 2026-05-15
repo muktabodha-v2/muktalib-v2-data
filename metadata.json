@@ -1416,7 +1416,11 @@
         "Publication country": "No place, unknown or undetermined",
         "filename": "I00049 - antyeṣṭividhi.htm",
         "legacy_catalog_scrape_filename": "I00049.htm",
-        "file_size": 123
+        "file_size": 123,
+        "Traditions": [
+            "Late Śaiva Siddhānta"
+        ],
+        "Genre": "Paddhati"
     },
     "I00050": {
         "Catalog number": "I00050",
@@ -1429,7 +1433,11 @@
         "Publication country": "No place, unknown or undetermined",
         "filename": "I00050 - aṣṭottaraśatanāmāni.htm",
         "legacy_catalog_scrape_filename": "I00050.htm",
-        "file_size": 70
+        "file_size": 70,
+        "Traditions": [
+            "Smārta"
+        ],
+        "Genre": "Stotra"
     },
     "I00051": {
         "Catalog number": "I00051",
@@ -1442,7 +1450,11 @@
         "Publication country": "No place, unknown or undetermined",
         "filename": "I00051 - kuṇḍasaṃskāravidhi.htm",
         "legacy_catalog_scrape_filename": "I00051.htm",
-        "file_size": 23
+        "file_size": 23,
+        "Traditions": [
+            "Late Śaiva Siddhānta"
+        ],
+        "Genre": "Paddhati"
     },
     "I00052": {
         "Catalog number": "I00052",
@@ -1455,7 +1467,10 @@
         "Publication country": "No place, unknown or undetermined",
         "filename": "I00052 - devatādhyānavacanāni.htm",
         "legacy_catalog_scrape_filename": "I00052.htm",
-        "file_size": 60.3
+        "file_size": 60.3,
+        "Traditions": [
+            "Smārta"
+        ]
     },
     "I00053": {
         "Catalog number": "I00053",
@@ -1468,7 +1483,11 @@
         "Publication country": "No place, unknown or undetermined",
         "filename": "I00053 - prāsādaṣaṭślokīvyākhyā.htm",
         "legacy_catalog_scrape_filename": "I00053.htm",
-        "file_size": 31.0
+        "file_size": 31.0,
+        "Traditions": [
+            "Late Śaiva Siddhānta"
+        ],
+        "Genre": "Scriptural Commentary"
     },
     "I00054": {
         "Catalog number": "I00054",
@@ -1481,7 +1500,11 @@
         "Publication country": "No place, unknown or undetermined",
         "filename": "I00054 - yatidharmabodhinīvyākhyā.htm",
         "legacy_catalog_scrape_filename": "I00054.htm",
-        "file_size": 26.0
+        "file_size": 26.0,
+        "Traditions": [
+            "Late Śaiva Siddhānta"
+        ],
+        "Genre": "Scriptural Commentary"
     },
     "I00055": {
         "Catalog number": "I00055",
@@ -1494,7 +1517,11 @@
         "Publication country": "No place, unknown or undetermined",
         "filename": "I00055 - saubhāgyaratnākara.htm",
         "legacy_catalog_scrape_filename": "I00055.htm",
-        "file_size": 64.0
+        "file_size": 64.0,
+        "Traditions": [
+            "Śrīvidyā"
+        ],
+        "Genre": "Paddhati"
     },
     "I00056": {
         "Catalog number": "I00056",
@@ -1507,7 +1534,10 @@
         "Publication country": "No place, unknown or undetermined",
         "filename": "I00056 - āśaucanirṇaya.htm",
         "legacy_catalog_scrape_filename": "I00056.htm",
-        "file_size": 132.0
+        "file_size": 132.0,
+        "Traditions": [
+            "Śākta General"
+        ]
     },
     "I00057": {
         "Catalog number": "I00057",
@@ -1520,7 +1550,10 @@
         "Publication country": "No place, unknown or undetermined",
         "filename": "I00057 - stotrasaṅgraha.htm",
         "legacy_catalog_scrape_filename": "I00057.htm",
-        "file_size": 51.0
+        "file_size": 51.0,
+        "Traditions": [
+            "Vedānta"
+        ]
     },
     "I00058": {
         "Catalog number": "I00058",
@@ -1533,7 +1566,11 @@
         "Publication country": "No place, unknown or undetermined",
         "filename": "I00058 - parārthapūjā.htm",
         "legacy_catalog_scrape_filename": "I00058.htm",
-        "file_size": 70.0
+        "file_size": 70.0,
+        "Traditions": [
+            "Late Śaiva Siddhānta"
+        ],
+        "Genre": "Paddhati"
     },
     "I00059": {
         "Catalog number": "I00059",
@@ -1546,7 +1583,11 @@
         "Publication country": "No place, unknown or undetermined",
         "filename": "I00059 - dhyānaśloka, navatriṃśatkalaśakrama, nītisāra.htm",
         "legacy_catalog_scrape_filename": "I00059.htm",
-        "file_size": 39.0
+        "file_size": 39.0,
+        "Traditions": [
+            "Late Śaiva Siddhānta"
+        ],
+        "Genre": "Paddhati"
     },
     "I00060": {
         "Catalog number": "I00060",
@@ -1559,7 +1600,11 @@
         "Publication country": "No place, unknown or undetermined",
         "filename": "I00060 - aṣṭādaśakriyā.htm",
         "legacy_catalog_scrape_filename": "I00060.htm",
-        "file_size": 102.0
+        "file_size": 102.0,
+        "Traditions": [
+            "Śaiva General"
+        ],
+        "Genre": "Paddhati"
     },
     "M00001": {
         "Catalog number": "M00001",
