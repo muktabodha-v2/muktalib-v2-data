@@ -23,7 +23,7 @@ A composite bundle from the Nepalese German Manuscript Project, containing the f
 	(folios 6a-8a)
 
 	Though ascribed to the *Rudrayāmala*, these verses focus on establishing a series of hidden mantra equivalences among a pantheon of East Indian goddesses, including Mahānīlasarasvatī, Tārā, and Vajravairocanī (here treated as distinct from Chinnamastā, who is also mentioned) that are significantly influenced by traditions in Vajrayāna Buddhism. These deities are almost entirely absent from the published Rudrayāmala’s Uttarakhaṇḍa.
-	Note that the prolific early-modern Śākta scholar Vimarśānandanātha, in his Kālīkalpalatā (f.40a-41b, also found on MIRI) cites a largely parallel set of verses that he also assigns to a version of the Rudrayāmala.
+	Note that the prolific early-modern Śākta scholar Vimarśānandanātha, in his *Kālīkalpalatā* (f.40a-41b, also found on MIRI) cites a largely parallel set of verses that he also assigns to a version of the Rudrayāmala.
 
 5. *Saundaryalaharīstotra*
 
