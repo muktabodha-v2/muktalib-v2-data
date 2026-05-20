@@ -1403,7 +1403,8 @@
         "Traditions": [
             "Late Śaiva Siddhānta"
         ],
-        "Genre": "Paddhati"
+        "Genre": "Paddhati",
+        "What's New Timeframe": "2026-05-15 - 2026-07-15"
     },
     "I00049": {
         "Catalog number": "I00049",
@@ -1420,7 +1421,8 @@
         "Traditions": [
             "Late Śaiva Siddhānta"
         ],
-        "Genre": "Paddhati"
+        "Genre": "Paddhati",
+        "What's New Timeframe": "2026-05-15 - 2026-07-15"
     },
     "I00050": {
         "Catalog number": "I00050",
@@ -1437,7 +1439,8 @@
         "Traditions": [
             "Smārta"
         ],
-        "Genre": "Stotra"
+        "Genre": "Stotra",
+        "What's New Timeframe": "2026-05-15 - 2026-07-15"
     },
     "I00051": {
         "Catalog number": "I00051",
@@ -1454,7 +1457,8 @@
         "Traditions": [
             "Late Śaiva Siddhānta"
         ],
-        "Genre": "Paddhati"
+        "Genre": "Paddhati",
+        "What's New Timeframe": "2026-05-15 - 2026-07-15"
     },
     "I00052": {
         "Catalog number": "I00052",
@@ -1470,7 +1474,8 @@
         "file_size": 60.3,
         "Traditions": [
             "Smārta"
-        ]
+        ],
+        "What's New Timeframe": "2026-05-15 - 2026-07-15"
     },
     "I00053": {
         "Catalog number": "I00053",
@@ -1487,7 +1492,8 @@
         "Traditions": [
             "Late Śaiva Siddhānta"
         ],
-        "Genre": "Scriptural Commentary"
+        "Genre": "Scriptural Commentary",
+        "What's New Timeframe": "2026-05-15 - 2026-07-15"
     },
     "I00054": {
         "Catalog number": "I00054",
@@ -1504,7 +1510,8 @@
         "Traditions": [
             "Late Śaiva Siddhānta"
         ],
-        "Genre": "Scriptural Commentary"
+        "Genre": "Scriptural Commentary",
+        "What's New Timeframe": "2026-05-15 - 2026-07-15"
     },
     "I00055": {
         "Catalog number": "I00055",
@@ -1521,7 +1528,8 @@
         "Traditions": [
             "Śrīvidyā"
         ],
-        "Genre": "Paddhati"
+        "Genre": "Paddhati",
+        "What's New Timeframe": "2026-05-15 - 2026-07-15"
     },
     "I00056": {
         "Catalog number": "I00056",
@@ -1536,8 +1544,9 @@
         "legacy_catalog_scrape_filename": "I00056.htm",
         "file_size": 132.0,
         "Traditions": [
-            "Śākta General"
-        ]
+            "Smārta"
+        ],
+        "What's New Timeframe": "2026-05-15 - 2026-07-15"
     },
     "I00057": {
         "Catalog number": "I00057",
@@ -1552,8 +1561,10 @@
         "legacy_catalog_scrape_filename": "I00057.htm",
         "file_size": 51.0,
         "Traditions": [
-            "Vedānta"
-        ]
+            "Smārta"
+        ],
+        "Genre": "Stotra",
+        "What's New Timeframe": "2026-05-15 - 2026-07-15"
     },
     "I00058": {
         "Catalog number": "I00058",
@@ -1570,7 +1581,8 @@
         "Traditions": [
             "Late Śaiva Siddhānta"
         ],
-        "Genre": "Paddhati"
+        "Genre": "Paddhati",
+        "What's New Timeframe": "2026-05-15 - 2026-07-15"
     },
     "I00059": {
         "Catalog number": "I00059",
@@ -1587,7 +1599,8 @@
         "Traditions": [
             "Late Śaiva Siddhānta"
         ],
-        "Genre": "Paddhati"
+        "Genre": "Paddhati",
+        "What's New Timeframe": "2026-05-15 - 2026-07-15"
     },
     "I00060": {
         "Catalog number": "I00060",
@@ -1604,7 +1617,8 @@
         "Traditions": [
             "Śaiva General"
         ],
-        "Genre": "Paddhati"
+        "Genre": "Paddhati",
+        "What's New Timeframe": "2026-05-15 - 2026-07-15"
     },
     "M00001": {
         "Catalog number": "M00001",
@@ -14080,7 +14094,8 @@
             "Kaula General"
         ],
         "Genre": "Paddhati",
-        "curator_overview": true
+        "curator_overview": true,
+        "What's New Timeframe": "2026-05-15 - 2026-07-15"
     },
     "M00674": {
         "Catalog number": "M00674",
@@ -14097,7 +14112,8 @@
             "Bhairava Tantras",
             "Kubjikā"
         ],
-        "curator_overview": true
+        "curator_overview": true,
+        "What's New Timeframe": "2026-05-15 - 2026-07-15"
     },
     "M00675": {
         "Catalog number": "M00675",
@@ -14116,7 +14132,8 @@
             "Non-dual Śaivism of Kashmir"
         ],
         "Genre": "Scriptural Commentary",
-        "curator_overview": true
+        "curator_overview": true,
+        "What's New Timeframe": "2026-05-15 - 2026-07-15"
     },
     "M00676": {
         "Catalog number": "M00676",
@@ -14137,7 +14154,8 @@
             "Kālīkulakrama"
         ],
         "Genre": "Paddhati",
-        "curator_overview": true
+        "curator_overview": true,
+        "What's New Timeframe": "2026-05-15 - 2026-07-15"
     },
     "M00677": {
         "Catalog number": "M00677",
@@ -14154,7 +14172,8 @@
             "Kubjikā"
         ],
         "Genre": "Paddhati",
-        "curator_overview": true
+        "curator_overview": true,
+        "What's New Timeframe": "2026-05-15 - 2026-07-15"
     },
     "M00678": {
         "Catalog number": "M00678",
@@ -14172,7 +14191,8 @@
             "Kubjikā"
         ],
         "Genre": "Paddhati",
-        "curator_overview": true
+        "curator_overview": true,
+        "What's New Timeframe": "2026-05-15 - 2026-07-15"
     },
     "M00679": {
         "Catalog number": "M00679",
@@ -14191,7 +14211,8 @@
             "Kaula General"
         ],
         "Genre": "Stotra",
-        "curator_overview": true
+        "curator_overview": true,
+        "What's New Timeframe": "2026-05-15 - 2026-07-15"
     },
     "M00680": {
         "Catalog number": "M00680",
@@ -14210,7 +14231,8 @@
             "Śākta General",
             "Kaula General"
         ],
-        "curator_overview": true
+        "curator_overview": true,
+        "What's New Timeframe": "2026-05-15 - 2026-07-15"
     },
     "M00681": {
         "Catalog number": "M00681",
@@ -14229,6 +14251,7 @@
             "Śākta General",
             "Kaula General"
         ],
-        "curator_overview": true
+        "curator_overview": true,
+        "What's New Timeframe": "2026-05-15 - 2026-07-15"
     }
 }

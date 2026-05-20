@@ -26,3 +26,13 @@ Revision 0: Apr 9, 2026
 # Publication country
 
 India
+
+# Traditions
+
+- Śāmbhava
+- Bhairava Tantras
+- Kubjikā
+
+# What's New Timeframe
+
+2026-05-15 - 2026-07-15
