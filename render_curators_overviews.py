@@ -17,10 +17,6 @@ from pathlib import Path
 from validate_metadata import validate_curator_catalog_number
 
 import markdown
-from skrutable.transliteration import Transliterator
-
-T = Transliterator(from_scheme="HK", to_scheme="IAST")
-
 
 OVERVIEW_DIR_NAME = "curators_overviews"
 
@@ -82,12 +78,7 @@ def main(folder="."):
         title = data[cat_num].get("Uniform title", cat_num)
         full_html = wrap_in_html(f"Curator's Overview: {title}", body_html)
 
-        if " - " in md_file.stem:
-            cat_part, title_part = md_file.stem.split(" - ", 1)
-            iast_stem = f"{cat_part} - {T.transliterate(title_part)}"
-        else:
-            iast_stem = T.transliterate(md_file.stem)
-        out_file = overview_dir / (iast_stem + ".htm")
+        out_file = overview_dir / (md_file.stem + ".htm")
         out_file.write_text(full_html, encoding="utf-8")
         print(f"Rendered {md_file.name} -> {out_file.name}")
 
