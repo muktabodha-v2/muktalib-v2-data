@@ -695,7 +695,7 @@
     },
     "I00019": {
         "Catalog number": "I00019",
-        "Uniform title": "Ṇatvabādhāvidhūnanam with commentary Tat(t)vamālāvyākhyā",
+        "Uniform title": "Ṇatvabādhāvidhūnanam with commentary Tattvamālāvyākhyā",
         "Author": "Ṣeṣaśāstrī",
         "Subjects": [
             "tantric / āgamic literature",
@@ -3316,7 +3316,7 @@
         "Catalog number": "M00058",
         "Uniform title": "Śivāgamādimāhātmya",
         "Main title": "śivāgamādimāhātmyasaṅgrama",
-        "Author": "Jñānaprakāśa - Śālivāṭipuranivāsi",
+        "Author": "Jñānaprakāśa Śālivāṭipuranivāsi",
         "Subjects": [
             "compendium",
             "tantric / āgamic literature",
@@ -8199,7 +8199,7 @@
         "Catalog number": "M00288",
         "Uniform title": "Gorakṣayogaśāstram",
         "Secondary title": "mūlasāra",
-        "Author": "Gorakṣanātha attributed to:",
+        "Author": "Gorakṣanātha attributed to",
         "Subjects": [
             "tantric / āgamic literature",
             "yoga"
@@ -8213,7 +8213,7 @@
         "E-text VH URL": "https://muktalib7.com/DL_CATALOG_ROOT/DL_CATALOG/DL_CATALOG_USER_INTERFACE/dl_user_interface_create_velthuis_text.php?hk_file_url=..%2FTEXTS%2FETEXTS%2FGoraksayogasastraHK.txt&miri_catalog_number=M00288",
         "E-text HK URL": "https://muktalib7.com/DL_CATALOG_ROOT/DL_CATALOG/DL_CATALOG_USER_INTERFACE/dl_user_interface_create_hk_text.php?hk_file_url=..%2FTEXTS%2FETEXTS%2FGoraksayogasastraHK.txt&miri_catalog_number=M00288",
         "legacy_catalog_scrape_filename": "M00288.htm",
-        "filename": "M00288 - gorakSanAtha attributed to: - gorakSayogazAstram.htm",
+        "filename": "M00288 - gorakSanAtha attributed to - gorakSayogazAstram.htm",
         "file_size": 10.4,
         "Traditions": [
             "Kaula General"
@@ -10033,7 +10033,7 @@
     },
     "M00361": {
         "Catalog number": "M00361",
-        "Uniform title": "Nāṭyaśāstram Vol. 2  with Abhinavabhāratī",
+        "Uniform title": "Nāṭyaśāstram Vol. 2 with Abhinavabhāratī",
         "Main title": "nāṭyaśaāstram with the commentary of Abhinavagupta ch. 8 - 18",
         "Commentator": "abhinavagupta",
         "Editor": "K. S. Ramaswami Shastri",
@@ -10059,7 +10059,7 @@
     },
     "M00362": {
         "Catalog number": "M00362",
-        "Uniform title": "Nāṭyaśāstram Vol. 3  with Abhinavabhāratī",
+        "Uniform title": "Nāṭyaśāstram Vol. 3 with Abhinavabhāratī",
         "Main title": "nāṭyaśaāstram with the commentary of Abhinavagupta ch. 19-27",
         "Commentator": "abhinavagupta",
         "Editor": "K. S. Ramaswami Shastri",
