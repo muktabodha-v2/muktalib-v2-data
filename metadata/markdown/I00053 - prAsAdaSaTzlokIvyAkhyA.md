@@ -4,7 +4,7 @@ I00053
 
 # Uniform title
 
-prāsādaṣaṭślokīvyākhyā
+Prāsādaṣaṭślokīvyākhyā
 
 # Manuscript
 

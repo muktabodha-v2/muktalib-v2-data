@@ -4,7 +4,7 @@ I00056
 
 # Uniform title
 
-āśaucanirṇaya
+Āśaucanirṇaya
 
 # Manuscript
 

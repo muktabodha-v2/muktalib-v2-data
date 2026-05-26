@@ -4,7 +4,7 @@ I00054
 
 # Uniform title
 
-yatidharmabodhinīvyākhyā
+Yatidharmabodhinīvyākhyā
 
 # Manuscript
 

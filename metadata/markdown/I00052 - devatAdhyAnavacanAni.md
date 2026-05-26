@@ -4,7 +4,7 @@ I00052
 
 # Uniform title
 
-devatādhyānavacanāni
+Devatādhyānavacanāni
 
 # Manuscript
 

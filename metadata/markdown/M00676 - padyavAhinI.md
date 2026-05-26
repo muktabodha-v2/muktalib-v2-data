@@ -4,11 +4,11 @@ M00676
 
 # Uniform title
 
-padyavāhinī
+Padyavāhinī
 
 # Author
 
-śaṅkara
+Śaṅkara
 
 # Manuscript
 

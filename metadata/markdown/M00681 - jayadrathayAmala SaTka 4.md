@@ -4,7 +4,7 @@ M00681
 
 # Uniform title
 
-jayadrathayāmala ṣaṭka 4
+Jayadrathayāmala Ṣaṭka 4
 
 # Manuscript
 

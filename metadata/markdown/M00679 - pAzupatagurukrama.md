@@ -4,7 +4,7 @@ M00679
 
 # Uniform title
 
-pāśupatagurukrama
+Pāśupatagurukrama
 
 # Manuscript
 

@@ -4,7 +4,7 @@ I00058
 
 # Uniform title
 
-parārthapūjā
+Parārthapūjā
 
 # Manuscript
 

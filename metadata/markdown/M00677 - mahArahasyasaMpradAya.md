@@ -4,11 +4,11 @@ M00677
 
 # Uniform title
 
-mahārahasyasaṃpradāya
+Mahārahasyasaṃpradāya
 
 # Author
 
-vimalaprabodha
+Vimalaprabodha
 
 # Manuscript
 

@@ -4,7 +4,7 @@ I00057
 
 # Uniform title
 
-stotrasaṅgraha
+Stotrasaṅgraha
 
 # Manuscript
 

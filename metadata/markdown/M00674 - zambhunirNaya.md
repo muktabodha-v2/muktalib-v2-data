@@ -4,7 +4,7 @@ M00674
 
 # Uniform title
 
-śambhunirṇaya
+Śambhunirṇaya
 
 # Manuscript
 

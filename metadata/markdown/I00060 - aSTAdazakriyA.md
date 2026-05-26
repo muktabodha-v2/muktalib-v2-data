@@ -4,7 +4,7 @@ I00060
 
 # Uniform title
 
-aṣṭādaśakriyā
+Aṣṭādaśakriyā
 
 # Manuscript
 

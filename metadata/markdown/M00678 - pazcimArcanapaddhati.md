@@ -4,11 +4,11 @@ M00678
 
 # Uniform title
 
-paścimārcanapaddhati
+Paścimārcanapaddhati
 
 # Author
 
-vimalaprabodha
+Vimalaprabodha
 
 # Manuscript
 

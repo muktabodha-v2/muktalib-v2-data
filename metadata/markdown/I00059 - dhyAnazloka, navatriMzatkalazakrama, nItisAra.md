@@ -4,7 +4,7 @@ I00059
 
 # Uniform title
 
-dhyānaśloka, navatriṃśatkalaśakrama, nītisāra
+Dhyānaśloka, Navatriṃśatkalaśakrama, Nītisāra
 
 # Manuscript
 

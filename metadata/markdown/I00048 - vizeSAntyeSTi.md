@@ -4,7 +4,7 @@ I00048
 
 # Uniform title
 
-viśeṣāntyeṣṭi
+Viśeṣāntyeṣṭi
 
 # Manuscript
 
