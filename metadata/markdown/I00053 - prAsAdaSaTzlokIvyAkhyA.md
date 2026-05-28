@@ -4,7 +4,7 @@ I00053
 
 # Uniform title
 
-prāsādaṣaṭślokīvyākhyā
+Prāsādaṣaṭślokīvyākhyā
 
 # Manuscript
 
@@ -50,4 +50,4 @@ No place, unknown or undetermined
 
 # What's New Timeframe
 
-2026-05-15 - 2026-07-15
+2026-05-08 - 2026-07-15

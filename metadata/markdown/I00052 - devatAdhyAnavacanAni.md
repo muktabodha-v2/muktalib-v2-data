@@ -4,7 +4,7 @@ I00052
 
 # Uniform title
 
-devatādhyānavacanāni
+Devatādhyānavacanāni
 
 # Manuscript
 
@@ -52,4 +52,4 @@ No place, unknown or undetermined
 
 # What's New Timeframe
 
-2026-05-15 - 2026-07-15
+2026-05-08 - 2026-07-15

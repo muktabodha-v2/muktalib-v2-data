@@ -4,7 +4,7 @@ M00680
 
 # Uniform title
 
-jayadrathayāmala ṣaṭka 3
+Jayadrathayāmala Ṣaṭka 3
 
 # Manuscript
 

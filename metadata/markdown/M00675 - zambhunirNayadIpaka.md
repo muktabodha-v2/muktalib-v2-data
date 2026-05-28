@@ -4,11 +4,11 @@ M00675
 
 # Uniform title
 
-śambhunirṇayadīpaka
+Śambhunirṇayadīpaka
 
 # Author
 
-śivānandanātha
+Śivānandanātha
 
 # Manuscript
 

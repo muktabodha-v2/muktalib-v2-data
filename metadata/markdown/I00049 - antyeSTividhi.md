@@ -4,7 +4,7 @@ I00049
 
 # Uniform title
 
-antyeṣṭividhi
+Antyeṣṭividhi
 
 # Manuscript
 
@@ -52,4 +52,4 @@ Paddhati
 
 # What's New Timeframe
 
-2026-05-15 - 2026-07-15
+2026-05-08 - 2026-07-15

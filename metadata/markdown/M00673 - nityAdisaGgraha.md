@@ -4,11 +4,11 @@ M00673
 
 # Uniform title
 
-nityādisaṅgraha
+Nityādisaṅgraha
 
 # Author
 
-takṣakavarta
+Takṣakavarta
 
 # Manuscript
 

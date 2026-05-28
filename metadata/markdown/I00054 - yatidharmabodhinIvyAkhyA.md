@@ -4,7 +4,7 @@ I00054
 
 # Uniform title
 
-yatidharmabodhinīvyākhyā
+Yatidharmabodhinīvyākhyā
 
 # Manuscript
 
@@ -54,4 +54,4 @@ Scriptural Commentary
 
 # What's New Timeframe
 
-2026-05-15 - 2026-07-15
+2026-05-08 - 2026-07-15

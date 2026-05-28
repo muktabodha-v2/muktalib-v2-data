@@ -4,7 +4,7 @@ I00057
 
 # Uniform title
 
-stotrasaṅgraha
+Stotrasaṅgraha
 
 # Manuscript
 
@@ -54,4 +54,4 @@ Stotra
 
 # What's New Timeframe
 
-2026-05-15 - 2026-07-15
+2026-05-08 - 2026-07-15
