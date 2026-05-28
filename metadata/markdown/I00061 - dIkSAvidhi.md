@@ -46,7 +46,7 @@ No place, unknown or undetermined
 
 # Traditions
 
-- Late South Indian Tantra
+- Late Śaiva Siddhānta
 
 # Genre
 
