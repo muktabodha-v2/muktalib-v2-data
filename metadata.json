@@ -1487,7 +1487,6 @@
         "Publication year": "2026",
         "Publication country": "No place, unknown or undetermined",
         "filename": "I00053 - prAsAdaSaTzlokIvyAkhyA.htm",
-        "legacy_catalog_scrape_filename": "I00053.htm",
         "file_size": 31.0,
         "Traditions": [
             "Late Śaiva Siddhānta"
@@ -1505,7 +1504,6 @@
         "Publication year": "2026",
         "Publication country": "No place, unknown or undetermined",
         "filename": "I00054 - yatidharmabodhinIvyAkhyA.htm",
-        "legacy_catalog_scrape_filename": "I00054.htm",
         "file_size": 26.0,
         "Traditions": [
             "Late Śaiva Siddhānta"
@@ -1523,7 +1521,6 @@
         "Publication year": "2026",
         "Publication country": "No place, unknown or undetermined",
         "filename": "I00056 - AzaucanirNaya.htm",
-        "legacy_catalog_scrape_filename": "I00056.htm",
         "file_size": 132.0,
         "Traditions": [
             "Smārta"
@@ -1540,7 +1537,6 @@
         "Publication year": "2026",
         "Publication country": "No place, unknown or undetermined",
         "filename": "I00057 - stotrasaGgraha.htm",
-        "legacy_catalog_scrape_filename": "I00057.htm",
         "file_size": 51.0,
         "Traditions": [
             "Smārta"
@@ -1558,7 +1554,6 @@
         "Publication year": "2026",
         "Publication country": "No place, unknown or undetermined",
         "filename": "I00058 - parArthapUjA.htm",
-        "legacy_catalog_scrape_filename": "I00058.htm",
         "file_size": 70.0,
         "Traditions": [
             "Late Śaiva Siddhānta"
@@ -1576,7 +1571,6 @@
         "Publication year": "2026",
         "Publication country": "No place, unknown or undetermined",
         "filename": "I00059 - dhyAnazloka, navatriMzatkalazakrama, nItisAra.htm",
-        "legacy_catalog_scrape_filename": "I00059.htm",
         "file_size": 39.0,
         "Traditions": [
             "Late Śaiva Siddhānta"
@@ -1594,13 +1588,29 @@
         "Publication year": "2026",
         "Publication country": "No place, unknown or undetermined",
         "filename": "I00060 - aSTAdazakriyA.htm",
-        "legacy_catalog_scrape_filename": "I00060.htm",
         "file_size": 102.0,
         "Traditions": [
             "Śaiva General"
         ],
         "Genre": "Paddhati",
         "What's New Timeframe": "2026-05-08 - 2026-07-15"
+    },
+    "I00061": {
+        "Catalog number": "I00061",
+        "Uniform title": "Dīkṣāvidhi",
+        "Manuscript": "IFP manuscript bundle RE32578",
+        "Description": "RE32578, Dīkṣāvidhiḥ. This bundle contains the \"Dīkṣāvidhi\" section up to the \"Nirvāṇadīkṣāvidhi\" from \"Kriyākramadyotikā\" by Śrīmadaghoraśivācārya. It elaborates on the procedures and ritual framework of initiation (dīkṣā) within the Śaiva tradition, including preparatory rites, ceremonial observances, and the higher initiatory process leading to Nirvāṇadīkṣā. Composed in the Maṇipravāḷa style, the text employs a mixed usage of Grantha and Tamil scripts, reflecting the traditional exegetical and liturgical practices of South Indian Śaiva scholarship.\n\nIt comprises 59 folios, each measuring 365 x 30 mm and containing 8–9 lines of text per folio. This bundle is an important source for the Dīkṣā section and the study of Śaiva initiation rituals, as well as the transmission of Āgamic traditions through bilingual scholastic expression.",
+        "Notes": "This e-text&nbsp;was produced under an agreement between the IFP (Institut Francais de Pondichery) and The Muktabodha Indological Research Institute, India.\n\nThe e-text was prepared by the team of Indology scholars at the IFP, under the supervision of Dr. Deviprasad Mishra (Project Co-ordinator).\n\nThe project was funded by the Muktabodha Indological Research Institute, India.\n\n&copy;2023 Institut Francais de Pondichery, Muktabodha Indological Research Institute India, Muktabodha Indological Research Institute, USA,&nbsp;All Rights Reserved.\n\nRevision 0: May 27, 2026",
+        "Internet publisher": "Internet publisher IFP and Muktabodha",
+        "Publication year": "2026",
+        "Publication country": "No place, unknown or undetermined",
+        "file_size": 314.0,
+        "Traditions": [
+            "Late South Indian Tantra"
+        ],
+        "Genre": "Paddhati",
+        "What's New Timeframe": "2026-05-28 - 2026-07-28",
+        "filename": "I00061 - dIkSAvidhi.htm"
     },
     "M00001": {
         "Catalog number": "M00001",
@@ -14067,7 +14077,6 @@
         "Publication year": "2026",
         "Publication country": "India",
         "filename": "M00673 - nityAdisaGgraha.htm",
-        "legacy_catalog_scrape_filename": "M00673.htm",
         "Traditions": [
             "Non-dual Śaivism of Kashmir",
             "Bhairava Tantras",
@@ -14086,7 +14095,6 @@
         "Publication year": "2026",
         "Publication country": "India",
         "filename": "M00674 - zambhunirNaya.htm",
-        "legacy_catalog_scrape_filename": "M00674.htm",
         "Traditions": [
             "Śāmbhava",
             "Bhairava Tantras",
@@ -14104,7 +14112,6 @@
         "Publication year": "2026",
         "Publication country": "India",
         "filename": "M00675 - zambhunirNayadIpaka.htm",
-        "legacy_catalog_scrape_filename": "M00675.htm",
         "Traditions": [
             "Śāmbhava",
             "Śrīvidyā",
@@ -14123,7 +14130,6 @@
         "Publication year": "2026",
         "Publication country": "India",
         "filename": "M00676 - padyavAhinI.htm",
-        "legacy_catalog_scrape_filename": "M00676.htm",
         "Traditions": [
             "Śāmbhava",
             "Śrīvidyā",
@@ -14144,7 +14150,6 @@
         "Publication year": "2026",
         "Publication country": "India",
         "filename": "M00677 - mahArahasyasaMpradAya.htm",
-        "legacy_catalog_scrape_filename": "M00677.htm",
         "Traditions": [
             "Kubjikā"
         ],
@@ -14161,7 +14166,6 @@
         "Publication year": "2026",
         "Publication country": "India",
         "filename": "M00678 - pazcimArcanapaddhati.htm",
-        "legacy_catalog_scrape_filename": "M00678.htm",
         "Traditions": [
             "Śāmbhava",
             "Kubjikā"
@@ -14178,7 +14182,6 @@
         "Publication year": "2026",
         "Publication country": "India",
         "filename": "M00679 - pAzupatagurukrama.htm",
-        "legacy_catalog_scrape_filename": "M00679.htm",
         "Traditions": [
             "Śaiva General",
             "Śrīvidyā",
@@ -14197,7 +14200,6 @@
         "Publication year": "2026",
         "Publication country": "India",
         "filename": "M00680 - jayadrathayAmala SaTka 3.htm",
-        "legacy_catalog_scrape_filename": "M00680.htm",
         "Traditions": [
             "Kālīkulakrama",
             "Trika",
@@ -14216,7 +14218,6 @@
         "Publication year": "2026",
         "Publication country": "India",
         "filename": "M00681 - jayadrathayAmala SaTka 4.htm",
-        "legacy_catalog_scrape_filename": "M00681.htm",
         "Traditions": [
             "Kālīkulakrama",
             "Trika",
@@ -14226,5 +14227,37 @@
         ],
         "curator_overview": true,
         "What's New Timeframe": "2026-05-15 - 2026-07-15"
+    },
+    "M00682": {
+        "Catalog number": "M00682",
+        "Uniform title": "Gurukalā",
+        "Author": "Bhāskararāya",
+        "Manuscript": "Bhandarkar Oriental Research Institute (BORI), no 7439, Devanāgarī, 28 folios.",
+        "Notes": "Data-entered by the staff of Muktabodha under the supervision of Anirban Dash.\n\nVaranasi team metadata:\nNo. 7439\nTitle: खड्गमालाभाष्य\nAuthor: भास्कराचार्य\nScript: देवनागरी\nExtent: 28\n\nGovt. Mss. Lib., Bhandarkar O. R. Institute, Pune (India)\n\nRevision 0: May 28, 2026",
+        "Publication year": "2026",
+        "Publication country": "India",
+        "Traditions": [
+            "Śrīvidyā"
+        ],
+        "Genre": "Scriptural Commentary",
+        "What's New Timeframe": "2026-05-28 - 2026-07-28",
+        "filename": "M00682 - bhAskararAya - gurukalA.htm",
+        "curator_overview": true
+    },
+    "M00683": {
+        "Catalog number": "M00683",
+        "Uniform title": "Vīraśaivācārakaustubha",
+        "Author": "Maunappa-Paṇḍita",
+        "Manuscript": "Jangamwadi Math Collection (digitized by eGangotri), Devanāgarī, 25 folios.",
+        "Notes": "Data-entered by the staff of Muktabodha under the supervision of Anirban Dash.\n\nVaranasi team metadata:\nN.A.\nVeer shaivachar kaustuuva\nवीरशैवाचारकौस्तुभः\nSanskrit\nHandwritten on paper\nN.A\n25 (398 Sloka)\n13.5\"x 8.4\"\nIncomplete\n\nRevision 0: May 28, 2026",
+        "Publication year": "2026",
+        "Publication country": "India",
+        "Traditions": [
+            "Vīraśaiva"
+        ],
+        "Genre": "Paddhati",
+        "What's New Timeframe": "2026-05-28 - 2026-07-28",
+        "filename": "M00683 - maunappa-paNDita - vIrazaivAcArakaustubha.htm",
+        "curator_overview": true
     }
 }

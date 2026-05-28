@@ -41,7 +41,11 @@ def main(folder='.'):
         data[catalog_number].update(record)
 
         data[catalog_number]['filename'] = full_filename_html
-        data[catalog_number]['legacy_catalog_scrape_filename'] = short_filename_html
+        txt_dev_dir = root / 'content' / 'txt_DEV'
+        if not any(txt_dev_dir.glob(f'{md_file.stem}.txt')):
+            data[catalog_number]['legacy_catalog_scrape_filename'] = short_filename_html
+        else:
+            data[catalog_number].pop('legacy_catalog_scrape_filename', None)
 
         # Remove old field names if they exist (to keep schema clean)
         data[catalog_number].pop('content_filename', None)
