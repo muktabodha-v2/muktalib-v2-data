@@ -301,7 +301,7 @@
         "Catalog number": "I00002",
         "Uniform title": "Vāruṇapaddhati",
         "Main title": "varuṇapaddhati with commentary vilocana by nigamajñānadeva",
-        "Author": "Varuṇaśiva alias Nigamajñānadeva",
+        "Author": "Varuṇaśiva <alias> Nigamajñānadeva",
         "Subjects": [
             "śaiva",
             "śaiva-siddhānta",
@@ -1642,7 +1642,7 @@
     },
     "M00002a": {
         "Catalog number": "M00002a",
-        "Uniform title": "Ahirbudhnya Saṃhita <Volume> 1",
+        "Uniform title": "Ahirbudhnya Saṃhita <Volume 1>",
         "Main title": "ahirbudhnya saṃhita of the pāñcarātrāgama Volume 1",
         "Editor": "Pandit M. D. Ramanujacarya",
         "Subjects": [
@@ -1668,7 +1668,7 @@
     },
     "M00002b": {
         "Catalog number": "M00002b",
-        "Uniform title": "Ahirbudhnya Saṃhita <Volume> 2",
+        "Uniform title": "Ahirbudhnya Saṃhita <Volume 2>",
         "Main title": "ahirbudhnya saṃhita of the pāñcarātrāgama Volume 2",
         "Editor": "Pandit M. D. Ramanujacarya",
         "Subjects": [
@@ -2090,7 +2090,7 @@
     },
     "M00016": {
         "Catalog number": "M00016",
-        "Uniform title": "Īśānaśivagurudevapaddhati <Volume> 1",
+        "Uniform title": "Īśānaśivagurudevapaddhati <Volume 1>",
         "Main title": "īśānaśivagurudevapaddhatiḥ Volume 1",
         "Author": "Īśānaśivagurudeva",
         "Alternate name": "īśānaśiva",
@@ -2119,7 +2119,7 @@
     },
     "M00017": {
         "Catalog number": "M00017",
-        "Uniform title": "Īśānaśivagurudevapaddhati <Volume> 2",
+        "Uniform title": "Īśānaśivagurudevapaddhati <Volume 2>",
         "Main title": "īśānaśivagurudevapaddhatiḥ Volume 2",
         "Author": "Īśānaśivagurudeva",
         "Alternate name": "īśānaśiva",
@@ -2148,7 +2148,7 @@
     },
     "M00018": {
         "Catalog number": "M00018",
-        "Uniform title": "Īśānaśivagurudevapaddhati <Volume> 3",
+        "Uniform title": "Īśānaśivagurudevapaddhati <Volume 3>",
         "Main title": "īśānaśivagurudevapaddhatiḥ Volume 3",
         "Author": "Īśānaśivagurudeva",
         "Alternate name": "īśānaśiva",
@@ -2212,7 +2212,7 @@
     },
     "M00020": {
         "Catalog number": "M00020",
-        "Uniform title": "Īśvarapratyabhijñāvivṛtivimarśinī <Volume> 1",
+        "Uniform title": "Īśvarapratyabhijñāvivṛtivimarśinī <Volume 1>",
         "Author": "Abhinavagupta",
         "Editor": "śāstrī m. k.",
         "Subjects": [
@@ -2244,7 +2244,7 @@
     },
     "M00021": {
         "Catalog number": "M00021",
-        "Uniform title": "Īśvarapratyabhijñāvivṛtivimarśinī <Volume> 2",
+        "Uniform title": "Īśvarapratyabhijñāvivṛtivimarśinī <Volume 2>",
         "Author": "Abhinavagupta",
         "Editor": "śāstrī m. k.",
         "Subjects": [
@@ -2276,7 +2276,7 @@
     },
     "M00022": {
         "Catalog number": "M00022",
-        "Uniform title": "Īśvarapratyabhijñāvivṛtivimarśinī <Volume> 3",
+        "Uniform title": "Īśvarapratyabhijñāvivṛtivimarśinī <Volume 3>",
         "Author": "Abhinavagupta",
         "Editor": "śāstrī m. k.",
         "Subjects": [
@@ -2635,7 +2635,7 @@
     },
     "M00034": {
         "Catalog number": "M00034",
-        "Uniform title": "Mahānayaprakāśa (II)",
+        "Uniform title": "Mahānayaprakāśa <(II)>",
         "Main title": "mahanayaprakāśaḥ",
         "Author": "<Unknown (see catalog record notes)>",
         "Editor": "śāstrī k. s.",
@@ -2993,7 +2993,7 @@
     },
     "M00045": {
         "Catalog number": "M00045",
-        "Uniform title": "Puraścaryārṇava <Volume> 1",
+        "Uniform title": "Puraścaryārṇava <Volume 1>",
         "Main title": "puraścaryārṇavaḥ volume 1",
         "Editor": "muralidhara jhā",
         "Subjects": [
@@ -3021,7 +3021,7 @@
     },
     "M00046": {
         "Catalog number": "M00046",
-        "Uniform title": "Puraścaryārṇava <Volume> 2",
+        "Uniform title": "Puraścaryārṇava <Volume 2>",
         "Main title": "puraścaryārṇavaḥ volume 2",
         "Editor": "muralidhara jhā",
         "Subjects": [
@@ -3049,7 +3049,7 @@
     },
     "M00047": {
         "Catalog number": "M00047",
-        "Uniform title": "Puraścaryārṇava <Volume> 3",
+        "Uniform title": "Puraścaryārṇava <Volume 3>",
         "Main title": "puraścaryārṇavaḥ volume 3",
         "Editor": "muralidhara jhā",
         "Subjects": [
@@ -3136,7 +3136,7 @@
     },
     "M00050": {
         "Catalog number": "M00050",
-        "Uniform title": "Kriyāsāra <Volume> 2",
+        "Uniform title": "Kriyāsāra <Volume 2>",
         "Author": "Nīlakaṇṭha",
         "Alternate name": "nilakaṇṭhaśivācārya v r",
         "Editor": "venkathanāthācārya n s",
@@ -3401,7 +3401,7 @@
     },
     "M00061": {
         "Catalog number": "M00061",
-        "Uniform title": "Prāṇatoṣiṇī <Part> 6",
+        "Uniform title": "Prāṇatoṣiṇī <Part 6>",
         "Author": "Rāmatoṣaṇa",
         "Subjects": [
             "compendium",
@@ -4051,7 +4051,7 @@
     },
     "M00085": {
         "Catalog number": "M00085",
-        "Uniform title": "Śrītattvacintāmaṇi <Chapters> 01 <thru> 05",
+        "Uniform title": "Śrītattvacintāmaṇi <Chapters> 01 thru 05>",
         "Author": "Pūrṇānanda",
         "Commentator": "Bhuvanmohan Sāṃkhyatīrtha",
         "Subjects": [
@@ -4076,7 +4076,7 @@
     },
     "M00086": {
         "Catalog number": "M00086",
-        "Uniform title": "Śrītattvacintāmaṇi <Chapters> 06 <thru> 10",
+        "Uniform title": "Śrītattvacintāmaṇi <Chapters> 06 thru 10>",
         "Author": "Pūrṇānanda",
         "Commentator": "Bhuvanmohan Sāṃkhyatīrtha",
         "Subjects": [
@@ -4101,7 +4101,7 @@
     },
     "M00087": {
         "Catalog number": "M00087",
-        "Uniform title": "Śrītattvacintāmaṇi <Chapters> 11 <thru> 15",
+        "Uniform title": "Śrītattvacintāmaṇi <Chapters> 11 thru 15>",
         "Author": "Pūrṇānanda",
         "Commentator": "Bhuvanmohan Sāṃkhyatīrtha",
         "Subjects": [
@@ -4126,7 +4126,7 @@
     },
     "M00088": {
         "Catalog number": "M00088",
-        "Uniform title": "Śrītattvacintāmaṇi <Chapters> 16 <thru end>",
+        "Uniform title": "Śrītattvacintāmaṇi <Chapters 16 thru end>",
         "Author": "Pūrṇānanda",
         "Commentator": "Bhuvanmohan Sāṃkhyatīrtha",
         "Subjects": [
@@ -4249,7 +4249,7 @@
     },
     "M00092": {
         "Catalog number": "M00092",
-        "Uniform title": "Tantrāloka <Chapters> 1 <thru> 14 <with> Viveka",
+        "Uniform title": "Tantrāloka <Chapters 1 thru 14 with> Viveka",
         "Main title": "tantrāloka of abhinavagupta with the commentary of jayaratha chapters 1 thru 14",
         "Secondary title": "tantrālokaprakāśa",
         "Author": "Abhinavagupta, Jayaratha",
@@ -4295,7 +4295,7 @@
     },
     "M00093": {
         "Catalog number": "M00093",
-        "Uniform title": "Tantrāloka <Chapters> 15 <thru> 38 <with> Viveka",
+        "Uniform title": "Tantrāloka <Chapters 15 thru 38 with> Viveka",
         "Main title": "tantrāloka of abhinavagupta with the commentary of jayaratha chapters 15 thru 38",
         "Secondary title": "tantrālokaprakāśa",
         "Author": "Abhinavagupta, Jayaratha",
@@ -5064,7 +5064,7 @@
     },
     "M00118": {
         "Catalog number": "M00118",
-        "Uniform title": "Kriyāsāra <Volume> 1",
+        "Uniform title": "Kriyāsāra <Volume 1>",
         "Author": "Nīlakaṇṭha",
         "Alternate name": "nilakaṇṭhaśivācārya v r",
         "Editor": "venkathanāthācārya n s",
@@ -6297,7 +6297,7 @@
         "Catalog number": "M00207",
         "Uniform title": "Siddhāntaśikhāmaṇi",
         "Main title": "siddhāntaśikhāmaṇi with commentary tattvapradīpika chapters 1-15",
-        "Author": "Śivayogi alias Śivayogiśivācārya",
+        "Author": "Śivayogi <alias> Śivayogiśivācārya",
         "Commentator": "Maritoṇḍadārya",
         "Subjects": [
             "śaiva"
@@ -6903,7 +6903,7 @@
     },
     "M00233": {
         "Catalog number": "M00233",
-        "Uniform title": "Īśānaśivagurudevapaddhati <Volume> 4",
+        "Uniform title": "Īśānaśivagurudevapaddhati <Volume 4>",
         "Main title": "īśānaśivagurudevapaddhatiḥ Volume 4",
         "Author": "Īśānaśivagurudeva",
         "Alternate name": "īśānaśiva",
@@ -9143,7 +9143,7 @@
     },
     "M00323": {
         "Catalog number": "M00323",
-        "Uniform title": "Tārārahasyavṛtti 2",
+        "Uniform title": "Tārārahasyavṛtti <2>",
         "Author": "Brahmānanda",
         "Subjects": [
             "tantric / āgamic literature",
@@ -9408,7 +9408,7 @@
     },
     "M00335": {
         "Catalog number": "M00335",
-        "Uniform title": "Yogavāsiṣṭha <Part> 1 <with commentary> Tātparyaprakāśa",
+        "Uniform title": "Yogavāsiṣṭha <Part 1 with commentary> Tātparyaprakāśa",
         "Main title": "yogavāsiṣṭha part 1 with commentary tātparyaprakāśa",
         "Author": "Valmiki",
         "Commentator": "Ānandabodhendra Sarasvatī",
@@ -9434,7 +9434,7 @@
     },
     "M00336": {
         "Catalog number": "M00336",
-        "Uniform title": "Yogavāsiṣṭha <Part> 2 <with commentary> Tātparyaprakāśa",
+        "Uniform title": "Yogavāsiṣṭha <Part 2 with commentary> Tātparyaprakāśa",
         "Main title": "yogavāsiṣṭha part 2 with commentary tātparyaprakāśa",
         "Author": "Valmiki",
         "Commentator": "Ānandabodhendra Sarasvatī",
@@ -9460,7 +9460,7 @@
     },
     "M00337": {
         "Catalog number": "M00337",
-        "Uniform title": "Yogavāsiṣṭha <Part> 3 <with commentary> Tātparyaprakāśa",
+        "Uniform title": "Yogavāsiṣṭha <Part 3 with commentary> Tātparyaprakāśa",
         "Main title": "yogavāsiṣṭha part 3 with commentary tātparyaprakāśa",
         "Author": "Valmiki",
         "Commentator": "Ānandabodhendra Sarasvatī",
@@ -9486,7 +9486,7 @@
     },
     "M00338": {
         "Catalog number": "M00338",
-        "Uniform title": "Yogavāsiṣṭha <Part> 4 <with commentary> Tātparyaprakāśa",
+        "Uniform title": "Yogavāsiṣṭha <Part 4 with commentary> Tātparyaprakāśa",
         "Main title": "yogavāsiṣṭha part 4 with commentary tātparyaprakāśa",
         "Author": "Valmiki",
         "Commentator": "Ānandabodhendra Sarasvatī",
@@ -9512,7 +9512,7 @@
     },
     "M00339": {
         "Catalog number": "M00339",
-        "Uniform title": "Yogavāsiṣṭha <Part> 5 <with commentary> Tātparyaprakāśa",
+        "Uniform title": "Yogavāsiṣṭha <Part 5 with commentary> Tātparyaprakāśa",
         "Main title": "yogavāsiṣṭha part 5 with commentary tātparyaprakāśa",
         "Author": "Valmiki",
         "Commentator": "Ānandabodhendra Sarasvatī",
@@ -9587,7 +9587,7 @@
     },
     "M00342": {
         "Catalog number": "M00342",
-        "Uniform title": "Sādhanamālā <Vol.> 1",
+        "Uniform title": "Sādhanamālā <Vol. 1>",
         "Subjects": [
             "tantric / āgamic literature"
         ],
@@ -9610,7 +9610,7 @@
     },
     "M00343": {
         "Catalog number": "M00343",
-        "Uniform title": "Sādhanamālā <Vol.> 2",
+        "Uniform title": "Sādhanamālā <Vol. 2>",
         "Subjects": [
             "tantric / āgamic literature"
         ],
@@ -9658,7 +9658,7 @@
     },
     "M00345": {
         "Catalog number": "M00345",
-        "Uniform title": "Yogavāsiṣṭha <Part> 6 <with commentary> Tātparyaprakāśa",
+        "Uniform title": "Yogavāsiṣṭha <Part 6 with commentary> Tātparyaprakāśa",
         "Main title": "yogavāsiṣṭha part 6 with commentary tātparyaprakāśa",
         "Author": "<Unknown>, Ānandabodhendra",
         "Commentator": "Ānandabodhendra Sarasvatī",
@@ -9992,7 +9992,7 @@
     },
     "M00359": {
         "Catalog number": "M00359",
-        "Uniform title": "Nāṭyaśāstram <Vol.> 1 <with> Abhinavabhāratī",
+        "Uniform title": "Nāṭyaśāstram <Vol. 1 with> Abhinavabhāratī",
         "Main title": "nāṭyaśaāstram with the commentary of Abhinavagupta ch. 1 - 7",
         "Commentator": "Abhinavagupta",
         "Editor": "K. S. Ramaswami Shastri",
@@ -10043,7 +10043,7 @@
     },
     "M00361": {
         "Catalog number": "M00361",
-        "Uniform title": "Nāṭyaśāstram <Vol.> 2 <with> Abhinavabhāratī",
+        "Uniform title": "Nāṭyaśāstram <Vol. 2 with> Abhinavabhāratī",
         "Main title": "nāṭyaśaāstram with the commentary of Abhinavagupta ch. 8 - 18",
         "Commentator": "Abhinavagupta",
         "Editor": "K. S. Ramaswami Shastri",
@@ -10069,7 +10069,7 @@
     },
     "M00362": {
         "Catalog number": "M00362",
-        "Uniform title": "Nāṭyaśāstram <Vol.> 3 <with> Abhinavabhāratī",
+        "Uniform title": "Nāṭyaśāstram <Vol. 3 with> Abhinavabhāratī",
         "Main title": "nāṭyaśaāstram with the commentary of Abhinavagupta ch. 19-27",
         "Commentator": "Abhinavagupta",
         "Editor": "K. S. Ramaswami Shastri",
@@ -10095,7 +10095,7 @@
     },
     "M00363": {
         "Catalog number": "M00363",
-        "Uniform title": "Āryamañjuśrīmūlakalpam <Part> 1",
+        "Uniform title": "Āryamañjuśrīmūlakalpam <Part 1>",
         "Editor": "T. Gaṇapatiśāstrī",
         "Subjects": [
             "tantric / āgamic literature"
@@ -10119,7 +10119,7 @@
     },
     "M00364": {
         "Catalog number": "M00364",
-        "Uniform title": "Āryamañjuśrīmūlakalpam <Part> 2",
+        "Uniform title": "Āryamañjuśrīmūlakalpam <Part 2>",
         "Editor": "T. Gaṇapatiśāstrī",
         "Subjects": [
             "tantric / āgamic literature"
@@ -10143,7 +10143,7 @@
     },
     "M00365": {
         "Catalog number": "M00365",
-        "Uniform title": "Āryamañjuśrīmūlakalpam <Part> 3",
+        "Uniform title": "Āryamañjuśrīmūlakalpam <Part 3>",
         "Editor": "T. Gaṇapatiśāstrī",
         "Subjects": [
             "tantric / āgamic literature"
@@ -10909,7 +10909,7 @@
     "M00510": {
         "Catalog number": "M00510",
         "Uniform title": "Advayavajrasaṃgraha",
-        "Author": "Maitrīpāda alias Advayavajra",
+        "Author": "Maitrīpāda <alias> Advayavajra",
         "Subjects": [
             "tantric / āgamic literature"
         ],
@@ -11494,7 +11494,7 @@
     },
     "M00537": {
         "Catalog number": "M00537",
-        "Uniform title": "Muṇḍamālātantra <Volume> 1",
+        "Uniform title": "Muṇḍamālātantra <Volume 1>",
         "Editor": "rasika mohana caṭṭopādhyāya",
         "Subjects": [
             "tantra / āgama"
@@ -11516,7 +11516,7 @@
     },
     "M00538": {
         "Catalog number": "M00538",
-        "Uniform title": "Muṇḍamālātantra <Volume> 2",
+        "Uniform title": "Muṇḍamālātantra <Volume 2>",
         "Editor": "rasika mohana caṭṭopādhyāya",
         "Subjects": [
             "tantra / āgama"
@@ -13909,7 +13909,7 @@
     },
     "M00666": {
         "Catalog number": "M00666",
-        "Uniform title": "Śivarahasya <Part> 1",
+        "Uniform title": "Śivarahasya <Part 1>",
         "Editor": "Sundaresvara Shastri",
         "Subjects": [
             "śaiva"
@@ -14194,7 +14194,7 @@
     },
     "M00680": {
         "Catalog number": "M00680",
-        "Uniform title": "Jayadrathayāmala Ṣaṭka 3",
+        "Uniform title": "Jayadrathayāmala Ṣaṭka <3>",
         "Manuscript": "NAK 5-1975, NGMPP A152/9, paper; Newari script; 236 folios; scribed in A.D. 1686/7",
         "Notes": "Data-entered by the staff of Muktabodha under the supervision of Anirban Dash.\n\nVaranasi team metadata:\nNEPAL-GERMAN MANUSCRIPT PRESERVATION PROJECT\nNATIONAL ARCHIVES, KATHMANDU, NEPAL\nSubject : शैवतन्त्र\nManuscript Name : जयद्रथयामल\nManuscript No: 5-1975\nReel No:  A 152/9\nNo. of Leaves: 236\nSize in c.m. : 31 x 9\nScript : Newari\n\nRevision 0: Apr 9, 2026",
         "Publication year": "2026",
@@ -14212,7 +14212,7 @@
     },
     "M00681": {
         "Catalog number": "M00681",
-        "Uniform title": "Jayadrathayāmala Ṣaṭka 4",
+        "Uniform title": "Jayadrathayāmala Ṣaṭka <4>",
         "Manuscript": "NAK 1.1468, NGMPP b122/4; paper; Newari script; 237 folios; scribed in A.D. 1626/7",
         "Notes": "Data-entered by the staff of Muktabodha under the supervision of Anirban Dash.\n\nVaranasi team metadata:\nNATIONAL ARCHIVES NEPAL\nSubject : \"saivatantra\nJayadrathayaamala\nManuscript No. 1-1468\nReel No. : B122/4\nNo. of leaves: 239\nRemarks: Paper, Newaariiscript\nSize: 33x8cm\n\nRevision 0: Apr 9, 2026",
         "Publication year": "2026",
