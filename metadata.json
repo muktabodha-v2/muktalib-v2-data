@@ -1791,7 +1791,7 @@
         "Uniform title": "Aṣṭaprakaraṇa Mokṣakārikā",
         "Main title": "āṣṭaprakaraṇam mokṣakārikā",
         "Secondary title": "ratnatraya bhogakārikā nādakārikā mokṣakārikā paramokṣanirasakārikāḥ",
-        "Author": "Sadyojyotis, Rāmakaṇṭha II",
+        "Author": "Sadyojyotis, Rāmakaṇṭha <II>",
         "Commentator": "Rāmakaṇṭha",
         "Editor": "kṛṣṇa śāstrī",
         "Subjects": [
@@ -1822,7 +1822,7 @@
         "Uniform title": "Aṣṭaprakaraṇa Nādakārikā",
         "Main title": "āṣṭaprakaraṇam nādakārikā",
         "Secondary title": "ratnatraya bhogakārikā nādakārikā mokṣakārikā paramokṣanirasakārikāḥ",
-        "Author": "Sadyojyotis, Rāmakaṇṭha II",
+        "Author": "Sadyojyotis, Rāmakaṇṭha <II>",
         "Commentator": "Aghoraśiva",
         "Editor": "kṛṣṇa śāstrī",
         "Subjects": [
@@ -1853,7 +1853,7 @@
         "Uniform title": "Aṣṭaprakaraṇa Paramokṣanirāsakārikā",
         "Main title": "āṣṭaprakaraṇam paramokṣanirāsakārikā",
         "Secondary title": "ratnatraya bhogakārikā nādakārikā mokṣakārikā paramokṣanirasakārikāḥ",
-        "Author": "Sadyojyotis, Rāmakaṇṭha II",
+        "Author": "Sadyojyotis, Rāmakaṇṭha <II>",
         "Commentator": "Rāmakaṇṭha",
         "Editor": "kṛṣṇa śāstrī",
         "Subjects": [
@@ -2795,7 +2795,7 @@
         "Catalog number": "M00039",
         "Uniform title": "Nareśvaraparīkṣā",
         "Main title": "nareśvaraparīkṣā of sadyojyoti with prakāśa commentary by rāmakaṇṭha",
-        "Author": "Sadyojyotis, Rāmakaṇṭha II",
+        "Author": "Sadyojyotis, Rāmakaṇṭha <II>",
         "Commentator": "Rāmakaṇṭha",
         "Editor": "śāstrī m k",
         "Subjects": [
@@ -2918,7 +2918,7 @@
             "Non-dual Śaivism of Kashmir"
         ],
         "Genre": "Scriptural Commentary",
-        "Author": "Abhinavagupta attributed to",
+        "Author": "Abhinavagupta <attributed to>",
         "Pandit Work ID": "89169",
         "Pandit Author ID": "85352"
     },
@@ -2927,7 +2927,7 @@
         "Uniform title": "Parātriśikātātparyadīpikā <and> Śāktavijñāna",
         "Main title": "parātriśikātātparyadīpikā",
         "Secondary title": "śāktavijñāna",
-        "Author": "Somānanda II",
+        "Author": "Somānanda <II>",
         "Editor": "Zadoo J D",
         "Subjects": [
             "tantric / āgamic literature",
@@ -3294,7 +3294,8 @@
     },
     "M00057": {
         "Catalog number": "M00057",
-        "Uniform title": "Lalitaasahasranaama",
+        "Uniform title": "Saubhāgyabhāskara <commentary on> Lalitāsahasranāma",
+        "Author": "Bhāskararāya",
         "Main title": "lalitāsahasranāmastotram with the commentary saubhāgyabhāskara",
         "Secondary title": "lalitāsahasranāma",
         "Commentator": "Bhāskararāya",
@@ -3319,8 +3320,7 @@
             "Śrīvidyā"
         ],
         "Genre": "Stotra",
-        "Description": [],
-        "Author": "Jñānaprakāśa Śālivāṭipuranivāsi"
+        "Description": []
     },
     "M00058": {
         "Catalog number": "M00058",
@@ -3352,7 +3352,7 @@
         "Catalog number": "M00059",
         "Uniform title": "Vyomavyāpistava",
         "Main title": "vyomavyāpistava with the commentary laghuṭīkā",
-        "Author": "Rāmakaṇṭha II",
+        "Author": "Rāmakaṇṭha <II>",
         "Commentator": "Vedajñāna",
         "Subjects": [
             "tantric / āgamic literature",
@@ -5038,7 +5038,7 @@
         "Catalog number": "M00117",
         "Uniform title": "Āgamakalpalatā",
         "Main title": "āgamakalpalatā",
-        "Author": "Yadunātha",
+        "Author": "Yādunātha",
         "Alternate name": "yadunāthacakravartti",
         "Subjects": [
             "tantric / āgamic literature",
@@ -5277,7 +5277,7 @@
     "M00126": {
         "Catalog number": "M00126",
         "Uniform title": "Krīyakramādyotikā (incomplete)",
-        "Author": "Aghorāśiva",
+        "Author": "Aghoraśiva",
         "Subjects": [
             "tantric / āgamic literature",
             "śaiva-siddhānta",
@@ -6028,7 +6028,7 @@
     "M00196": {
         "Catalog number": "M00196",
         "Uniform title": "Pauṣkaravṛtti",
-        "Author": "Jñānaprakāśācārya",
+        "Author": "Jñānaprakāśa Śālivāṭipuranivāsi",
         "Alternate name": "jñānaprakāśa",
         "Subjects": [
             "tantric / āgamic literature",
@@ -6270,7 +6270,7 @@
         "Catalog number": "M00206",
         "Uniform title": "Lakṣmītantra",
         "Main title": "lakṣmītantra edited with sanskrit gloss by: paṇḍita kṛṣṇamacarya",
-        "Commentator": "Paṇḍita Kṛṣṇamacarya",
+        "Editor": "Paṇḍita Kṛṣṇamacarya",
         "Subjects": [
             "tantric / āgamic literature",
             "tantra / āgama",
@@ -6787,7 +6787,7 @@
     "M00228": {
         "Catalog number": "M00228",
         "Uniform title": "Śaivāgamādimāhātmya",
-        "Author": "Jñānaprakāśa",
+        "Author": "Jñānaprakāśa Śālivāṭipuranivāsi",
         "Subjects": [
             "tantric / āgamic literature",
             "śaiva-siddhānta"
@@ -7763,6 +7763,7 @@
     "M00269": {
         "Catalog number": "M00269",
         "Uniform title": "Subodhamañjarī",
+        "Author": "Vāmanadatta",
         "Subjects": [
             "tantric / āgamic literature"
         ],
@@ -7939,7 +7940,6 @@
     "M00277": {
         "Catalog number": "M00277",
         "Uniform title": "Bhāvacūḍāmaṇi",
-        "Author": "Vidyākaṇṭha",
         "Subjects": [
             "tantric / āgamic literature",
             "śaiva",
@@ -9384,7 +9384,7 @@
         "Catalog number": "M00334",
         "Uniform title": "Saṃnyāsa Upaniṣads",
         "Main title": "The saṃnyāsa upaniṣads with the commentary of śrī upaniṣad brahmayogin",
-        "Commentator": "Upaniṣad Brahmayogin",
+        "Commentator": "Upaniṣad Brahmendra",
         "Subjects": [
             "upaniṣad"
         ],
@@ -9803,7 +9803,7 @@
     },
     "M00350": {
         "Catalog number": "M00350",
-        "Uniform title": "Pratyabhijñahṛdaya",
+        "Uniform title": "Pratyabhijñāhṛdaya",
         "Commentator": "Kṣemarāja",
         "Editor": "Chatterji J C",
         "Subjects": [
@@ -10909,7 +10909,7 @@
     "M00510": {
         "Catalog number": "M00510",
         "Uniform title": "Advayavajrasaṃgraha",
-        "Author": "Maitrīpāda <alias> Advayavajra",
+        "Author": "Advayavajra <alias> Maitrīpāda",
         "Subjects": [
             "tantric / āgamic literature"
         ],
@@ -10933,7 +10933,6 @@
     "M00511": {
         "Catalog number": "M00511",
         "Uniform title": "Kalaśārcanavidhi",
-        "Author": "Siddhalakṣmīdevī",
         "Subjects": [
             "tantric / āgamic literature"
         ],
@@ -11068,7 +11067,7 @@
     "M00517": {
         "Catalog number": "M00517",
         "Uniform title": "Anuttaraprakāśapañcāśikā",
-        "Author": "Ādinātha",
+        "Author": "Ādyanātha",
         "Subjects": [
             "śaiva",
             "non-dual śaivism of Kashmir"
@@ -11279,7 +11278,7 @@
     "M00528": {
         "Catalog number": "M00528",
         "Uniform title": "Prāsādacandrikā",
-        "Author": "Jñānaprakāśa",
+        "Author": "Jñānaprakāśa Śālivāṭipuranivāsi",
         "Subjects": [
             "tantric / āgamic literature",
             "śaiva",
@@ -12397,6 +12396,7 @@
     "M00577": {
         "Catalog number": "M00577",
         "Uniform title": "Saubhāgyaratnākara",
+        "Author": "Vidyānandanātha",
         "Subjects": [
             "tantric / āgamic literature",
             "tantra / āgama"
@@ -12555,6 +12555,7 @@
     "M00606": {
         "Catalog number": "M00606",
         "Uniform title": "Śivādvaitadarpaṇa",
+        "Author": "Śivānubhavaśivācārya",
         "Subjects": [
             "śaiva",
             "vīraśaiva"
@@ -12577,6 +12578,7 @@
     "M00607": {
         "Catalog number": "M00607",
         "Uniform title": "Śivādvaitamañjarī",
+        "Author": "Svaprabhānandaśivācārya",
         "Main title": "śivādvaitamañarī and svaprabhānanda and śaivasiddhāntadīpikā",
         "Subjects": [
             "śaiva",
@@ -12765,6 +12767,7 @@
     "M00615": {
         "Catalog number": "M00615",
         "Uniform title": "Anādivīraśaivasaṅgraha",
+        "Author": "Saṃpādanasiddhavīraṇaśivayogin",
         "Subjects": [
             "śaiva",
             "vīraśaiva"
@@ -12814,6 +12817,7 @@
     "M00617": {
         "Catalog number": "M00617",
         "Uniform title": "Śivasiddhāntacandrikā",
+        "Author": "Siddhanañjeśaśivācārya",
         "Subjects": [
             "śaiva",
             "vīraśaiva"
@@ -12882,6 +12886,7 @@
     "M00620": {
         "Catalog number": "M00620",
         "Uniform title": "Vivekacintāmaṇi",
+        "Author": "Liṅgarāja",
         "Subjects": [
             "śaiva",
             "vīraśaiva"
