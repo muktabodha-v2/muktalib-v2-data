@@ -294,8 +294,7 @@
         "file_size": 834.4,
         "Traditions": [
             "Late Śaiva Siddhānta"
-        ],
-        "Description": []
+        ]
     },
     "I00002": {
         "Catalog number": "I00002",
@@ -319,8 +318,7 @@
         "file_size": 143.5,
         "Traditions": [
             "Śaiva Siddhānta"
-        ],
-        "Description": []
+        ]
     },
     "I00003": {
         "Catalog number": "I00003",
@@ -343,8 +341,7 @@
         "file_size": 73.8,
         "Traditions": [
             "Late Śaiva Siddhānta"
-        ],
-        "Description": []
+        ]
     },
     "I00004": {
         "Catalog number": "I00004",
@@ -367,8 +364,7 @@
         "file_size": 164.1,
         "Traditions": [
             "Late Śaiva Siddhānta"
-        ],
-        "Description": []
+        ]
     },
     "I00005": {
         "Catalog number": "I00005",
@@ -435,8 +431,7 @@
         "Traditions": [
             "Śaiva General"
         ],
-        "Genre": "Stotra",
-        "Description": []
+        "Genre": "Stotra"
     },
     "I00008": {
         "Catalog number": "I00008",
@@ -480,8 +475,7 @@
         "file_size": 66.0,
         "Traditions": [
             "Late Śaiva Siddhānta"
-        ],
-        "Description": []
+        ]
     },
     "I00010": {
         "Catalog number": "I00010",
@@ -527,8 +521,7 @@
         "file_size": 55.2,
         "Traditions": [
             "Śākta General"
-        ],
-        "Description": []
+        ]
     },
     "I00012": {
         "Catalog number": "I00012",
@@ -1118,7 +1111,6 @@
         "E-text DEV URL": "https://muktalib7.com/DL_CATALOG_ROOT/DL_CATALOG/DL_CATALOG_USER_INTERFACE/dl_user_interface_create_dev_text.php?hk_file_url=..%2FTEXTS%2FETEXTS%2FnavakundavidhiDEV.txt&miri_catalog_number=I00036",
         "E-text VH URL": "https://muktalib7.com/DL_CATALOG_ROOT/DL_CATALOG/DL_CATALOG_USER_INTERFACE/dl_user_interface_create_velthuis_text.php?hk_file_url=..%2FTEXTS%2FETEXTS%2FnavakundavidhiHK.txt&miri_catalog_number=I00036",
         "E-text HK URL": "https://muktalib7.com/DL_CATALOG_ROOT/DL_CATALOG/DL_CATALOG_USER_INTERFACE/dl_user_interface_create_hk_text.php?hk_file_url=..%2FTEXTS%2FETEXTS%2FnavakundavidhiHK.txt&miri_catalog_number=I00036",
-        "legacy_catalog_scrape_filename": "I00036.htm",
         "filename": "I00036 - navakuNDavidhi.htm",
         "file_size": 92.4,
         "Traditions": [
@@ -1141,7 +1133,6 @@
         "E-text DEV URL": "https://muktalib7.com/DL_CATALOG_ROOT/DL_CATALOG/DL_CATALOG_USER_INTERFACE/dl_user_interface_create_dev_text.php?hk_file_url=..%2FTEXTS%2FETEXTS%2FsaktimantapapujaDEV.txt&miri_catalog_number=I00037",
         "E-text VH URL": "https://muktalib7.com/DL_CATALOG_ROOT/DL_CATALOG/DL_CATALOG_USER_INTERFACE/dl_user_interface_create_velthuis_text.php?hk_file_url=..%2FTEXTS%2FETEXTS%2FsaktimantapapujaHK.txt&miri_catalog_number=I00037",
         "E-text HK URL": "https://muktalib7.com/DL_CATALOG_ROOT/DL_CATALOG/DL_CATALOG_USER_INTERFACE/dl_user_interface_create_hk_text.php?hk_file_url=..%2FTEXTS%2FETEXTS%2FsaktimantapapujaHK.txt&miri_catalog_number=I00037",
-        "legacy_catalog_scrape_filename": "I00037.htm",
         "filename": "I00037 - zaktimaNTapapUjA.htm",
         "file_size": 89.4,
         "Traditions": [
@@ -1164,7 +1155,6 @@
         "E-text DEV URL": "https://muktalib7.com/DL_CATALOG_ROOT/DL_CATALOG/DL_CATALOG_USER_INTERFACE/dl_user_interface_create_dev_text.php?hk_file_url=..%2FTEXTS%2FETEXTS%2FastottarasatakakalasasnapanavidhiDEV.txt&miri_catalog_number=I00038",
         "E-text VH URL": "https://muktalib7.com/DL_CATALOG_ROOT/DL_CATALOG/DL_CATALOG_USER_INTERFACE/dl_user_interface_create_velthuis_text.php?hk_file_url=..%2FTEXTS%2FETEXTS%2FastottarasatakakalasasnapanavidhiHK.txt&miri_catalog_number=I00038",
         "E-text HK URL": "https://muktalib7.com/DL_CATALOG_ROOT/DL_CATALOG/DL_CATALOG_USER_INTERFACE/dl_user_interface_create_hk_text.php?hk_file_url=..%2FTEXTS%2FETEXTS%2FastottarasatakakalasasnapanavidhiHK.txt&miri_catalog_number=I00038",
-        "legacy_catalog_scrape_filename": "I00038.htm",
         "filename": "I00038 - aSTottarazatakalazasnapanavidhi.htm",
         "file_size": 60.4,
         "Traditions": [
@@ -1187,7 +1177,6 @@
         "E-text DEV URL": "https://muktalib7.com/DL_CATALOG_ROOT/DL_CATALOG/DL_CATALOG_USER_INTERFACE/dl_user_interface_create_dev_text.php?hk_file_url=..%2FTEXTS%2FETEXTS%2FsakalagamasangrahaDEV.txt&miri_catalog_number=I00039",
         "E-text VH URL": "https://muktalib7.com/DL_CATALOG_ROOT/DL_CATALOG/DL_CATALOG_USER_INTERFACE/dl_user_interface_create_velthuis_text.php?hk_file_url=..%2FTEXTS%2FETEXTS%2FsakalagamasangrahaHK.txt&miri_catalog_number=I00039",
         "E-text HK URL": "https://muktalib7.com/DL_CATALOG_ROOT/DL_CATALOG/DL_CATALOG_USER_INTERFACE/dl_user_interface_create_hk_text.php?hk_file_url=..%2FTEXTS%2FETEXTS%2FsakalagamasangrahaHK.txt&miri_catalog_number=I00039",
-        "legacy_catalog_scrape_filename": "I00039.htm",
         "filename": "I00039 - sakalAgamasArasaGgraha.htm",
         "file_size": 413.5,
         "Traditions": [
@@ -1210,7 +1199,6 @@
         "E-text DEV URL": "https://muktalib7.com/DL_CATALOG_ROOT/DL_CATALOG/DL_CATALOG_USER_INTERFACE/dl_user_interface_create_dev_text.php?hk_file_url=..%2FTEXTS%2FETEXTS%2FvighnesvaramulamantraDEV.txt&miri_catalog_number=I00040",
         "E-text VH URL": "https://muktalib7.com/DL_CATALOG_ROOT/DL_CATALOG/DL_CATALOG_USER_INTERFACE/dl_user_interface_create_velthuis_text.php?hk_file_url=..%2FTEXTS%2FETEXTS%2FvighnesvaramulamantraHK.txt&miri_catalog_number=I00040",
         "E-text HK URL": "https://muktalib7.com/DL_CATALOG_ROOT/DL_CATALOG/DL_CATALOG_USER_INTERFACE/dl_user_interface_create_hk_text.php?hk_file_url=..%2FTEXTS%2FETEXTS%2FvighnesvaramulamantraHK.txt&miri_catalog_number=I00040",
-        "legacy_catalog_scrape_filename": "I00040.htm",
         "filename": "I00040 - vighnezvaramUlamantra.htm",
         "file_size": 150.7,
         "Traditions": [
@@ -1233,7 +1221,6 @@
         "E-text DEV URL": "https://muktalib7.com/DL_CATALOG_ROOT/DL_CATALOG/DL_CATALOG_USER_INTERFACE/dl_user_interface_create_dev_text.php?hk_file_url=..%2FTEXTS%2FETEXTS%2FagamagranthaDEV.txt&miri_catalog_number=I00041",
         "E-text VH URL": "https://muktalib7.com/DL_CATALOG_ROOT/DL_CATALOG/DL_CATALOG_USER_INTERFACE/dl_user_interface_create_velthuis_text.php?hk_file_url=..%2FTEXTS%2FETEXTS%2FagamagranthaHK.txt&miri_catalog_number=I00041",
         "E-text HK URL": "https://muktalib7.com/DL_CATALOG_ROOT/DL_CATALOG/DL_CATALOG_USER_INTERFACE/dl_user_interface_create_hk_text.php?hk_file_url=..%2FTEXTS%2FETEXTS%2FagamagranthaHK.txt&miri_catalog_number=I00041",
-        "legacy_catalog_scrape_filename": "I00041.htm",
         "filename": "I00041 - Agamagrantha.htm",
         "file_size": 259.0,
         "Traditions": [
@@ -1256,7 +1243,6 @@
         "E-text DEV URL": "https://muktalib7.com/DL_CATALOG_ROOT/DL_CATALOG/DL_CATALOG_USER_INTERFACE/dl_user_interface_create_dev_text.php?hk_file_url=..%2FTEXTS%2FETEXTS%2FsahasragamaDEV.txt&miri_catalog_number=I00042",
         "E-text VH URL": "https://muktalib7.com/DL_CATALOG_ROOT/DL_CATALOG/DL_CATALOG_USER_INTERFACE/dl_user_interface_create_velthuis_text.php?hk_file_url=..%2FTEXTS%2FETEXTS%2FsahasragamaHK.txt&miri_catalog_number=I00042",
         "E-text HK URL": "https://muktalib7.com/DL_CATALOG_ROOT/DL_CATALOG/DL_CATALOG_USER_INTERFACE/dl_user_interface_create_hk_text.php?hk_file_url=..%2FTEXTS%2FETEXTS%2FsahasragamaHK.txt&miri_catalog_number=I00042",
-        "legacy_catalog_scrape_filename": "I00042.htm",
         "filename": "I00042 - sahasrAgama.htm",
         "file_size": 205.6,
         "Traditions": [
@@ -1279,7 +1265,6 @@
         "E-text DEV URL": "https://muktalib7.com/DL_CATALOG_ROOT/DL_CATALOG/DL_CATALOG_USER_INTERFACE/dl_user_interface_create_dev_text.php?hk_file_url=..%2FTEXTS%2FETEXTS%2FsivaganapatisubrahmanyapratisthaDEV.txt&miri_catalog_number=I00043",
         "E-text VH URL": "https://muktalib7.com/DL_CATALOG_ROOT/DL_CATALOG/DL_CATALOG_USER_INTERFACE/dl_user_interface_create_velthuis_text.php?hk_file_url=..%2FTEXTS%2FETEXTS%2FsivaganapatisubrahmanyapratisthaHK.txt&miri_catalog_number=I00043",
         "E-text HK URL": "https://muktalib7.com/DL_CATALOG_ROOT/DL_CATALOG/DL_CATALOG_USER_INTERFACE/dl_user_interface_create_hk_text.php?hk_file_url=..%2FTEXTS%2FETEXTS%2FsivaganapatisubrahmanyapratisthaHK.txt&miri_catalog_number=I00043",
-        "legacy_catalog_scrape_filename": "I00043.htm",
         "filename": "I00043 - zivagaNapatisubrahmaNyapratiSThA.htm",
         "file_size": 271.2,
         "Traditions": [
@@ -2029,8 +2014,7 @@
         "file_size": 1261.5,
         "Traditions": [
             "Northeast Indian Tantra"
-        ],
-        "Description": []
+        ]
     },
     "M00014": {
         "Catalog number": "M00014",
@@ -2085,8 +2069,7 @@
         "file_size": 196.5,
         "Traditions": [
             "Tantranibandha"
-        ],
-        "Description": []
+        ]
     },
     "M00016": {
         "Catalog number": "M00016",
@@ -2485,8 +2468,7 @@
         "file_size": 105.0,
         "Traditions": [
             "Kaula General"
-        ],
-        "Description": []
+        ]
     },
     "M00029": {
         "Catalog number": "M00029",
@@ -3319,8 +3301,7 @@
         "Traditions": [
             "Śrīvidyā"
         ],
-        "Genre": "Stotra",
-        "Description": []
+        "Genre": "Stotra"
     },
     "M00058": {
         "Catalog number": "M00058",
@@ -3345,8 +3326,7 @@
         "file_size": 76.2,
         "Traditions": [
             "Late Śaiva Siddhānta"
-        ],
-        "Description": []
+        ]
     },
     "M00059": {
         "Catalog number": "M00059",
@@ -3372,8 +3352,7 @@
         "Traditions": [
             "Śaiva Siddhānta"
         ],
-        "Genre": "Stotra",
-        "Description": []
+        "Genre": "Stotra"
     },
     "M00060": {
         "Catalog number": "M00060",
@@ -3443,8 +3422,7 @@
         "file_size": 73.3,
         "Traditions": [
             "Nepalese Sarvāmnāya"
-        ],
-        "Description": []
+        ]
     },
     "M00063": {
         "Catalog number": "M00063",
@@ -3492,8 +3470,7 @@
         "file_size": 498.7,
         "Traditions": [
             "Śākta General"
-        ],
-        "Description": []
+        ]
     },
     "M00065": {
         "Catalog number": "M00065",
@@ -3515,7 +3492,6 @@
         "Traditions": [
             "Pratiṣṭhā"
         ],
-        "Description": [],
         "Author": "Vairocana"
     },
     "M00066": {
@@ -3977,8 +3953,7 @@
         "file_size": 77.8,
         "Traditions": [
             "Yoga"
-        ],
-        "Description": []
+        ]
     },
     "M00083": {
         "Catalog number": "M00083",
@@ -4359,8 +4334,7 @@
         "file_size": 34.8,
         "Traditions": [
             "Northeast Indian Tantra"
-        ],
-        "Description": []
+        ]
     },
     "M00095": {
         "Catalog number": "M00095",
@@ -4384,8 +4358,7 @@
         "file_size": 129.0,
         "Traditions": [
             "Northeast Indian Tantra"
-        ],
-        "Description": []
+        ]
     },
     "M00096": {
         "Catalog number": "M00096",
@@ -4412,7 +4385,6 @@
         "Traditions": [
             "Northeast Indian Tantra"
         ],
-        "Description": [],
         "Author": "Gauḍīyaśaṅkara"
     },
     "M00097": {
@@ -4569,7 +4541,6 @@
             "Smārta"
         ],
         "Genre": "Scriptural Commentary",
-        "Description": [],
         "Author": "Upaniṣadbrahmendra"
     },
     "M00103": {
@@ -4603,7 +4574,6 @@
             "Smārta"
         ],
         "Genre": "Scriptural Commentary",
-        "Description": [],
         "Author": "Upaniṣadbrahmendra"
     },
     "M00104": {
@@ -4637,7 +4607,6 @@
             "Smārta"
         ],
         "Genre": "Scriptural Commentary",
-        "Description": [],
         "Author": "Upaniṣadbrahmendra"
     },
     "M00105": {
@@ -4671,7 +4640,6 @@
             "Smārta"
         ],
         "Genre": "Scriptural Commentary",
-        "Description": [],
         "Author": "Upaniṣadbrahmendra"
     },
     "M00106": {
@@ -4705,7 +4673,6 @@
             "Smārta"
         ],
         "Genre": "Scriptural Commentary",
-        "Description": [],
         "Author": "Upaniṣadbrahmendra"
     },
     "M00107": {
@@ -4739,7 +4706,6 @@
             "Smārta"
         ],
         "Genre": "Scriptural Commentary",
-        "Description": [],
         "Author": "Upaniṣadbrahmendra"
     },
     "M00108": {
@@ -4773,7 +4739,6 @@
             "Smārta"
         ],
         "Genre": "Scriptural Commentary",
-        "Description": [],
         "Author": "Upaniṣadbrahmendra"
     },
     "M00109": {
@@ -4807,7 +4772,6 @@
             "Smārta"
         ],
         "Genre": "Scriptural Commentary",
-        "Description": [],
         "Author": "Upaniṣadbrahmendra"
     },
     "M00110": {
@@ -4841,7 +4805,6 @@
             "Smārta"
         ],
         "Genre": "Scriptural Commentary",
-        "Description": [],
         "Author": "Upaniṣadbrahmendra"
     },
     "M00111": {
@@ -4875,7 +4838,6 @@
             "Smārta"
         ],
         "Genre": "Scriptural Commentary",
-        "Description": [],
         "Author": "Upaniṣadbrahmendra"
     },
     "M00112": {
@@ -4909,7 +4871,6 @@
             "Smārta"
         ],
         "Genre": "Scriptural Commentary",
-        "Description": [],
         "Author": "Upaniṣadbrahmendra"
     },
     "M00113": {
@@ -4943,7 +4904,6 @@
             "Smārta"
         ],
         "Genre": "Scriptural Commentary",
-        "Description": [],
         "Author": "Upaniṣadbrahmendra"
     },
     "M00114": {
@@ -4977,7 +4937,6 @@
             "Smārta"
         ],
         "Genre": "Scriptural Commentary",
-        "Description": [],
         "Author": "Upaniṣadbrahmendra"
     },
     "M00115": {
@@ -5008,7 +4967,6 @@
             "Śrīvidyā"
         ],
         "Genre": "Scriptural Commentary",
-        "Description": [],
         "Author": "Amṛtānanda"
     },
     "M00116": {
@@ -5059,8 +5017,7 @@
         "file_size": 1135.1,
         "Traditions": [
             "Tantranibandha"
-        ],
-        "Description": []
+        ]
     },
     "M00118": {
         "Catalog number": "M00118",
@@ -5136,8 +5093,7 @@
         "file_size": 290.2,
         "Traditions": [
             "Northeast Indian Tantra"
-        ],
-        "Description": []
+        ]
     },
     "M00121": {
         "Catalog number": "M00121",
@@ -5193,8 +5149,7 @@
         "Traditions": [
             "Śrīvidyā"
         ],
-        "Genre": "Scriptural Commentary",
-        "Description": []
+        "Genre": "Scriptural Commentary"
     },
     "M00123": {
         "Catalog number": "M00123",
@@ -5926,8 +5881,7 @@
         "file_size": 189.7,
         "Traditions": [
             "Northeast Indian Tantra"
-        ],
-        "Description": []
+        ]
     },
     "M00191": {
         "Catalog number": "M00191",
@@ -5948,8 +5902,7 @@
         "file_size": 15.5,
         "Traditions": [
             "Kaula General"
-        ],
-        "Description": []
+        ]
     },
     "M00193": {
         "Catalog number": "M00193",
@@ -5996,8 +5949,7 @@
         "Traditions": [
             "Śrīvidyā"
         ],
-        "Genre": "Paddhati",
-        "Description": []
+        "Genre": "Paddhati"
     },
     "M00195": {
         "Catalog number": "M00195",
@@ -6022,8 +5974,7 @@
         "file_size": 1987.8,
         "Traditions": [
             "Śrīvidyā"
-        ],
-        "Description": []
+        ]
     },
     "M00196": {
         "Catalog number": "M00196",
@@ -6217,8 +6168,7 @@
         "Traditions": [
             "Kālīkulakrama"
         ],
-        "Genre": "Stotra",
-        "Description": []
+        "Genre": "Stotra"
     },
     "M00204": {
         "Catalog number": "M00204",
@@ -6239,8 +6189,7 @@
         "file_size": 210.2,
         "Traditions": [
             "Kālīkulakrama"
-        ],
-        "Description": []
+        ]
     },
     "M00205": {
         "Catalog number": "M00205",
@@ -6263,8 +6212,7 @@
         "file_size": 104.3,
         "Traditions": [
             "Śrīvidyā"
-        ],
-        "Description": []
+        ]
     },
     "M00206": {
         "Catalog number": "M00206",
@@ -6290,8 +6238,7 @@
         "file_size": 617.5,
         "Traditions": [
             "Pāñcarātra"
-        ],
-        "Description": []
+        ]
     },
     "M00207": {
         "Catalog number": "M00207",
@@ -6518,7 +6465,6 @@
         "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ],
-        "Description": [],
         "Author": "Rājānaka Lakṣmīrāma"
     },
     "M00216": {
@@ -6542,8 +6488,7 @@
         "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ],
-        "Genre": "Stotra",
-        "Description": []
+        "Genre": "Stotra"
     },
     "M00217": {
         "Catalog number": "M00217",
@@ -6569,8 +6514,7 @@
         "file_size": 1834.4,
         "Traditions": [
             "Śrīvidyā"
-        ],
-        "Description": []
+        ]
     },
     "M00218": {
         "Catalog number": "M00218",
@@ -6591,8 +6535,7 @@
         "file_size": 410.1,
         "Traditions": [
             "Kubjikā"
-        ],
-        "Description": []
+        ]
     },
     "M00219": {
         "Catalog number": "M00219",
@@ -6614,8 +6557,7 @@
         "file_size": 239.8,
         "Traditions": [
             "Vīraśaiva"
-        ],
-        "Description": []
+        ]
     },
     "M00220": {
         "Catalog number": "M00220",
@@ -6639,7 +6581,6 @@
             "Śaiva Siddhānta"
         ],
         "Genre": "Paddhati",
-        "Description": [],
         "Author": "Somaśambhu, Tryambakaśambhu"
     },
     "M00221": {
@@ -6711,8 +6652,7 @@
         "Traditions": [
             "Śaiva Siddhānta"
         ],
-        "Genre": "Paddhati",
-        "Description": []
+        "Genre": "Paddhati"
     },
     "M00225": {
         "Catalog number": "M00225",
@@ -6735,8 +6675,7 @@
         "file_size": 405.4,
         "Traditions": [
             "Śākta General"
-        ],
-        "Description": []
+        ]
     },
     "M00226": {
         "Catalog number": "M00226",
@@ -6781,8 +6720,7 @@
         "Traditions": [
             "Śaiva Siddhānta"
         ],
-        "Genre": "Scriptural Commentary",
-        "Description": []
+        "Genre": "Scriptural Commentary"
     },
     "M00228": {
         "Catalog number": "M00228",
@@ -6851,8 +6789,7 @@
         "Traditions": [
             "Śrīvidyā"
         ],
-        "Genre": "Paddhati",
-        "Description": []
+        "Genre": "Paddhati"
     },
     "M00231": {
         "Catalog number": "M00231",
@@ -6875,8 +6812,7 @@
         "file_size": 481.2,
         "Traditions": [
             "Kaula General"
-        ],
-        "Description": []
+        ]
     },
     "M00232": {
         "Catalog number": "M00232",
@@ -6898,7 +6834,6 @@
         "Traditions": [
             "Vīraśaiva"
         ],
-        "Description": [],
         "Author": "Nīlakaṇṭha, Nārāyaṇa"
     },
     "M00233": {
@@ -6972,8 +6907,7 @@
         "file_size": 102.3,
         "Traditions": [
             "Smārta"
-        ],
-        "Description": []
+        ]
     },
     "M00236": {
         "Catalog number": "M00236",
@@ -6997,8 +6931,7 @@
         "Traditions": [
             "Kālīkulakrama"
         ],
-        "Genre": "Stotra",
-        "Description": []
+        "Genre": "Stotra"
     },
     "M00237": {
         "Catalog number": "M00237",
@@ -7044,8 +6977,7 @@
         "file_size": 797.6,
         "Traditions": [
             "Tantranibandha"
-        ],
-        "Description": []
+        ]
     },
     "M00239": {
         "Catalog number": "M00239",
@@ -7068,8 +7000,7 @@
         "file_size": 240.6,
         "Traditions": [
             "Śrīvidyā"
-        ],
-        "Description": []
+        ]
     },
     "M00240": {
         "Catalog number": "M00240",
@@ -7096,7 +7027,6 @@
             "Śaiva Siddhānta"
         ],
         "Genre": "Paddhati",
-        "Description": [],
         "Author": "Varuṇaśiva, Bhaṭṭa Śivottoma"
     },
     "M00241": {
@@ -7143,8 +7073,7 @@
         "file_size": 9.4,
         "Traditions": [
             "Kālīkulakrama"
-        ],
-        "Description": []
+        ]
     },
     "M00243": {
         "Catalog number": "M00243",
@@ -7168,8 +7097,7 @@
         "file_size": 309.1,
         "Traditions": [
             "Yoga"
-        ],
-        "Description": []
+        ]
     },
     "M00244": {
         "Catalog number": "M00244",
@@ -7293,8 +7221,7 @@
         "file_size": 485.8,
         "Traditions": [
             "Śaiva Siddhānta"
-        ],
-        "Description": []
+        ]
     },
     "M00249": {
         "Catalog number": "M00249",
@@ -7562,8 +7489,7 @@
         "file_size": 800.8,
         "Traditions": [
             "Pāñcarātra"
-        ],
-        "Description": []
+        ]
     },
     "M00260": {
         "Catalog number": "M00260",
@@ -7610,8 +7536,7 @@
         "Traditions": [
             "Kubjikā"
         ],
-        "Genre": "Paddhati",
-        "Description": []
+        "Genre": "Paddhati"
     },
     "M00262": {
         "Catalog number": "M00262",
@@ -7631,8 +7556,7 @@
         "file_size": 61.5,
         "Traditions": [
             "Kaula General"
-        ],
-        "Description": []
+        ]
     },
     "M00263": {
         "Catalog number": "M00263",
@@ -7652,8 +7576,7 @@
         "file_size": 19.9,
         "Traditions": [
             "Late Śaiva Siddhānta"
-        ],
-        "Description": []
+        ]
     },
     "M00264": {
         "Catalog number": "M00264",
@@ -7673,8 +7596,7 @@
         "file_size": 8.1,
         "Traditions": [
             "Bhairava Tantras"
-        ],
-        "Description": []
+        ]
     },
     "M00265": {
         "Catalog number": "M00265",
@@ -7694,8 +7616,7 @@
         "file_size": 9.7,
         "Traditions": [
             "Yoga"
-        ],
-        "Description": []
+        ]
     },
     "M00266": {
         "Catalog number": "M00266",
@@ -7715,8 +7636,7 @@
         "file_size": 33.2,
         "Traditions": [
             "Kaula General"
-        ],
-        "Description": []
+        ]
     },
     "M00267": {
         "Catalog number": "M00267",
@@ -7736,8 +7656,7 @@
         "file_size": 12.7,
         "Traditions": [
             "Yoga"
-        ],
-        "Description": []
+        ]
     },
     "M00268": {
         "Catalog number": "M00268",
@@ -7757,8 +7676,7 @@
         "file_size": 11.1,
         "Traditions": [
             "Smārta"
-        ],
-        "Description": []
+        ]
     },
     "M00269": {
         "Catalog number": "M00269",
@@ -7779,8 +7697,7 @@
         "file_size": 6.9,
         "Traditions": [
             "Kālīkulakrama"
-        ],
-        "Description": []
+        ]
     },
     "M00270": {
         "Catalog number": "M00270",
@@ -7800,8 +7717,7 @@
         "file_size": 14.9,
         "Traditions": [
             "Yoga"
-        ],
-        "Description": []
+        ]
     },
     "M00271": {
         "Catalog number": "M00271",
@@ -7821,8 +7737,7 @@
         "file_size": 19.4,
         "Traditions": [
             "Non-dual Śaivism of Kashmir"
-        ],
-        "Description": []
+        ]
     },
     "M00272": {
         "Catalog number": "M00272",
@@ -7844,8 +7759,7 @@
         "file_size": 798.6,
         "Traditions": [
             "Late Śaiva Siddhānta"
-        ],
-        "Description": []
+        ]
     },
     "M00273": {
         "Catalog number": "M00273",
@@ -7958,8 +7872,7 @@
         "Traditions": [
             "Pratiṣṭhā"
         ],
-        "Genre": "Scriptural Commentary",
-        "Description": []
+        "Genre": "Scriptural Commentary"
     },
     "M00278": {
         "Catalog number": "M00278",
@@ -8425,7 +8338,6 @@
             "Smārta"
         ],
         "Genre": "Scriptural Commentary",
-        "Description": [],
         "Author": "Upaniṣadbrahmendra"
     },
     "M00297": {
@@ -8459,7 +8371,6 @@
             "Smārta"
         ],
         "Genre": "Scriptural Commentary",
-        "Description": [],
         "Author": "Upaniṣadbrahmendra"
     },
     "M00298": {
@@ -8493,7 +8404,6 @@
             "Smārta"
         ],
         "Genre": "Scriptural Commentary",
-        "Description": [],
         "Author": "Upaniṣadbrahmendra"
     },
     "M00299": {
@@ -8527,7 +8437,6 @@
             "Smārta"
         ],
         "Genre": "Scriptural Commentary",
-        "Description": [],
         "Author": "Upaniṣadbrahmendra"
     },
     "M00300": {
@@ -8561,7 +8470,6 @@
             "Smārta"
         ],
         "Genre": "Scriptural Commentary",
-        "Description": [],
         "Author": "Upaniṣadbrahmendra"
     },
     "M00301": {
@@ -8595,7 +8503,6 @@
             "Smārta"
         ],
         "Genre": "Scriptural Commentary",
-        "Description": [],
         "Author": "Upaniṣadbrahmendra"
     },
     "M00302": {
@@ -8629,7 +8536,6 @@
             "Smārta"
         ],
         "Genre": "Scriptural Commentary",
-        "Description": [],
         "Author": "Upaniṣadbrahmendra"
     },
     "M00303": {
@@ -8681,8 +8587,7 @@
         "file_size": 136.1,
         "Traditions": [
             "Śaiva Siddhānta"
-        ],
-        "Description": []
+        ]
     },
     "M00305": {
         "Catalog number": "M00305",
@@ -9067,8 +8972,7 @@
         "file_size": 216.3,
         "Traditions": [
             "Bhairava Tantras"
-        ],
-        "Description": []
+        ]
     },
     "M00320": {
         "Catalog number": "M00320",
@@ -9209,8 +9113,7 @@
         "file_size": 310.6,
         "Traditions": [
             "Kaula General"
-        ],
-        "Description": []
+        ]
     },
     "M00327": {
         "Catalog number": "M00327",
@@ -9231,8 +9134,7 @@
         "file_size": 171.3,
         "Traditions": [
             "Śaiva Siddhānta"
-        ],
-        "Description": []
+        ]
     },
     "M00328": {
         "Catalog number": "M00328",
@@ -9328,8 +9230,7 @@
         "file_size": 953.5,
         "Traditions": [
             "Śrīvidyā"
-        ],
-        "Description": []
+        ]
     },
     "M00332": {
         "Catalog number": "M00332",
@@ -9352,8 +9253,7 @@
         "file_size": 608.9,
         "Traditions": [
             "Pāñcarātra"
-        ],
-        "Description": []
+        ]
     },
     "M00333": {
         "Catalog number": "M00333",
@@ -9377,8 +9277,7 @@
         "file_size": 303.7,
         "Traditions": [
             "Vīraśaiva"
-        ],
-        "Description": []
+        ]
     },
     "M00334": {
         "Catalog number": "M00334",
@@ -9403,8 +9302,7 @@
         "Traditions": [
             "Smārta"
         ],
-        "Genre": "Scriptural Commentary",
-        "Description": []
+        "Genre": "Scriptural Commentary"
     },
     "M00335": {
         "Catalog number": "M00335",
@@ -9429,8 +9327,7 @@
         "file_size": 364.0,
         "Traditions": [
             "Vedānta"
-        ],
-        "Description": []
+        ]
     },
     "M00336": {
         "Catalog number": "M00336",
@@ -9455,8 +9352,7 @@
         "file_size": 237.9,
         "Traditions": [
             "Vedānta"
-        ],
-        "Description": []
+        ]
     },
     "M00337": {
         "Catalog number": "M00337",
@@ -9481,8 +9377,7 @@
         "file_size": 1543.5,
         "Traditions": [
             "Vedānta"
-        ],
-        "Description": []
+        ]
     },
     "M00338": {
         "Catalog number": "M00338",
@@ -9507,8 +9402,7 @@
         "file_size": 716.2,
         "Traditions": [
             "Vedānta"
-        ],
-        "Description": []
+        ]
     },
     "M00339": {
         "Catalog number": "M00339",
@@ -9533,8 +9427,7 @@
         "file_size": 1177.0,
         "Traditions": [
             "Vedānta"
-        ],
-        "Description": []
+        ]
     },
     "M00340": {
         "Catalog number": "M00340",
@@ -9653,8 +9546,7 @@
         "file_size": 766.2,
         "Traditions": [
             "Śrīvidyā"
-        ],
-        "Description": []
+        ]
     },
     "M00345": {
         "Catalog number": "M00345",
@@ -9679,8 +9571,7 @@
         "file_size": 4273.5,
         "Traditions": [
             "Vedānta"
-        ],
-        "Description": []
+        ]
     },
     "M00346": {
         "Catalog number": "M00346",
@@ -9764,8 +9655,7 @@
         "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ],
-        "Genre": "Stotra",
-        "Description": []
+        "Genre": "Stotra"
     },
     "M00349": {
         "Catalog number": "M00349",
@@ -9855,7 +9745,6 @@
         "Traditions": [
             "Vedānta"
         ],
-        "Description": [],
         "Author": "Abhinanda, Ātmasukha"
     },
     "M00352": {
@@ -9912,8 +9801,7 @@
         "file_size": 215.7,
         "Traditions": [
             "Pāñcarātra"
-        ],
-        "Description": []
+        ]
     },
     "M00355": {
         "Catalog number": "M00355",
@@ -9987,8 +9875,7 @@
         "Traditions": [
             "Kubjikā"
         ],
-        "Genre": "Stotra",
-        "Description": []
+        "Genre": "Stotra"
     },
     "M00359": {
         "Catalog number": "M00359",
@@ -10038,8 +9925,7 @@
         "file_size": 225.2,
         "Traditions": [
             "Mantranaya/Vajrayāna"
-        ],
-        "Description": []
+        ]
     },
     "M00361": {
         "Catalog number": "M00361",
@@ -10114,8 +10000,7 @@
         "file_size": 436.4,
         "Traditions": [
             "Mantranaya/Vajrayāna"
-        ],
-        "Description": []
+        ]
     },
     "M00364": {
         "Catalog number": "M00364",
@@ -10259,8 +10144,7 @@
         "file_size": 61.6,
         "Traditions": [
             "Kālīkulakrama"
-        ],
-        "Description": []
+        ]
     },
     "M00403": {
         "Catalog number": "M00403",
@@ -10281,8 +10165,7 @@
         "Traditions": [
             "Kālīkulakrama"
         ],
-        "Genre": "Paddhati",
-        "Description": []
+        "Genre": "Paddhati"
     },
     "M00404": {
         "Catalog number": "M00404",
@@ -10328,8 +10211,7 @@
         "file_size": 1063.0,
         "Traditions": [
             "Śākta General"
-        ],
-        "Description": []
+        ]
     },
     "M00407": {
         "Catalog number": "M00407",
@@ -10373,8 +10255,7 @@
         "Traditions": [
             "Tantranibandha"
         ],
-        "Genre": "Paddhati",
-        "Description": []
+        "Genre": "Paddhati"
     },
     "M00409": {
         "Catalog number": "M00409",
@@ -10426,8 +10307,7 @@
         "Traditions": [
             "Nepalese Sarvāmnāya"
         ],
-        "Genre": "Paddhati",
-        "Description": []
+        "Genre": "Paddhati"
     },
     "M00413": {
         "Catalog number": "M00413",
@@ -10448,8 +10328,7 @@
         "Traditions": [
             "Bhairava Tantras"
         ],
-        "Genre": "Paddhati",
-        "Description": []
+        "Genre": "Paddhati"
     },
     "M00414": {
         "Catalog number": "M00414",
@@ -10471,8 +10350,7 @@
         "Traditions": [
             "Kālīkulakrama"
         ],
-        "Genre": "Paddhati",
-        "Description": []
+        "Genre": "Paddhati"
     },
     "M00415": {
         "Catalog number": "M00415",
@@ -10494,8 +10372,7 @@
         "Traditions": [
             "Nepalese Sarvāmnāya"
         ],
-        "Genre": "Paddhati",
-        "Description": []
+        "Genre": "Paddhati"
     },
     "M00416": {
         "Catalog number": "M00416",
@@ -10517,8 +10394,7 @@
         "Traditions": [
             "Nepalese Sarvāmnāya"
         ],
-        "Genre": "Paddhati",
-        "Description": []
+        "Genre": "Paddhati"
     },
     "M00417": {
         "Catalog number": "M00417",
@@ -10540,8 +10416,7 @@
         "Traditions": [
             "Nepalese Sarvāmnāya"
         ],
-        "Genre": "Paddhati",
-        "Description": []
+        "Genre": "Paddhati"
     },
     "M00418": {
         "Catalog number": "M00418",
@@ -10563,8 +10438,7 @@
         "Traditions": [
             "Nepalese Sarvāmnāya"
         ],
-        "Genre": "Paddhati",
-        "Description": []
+        "Genre": "Paddhati"
     },
     "M00419": {
         "Catalog number": "M00419",
@@ -10586,8 +10460,7 @@
         "Traditions": [
             "Smārta"
         ],
-        "Genre": "Paddhati",
-        "Description": []
+        "Genre": "Paddhati"
     },
     "M00420": {
         "Catalog number": "M00420",
@@ -10610,8 +10483,7 @@
         "Traditions": [
             "Kālīkulakrama"
         ],
-        "Genre": "Paddhati",
-        "Description": []
+        "Genre": "Paddhati"
     },
     "M00421": {
         "Catalog number": "M00421",
@@ -10634,8 +10506,7 @@
         "Traditions": [
             "Kālīkulakrama"
         ],
-        "Genre": "Paddhati",
-        "Description": []
+        "Genre": "Paddhati"
     },
     "M00422": {
         "Catalog number": "M00422",
@@ -10657,8 +10528,7 @@
         "Traditions": [
             "Kālīkulakrama"
         ],
-        "Genre": "Paddhati",
-        "Description": []
+        "Genre": "Paddhati"
     },
     "M00424": {
         "Catalog number": "M00424",
@@ -10680,8 +10550,7 @@
         "file_size": 274.7,
         "Traditions": [
             "Late Śaiva Siddhānta"
-        ],
-        "Description": []
+        ]
     },
     "M00501": {
         "Catalog number": "M00501",
@@ -10811,8 +10680,7 @@
         "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ],
-        "Genre": "Stotra",
-        "Description": []
+        "Genre": "Stotra"
     },
     "M00506": {
         "Catalog number": "M00506",
@@ -10948,8 +10816,7 @@
         "file_size": 46.3,
         "Traditions": [
             "Nepalese Sarvāmnāya"
-        ],
-        "Description": []
+        ]
     },
     "M00512": {
         "Catalog number": "M00512",
@@ -11038,8 +10905,7 @@
         "file_size": 45.8,
         "Traditions": [
             "Kubjikā"
-        ],
-        "Description": []
+        ]
     },
     "M00516": {
         "Catalog number": "M00516",
@@ -11061,8 +10927,7 @@
         "Traditions": [
             "Kālīkulakrama"
         ],
-        "Genre": "Paddhati",
-        "Description": []
+        "Genre": "Paddhati"
     },
     "M00517": {
         "Catalog number": "M00517",
@@ -11177,8 +11042,7 @@
         "file_size": 1109.7,
         "Traditions": [
             "Śrīvidyā"
-        ],
-        "Description": []
+        ]
     },
     "M00524": {
         "Catalog number": "M00524",
@@ -12344,8 +12208,7 @@
         "file_size": 151.6,
         "Traditions": [
             "Vaiṣṇava General"
-        ],
-        "Description": []
+        ]
     },
     "M00575": {
         "Catalog number": "M00575",
@@ -12367,8 +12230,7 @@
         "file_size": 296.2,
         "Traditions": [
             "Pratiṣṭhā"
-        ],
-        "Description": []
+        ]
     },
     "M00576": {
         "Catalog number": "M00576",
@@ -12390,8 +12252,7 @@
         "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ],
-        "Genre": "Stotra",
-        "Description": []
+        "Genre": "Stotra"
     },
     "M00577": {
         "Catalog number": "M00577",
@@ -12414,8 +12275,7 @@
         "Traditions": [
             "Śrīvidyā"
         ],
-        "Genre": "Paddhati",
-        "Description": []
+        "Genre": "Paddhati"
     },
     "M00578": {
         "Catalog number": "M00578",
@@ -12435,8 +12295,7 @@
         "file_size": 1097.2,
         "Traditions": [
             "Vedānta"
-        ],
-        "Description": []
+        ]
     },
     "M00601": {
         "Catalog number": "M00601",
@@ -12666,8 +12525,7 @@
         "file_size": 71.7,
         "Traditions": [
             "Vīraśaiva"
-        ],
-        "Description": []
+        ]
     },
     "M00611": {
         "Catalog number": "M00611",
@@ -12691,8 +12549,7 @@
         "file_size": 891.4,
         "Traditions": [
             "Vīraśaiva"
-        ],
-        "Description": []
+        ]
     },
     "M00612": {
         "Catalog number": "M00612",
@@ -12715,8 +12572,7 @@
         "file_size": 36.4,
         "Traditions": [
             "Vīraśaiva"
-        ],
-        "Description": []
+        ]
     },
     "M00613": {
         "Catalog number": "M00613",
@@ -12737,8 +12593,7 @@
         "file_size": 28.9,
         "Traditions": [
             "Vīraśaiva"
-        ],
-        "Description": []
+        ]
     },
     "M00614": {
         "Catalog number": "M00614",
@@ -12761,8 +12616,7 @@
         "file_size": 71.2,
         "Traditions": [
             "Vīraśaiva"
-        ],
-        "Description": []
+        ]
     },
     "M00615": {
         "Catalog number": "M00615",
@@ -12786,8 +12640,7 @@
         "file_size": 129.6,
         "Traditions": [
             "Vīraśaiva"
-        ],
-        "Description": []
+        ]
     },
     "M00616": {
         "Catalog number": "M00616",
@@ -12811,8 +12664,7 @@
         "file_size": 20.4,
         "Traditions": [
             "Śaiva General"
-        ],
-        "Description": []
+        ]
     },
     "M00617": {
         "Catalog number": "M00617",
@@ -12854,13 +12706,11 @@
         "E-text DEV URL": "https://muktalib7.com/DL_CATALOG_ROOT/DL_CATALOG/DL_CATALOG_USER_INTERFACE/dl_user_interface_create_dev_text.php?hk_file_url=..%2FTEXTS%2FETEXTS%2Fvedantasaravirasaivacintamani-uttarakhandaHK.txt&miri_catalog_number=M00618",
         "E-text VH URL": "https://muktalib7.com/DL_CATALOG_ROOT/DL_CATALOG/DL_CATALOG_USER_INTERFACE/dl_user_interface_create_velthuis_text.php?hk_file_url=..%2FTEXTS%2FETEXTS%2Fvedantasaravirasaivacintamani-uttarakhandaHK.txt&miri_catalog_number=M00618",
         "E-text HK URL": "https://muktalib7.com/DL_CATALOG_ROOT/DL_CATALOG/DL_CATALOG_USER_INTERFACE/dl_user_interface_create_hk_text.php?hk_file_url=..%2FTEXTS%2FETEXTS%2Fvedantasaravirasaivacintamani-uttarakhandaHK.txt&miri_catalog_number=M00618",
-        "legacy_catalog_scrape_filename": "M00618.htm",
         "filename": "M00618 - vedAntasAravIrazaivacintAmaNi.htm",
         "file_size": 487.0,
         "Traditions": [
             "Vīraśaiva"
-        ],
-        "Description": []
+        ]
     },
     "M00619": {
         "Catalog number": "M00619",
@@ -12880,8 +12730,7 @@
         "E-text HK URL": "https://muktalib7.com/DL_CATALOG_ROOT/DL_CATALOG/DL_CATALOG_USER_INTERFACE/dl_user_interface_create_hk_text.php?hk_file_url=..%2FTEXTS%2FETEXTS%2FVIRAKTOTPATTIKRIYALAKSANAHK.txt&miri_catalog_number=M00619",
         "legacy_catalog_scrape_filename": "M00619.htm",
         "filename": "M00619 - viraktotpattikriyAlakSaNa.htm",
-        "file_size": 151.4,
-        "Description": []
+        "file_size": 151.4
     },
     "M00620": {
         "Catalog number": "M00620",
@@ -12905,8 +12754,7 @@
         "file_size": 177.5,
         "Traditions": [
             "Vīraśaiva"
-        ],
-        "Description": []
+        ]
     },
     "M00621": {
         "Catalog number": "M00621",
@@ -12929,8 +12777,7 @@
         "file_size": 494.9,
         "Traditions": [
             "Vīraśaiva"
-        ],
-        "Description": []
+        ]
     },
     "M00622": {
         "Catalog number": "M00622",
@@ -13147,8 +12994,7 @@
         "Traditions": [
             "Śākta General"
         ],
-        "Genre": "Scriptural Commentary",
-        "Description": []
+        "Genre": "Scriptural Commentary"
     },
     "M00632": {
         "Catalog number": "M00632",
@@ -13169,8 +13015,7 @@
         "file_size": 47.2,
         "Traditions": [
             "Śākta General"
-        ],
-        "Description": []
+        ]
     },
     "M00633": {
         "Catalog number": "M00633",
@@ -13193,8 +13038,7 @@
         "Traditions": [
             "Kaula General"
         ],
-        "Genre": "Paddhati",
-        "Description": []
+        "Genre": "Paddhati"
     },
     "M00634": {
         "Catalog number": "M00634",
@@ -13238,8 +13082,7 @@
         "file_size": 243.0,
         "Traditions": [
             "Smārta"
-        ],
-        "Description": []
+        ]
     },
     "M00636": {
         "Catalog number": "M00636",
@@ -13261,8 +13104,7 @@
         "file_size": 190.7,
         "Traditions": [
             "Northeast Indian Tantra"
-        ],
-        "Description": []
+        ]
     },
     "M00637": {
         "Catalog number": "M00637",
@@ -13283,8 +13125,7 @@
         "file_size": 79.3,
         "Traditions": [
             "Śrīvidyā"
-        ],
-        "Description": []
+        ]
     },
     "M00638": {
         "Catalog number": "M00638",
@@ -13307,7 +13148,6 @@
             "Northeast Indian Tantra"
         ],
         "Genre": "Stotra",
-        "Description": [],
         "Author": "Viśveśvara Mahāprājña"
     },
     "M00639": {
@@ -13329,8 +13169,7 @@
         "file_size": 22.9,
         "Traditions": [
             "Śrīvidyā"
-        ],
-        "Description": []
+        ]
     },
     "M00640": {
         "Catalog number": "M00640",
@@ -13351,8 +13190,7 @@
         "file_size": 66.1,
         "Traditions": [
             "Kaula General"
-        ],
-        "Description": []
+        ]
     },
     "M00641": {
         "Catalog number": "M00641",
@@ -13373,8 +13211,7 @@
         "file_size": 37.2,
         "Traditions": [
             "Śrīvidyā"
-        ],
-        "Description": []
+        ]
     },
     "M00642": {
         "Catalog number": "M00642",
@@ -13394,8 +13231,7 @@
         "file_size": 24.4,
         "Traditions": [
             "Śākta General"
-        ],
-        "Description": []
+        ]
     },
     "M00643": {
         "Catalog number": "M00643",
@@ -13415,8 +13251,7 @@
         "file_size": 52.0,
         "Traditions": [
             "Śākta General"
-        ],
-        "Description": []
+        ]
     },
     "M00644": {
         "Catalog number": "M00644",
@@ -13457,8 +13292,7 @@
         "file_size": 981.4,
         "Traditions": [
             "Smārta"
-        ],
-        "Description": []
+        ]
     },
     "M00646": {
         "Catalog number": "M00646",
@@ -13501,8 +13335,7 @@
         "file_size": 270.2,
         "Traditions": [
             "Vaiṣṇava General"
-        ],
-        "Description": []
+        ]
     },
     "M00648": {
         "Catalog number": "M00648",
@@ -13523,8 +13356,7 @@
         "Traditions": [
             "Śrīvidyā"
         ],
-        "Genre": "Paddhati",
-        "Description": []
+        "Genre": "Paddhati"
     },
     "M00649": {
         "Catalog number": "M00649",
@@ -13544,8 +13376,7 @@
         "file_size": 32.3,
         "Traditions": [
             "Śrīvidyā"
-        ],
-        "Description": []
+        ]
     },
     "M00650": {
         "Catalog number": "M00650",
@@ -13568,8 +13399,7 @@
         "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ],
-        "Genre": "Stotra",
-        "Description": []
+        "Genre": "Stotra"
     },
     "M00651": {
         "Catalog number": "M00651",
@@ -13590,8 +13420,7 @@
         "file_size": 98.3,
         "Traditions": [
             "Non-dual Śaivism of Kashmir"
-        ],
-        "Description": []
+        ]
     },
     "M00652": {
         "Catalog number": "M00652",
@@ -13611,8 +13440,7 @@
         "file_size": 10.6,
         "Traditions": [
             "Śrīvidyā"
-        ],
-        "Description": []
+        ]
     },
     "M00653": {
         "Catalog number": "M00653",
@@ -13633,8 +13461,7 @@
         "file_size": 10.8,
         "Traditions": [
             "Non-dual Śaivism of Kashmir"
-        ],
-        "Description": []
+        ]
     },
     "M00654": {
         "Catalog number": "M00654",
@@ -13657,8 +13484,7 @@
         "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ],
-        "Genre": "Paddhati",
-        "Description": []
+        "Genre": "Paddhati"
     },
     "M00655": {
         "Catalog number": "M00655",
@@ -13678,8 +13504,7 @@
         "file_size": 12.4,
         "Traditions": [
             "Śrīvidyā"
-        ],
-        "Description": []
+        ]
     },
     "M00656": {
         "Catalog number": "M00656",
@@ -13699,8 +13524,7 @@
         "file_size": 80.6,
         "Traditions": [
             "Vīraśaiva"
-        ],
-        "Description": []
+        ]
     },
     "M00657": {
         "Catalog number": "M00657",
@@ -13721,8 +13545,7 @@
         "file_size": 77.6,
         "Traditions": [
             "Smārta"
-        ],
-        "Description": []
+        ]
     },
     "M00658": {
         "Catalog number": "M00658",
@@ -13768,7 +13591,6 @@
         "Traditions": [
             "Tantranibandha"
         ],
-        "Description": [],
         "Author": "Yādunātha"
     },
     "M00660": {
@@ -14046,8 +13868,7 @@
         "file_size": 234.8,
         "Traditions": [
             "Śaiva General"
-        ],
-        "Description": []
+        ]
     },
     "M00672": {
         "Catalog number": "M00672",
