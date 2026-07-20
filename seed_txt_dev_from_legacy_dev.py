@@ -21,10 +21,21 @@ breaks) is attempted. Adding sigil markup and running the seeded file
 through the rest of the pipeline (make text_data) is a separate, manual
 step — see CLAUDE.md.
 
+With --add-markup, instead of seeding from content/DEV, the script
+edits the given catalog numbers' already-seeded content/txt_DEV/*.txt
+files in place, wrapping parenthetical English-annotation spans (e.g.
+"(blank)", "(remaining place blank, p.109a...)") in "<<...>>" inline
+English sigil markup. Intended workflow: run once without
+--add-markup, review, commit; then run again with --add-markup on the
+same catalog numbers, review the diff in your editor, adjust as
+needed, and commit again.
+
 Usage:
   python seed_txt_dev_from_legacy_dev.py I00036 I00037 ... M00618
+  python seed_txt_dev_from_legacy_dev.py --add-markup I00036 I00037 ... M00618
 """
 
+import argparse
 import re
 import sys
 from pathlib import Path
@@ -33,6 +44,8 @@ _PREFIX = '<br />  \n          <pre>\n'
 _FOOTER_RE = re.compile(
     r'(<span><br /><br /></span>\s*)?</pre>\s*</div>\s*</body>\s*</html>\s*$'
 )
+
+_ENGLISH_ANNOTATION_RE = re.compile(r'(?<!<)(\([a-z][^\n]+?\))(?!>)')
 
 
 def strip_wrapper(raw: str, stem: str) -> str:
@@ -45,8 +58,11 @@ def strip_wrapper(raw: str, stem: str) -> str:
     return body[:m.start()]
 
 
-def main(catalog_numbers: list, root_folder: str = ".") -> None:
-    root = Path(root_folder).resolve()
+def add_markup(text: str) -> str:
+    return _ENGLISH_ANNOTATION_RE.sub(r'<<\1>>', text)
+
+
+def seed(catalog_numbers: list, root: Path) -> None:
     dev_dir = root / "content" / "DEV"
     txt_dev_dir = root / "content" / "txt_DEV"
 
@@ -78,6 +94,44 @@ def main(catalog_numbers: list, root_folder: str = ".") -> None:
         seeded += 1
 
     print(f"\nSeeded {seeded} of {len(catalog_numbers)} requested catalog number(s).")
+
+
+def run_add_markup(catalog_numbers: list, root: Path) -> None:
+    txt_dev_dir = root / "content" / "txt_DEV"
+
+    updated = 0
+    for catalog_number in catalog_numbers:
+        matches = sorted(txt_dev_dir.glob(f"{catalog_number} *.txt"))
+        if not matches:
+            print(f"ERROR: no content/txt_DEV/*.txt file found for '{catalog_number}', skipping.")
+            continue
+        if len(matches) > 1:
+            print(f"ERROR: multiple content/txt_DEV/*.txt files match '{catalog_number}': {matches}, skipping.")
+            continue
+        txt_path = matches[0]
+
+        text = txt_path.read_text(encoding="utf-8")
+        marked = add_markup(text)
+        txt_path.write_text(marked, encoding="utf-8")
+        print(f"Updated {txt_path.relative_to(root)}")
+        updated += 1
+
+    print(f"\nUpdated {updated} of {len(catalog_numbers)} requested catalog number(s).")
+
+
+def main(argv: list, root_folder: str = ".") -> None:
+    root = Path(root_folder).resolve()
+
+    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    parser.add_argument("--add-markup", action="store_true",
+                         help="Edit existing txt_DEV files in place instead of seeding from content/DEV.")
+    parser.add_argument("catalog_numbers", nargs="+")
+    args = parser.parse_args(argv)
+
+    if args.add_markup:
+        run_add_markup(args.catalog_numbers, root)
+    else:
+        seed(args.catalog_numbers, root)
 
 
 if __name__ == "__main__":
