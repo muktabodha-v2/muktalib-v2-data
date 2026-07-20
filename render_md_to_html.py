@@ -20,8 +20,8 @@ def render_markdown_value(value_text):
     # markdown.markdown preserves them.
     raw_html = markdown.markdown(value_text)
 
-    h = raw_html.replace('\n', ' ')
-    h = re.sub(r'</p>\s*<p>', r'<br /><br />', h)
+    h = re.sub(r'</p>\s*<p>', r'<br /><br />', raw_html)
+    h = h.replace('\n', '<br />')
     h = re.sub(r'^\s*<p>', '', h)
     h = re.sub(r'</p>\s*$', '', h)
 
@@ -48,7 +48,7 @@ def main(root_folder='.'):
 
         output_lines = []
         output_lines.append("###########################################################################")
-        ifp_insert = "and INSTITUT FRANCAIS DE PONDICHERY" if fields[0][1].startswith('I') else ""
+        ifp_insert = " and INSTITUT FRANCAIS DE PONDICHERY" if fields[0][1].startswith('I') else ""
         header_line = f'<br /><span><br /><br /></span>MUKTABODHA INDOLOGICAL RESEARCH INSTITUTE{ifp_insert}<br />Use of this material (e-texts) is covered by Creative Commons license BY-NC 4.0.<br /><span><br /><br /></span>'
         output_lines.append(header_line)
 

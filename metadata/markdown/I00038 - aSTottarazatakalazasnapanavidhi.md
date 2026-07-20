@@ -1,0 +1,50 @@
+# Catalog number
+
+I00038
+
+# Uniform title
+
+Aṣṭottaraśatakalaśasnāpanavidhi
+
+# Manuscript
+
+IFP manuscript bundle RE30579
+
+# Description
+
+RE30579 This manuscript bundle, titled Aṣṭottaraśatakalaśasnapanavidhi, is a compilation of diverse ritualistic and devotional texts. It begins with the Aṣṭottaraśatasnapanapaṭala from the Kāraṇāgamamahātantra, which details the procedure for offering ritual ablutions with 108 sacred substances. Following the above mentioned text, it also includes the Nāgapratiṣṭhāvidhipaṭala from the Pratiṣṭhā-tantra of Kāraṇāgamamahātantra, which outlines the consecration of serpent deities. Next, it also gathered the Aśvatthapratiṣṭhāvidhipaṭala from the Cintyāgamapratiṣṭhā-tantra describes the installation rites for the sacred Peepal tree (Aśvattha). Additionally, the text incorporates Pradoṣavratoddyāpana from the Māghamāhātmya part of Śrīpādmamahāpurāṇa, explaining the conclusion of the Pradoṣavrata. The manuscript concludes with the devotional hymn Bhairavāṣṭakam, a set of eight verses dedicated to Lord Bhairava.
+
+The bundle contains 33 folios, and there are 7-8 lines in each folio. This manuscript offers a unique blend of ritual manuals, installation procedures, and devotional hymns, serving as a rich resource for scholars and practitioners of Śaivāgama and Purāṇic traditions.
+
+# Notes
+
+This e-text was produced under an agreement between the IFP (Institut Francais de Pondichery) and The Muktabodha Indological Research Institute, India.
+
+The e-text was prepared by the team of Indology scholars at the IFP, under the supervision of Dr. Deviprasad Mishra (Project Co-ordinator).
+
+The project was funded by the Muktabodha Indological Research Institute, India.
+
+©2023 Institut Francais de Pondichery, Muktabodha Indological Research Institute India, Muktabodha Indological Research Institute, USA, All Rights Reserved.               
+
+Revision 0: Jan. 30, 2025
+Revision 1: June 4, 2025
+
+# Internet publisher
+
+Internet publisher IFP and Muktabodha
+
+# Publication year
+
+2025
+
+# Publication country
+
+No place, unknown or undetermined
+
+# file_size
+
+60.4
+
+# Traditions
+
+- Late Śaiva Siddhānta
