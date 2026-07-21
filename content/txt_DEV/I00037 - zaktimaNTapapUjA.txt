@@ -1,9 +1,10 @@
+<<<
 notes:
 •	p = control number for folio ("picture")
 •	f = number found written on folio
 •	l = line number
 •	... = damage
-
+>>>
 
 <<(p.1a, f.1a, l.1)>>
 
