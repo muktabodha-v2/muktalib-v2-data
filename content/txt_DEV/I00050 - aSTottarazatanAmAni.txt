@@ -2,10 +2,9 @@
 <<<
 dots (...) are used to mention the missing parts/leaf damage/unidentified characters
 words/letters within brackets are my suggestions (as far as my understanding)
-each folio side contains 3–6 columns
->>>
+each folio side contains 3–6 columns>>>
 <<bundle contains nearly 17>> अष्टोत्तरशतनामानि
-
+<<<
 p = control number for folio ("picture"), total number 298
 f = number found written on folio
 c = column number
