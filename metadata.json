@@ -1287,7 +1287,6 @@
         "E-text DEV URL": "https://muktalib7.com/DL_CATALOG_ROOT/DL_CATALOG/DL_CATALOG_USER_INTERFACE/dl_user_interface_create_dev_text.php?hk_file_url=..%2FTEXTS%2FETEXTS%2FbhaktotsavaDEV.txt&miri_catalog_number=I00044",
         "E-text VH URL": "https://muktalib7.com/DL_CATALOG_ROOT/DL_CATALOG/DL_CATALOG_USER_INTERFACE/dl_user_interface_create_velthuis_text.php?hk_file_url=..%2FTEXTS%2FETEXTS%2FbhaktotsavaHK.txt&miri_catalog_number=I00044",
         "E-text HK URL": "https://muktalib7.com/DL_CATALOG_ROOT/DL_CATALOG/DL_CATALOG_USER_INTERFACE/dl_user_interface_create_hk_text.php?hk_file_url=..%2FTEXTS%2FETEXTS%2FbhaktotsavaHK.txt&miri_catalog_number=I00044",
-        "legacy_catalog_scrape_filename": "I00044.htm",
         "filename": "I00044 - bhaktotsava.htm",
         "file_size": 77.2,
         "Traditions": [
@@ -1310,7 +1309,6 @@
         "E-text DEV URL": "https://muktalib7.com/DL_CATALOG_ROOT/DL_CATALOG/DL_CATALOG_USER_INTERFACE/dl_user_interface_create_dev_text.php?hk_file_url=..%2FTEXTS%2FETEXTS%2FsaivarahasyamDEV.txt&miri_catalog_number=I00045",
         "E-text VH URL": "https://muktalib7.com/DL_CATALOG_ROOT/DL_CATALOG/DL_CATALOG_USER_INTERFACE/dl_user_interface_create_velthuis_text.php?hk_file_url=..%2FTEXTS%2FETEXTS%2FsaivarahasyamHK.txt&miri_catalog_number=I00045",
         "E-text HK URL": "https://muktalib7.com/DL_CATALOG_ROOT/DL_CATALOG/DL_CATALOG_USER_INTERFACE/dl_user_interface_create_hk_text.php?hk_file_url=..%2FTEXTS%2FETEXTS%2FsaivarahasyamHK.txt&miri_catalog_number=I00045",
-        "legacy_catalog_scrape_filename": "I00045.htm",
         "filename": "I00045 - zaivarahasyam.htm",
         "file_size": 42.5,
         "Traditions": [
@@ -1334,7 +1332,6 @@
         "E-text DEV URL": "https://muktalib7.com/DL_CATALOG_ROOT/DL_CATALOG/DL_CATALOG_USER_INTERFACE/dl_user_interface_create_dev_text.php?hk_file_url=..%2FTEXTS%2FETEXTS%2FamsumattantrasankhabhisekamDEV.txt&miri_catalog_number=I00046",
         "E-text VH URL": "https://muktalib7.com/DL_CATALOG_ROOT/DL_CATALOG/DL_CATALOG_USER_INTERFACE/dl_user_interface_create_velthuis_text.php?hk_file_url=..%2FTEXTS%2FETEXTS%2FamsumattantrasankhabhisekamHK.txt&miri_catalog_number=I00046",
         "E-text HK URL": "https://muktalib7.com/DL_CATALOG_ROOT/DL_CATALOG/DL_CATALOG_USER_INTERFACE/dl_user_interface_create_hk_text.php?hk_file_url=..%2FTEXTS%2FETEXTS%2FamsumattantrasankhabhisekamHK.txt&miri_catalog_number=I00046",
-        "legacy_catalog_scrape_filename": "I00046.htm",
         "filename": "I00046 - aMzumattantrazaGkhAbhiSekam.htm",
         "file_size": 71.7,
         "Traditions": [
@@ -1358,7 +1355,6 @@
         "E-text DEV URL": "https://muktalib7.com/DL_CATALOG_ROOT/DL_CATALOG/DL_CATALOG_USER_INTERFACE/dl_user_interface_create_dev_text.php?hk_file_url=..%2FTEXTS%2FETEXTS%2FsivotsavacandotsavabhaktotsavasahitaDEV.txt&miri_catalog_number=I00047",
         "E-text VH URL": "https://muktalib7.com/DL_CATALOG_ROOT/DL_CATALOG/DL_CATALOG_USER_INTERFACE/dl_user_interface_create_velthuis_text.php?hk_file_url=..%2FTEXTS%2FETEXTS%2FsivotsavacandotsavabhaktotsavasahitaHK.txt&miri_catalog_number=I00047",
         "E-text HK URL": "https://muktalib7.com/DL_CATALOG_ROOT/DL_CATALOG/DL_CATALOG_USER_INTERFACE/dl_user_interface_create_hk_text.php?hk_file_url=..%2FTEXTS%2FETEXTS%2FsivotsavacandotsavabhaktotsavasahitaHK.txt&miri_catalog_number=I00047",
-        "legacy_catalog_scrape_filename": "I00047.htm",
         "filename": "I00047 - zivotsavacaNDotsavabhaktotsavasahita.htm",
         "file_size": 166.5,
         "Traditions": [
@@ -1382,7 +1378,6 @@
         "E-text DEV URL": "https://muktalib7.com/DL_CATALOG_ROOT/DL_CATALOG/DL_CATALOG_USER_INTERFACE/dl_user_interface_create_dev_text.php?hk_file_url=..%2FTEXTS%2FETEXTS%2FvisesantyestiDEV.txt&miri_catalog_number=I00048",
         "E-text VH URL": "https://muktalib7.com/DL_CATALOG_ROOT/DL_CATALOG/DL_CATALOG_USER_INTERFACE/dl_user_interface_create_velthuis_text.php?hk_file_url=..%2FTEXTS%2FETEXTS%2FvisesantyestiHK.txt&miri_catalog_number=I00048",
         "E-text HK URL": "https://muktalib7.com/DL_CATALOG_ROOT/DL_CATALOG/DL_CATALOG_USER_INTERFACE/dl_user_interface_create_hk_text.php?hk_file_url=..%2FTEXTS%2FETEXTS%2FvisesantyestiHK.txt&miri_catalog_number=I00048",
-        "legacy_catalog_scrape_filename": "I00048.htm",
         "filename": "I00048 - vizeSAntyeSTi.htm",
         "file_size": 60.3,
         "Traditions": [
@@ -1401,7 +1396,6 @@
         "Publication year": "2026",
         "Publication country": "No place, unknown or undetermined",
         "filename": "I00049 - antyeSTividhi.htm",
-        "legacy_catalog_scrape_filename": "I00049.htm",
         "file_size": 123,
         "Traditions": [
             "Late Śaiva Siddhānta"
@@ -1419,7 +1413,6 @@
         "Publication year": "2026",
         "Publication country": "No place, unknown or undetermined",
         "filename": "I00050 - aSTottarazatanAmAni.htm",
-        "legacy_catalog_scrape_filename": "I00050.htm",
         "file_size": 70,
         "Traditions": [
             "Smārta"
@@ -1437,7 +1430,6 @@
         "Publication year": "2026",
         "Publication country": "No place, unknown or undetermined",
         "filename": "I00051 - kuNDasaMskAravidhi.htm",
-        "legacy_catalog_scrape_filename": "I00051.htm",
         "file_size": 23,
         "Traditions": [
             "Late Śaiva Siddhānta"
@@ -1455,7 +1447,6 @@
         "Publication year": "2026",
         "Publication country": "No place, unknown or undetermined",
         "filename": "I00052 - devatAdhyAnavacanAni.htm",
-        "legacy_catalog_scrape_filename": "I00052.htm",
         "file_size": 60.3,
         "Traditions": [
             "Smārta"
