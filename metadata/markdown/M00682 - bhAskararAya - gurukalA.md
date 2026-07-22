@@ -47,4 +47,4 @@ Scriptural Commentary
 
 # What's New Timeframe
 
-2026-05-28 - 2026-07-28
+2026-05-28 - 2026-11-28

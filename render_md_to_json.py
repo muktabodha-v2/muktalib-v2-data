@@ -38,7 +38,14 @@ def main(folder='.'):
 
         if 'file_size' in record:
             record['file_size'] = float(record['file_size'])
-        data[catalog_number].update(record)
+
+        # Never store empty values (e.g. a blank .md field, or "[]"/""
+        # inherited from a v1 scrape) — omit the key entirely instead.
+        for key, value in record.items():
+            if value:
+                data[catalog_number][key] = value
+            else:
+                data[catalog_number].pop(key, None)
 
         data[catalog_number]['filename'] = full_filename_html
         txt_dev_dir = root / 'content' / 'txt_DEV'

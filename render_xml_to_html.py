@@ -34,10 +34,16 @@ FOOTER = (
 
 SCHEMES = ['DEV', 'IAST', 'HK', 'VH']
 
+# skrutable does not transliterate the OM sign (U+0950). Route it through the
+# more pedestrian ओं (o + anusvara) before handing text to skrutable, so
+# non-DEV schemes get a correct rendering instead of a bare passthrough ॐ.
+_OM_SIGN = 'ॐ'
+_OM_PEDESTRIAN = 'ओं'  # ओं
+
 
 def _make_transliterators():
     return {
-        'DEV':  None,  # source is already DEV — pass through
+        'DEV':  None,  # source is already DEV — pass through, ॐ preserved verbatim
         'IAST': Transliterator(from_scheme='DEV', to_scheme='IAST'),
         'HK':   Transliterator(from_scheme='DEV', to_scheme='HK'),
         'VH':   Transliterator(from_scheme='DEV', to_scheme='VH'),
@@ -47,6 +53,7 @@ def _make_transliterators():
 def _transliterate(text: str, T) -> str:
     if T is None:
         return text
+    text = text.replace(_OM_SIGN, _OM_PEDESTRIAN)
     return T.transliterate(text, preserve_anunasika=True)
 
 
