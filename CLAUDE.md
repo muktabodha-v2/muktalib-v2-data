@@ -1,7 +1,24 @@
 # CLAUDE.md
 
 Guidance for Claude Code when working in this repository. See `README.md` for the
-full pipeline and directory layout.
+full pipeline and directory layout, and `../CLAUDE.md` (parent, not version-controlled)
+for how this repo relates to `muktalib-v2-app`.
+
+## Transliteration schemes
+
+Four schemes, used as `content/` subdirectory names, app URL path segments, and ZIP
+directory names in the app:
+- `IAST` — International Alphabet of Sanskrit Transliteration (source/canonical)
+- `DEV` — Devanagari
+- `HK` — Harvard-Kyoto
+- `VH` — Velthuis
+
+All four are pre-transliterated and stored as static HTML fragments under
+`content/DEV|HK|IAST|VH/` — the app serves these as-is for individual text views and
+ZIP downloads, with no on-the-fly conversion. (The app's main index page additionally
+does *live* client-side transliteration for search/display purposes only, via a
+separate JS library — see `muktalib-v2-app/CLAUDE.md`. That does not affect or involve
+this repo's content files.)
 
 ## Promoting a v1 text to the v2 pipeline
 
