@@ -24,7 +24,7 @@ The e-text was prepared by the team of Indology scholars at the IFP, under the s
 
 The project was funded by the Muktabodha Indological Research Institute, India.
 
-©2023 Institut Francais de Pondichery, Muktabodha Indological Research Institute India, Muktabodha Indological Research Institute, USA, All Rights Reserved.               
+©2023 Institut Francais de Pondichery and Muktabodha Indological Research Institute. Released under Creative Commons BY-NC 4.0; please give appropriate credit to both the IFP and Muktabodha Indological Research Institute when using this e-text.
 
 Revision 0: Sept 9, 2025
 
