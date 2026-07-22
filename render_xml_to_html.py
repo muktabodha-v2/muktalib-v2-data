@@ -26,11 +26,7 @@ from pathlib import Path
 from skrutable.transliteration import Transliterator
 from tqdm import tqdm
 
-FOOTER = (
-    '\n\n<span><br /><br /></span><span><br /><br /></span><span><br /><br /></span>'
-    'E-texts may be viewed only online or downloaded for private study.'
-    '<br /><span><br /><br /></span>          </pre>\n     </div>\n</body>\n</html>'
-)
+FOOTER = '\n\n<br /><br /></pre>\n     </div>\n</body>\n</html>'
 
 SCHEMES = ['DEV', 'IAST', 'HK', 'VH']
 
