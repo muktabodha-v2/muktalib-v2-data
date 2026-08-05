@@ -1159,7 +1159,9 @@
         "file_size": 60.4,
         "Traditions": [
             "Late Śaiva Siddhānta"
-        ]
+        ],
+        "Tamil Percent": 1.0,
+        "Tamil Allowed for Validation": true
     },
     "I00039": {
         "Catalog number": "I00039",
@@ -1181,7 +1183,9 @@
         "file_size": 413.5,
         "Traditions": [
             "Late Śaiva Siddhānta"
-        ]
+        ],
+        "Tamil Percent": 2.0,
+        "Tamil Allowed for Validation": true
     },
     "I00040": {
         "Catalog number": "I00040",
@@ -1225,7 +1229,9 @@
         "file_size": 259.0,
         "Traditions": [
             "Late Śaiva Siddhānta"
-        ]
+        ],
+        "Tamil Percent": 0.3,
+        "Tamil Allowed for Validation": true
     },
     "I00042": {
         "Catalog number": "I00042",
@@ -1269,7 +1275,9 @@
         "file_size": 271.2,
         "Traditions": [
             "Late Śaiva Siddhānta"
-        ]
+        ],
+        "Tamil Percent": 0.2,
+        "Tamil Allowed for Validation": true
     },
     "I00044": {
         "Catalog number": "I00044",
@@ -1314,7 +1322,9 @@
         "Traditions": [
             "Śaiva General"
         ],
-        "Genre": "Stotra"
+        "Genre": "Stotra",
+        "Tamil Percent": 0.3,
+        "Tamil Allowed for Validation": true
     },
     "I00046": {
         "Catalog number": "I00046",
@@ -1337,7 +1347,9 @@
         "Traditions": [
             "Late Śaiva Siddhānta"
         ],
-        "Genre": "Stotra"
+        "Genre": "Stotra",
+        "Tamil Percent": 0.2,
+        "Tamil Allowed for Validation": true
     },
     "I00047": {
         "Catalog number": "I00047",
@@ -1360,7 +1372,9 @@
         "Traditions": [
             "Late Śaiva Siddhānta"
         ],
-        "Genre": "Paddhati"
+        "Genre": "Paddhati",
+        "Tamil Percent": 0.02,
+        "Tamil Allowed for Validation": true
     },
     "I00048": {
         "Catalog number": "I00048",
@@ -1451,7 +1465,9 @@
         "Traditions": [
             "Smārta"
         ],
-        "What's New Timeframe": "2026-05-08 - 2026-11-08"
+        "What's New Timeframe": "2026-05-08 - 2026-11-08",
+        "Tamil Percent": 0.01,
+        "Tamil Allowed for Validation": true
     },
     "I00053": {
         "Catalog number": "I00053",
@@ -1468,7 +1484,9 @@
             "Late Śaiva Siddhānta"
         ],
         "Genre": "Scriptural Commentary",
-        "What's New Timeframe": "2026-05-08 - 2026-11-08"
+        "What's New Timeframe": "2026-05-08 - 2026-11-08",
+        "Tamil Percent": 1.0,
+        "Tamil Allowed for Validation": true
     },
     "I00054": {
         "Catalog number": "I00054",
@@ -1501,7 +1519,9 @@
         "Traditions": [
             "Smārta"
         ],
-        "What's New Timeframe": "2026-05-08 - 2026-11-08"
+        "What's New Timeframe": "2026-05-08 - 2026-11-08",
+        "Tamil Percent": 21.4,
+        "Tamil Allowed for Validation": true
     },
     "I00057": {
         "Catalog number": "I00057",
@@ -1518,7 +1538,9 @@
             "Smārta"
         ],
         "Genre": "Stotra",
-        "What's New Timeframe": "2026-05-08 - 2026-11-08"
+        "What's New Timeframe": "2026-05-08 - 2026-11-08",
+        "Tamil Percent": 2.3,
+        "Tamil Allowed for Validation": true
     },
     "I00058": {
         "Catalog number": "I00058",
@@ -1535,7 +1557,9 @@
             "Late Śaiva Siddhānta"
         ],
         "Genre": "Paddhati",
-        "What's New Timeframe": "2026-05-08 - 2026-11-08"
+        "What's New Timeframe": "2026-05-08 - 2026-11-08",
+        "Tamil Percent": 0.2,
+        "Tamil Allowed for Validation": true
     },
     "I00059": {
         "Catalog number": "I00059",
@@ -1552,7 +1576,9 @@
             "Late Śaiva Siddhānta"
         ],
         "Genre": "Paddhati",
-        "What's New Timeframe": "2026-05-08 - 2026-11-08"
+        "What's New Timeframe": "2026-05-08 - 2026-11-08",
+        "Tamil Percent": 0.3,
+        "Tamil Allowed for Validation": true
     },
     "I00060": {
         "Catalog number": "I00060",
@@ -1586,7 +1612,9 @@
         ],
         "Genre": "Paddhati",
         "What's New Timeframe": "2026-05-28 - 2026-11-28",
-        "filename": "I00061 - dIkSAvidhi.htm"
+        "filename": "I00061 - dIkSAvidhi.htm",
+        "Tamil Percent": 82.4,
+        "Tamil Allowed for Validation": true
     },
     "M00001": {
         "Catalog number": "M00001",
