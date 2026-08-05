@@ -1,4 +1,5 @@
-.PHONY: metadata text_data validate validate-next-error \
+.PHONY: metadata text_data seed-txt seed-txt-add-markup seed-metadata \
+        validate validate-next-error \
         validate-next-file-with-errors validate-ngram \
         validate-update-whitelist validate-update-ngram
 
@@ -12,6 +13,25 @@ metadata:
 text_data:
 	python3 utils/render_txt_to_xml.py
 	python3 utils/render_xml_to_html.py
+
+# Seed content/txt_DEV/*.txt from legacy content/DEV/*.htm for the named catalog
+# numbers — a promotion decision, so they must be listed explicitly:
+#   make seed-txt CATALOG="I00036 I00037 M00618"
+# Then, after reviewing and committing, wrap parenthetical English annotations:
+#   make seed-txt-add-markup CATALOG="I00036 I00037"
+# Existing txt_DEV files are never overwritten. See CLAUDE.md for what remains
+# manual afterwards (sigil markup, metadata review, make text_data).
+seed-txt:
+	@test -n "$(CATALOG)" || { echo 'Usage: make seed-txt CATALOG="I00036 I00037"'; exit 1; }
+	python3 utils/seed_txt_dev_from_legacy_dev.py $(CATALOG)
+
+seed-txt-add-markup:
+	@test -n "$(CATALOG)" || { echo 'Usage: make seed-txt-add-markup CATALOG="I00036 I00037"'; exit 1; }
+	python3 utils/seed_txt_dev_from_legacy_dev.py --add-markup $(CATALOG)
+
+# Seed metadata/markdown/*.md for any newly promoted text (safe to run anytime).
+seed-metadata:
+	python3 utils/seed_markdown_from_metadata.py
 
 # Character-level validation of content/txt_DEV/*.txt.
 # Also refreshes "Tamil Percent" in metadata.json on every run.
