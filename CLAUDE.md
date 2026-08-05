@@ -51,10 +51,13 @@ For each catalog number being promoted:
    `<br />  \n          <pre>\n` and the trailing footer — `</pre>` plus the closing
    `</div></body></html>` tags, and any `<span><br /><br /></span>` immediately
    preceding `</pre>`) and writes the remaining Sanskrit content through verbatim —
-   no sigil markup added, no cleanup of known warts (e.g. mojibake `ï»¿` BOM
-   artifacts, inconsistent line-break conventions; those are left for the audit
-   stage below to catch). It skips catalog numbers that already have a
-   `content/txt_DEV/*.txt` file, so it's safe to re-run.
+   no sigil markup added, no cleanup of known content warts (e.g. inconsistent
+   line-break conventions; those are left for the audit stage below to catch).
+   The one exception is a leading UTF-8 BOM, which is stripped: it is an encoding
+   artifact rather than content, and passing it through would make every promoted
+   text fail `make validate` on an invisible character at 1:1. It skips catalog
+   numbers that already have a `content/txt_DEV/*.txt` file, so it's safe to
+   re-run.
 
 2. **Seed `metadata/markdown/<filename>.md`** by running:
 

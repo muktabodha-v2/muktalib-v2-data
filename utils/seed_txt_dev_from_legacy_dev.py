@@ -16,10 +16,13 @@ static)" — inherent transliteration inconsistencies), so there is no
 seed_markdown_from_metadata.py, which is safe to run unconditionally).
 
 The Devanagari content itself is copied through verbatim: no sigil markup
-is added, and no cleanup (e.g. mojibake BOM artifacts, inconsistent line
-breaks) is attempted. Adding sigil markup and running the seeded file
-through the rest of the pipeline (make text_data) is a separate, manual
-step — see CLAUDE.md.
+is added, and no cleanup of content-level warts (e.g. inconsistent line
+breaks) is attempted. The single exception is a leading UTF-8 BOM, which is
+an encoding artifact rather than content and is stripped here — otherwise
+every promoted text would arrive failing validation on an invisible
+character at 1:1. Adding sigil markup and running the seeded file through
+the rest of the pipeline (make text_data) is a separate, manual step — see
+CLAUDE.md.
 
 With --add-markup, instead of seeding from content/DEV, the script
 edits the given catalog numbers' already-seeded content/txt_DEV/*.txt
@@ -49,6 +52,11 @@ _ENGLISH_ANNOTATION_RE = re.compile(r'(?<!<)(\([a-z][^\n]+?\))(?!>)')
 
 
 def strip_wrapper(raw: str, stem: str) -> str:
+    # A leading UTF-8 BOM is an encoding artifact, not content, so it is removed
+    # here rather than left for the audit stage: passing it through would make a
+    # newly seeded text fail validation on an invisible character at 1:1. The
+    # M-series texts promoted in a05b931 all arrived carrying one.
+    raw = raw.lstrip('﻿')
     if not raw.startswith(_PREFIX):
         raise ValueError(f"{stem}: does not start with expected <pre> wrapper")
     body = raw[len(_PREFIX):]
