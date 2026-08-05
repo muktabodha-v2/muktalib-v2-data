@@ -61,7 +61,8 @@ punctuation and digits). This catches mojibake, stray Latin, BOMs, zero-width
 joiners, and non-breaking spaces. The `--ngram` check adds unigram/bigram
 comparison against a baseline, catching legal characters in illegal
 combinations, e.g., a colon standing in for visarga (`ा:`). Findings are
-reported in IAST.
+reported in IAST, with a line and column that match the source file so the
+offending character can be found directly in an editor.
 
 Texts intermixing Devanāgarī Sanskrit and Tamil — the latter using 
 Grantha-supplement letters in the Tamil block, NOT true Grantha Unicode —

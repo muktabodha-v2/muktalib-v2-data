@@ -180,6 +180,31 @@ def strip_structure(content: str) -> str:
     return content
 
 
+def strip_structure_aligned(content: str) -> str:
+    """
+    Same removals as strip_structure, but each removed character is replaced by
+    a space instead of the whole span collapsing to one.
+
+    This keeps every surviving character at its original index, so a violation
+    found here can be reported as a line:column the user can actually navigate
+    to. Newlines inside removed spans are preserved for the same reason.
+    """
+    def blank(m: re.Match) -> str:
+        return ''.join('\n' if c == '\n' else ' ' for c in m.group(0))
+
+    content = _INITIAL_PILLAIYAR_CULI_RE.sub(blank, content)
+    content = _EN_RE.sub(blank, content)
+    content = _SECTION_LINE_RE.sub(blank, content)
+    return content
+
+
+def line_col(content: str, idx: int) -> tuple:
+    """1-indexed (line, column) of idx within content."""
+    line = content.count('\n', 0, idx) + 1
+    col = idx - (content.rfind('\n', 0, idx) + 1) + 1
+    return line, col
+
+
 def prepare(content: str) -> str:
     """Strip structure and NFC-compose, the common front end for every check."""
     return unicodedata.normalize('NFC', strip_structure(content))
@@ -261,15 +286,31 @@ def ch_display(ch: str) -> str:
 
 
 def make_context(content: str, idx: int, T) -> str:
-    """Return an IAST-transliterated context snippet with the offender marked."""
+    """
+    Return an IAST-transliterated context snippet with the offender marked.
+
+    The snippet is clipped to the offender's own line: spilling across newlines
+    turned every report into a wall of "\\n"-escaped neighbouring lines, which
+    made the actual location harder to see rather than easier.
+    """
     k = CONFIG['context_chars']
-    start, end = max(0, idx - k), min(len(content), idx + k + 1)
+    line_start = content.rfind('\n', 0, idx) + 1
+    line_end = content.find('\n', idx)
+    line_end = line_end if line_end != -1 else len(content)
+
+    start = max(line_start, idx - k)
+    end = min(line_end, idx + k + 1)
     before, after = content[start:idx], content[idx + 1:end]
     before, after = to_iast(before, T), to_iast(after, T)
+
     # ►◄ rather than an ASCII marker: the flagged text may itself contain
     # angle brackets, and the marker must stay visually distinct from them.
     snippet = f"{before}►{ch_display(content[idx])}◄{after}"
-    return snippet.replace('\n', '\\n').replace('\t', '\\t')
+    if start > line_start:
+        snippet = '…' + snippet
+    if end < line_end:
+        snippet = snippet + '…'
+    return snippet.replace('\t', '\\t')
 
 
 # ---------------------------------------------------------------------------
@@ -308,17 +349,23 @@ def tamil_stats(prepared: str) -> tuple:
 # Content validation (whitelist)
 # ---------------------------------------------------------------------------
 
-def validate_content(prepared: str, allow_tamil: bool, T) -> tuple:
+def validate_content(aligned: str, allow_tamil: bool, T) -> tuple:
     """
     Returns (valid, errors). Every character outside the allowed inventory is
     an error, grouped by character so a systematic problem reports once with
     examples rather than thousands of times.
+
+    `aligned` must be index-aligned with the original file (see
+    strip_structure_aligned) so violations can be reported as line:column.
+    Legality is judged on the NFC-composed form of each character, but indices
+    stay in the file's own coordinates — composing the whole string would shift
+    them, and the point of these positions is that they match the file on disk.
     """
     allowed = BASE_ALLOWED | TAMIL_ALLOWED if allow_tamil else BASE_ALLOWED
 
     positions = {}
-    for i, ch in enumerate(prepared):
-        if ch not in allowed:
+    for i, ch in enumerate(aligned):
+        if ch not in allowed and unicodedata.normalize('NFC', ch) not in allowed:
             positions.setdefault(ch, []).append(i)
 
     if not positions:
@@ -329,7 +376,11 @@ def validate_content(prepared: str, allow_tamil: bool, T) -> tuple:
         header = f"Illegal character {describe_char(ch, T)} — {len(idxs)}x"
         lines = [header]
         for idx in idxs[:CONFIG['max_reports_per_char']]:
-            lines.append(f"      at {idx}: {make_context(prepared, idx, T)}")
+            line_no, col_no = line_col(aligned, idx)
+            # "12:2" is exactly what PyCharm's Navigate > Line/Column dialog
+            # (⌘L on macOS) accepts, so the position can be pasted straight in.
+            lines.append(f"      {line_no}:{col_no}")
+            lines.append(f"        {make_context(aligned, idx, T)}")
         if len(idxs) > CONFIG['max_reports_per_char']:
             lines.append(f"      ... and {len(idxs) - CONFIG['max_reports_per_char']} more")
         errors.append('\n'.join(lines))
@@ -520,6 +571,10 @@ def main() -> None:
 
     for path in files:
         content = path.read_text(encoding='utf-8')
+        # Two views of the same text: `aligned` keeps original indices for
+        # line:column reporting; `prepared` is NFC-composed for the n-gram
+        # check, where counts matter and positions do not.
+        aligned = strip_structure_aligned(content)
         prepared = prepare(content)
         cat = catalog_number(path)
         record = metadata.get(cat)
@@ -561,7 +616,7 @@ def main() -> None:
         reports.extend(f"  ERROR: {e}" for e in sigil_errors)
         reports.extend(f"  WARNING: {w}" for w in check_normalization(content))
 
-        content_ok, errors = validate_content(prepared, allow_tamil, T)
+        content_ok, errors = validate_content(aligned, allow_tamil, T)
         reports.extend(f"  ERROR: {e}" for e in errors)
 
         if do_ngram and not baseline_empty:
