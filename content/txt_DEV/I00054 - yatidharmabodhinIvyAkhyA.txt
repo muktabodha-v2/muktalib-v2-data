@@ -1,6 +1,6 @@
 <<re-31344>> ॥ यतिधर्मबोधिनिव्याख्या ॥
 
-உ
+<<உ>>
 श्रीसुन्दरगणपतये नमः
 <<<
 dots (...) are used to mention the missing parts/leaf damage/unidentified characters
@@ -11,7 +11,7 @@ mostly 7 lines in each side
 
 ॥ यतिधर्मबोधिनिव्याख्या ॥
 
-உ
+<<உ>>
 श्रीसुन्दरगणपतये नमः
 
 श्रीमहागणपतये नमः

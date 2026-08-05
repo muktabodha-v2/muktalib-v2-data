@@ -2,11 +2,6 @@
     "description": "Character inventory accepted by utils/validate_txt_dev.py. Anything outside this set (plus the Tamil block, when a text is approved for Tamil in metadata.json) is reported as an illegal character. Hand-edit to accept a character permanently, or regenerate with `make validate-update-whitelist` to record what passing texts use.",
     "devanagari": [
         {
-            "char": "ऀ",
-            "cp": "U+0900",
-            "name": "DEVANAGARI SIGN INVERTED CANDRABINDU"
-        },
-        {
             "char": "ँ",
             "cp": "U+0901",
             "name": "DEVANAGARI SIGN CANDRABINDU"
@@ -20,11 +15,6 @@
             "char": "ः",
             "cp": "U+0903",
             "name": "DEVANAGARI SIGN VISARGA"
-        },
-        {
-            "char": "ऄ",
-            "cp": "U+0904",
-            "name": "DEVANAGARI LETTER SHORT A"
         },
         {
             "char": "अ",
@@ -67,11 +57,6 @@
             "name": "DEVANAGARI LETTER VOCALIC L"
         },
         {
-            "char": "ऎ",
-            "cp": "U+090E",
-            "name": "DEVANAGARI LETTER SHORT E"
-        },
-        {
             "char": "ए",
             "cp": "U+090F",
             "name": "DEVANAGARI LETTER E"
@@ -80,11 +65,6 @@
             "char": "ऐ",
             "cp": "U+0910",
             "name": "DEVANAGARI LETTER AI"
-        },
-        {
-            "char": "ऒ",
-            "cp": "U+0912",
-            "name": "DEVANAGARI LETTER SHORT O"
         },
         {
             "char": "ओ",
@@ -197,11 +177,6 @@
             "name": "DEVANAGARI LETTER NA"
         },
         {
-            "char": "ऩ",
-            "cp": "U+0929",
-            "name": "DEVANAGARI LETTER NNNA"
-        },
-        {
             "char": "प",
             "cp": "U+092A",
             "name": "DEVANAGARI LETTER PA"
@@ -237,11 +212,6 @@
             "name": "DEVANAGARI LETTER RA"
         },
         {
-            "char": "ऱ",
-            "cp": "U+0931",
-            "name": "DEVANAGARI LETTER RRA"
-        },
-        {
             "char": "ल",
             "cp": "U+0932",
             "name": "DEVANAGARI LETTER LA"
@@ -250,11 +220,6 @@
             "char": "ळ",
             "cp": "U+0933",
             "name": "DEVANAGARI LETTER LLA"
-        },
-        {
-            "char": "ऴ",
-            "cp": "U+0934",
-            "name": "DEVANAGARI LETTER LLLA"
         },
         {
             "char": "व",
@@ -322,11 +287,6 @@
             "name": "DEVANAGARI VOWEL SIGN VOCALIC RR"
         },
         {
-            "char": "ॆ",
-            "cp": "U+0946",
-            "name": "DEVANAGARI VOWEL SIGN SHORT E"
-        },
-        {
             "char": "े",
             "cp": "U+0947",
             "name": "DEVANAGARI VOWEL SIGN E"
@@ -335,11 +295,6 @@
             "char": "ै",
             "cp": "U+0948",
             "name": "DEVANAGARI VOWEL SIGN AI"
-        },
-        {
-            "char": "ॊ",
-            "cp": "U+094A",
-            "name": "DEVANAGARI VOWEL SIGN SHORT O"
         },
         {
             "char": "ो",
@@ -622,6 +577,16 @@
             "char": "…",
             "cp": "U+2026",
             "name": "HORIZONTAL ELLIPSIS"
+        },
+        {
+          "char": "“",
+          "cp": "U+201C",
+          "name": "LEFT DOUBLE QUOTATION MARK"
+        },
+        {
+          "char": "”",
+          "cp": "U+201D",
+          "name": "RIGHT DOUBLE QUOTATION MARK"
         }
     ]
 }

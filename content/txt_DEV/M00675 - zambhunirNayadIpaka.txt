@@ -1,4 +1,4 @@
-﻿शम्भुनिर्णयदीपिका ।। (शिवानन्दनाथविरचिता)
+शम्भुनिर्णयदीपिका ।। (शिवानन्दनाथविरचिता)
 
 श्रीः
 
@@ -549,8 +549,9 @@
 
 इति । चक्रवत् चक्रावर्तक्रमेणावहतः * * * * * * वने क्रमात् शनैश्शनैः ।
 <<(p.165)>>
-
+<<<
 Transcribed in 1919-1920 from the ms of M. R. Ry. Tippan Namburipad,
 Ponnurekottamana, Perumbavore Travancore state.
 
 Compared with original ms * * 31/05/20
+>>>
