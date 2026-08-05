@@ -49,11 +49,13 @@ and character combinations.
 
 ```bash
 make validate               # character whitelist check (errors, exits non-zero)
+make validate-next          # ... stopping at the first failing text
 make validate-ngram         # ... plus n-gram check (advisory)
 make validate-update-ngram  # record n-gram counts from passing texts
 ```
 
-All angle-bracket spans and lines are removed first. Every character that
+All angle-bracket spans and lines are removed first, as is a file-initial
+piḷḷaiyār cuḻi (உ, the scribal invocation mark to Gaṇeśa). Every character that
 survives must be in the allowed inventory (Devanagari proper, plus attested
 punctuation and digits). This catches mojibake, stray Latin, BOMs, zero-width
 joiners, and non-breaking spaces. The `--ngram` check adds unigram/bigram

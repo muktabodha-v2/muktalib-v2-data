@@ -1,4 +1,4 @@
-.PHONY: metadata text_data validate validate-ngram validate-update-ngram
+.PHONY: metadata text_data validate validate-next validate-ngram validate-update-ngram
 
 metadata:
 	python3 utils/render_md_to_json.py
@@ -15,6 +15,10 @@ text_data:
 # Also refreshes "Tamil Percent" in metadata.json on every run.
 validate:
 	python3 utils/validate_txt_dev.py
+
+# Same, but stop at the first failing text — for working through them one by one.
+validate-next:
+	python3 utils/validate_txt_dev.py --first-failure
 
 # Additionally check n-grams against reference_ngrams_txt_dev.json (advisory).
 validate-ngram:

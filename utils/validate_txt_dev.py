@@ -7,8 +7,9 @@ Character-level validation for content/txt_DEV/*.txt.
 Modelled on hansel-data/utils/validation/txt/validate.py, but with the
 structural component reduced to near-nothing: this repo's sigil markup carries
 no nesting rules worth enforcing here. Sigil-delimited English is simply
-*removed* (`<<...>>`, `<<<...>>>`, and standalone `<Title>` section lines), and
-everything that survives is checked as Sanskrit.
+*removed* (`<<...>>`, `<<<...>>>`, and standalone `<Title>` section lines),
+along with a file-initial piḷḷaiyār cuḻi, and everything that survives is
+checked as Sanskrit.
 
 The whitelist check is the irreducible default and always runs. Adding
 --ngram additionally checks unigrams/bigrams against a statistical baseline,
@@ -151,15 +152,29 @@ def is_tamil(ch: str) -> bool:
 _EN_RE = re.compile(r'<<<.*?>>>|<<.*?>>', re.DOTALL)
 _SECTION_LINE_RE = re.compile(r'^[ \t]*<[^<>\n]+>[ \t]*$', re.MULTILINE)
 
+# Piḷḷaiyār cuḻi (பிள்ளையார் சுழி): the invocation-to-Gaṇeśa mark a scribe
+# writes before beginning a manuscript. It is a scribal glyph rather than a
+# word, and has no codepoint of its own, so it is transcribed as the letter உ.
+# At the head of a file it is markup, not Tamil-language content — strip it
+# like any other sigil, so a text carrying only this mark is not misreported
+# as containing Tamil. Mid-file occurrences (section openings) are left alone.
+# \A anchors this to the head of the file, so Tamil words beginning in உ are
+# untouched anywhere else. The trailing lookahead only requires the mark to
+# stand alone, covering the remaining corner case of a text whose very first
+# word happens to be Tamil.
+_PILLAIYAR_CULI = 'உ'
+_INITIAL_PILLAIYAR_CULI_RE = re.compile(rf'\A[\s﻿]*{_PILLAIYAR_CULI}(?=\s|\Z)')
+
 
 def strip_structure(content: str) -> str:
     """
-    Remove sigil-delimited English and standalone <Title> section lines,
-    leaving only material that should be pure Sanskrit.
+    Remove sigil-delimited English, standalone <Title> section lines, and a
+    file-initial piḷḷaiyār cuḻi, leaving only material that should be Sanskrit.
 
     Replaced with a single space rather than deleted outright, so that the
     n-gram check does not fuse characters that were never adjacent.
     """
+    content = _INITIAL_PILLAIYAR_CULI_RE.sub(' ', content)
     content = _EN_RE.sub(' ', content)
     content = _SECTION_LINE_RE.sub(' ', content)
     return content
@@ -462,6 +477,8 @@ def main() -> None:
     parser.add_argument('-i', '--input-filepath', help='Validate a single .txt file')
     parser.add_argument('--ngram', action='store_true',
                         help='Also check n-grams against the statistical baseline')
+    parser.add_argument('--first-failure', action='store_true',
+                        help='Stop after the first failing text')
     parser.add_argument('--update-ngram', action='store_true',
                         help='Fold current counts into the n-gram baseline (implies --ngram)')
     parser.add_argument('-v', '--verbose', action='store_true',
@@ -469,6 +486,13 @@ def main() -> None:
     args = parser.parse_args()
 
     do_ngram = args.ngram or args.update_ngram
+
+    # A partial scan has not seen every passing text, so recording a baseline
+    # from it would silently under-count. Refuse rather than write a bad one.
+    if args.update_ngram and args.first_failure:
+        print("ERROR: --update-ngram cannot be combined with --first-failure "
+              "(the baseline would be built from a partial scan).")
+        sys.exit(2)
 
     root = Path(args.root).resolve()
     ref_path = root / CONFIG['reference_ngrams_filename']
@@ -553,6 +577,13 @@ def main() -> None:
             print('\n'.join(reports))
         elif args.verbose:
             print(f"{path.name}: OK")
+
+        # Stop at the first failing text, for working through them one by one.
+        # Measurements taken so far are still persisted below.
+        if not ok and args.first_failure:
+            remaining = len(files) - files.index(path) - 1
+            print(f"\nStopping at first failure ({remaining} file(s) not yet checked).")
+            break
 
     # --- Loud, separate alert for unaccounted-for Tamil ---
     if tamil_alerts:
