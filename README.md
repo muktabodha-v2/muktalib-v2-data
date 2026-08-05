@@ -71,7 +71,9 @@ offending character can be found directly in an editor.
 The two `validate-next-*` targets are for working through the corpus one fix at
 a time: `-error` reports a single error and stops, `-file-with-errors` reports
 everything wrong with the first failing text. Both omit the corpus-wide Tamil
-summary, though they still record `Tamil Percent`.
+summary. Neither writes to `metadata.json` — nor does `-i` on a single file:
+only a full `make validate` has seen every text, and so only it may update the
+Tamil fields.
 
 Texts intermixing Devanāgarī Sanskrit and Tamil — the latter using 
 Grantha-supplement letters in the Tamil block, NOT true Grantha Unicode —

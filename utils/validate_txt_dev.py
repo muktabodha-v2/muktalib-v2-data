@@ -248,20 +248,43 @@ def prepare(content: str) -> str:
     return unicodedata.normalize('NFC', strip_structure(content))
 
 
-def check_unbalanced_sigils(content: str) -> list:
+def check_unbalanced_sigils(content: str, T=None) -> list:
     """
     The one structural check worth keeping: unbalanced English sigils, which
     would silently swallow (or fail to strip) large spans of text and so
     invalidate the character check that follows.
+
+    Matched pairs are blanked rather than deleted, so whatever is left keeps its
+    original index and each stray sigil can be reported as a line:column.
     """
     errors = []
-    stripped = _EN_RE.sub('', content)
+    # Blank out well-formed pairs, preserving length and newlines.
+    remaining = _EN_RE.sub(
+        lambda m: ''.join('\n' if c == '\n' else ' ' for c in m.group(0)), content
+    )
+
+    # Longest first: a stray '<<<' must not be counted as a '<<' as well. Each
+    # hit is blanked once found, so it is reported under one label only.
     for stray, label in (('>>>', 'block English'), ('<<<', 'block English'),
                          ('>>', 'inline English'), ('<<', 'inline English')):
-        if stray in stripped:
-            n = stripped.count(stray)
-            errors.append(f"Unbalanced {label} sigil {stray!r} ({n}x) — English may not be stripped correctly")
-            stripped = stripped.replace(stray, '')
+        hits = []
+        start = 0
+        while True:
+            i = remaining.find(stray, start)
+            if i == -1:
+                break
+            hits.append(i)
+            remaining = remaining[:i] + ' ' * len(stray) + remaining[i + len(stray):]
+            start = i + len(stray)
+        for i in hits:
+            line_no, col_no = line_col(content, i)
+            detail = f"      {line_no}:{col_no}"
+            if T is not None:
+                detail += f"\n        {make_context(content, i, T)}"
+            errors.append(
+                f"Unbalanced {label} sigil {stray!r} — English may not be "
+                f"stripped correctly\n{detail}"
+            )
     return errors
 
 
@@ -681,7 +704,7 @@ def main() -> None:
                     metadata_dirty = True
                     tamil_removals.add(cat)
 
-        sigil_errors = check_unbalanced_sigils(content)
+        sigil_errors = check_unbalanced_sigils(content, T)
         content_ok, errors = validate_content(
             aligned, base_allowed, allow_tamil, T, first_only=args.first_error
         )
@@ -714,7 +737,7 @@ def main() -> None:
             print(f"{path.name}: OK")
 
         # Stop at the first failing text, for working through them one by one.
-        # Measurements taken so far are still persisted below.
+        # Nothing is written to metadata.json in this mode — see below.
         if not ok and stop_early:
             remaining = len(files) - files.index(path) - 1
             print(f"\nStopping ({remaining} file(s) not yet checked).")
@@ -742,7 +765,16 @@ def main() -> None:
         print('!' * 72)
 
     # --- Persist measurements ---
-    if metadata_dirty:
+    #
+    # Only a run that scanned the whole corpus may write metadata.json. A
+    # partial run (--first-error, --first-file-with-errors, or -i) has measured
+    # just the files it reached, so writing would record a lopsided snapshot —
+    # and, worse, the no-Tamil branch would strip fields from entries whose
+    # texts were never examined, silently discarding hand-set approvals.
+    # These modes are for reading errors, not for updating state.
+    partial_run = stop_early or bool(args.input_filepath)
+
+    if metadata_dirty and not partial_run:
         save_metadata(root, metadata)
         print(f"\nUpdated \"{TAMIL_PERCENT_FIELD}\" in metadata.json.")
         if tamil_removals:
