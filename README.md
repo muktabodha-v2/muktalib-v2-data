@@ -12,13 +12,14 @@ This repository's files were initially scraped from the v1 site, but are becomin
 muktalib-v2-data/
 ├── content/
 │   ├── txt_DEV/    # Canonical source: Devanagari plain text with markup sigils
-│   ├── xml_DEV/    # Intermediate: structured XML (ephemeral output of render_txt_to_xml.py)
+│   ├── xml_DEV/    # Intermediate: structured XML (ephemeral output of utils/render_txt_to_xml.py)
 │   ├── DEV/        # Devanagari HTML fragments   ↑
-│   ├── HK/         # Harvard-Kyoto HTML fragments  | output of render_xml_to_html.py
+│   ├── HK/         # Harvard-Kyoto HTML fragments  | output of utils/render_xml_to_html.py
 │   ├── IAST/       # IAST HTML fragments            |
 │   └── VH/         # Velthuis HTML fragments      ↓
 ├── descriptions/   # JSON descriptions of genres, traditions, and the library
 ├── metadata/       # Per-text HTML header fragments
+├── utils/          # All pipeline, seeding, and validation scripts
 ├── metadata.json   # Master index of all texts
 └── VERSION         # Datestamp; bump this to invalidate the app's ZIP cache
 ```
@@ -28,9 +29,9 @@ muktalib-v2-data/
 V2 texts flow through a two-stage pipeline:
 
 ```
-txt_DEV/*.txt  →  render_txt_to_xml.py  →  xml_DEV/*.xml
-                                                 ↓
-               DEV/ HK/ IAST/ VH/  ←  render_xml_to_html.py
+txt_DEV/*.txt  →  utils/render_txt_to_xml.py  →  xml_DEV/*.xml
+                                                       ↓
+               DEV/ HK/ IAST/ VH/  ←  utils/render_xml_to_html.py
 ```
 
 Run both stages with:
@@ -43,8 +44,8 @@ The XML stage tokenizes source text into Sanskrit runs, English spans (`<<...>>`
 
 ### Validating `txt_DEV` sources
 
-`validate_txt_dev.py` checks `content/txt_DEV/*.txt` for illegal characters and
-character combinations.
+`utils/validate_txt_dev.py` checks `content/txt_DEV/*.txt` for illegal characters
+and character combinations.
 
 ```bash
 make validate               # character whitelist check (errors, exits non-zero)
@@ -93,7 +94,7 @@ Two strata:
 
 **V1 (legacy, static):** `DEV/`, `HK/`, `IAST/`, `VH/` were each independently scraped from v1 and are not derived from one another. Not actively maintained due to inherent transliteration inconsistencies in the source data. Therefore, if needed, edit `.htm` files in each scheme directory directly; changes do not propagate between schemes.
 
-To part of the audit process to understand a text on the way to promoting it to v2, prepare a `txt_DEV` source and run `render_txt_to_audit_html.py` to overwrite the four scheme directories. The output will not be correct (English spans are mangled, no XML markup awareness), but diffing it against the original reveals transliteration disagreements between the old v1 system and skrutable, and inconsistencies in the old system's handling of asterisk-prefixed lines. After making use of these insights, add the sigil markup and run it through `make text_data` instead.
+To part of the audit process to understand a text on the way to promoting it to v2, prepare a `txt_DEV` source and run `utils/render_txt_to_audit_html.py` to overwrite the four scheme directories. The output will not be correct (English spans are mangled, no XML markup awareness), but diffing it against the original reveals transliteration disagreements between the old v1 system and skrutable, and inconsistencies in the old system's handling of asterisk-prefixed lines. After making use of these insights, add the sigil markup and run it through `make text_data` instead.
 
 Content files are HTML fragments. The app makes two minor transformations at serve time:
 - **Web viewing:** `<pre>` tags replaced by `<p>`/`<br>` for responsive layout.

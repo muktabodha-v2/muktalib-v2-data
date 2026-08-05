@@ -10,7 +10,7 @@ Sigil markup is preserved verbatim, including the angle brackets:
   <Title>      Section marker       → title text transliterated, brackets kept
 
 Usage:
-  python render_txt_dev_to_txt_hk.py --input input.txt --output output.txt
+  python utils/render_txt_dev_to_txt_hk.py --input input.txt --output output.txt
 """
 
 import argparse

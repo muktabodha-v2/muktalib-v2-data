@@ -31,8 +31,8 @@ same catalog numbers, review the diff in your editor, adjust as
 needed, and commit again.
 
 Usage:
-  python seed_txt_dev_from_legacy_dev.py I00036 I00037 ... M00618
-  python seed_txt_dev_from_legacy_dev.py --add-markup I00036 I00037 ... M00618
+  python utils/seed_txt_dev_from_legacy_dev.py I00036 I00037 ... M00618
+  python utils/seed_txt_dev_from_legacy_dev.py --add-markup I00036 I00037 ... M00618
 """
 
 import argparse

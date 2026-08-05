@@ -44,10 +44,10 @@ into reference_ngrams_txt_dev.json only when explicitly asked, and learns only
 from texts that pass, so a failing text's defects never become "familiar".
 
 Usage:
-  python validate_txt_dev.py                       # validate all files
-  python validate_txt_dev.py -i "content/txt_DEV/M00673 - ....txt"
-  python validate_txt_dev.py --ngram               # + n-gram check
-  python validate_txt_dev.py --ngram --update-ngram
+  python utils/validate_txt_dev.py                       # validate all files
+  python utils/validate_txt_dev.py -i "content/txt_DEV/M00673 - ....txt"
+  python utils/validate_txt_dev.py --ngram               # + n-gram check
+  python utils/validate_txt_dev.py --ngram --update-ngram
 """
 
 import argparse

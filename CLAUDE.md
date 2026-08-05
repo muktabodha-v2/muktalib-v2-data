@@ -25,7 +25,7 @@ this repo's content files.)
 Some catalog numbers (e.g. `I00036`–`I00043`, `M00618`) exist only in the legacy,
 per-scheme `content/DEV|HK|IAST|VH/*.htm` strata (independently scraped from v1, not
 derived from one another — see README "V1 (legacy, static)"). Promoting one of these
-into the v2 pipeline (`txt_DEV` → `render_txt_to_xml.py` → `render_xml_to_html.py`,
+into the v2 pipeline (`txt_DEV` → `utils/render_txt_to_xml.py` → `utils/render_xml_to_html.py`,
 see README "Pipeline") happens in stages. This section covers only the **first,
 mechanical stage**: seeding the two files the pipeline needs as inputs. It does NOT
 by itself produce sigil-marked source or filled-in metadata — see "Full promotion"
@@ -39,7 +39,7 @@ For each catalog number being promoted:
    by running:
 
    ```bash
-   python seed_txt_dev_from_legacy_dev.py I00036 I00037 ... M00618
+   python utils/seed_txt_dev_from_legacy_dev.py I00036 I00037 ... M00618
    ```
 
    passing the exact catalog number(s) being promoted, explicitly, as arguments.
@@ -59,7 +59,7 @@ For each catalog number being promoted:
 2. **Seed `metadata/markdown/<filename>.md`** by running:
 
    ```bash
-   python seed_markdown_from_metadata.py
+   python utils/seed_markdown_from_metadata.py
    ```
 
    This script scans `content/txt_DEV/*.txt` for any file with no corresponding
@@ -85,18 +85,18 @@ entry additionally requires, per the README's "Adding or Updating Texts" /
 1. Add sigil markup (`<<...>>` inline English, `<<<...>>>` block English, `<Title>`
    section markers) to the seeded `txt_DEV` file — it starts as plain Devanagari with
    none of this markup.
-2. Optionally run `render_txt_to_audit_html.py` first and diff its output against
+2. Optionally run `utils/render_txt_to_audit_html.py` first and diff its output against
    the original `content/DEV|HK|IAST|VH/` files to surface transliteration
    disagreements and old-system quirks (asterisk-prefixed lines, etc.) before
    finalizing the sigil markup.
 3. Review/complete the seeded `metadata/markdown/<filename>.md` (fill in anything
    missing, e.g. `Genre`, `Author`, `Traditions` if absent from the v1 record) and
-   run `render_md_to_html.py` to regenerate the `metadata/<filename>.htm` header
+   run `utils/render_md_to_html.py` to regenerate the `metadata/<filename>.htm` header
    fragment.
-4. Run `make text_data` (or `render_txt_to_xml.py` + `render_xml_to_html.py`) to
+4. Run `make text_data` (or `utils/render_txt_to_xml.py` + `utils/render_xml_to_html.py`) to
    regenerate `xml_DEV/` and all four `content/<scheme>/` HTML outputs from the
    sigil-marked source, replacing the old legacy `.htm` files with pipeline output.
-5. Run `make metadata` (or `render_md_to_json.py`) to sync the reviewed markdown back
+5. Run `make metadata` (or `utils/render_md_to_json.py`) to sync the reviewed markdown back
    into `metadata.json` and validate it.
 6. Bump `VERSION`.
 
