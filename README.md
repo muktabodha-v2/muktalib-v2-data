@@ -48,21 +48,30 @@ The XML stage tokenizes source text into Sanskrit runs, English spans (`<<...>>`
 and character combinations.
 
 ```bash
-make validate               # character whitelist check (errors, exits non-zero)
-make validate-next          # ... stopping at the first failing text
-make validate-ngram         # ... plus n-gram check (advisory)
-make validate-update-ngram  # record n-gram counts from passing texts
+make validate                          # character whitelist check (errors, exits non-zero)
+make validate-next-error               # ... stopping at the very first error
+make validate-next-file-with-errors    # ... stopping after the first failing text
+make validate-ngram                    # ... plus n-gram check (advisory)
+make validate-update-whitelist         # rewrite the whitelist from passing texts
+make validate-update-ngram             # record n-gram counts from passing texts
 ```
 
 All angle-bracket spans and lines are removed first, as is a file-initial
 piḷḷaiyār cuḻi (உ, the scribal invocation mark to Gaṇeśa). Every character that
-survives must be in the allowed inventory (Devanagari proper, plus attested
-punctuation and digits). This catches mojibake, stray Latin, BOMs, zero-width
+survives must be in the allowed inventory, which lives in
+`whitelist_txt_dev.json` — Devanagari proper in one group, attested punctuation
+and digits in another. Edit that file to accept or reject a character; the
+script is never the place to change what the corpus allows. This catches mojibake, stray Latin, BOMs, zero-width
 joiners, and non-breaking spaces. The `--ngram` check adds unigram/bigram
 comparison against a baseline, catching legal characters in illegal
 combinations, e.g., a colon standing in for visarga (`ा:`). Findings are
 reported in IAST, with a line and column that match the source file so the
 offending character can be found directly in an editor.
+
+The two `validate-next-*` targets are for working through the corpus one fix at
+a time: `-error` reports a single error and stops, `-file-with-errors` reports
+everything wrong with the first failing text. Both omit the corpus-wide Tamil
+summary, though they still record `Tamil Percent`.
 
 Texts intermixing Devanāgarī Sanskrit and Tamil — the latter using 
 Grantha-supplement letters in the Tamil block, NOT true Grantha Unicode —
@@ -71,8 +80,12 @@ The validator records `Tamil Percent` on every run,
 and a human-controlled boolean `Tamil Allowed for Validation` permits texts to validate despite Tamil content.
 Both metadata fields are removed automatically once a text has no Tamil at all.
 
-The n-gram baseline (`reference_ngrams_txt_dev.json`) is written only by the
-`-update-` target above, and learns only from texts that pass.
+Both `-update-` targets are optional and learn only from texts that pass, so a
+failing text's defects are never accepted as normal. `validate-update-whitelist`
+adds any characters passing texts use that the whitelist lacks; it never removes
+entries, since the whitelist encodes what is permitted rather than what the
+corpus happens to contain today. The n-gram baseline
+(`reference_ngrams_txt_dev.json`) is not committed.
 
 ### Future direction
 

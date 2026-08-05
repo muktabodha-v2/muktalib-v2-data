@@ -1,4 +1,6 @@
-.PHONY: metadata text_data validate validate-next validate-ngram validate-update-ngram
+.PHONY: metadata text_data validate validate-next-error \
+        validate-next-file-with-errors validate-ngram \
+        validate-update-whitelist validate-update-ngram
 
 metadata:
 	python3 utils/render_md_to_json.py
@@ -16,13 +18,22 @@ text_data:
 validate:
 	python3 utils/validate_txt_dev.py
 
-# Same, but stop at the first failing text — for working through them one by one.
-validate-next:
-	python3 utils/validate_txt_dev.py --first-failure
+# Stop at the very first error, reporting only that one.
+validate-next-error:
+	python3 utils/validate_txt_dev.py --first-error
+
+# Stop at the first failing text, reporting all of its errors.
+validate-next-file-with-errors:
+	python3 utils/validate_txt_dev.py --first-file-with-errors
 
 # Additionally check n-grams against reference_ngrams_txt_dev.json (advisory).
 validate-ngram:
 	python3 utils/validate_txt_dev.py --ngram
+
+# Rewrite whitelist_txt_dev.json from the characters used by passing texts.
+# Optional: the whitelist is normally hand-edited. Review the diff afterwards.
+validate-update-whitelist:
+	python3 utils/validate_txt_dev.py --update-whitelist
 
 # Fold current counts into the n-gram baseline (passing texts only).
 # Run only after addressing outstanding findings.

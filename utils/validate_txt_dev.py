@@ -47,6 +47,8 @@ from texts that pass, so a failing text's defects never become "familiar".
 Usage:
   python utils/validate_txt_dev.py                       # validate all files
   python utils/validate_txt_dev.py -i "content/txt_DEV/M00673 - ....txt"
+  python utils/validate_txt_dev.py --first-error         # one error, then stop
+  python utils/validate_txt_dev.py --first-file-with-errors
   python utils/validate_txt_dev.py --ngram               # + n-gram check
   python utils/validate_txt_dev.py --ngram --update-ngram
 """
@@ -70,6 +72,7 @@ from skrutable.transliteration import Transliterator
 CONFIG = {
     'max_ngram_size': 2,          # unigrams and bigrams
     'reference_ngrams_filename': 'reference_ngrams_txt_dev.json',
+    'whitelist_filename': 'whitelist_txt_dev.json',
     'residuals_ranking_k': 10,
     'residual_threshold': 100,
     'context_chars': 30,          # context shown either side of a violation
@@ -90,58 +93,93 @@ _OM_PEDESTRIAN = 'ओं'
 # Allowed character inventory
 # ---------------------------------------------------------------------------
 
-# Devanagari proper. The block runs U+0900–U+097F, but not all of it is
-# legitimate here: the nukta-composed letters (क़ ख़ ग़ ज़ ड़ ढ़ फ़ य़, U+0958–U+095F)
-# are Perso-Arabic borrowings with no place in this corpus, and the bare nukta
-# U+093C likewise. Those are deliberately excluded so they get flagged.
-DEVANAGARI_ALLOWED = (
-    '\u0900\u0901\u0902\u0903'              # inverted candrabindu, candrabindu, anusvara, visarga
-    '\u0904\u0905\u0906\u0907\u0908\u0909\u090A\u090B\u090C'
-    '\u090E\u090F\u0910'                    # short e, e, ai
-    '\u0912\u0913\u0914'                    # short o, o, au
-    '\u0915\u0916\u0917\u0918\u0919'
-    '\u091A\u091B\u091C\u091D\u091E'
-    '\u091F\u0920\u0921\u0922\u0923'
-    '\u0924\u0925\u0926\u0927\u0928\u0929'
-    '\u092A\u092B\u092C\u092D\u092E'
-    '\u092F\u0930\u0931\u0932\u0933\u0934\u0935'
-    '\u0936\u0937\u0938\u0939'
-    '\u093D'                                # avagraha
-    '\u093E\u093F\u0940\u0941\u0942\u0943\u0944'
-    '\u0946\u0947\u0948'                    # short e, e, ai signs
-    '\u094A\u094B\u094C'                    # short o, o, au signs
-    '\u094D'                                # virama
-    '\u0950'                                # OM
-    '\u0960\u0961\u0962\u0963'              # vocalic RR/LL letters and signs
-    '\u0964\u0965'                          # danda, double danda
-    '\u0966\u0967\u0968\u0969\u096A\u096B\u096C\u096D\u096E\u096F'  # digits
-)
-
-# Punctuation, digits and whitespace that legitimately appear in the sources.
-# Derived from a survey of the current corpus; each entry is attested and
-# meaningful (editorial parentheses, asterisked variants, verse numbering,
-# ranges, ellipses, and the pipe used as an ASCII danda).
-COMMON_ALLOWED = (
-    ' \t\n'
-    '0123456789'
-    '.,;:?!'
-    '()[]{}'
-    "-'\""
-    '*/+='
-    '|'         # ASCII stand-in for danda
-    '\u2013'    # en dash
-    '\u2014'    # em dash
-    '\u2026'    # horizontal ellipsis
-)
+# The accepted inventory lives in whitelist_txt_dev.json, NOT in this file:
+# it is reviewable data, and changing what the corpus accepts should be a data
+# edit with a readable diff, never a code edit.
+#
+# Two hand-editable groups:
+#   "devanagari"  Devanagari proper. The block runs U+0900-U+097F, but not all
+#                 of it belongs here - the nukta-composed letters
+#                 (U+0958-U+095F) are Perso-Arabic borrowings with no place in
+#                 this corpus, and the bare nukta U+093C likewise, so they are
+#                 omitted and get flagged.
+#   "common"      Punctuation, digits and whitespace attested in the sources
+#                 (editorial parentheses, asterisked variants, verse numbering,
+#                 ranges, ellipses, and the pipe used as an ASCII danda).
+#
+# The Tamil block is not part of the whitelist; it is approved per text in
+# metadata.json. The whitelist is only ever rewritten by --update-whitelist,
+# never as a side effect of validating.
 
 TAMIL_RANGE = (0x0B80, 0x0BFF)
-
-BASE_ALLOWED = set(DEVANAGARI_ALLOWED) | set(COMMON_ALLOWED)
 TAMIL_ALLOWED = {chr(cp) for cp in range(TAMIL_RANGE[0], TAMIL_RANGE[1] + 1)}
+
+WHITELIST_GROUPS = ('devanagari', 'common')
+WHITESPACE_NAMES = {' ': 'SPACE', '\t': 'TAB', '\n': 'LINE FEED'}
+
+WHITELIST_DESCRIPTION = (
+    'Character inventory accepted by utils/validate_txt_dev.py. Anything '
+    'outside this set is reported as an illegal character; the Tamil block is '
+    'handled separately, per text, via metadata.json. Hand-edit to accept or '
+    'reject a character, or regenerate with `make validate-update-whitelist` '
+    'to record the characters used by texts that currently pass.'
+)
 
 
 def is_tamil(ch: str) -> bool:
     return TAMIL_RANGE[0] <= ord(ch) <= TAMIL_RANGE[1]
+
+
+def load_whitelist(path: Path) -> set:
+    """
+    Load the accepted character inventory.
+
+    A missing or empty whitelist is fatal: validating against an empty set
+    would flag every character in every text, which is worse than not running.
+    """
+    try:
+        data = json.loads(path.read_text(encoding='utf-8'))
+    except FileNotFoundError:
+        print(f"ERROR: whitelist not found: {path}\n"
+              f"       Restore it from git, or regenerate it with "
+              f"`make validate-update-whitelist`.")
+        sys.exit(2)
+    allowed = set()
+    for group in WHITELIST_GROUPS:
+        for item in data.get(group, []):
+            allowed.add(item['char'] if isinstance(item, dict) else item)
+    if not allowed:
+        print(f"ERROR: whitelist {path.name} lists no characters.")
+        sys.exit(2)
+    return allowed
+
+
+def whitelist_entry(ch: str) -> dict:
+    """One whitelist record: the character, its codepoint, and its name. The
+    codepoint and name are for human review; only 'char' is read back."""
+    try:
+        name = unicodedata.name(ch)
+    except ValueError:
+        name = WHITESPACE_NAMES.get(ch, '<unnamed>')
+    return {'char': ch, 'cp': f'U+{ord(ch):04X}', 'name': name}
+
+
+def save_whitelist(path: Path, allowed: set) -> None:
+    """Rewrite the whitelist, split into its two groups and sorted by codepoint
+    so the diff stays stable across runs."""
+    def is_dev(c):
+        return 0x0900 <= ord(c) <= 0x097F
+
+    dev = sorted((c for c in allowed if is_dev(c)), key=ord)
+    common = sorted((c for c in allowed if not is_dev(c)), key=ord)
+    payload = {
+        'description': WHITELIST_DESCRIPTION,
+        'devanagari': [whitelist_entry(c) for c in dev],
+        'common': [whitelist_entry(c) for c in common],
+    }
+    path.write_text(
+        json.dumps(payload, ensure_ascii=False, indent=4) + '\n', encoding='utf-8'
+    )
 
 
 # ---------------------------------------------------------------------------
@@ -227,7 +265,7 @@ def check_unbalanced_sigils(content: str) -> list:
     return errors
 
 
-def check_normalization(content: str) -> list:
+def check_normalization(content: str, allowed: set) -> list:
     """
     Report NFC-normalization drift.
 
@@ -241,7 +279,7 @@ def check_normalization(content: str) -> list:
     if content != unicodedata.normalize('NFC', content):
         decomposed = sorted({
             ch for ch in content
-            if unicodedata.combining(ch) and ch not in DEVANAGARI_ALLOWED
+            if unicodedata.combining(ch) and ch not in allowed
         })
         detail = ', '.join(describe_char(c) for c in decomposed)
         warnings.append(
@@ -349,7 +387,8 @@ def tamil_stats(prepared: str) -> tuple:
 # Content validation (whitelist)
 # ---------------------------------------------------------------------------
 
-def validate_content(aligned: str, allow_tamil: bool, T) -> tuple:
+def validate_content(aligned: str, base_allowed: set, allow_tamil: bool, T,
+                     first_only: bool = False) -> tuple:
     """
     Returns (valid, errors). Every character outside the allowed inventory is
     an error, grouped by character so a systematic problem reports once with
@@ -361,7 +400,7 @@ def validate_content(aligned: str, allow_tamil: bool, T) -> tuple:
     stay in the file's own coordinates — composing the whole string would shift
     them, and the point of these positions is that they match the file on disk.
     """
-    allowed = BASE_ALLOWED | TAMIL_ALLOWED if allow_tamil else BASE_ALLOWED
+    allowed = base_allowed | TAMIL_ALLOWED if allow_tamil else base_allowed
 
     positions = {}
     for i, ch in enumerate(aligned):
@@ -370,6 +409,19 @@ def validate_content(aligned: str, allow_tamil: bool, T) -> tuple:
 
     if not positions:
         return True, []
+
+    # Normally the most frequent character first, so a systematic problem leads.
+    # For a single error, the earliest position is what you want: it is the one
+    # to go fix next.
+    if first_only:
+        ch = min(positions, key=lambda c: positions[c][0])
+        idx = positions[ch][0]
+        line_no, col_no = line_col(aligned, idx)
+        return False, [
+            f"Illegal character {describe_char(ch, T)}\n"
+            f"      {line_no}:{col_no}\n"
+            f"        {make_context(aligned, idx, T)}"
+        ]
 
     errors = []
     for ch, idxs in sorted(positions.items(), key=lambda kv: -len(kv[1])):
@@ -528,8 +580,12 @@ def main() -> None:
     parser.add_argument('-i', '--input-filepath', help='Validate a single .txt file')
     parser.add_argument('--ngram', action='store_true',
                         help='Also check n-grams against the statistical baseline')
-    parser.add_argument('--first-failure', action='store_true',
-                        help='Stop after the first failing text')
+    parser.add_argument('--first-file-with-errors', action='store_true',
+                        help='Stop after the first failing text, reporting all its errors')
+    parser.add_argument('--first-error', action='store_true',
+                        help='Stop at the very first error, reporting only that one')
+    parser.add_argument('--update-whitelist', action='store_true',
+                        help='Rewrite the character whitelist from texts that pass')
     parser.add_argument('--update-ngram', action='store_true',
                         help='Fold current counts into the n-gram baseline (implies --ngram)')
     parser.add_argument('-v', '--verbose', action='store_true',
@@ -538,18 +594,31 @@ def main() -> None:
 
     do_ngram = args.ngram or args.update_ngram
 
+    # Stopping at the first error necessarily stops at the first failing file.
+    stop_early = args.first_file_with_errors or args.first_error
+
     # A partial scan has not seen every passing text, so recording a baseline
     # from it would silently under-count. Refuse rather than write a bad one.
-    if args.update_ngram and args.first_failure:
-        print("ERROR: --update-ngram cannot be combined with --first-failure "
-              "(the baseline would be built from a partial scan).")
+    if args.update_ngram and stop_early:
+        print("ERROR: --update-ngram cannot be combined with --first-error or "
+              "--first-file-with-errors (the baseline would be built from a "
+              "partial scan).")
+        sys.exit(2)
+
+    if args.update_whitelist and (stop_early or args.input_filepath):
+        print("ERROR: --update-whitelist needs a full run; it cannot be combined "
+              "with --first-error, --first-file-with-errors or -i (the whitelist "
+              "would be rewritten from a partial scan, dropping characters the "
+              "other texts use).")
         sys.exit(2)
 
     root = Path(args.root).resolve()
     ref_path = root / CONFIG['reference_ngrams_filename']
+    whitelist_path = root / CONFIG['whitelist_filename']
 
     files = gather_files(root, args.input_filepath)
     metadata = load_metadata(root)
+    base_allowed = load_whitelist(whitelist_path)
     T = make_transliterator()
 
     ref_counts = load_ngram_counts(ref_path, CONFIG['max_ngram_size']) if do_ngram else {}
@@ -613,11 +682,22 @@ def main() -> None:
                     tamil_removals.add(cat)
 
         sigil_errors = check_unbalanced_sigils(content)
-        reports.extend(f"  ERROR: {e}" for e in sigil_errors)
-        reports.extend(f"  WARNING: {w}" for w in check_normalization(content))
+        content_ok, errors = validate_content(
+            aligned, base_allowed, allow_tamil, T, first_only=args.first_error
+        )
 
-        content_ok, errors = validate_content(aligned, allow_tamil, T)
-        reports.extend(f"  ERROR: {e}" for e in errors)
+        if args.first_error:
+            # One finding only: a sigil error invalidates the stripping the
+            # character check depends on, so it takes precedence.
+            first = (f"  ERROR: {sigil_errors[0]}" if sigil_errors
+                     else f"  ERROR: {errors[0]}" if errors else None)
+            if first:
+                reports.append(first)
+        else:
+            reports.extend(f"  ERROR: {e}" for e in sigil_errors)
+            reports.extend(f"  WARNING: {w}"
+                           for w in check_normalization(content, base_allowed))
+            reports.extend(f"  ERROR: {e}" for e in errors)
 
         if do_ngram and not baseline_empty:
             unfamiliar, residuals, per_n = validate_ngrams(prepared, ref_counts, T)
@@ -635,13 +715,16 @@ def main() -> None:
 
         # Stop at the first failing text, for working through them one by one.
         # Measurements taken so far are still persisted below.
-        if not ok and args.first_failure:
+        if not ok and stop_early:
             remaining = len(files) - files.index(path) - 1
-            print(f"\nStopping at first failure ({remaining} file(s) not yet checked).")
+            print(f"\nStopping ({remaining} file(s) not yet checked).")
             break
 
     # --- Loud, separate alert for unaccounted-for Tamil ---
-    if tamil_alerts:
+    # Suppressed in the stop-early modes: their whole point is a short, focused
+    # report on one text, and the banner is a corpus-wide summary. The measured
+    # percentages are still written to metadata.json below.
+    if tamil_alerts and not stop_early:
         print()
         print('!' * 72)
         print('! TAMIL FOUND BUT NOT ACCOUNTED FOR IN metadata.json')
@@ -669,6 +752,31 @@ def main() -> None:
             )
 
     # --- Baseline updates, only when explicitly requested ---
+    if args.update_whitelist:
+        # Record the characters actually used by texts that pass. Failing texts
+        # are excluded for the same reason as the n-gram baseline: folding them
+        # in would silently accept the mojibake and stray Latin being caught.
+        # Tamil is left out — it is approved per text in metadata.json, not here.
+        observed = set()
+        for path in (p for p in files if p.name in set(passing)):
+            for ch in strip_structure_aligned(path.read_text(encoding='utf-8')):
+                if not is_tamil(ch):
+                    observed.add(ch)
+
+        added = sorted(observed - base_allowed, key=ord)
+        dropped = sorted(base_allowed - observed, key=ord)
+        save_whitelist(whitelist_path, base_allowed | observed)
+
+        print(f"\nUpdated {whitelist_path.name} from {len(passing)} passing text(s).")
+        if added:
+            print(f"  Added {len(added)}: "
+                  + ', '.join(f"U+{ord(c):04X}" for c in added))
+        # Unused characters are reported but kept: the whitelist encodes what is
+        # permitted, not merely what this corpus happens to contain today.
+        if dropped:
+            print(f"  Kept but unused in passing texts ({len(dropped)}): "
+                  + ', '.join(f"U+{ord(c):04X}" for c in dropped))
+
     if args.update_ngram:
         # Only learn from texts that pass. Folding in a failing text would bake
         # its defects into the reference, so that the very mojibake and stray
