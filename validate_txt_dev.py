@@ -1,0 +1,616 @@
+#!/usr/bin/env python3
+"""
+validate_txt_dev.py
+
+Character-level validation for content/txt_DEV/*.txt.
+
+Modelled on hansel-data/utils/validation/txt/validate.py, but with the
+structural component reduced to near-nothing: this repo's sigil markup carries
+no nesting rules worth enforcing here. Sigil-delimited English is simply
+*removed* (`<<...>>`, `<<<...>>>`, and standalone `<Title>` section lines), and
+everything that survives is checked as Sanskrit.
+
+The whitelist check is the irreducible default and always runs. Adding
+--ngram additionally checks unigrams/bigrams against a statistical baseline,
+catching *legal characters in illegal combinations* — e.g. a colon standing in
+for visarga — which the whitelist alone cannot see. N-gram findings are
+advisory and never fail the run.
+
+Reporting is always in IAST, even though the source is Devanagari: both the
+offending character and its context are transliterated via skrutable so a
+reviewer can read them at a glance.
+
+Tamil handling
+--------------
+There is no --tamil flag. Instead, two optional fields per entry in
+metadata.json govern it:
+
+  "Tamil Percent"                 float — the share of validatable characters
+                                  that are Tamil. Recalculated and rewritten on
+                                  every run; a human-readable measure to inform
+                                  the bool. Normally 1 decimal place, gaining
+                                  precision as needed so a nonzero measurement
+                                  never displays as 0.0.
+  "Tamil Allowed for Validation"  bool — set by a human after reviewing the
+                                  percentage.
+
+The validator stays strict: a text containing Tamil fails loudly unless BOTH
+fields are present and the bool is True. When a text contains no Tamil at all,
+both fields are deleted automatically rather than left as a 0.0 and a stale
+approval.
+
+The n-gram baseline is not self-approving: --update-ngram folds current counts
+into reference_ngrams_txt_dev.json only when explicitly asked, and learns only
+from texts that pass, so a failing text's defects never become "familiar".
+
+Usage:
+  python validate_txt_dev.py                       # validate all files
+  python validate_txt_dev.py -i "content/txt_DEV/M00673 - ....txt"
+  python validate_txt_dev.py --ngram               # + n-gram check
+  python validate_txt_dev.py --ngram --update-ngram
+"""
+
+import argparse
+import json
+import math
+import re
+import sys
+import unicodedata
+from collections import Counter
+from pathlib import Path
+
+from skrutable.transliteration import Transliterator
+
+
+# ---------------------------------------------------------------------------
+# Config
+# ---------------------------------------------------------------------------
+
+CONFIG = {
+    'max_ngram_size': 2,          # unigrams and bigrams
+    'reference_ngrams_filename': 'reference_ngrams_txt_dev.json',
+    'residuals_ranking_k': 10,
+    'residual_threshold': 100,
+    'context_chars': 30,          # context shown either side of a violation
+    'max_reports_per_char': 3,    # distinct contexts shown per offending char
+    'max_tamil_precision': 6,     # decimal places "Tamil Percent" may grow to
+}
+
+TAMIL_PERCENT_FIELD = 'Tamil Percent'
+TAMIL_ALLOWED_FIELD = 'Tamil Allowed for Validation'
+
+# skrutable does not transliterate the OM sign (U+0950); route it through the
+# pedestrian ओं first, exactly as render_xml_to_html.py does.
+_OM_SIGN = 'ॐ'
+_OM_PEDESTRIAN = 'ओं'
+
+
+# ---------------------------------------------------------------------------
+# Allowed character inventory
+# ---------------------------------------------------------------------------
+
+# Devanagari proper. The block runs U+0900–U+097F, but not all of it is
+# legitimate here: the nukta-composed letters (क़ ख़ ग़ ज़ ड़ ढ़ फ़ य़, U+0958–U+095F)
+# are Perso-Arabic borrowings with no place in this corpus, and the bare nukta
+# U+093C likewise. Those are deliberately excluded so they get flagged.
+DEVANAGARI_ALLOWED = (
+    '\u0900\u0901\u0902\u0903'              # inverted candrabindu, candrabindu, anusvara, visarga
+    '\u0904\u0905\u0906\u0907\u0908\u0909\u090A\u090B\u090C'
+    '\u090E\u090F\u0910'                    # short e, e, ai
+    '\u0912\u0913\u0914'                    # short o, o, au
+    '\u0915\u0916\u0917\u0918\u0919'
+    '\u091A\u091B\u091C\u091D\u091E'
+    '\u091F\u0920\u0921\u0922\u0923'
+    '\u0924\u0925\u0926\u0927\u0928\u0929'
+    '\u092A\u092B\u092C\u092D\u092E'
+    '\u092F\u0930\u0931\u0932\u0933\u0934\u0935'
+    '\u0936\u0937\u0938\u0939'
+    '\u093D'                                # avagraha
+    '\u093E\u093F\u0940\u0941\u0942\u0943\u0944'
+    '\u0946\u0947\u0948'                    # short e, e, ai signs
+    '\u094A\u094B\u094C'                    # short o, o, au signs
+    '\u094D'                                # virama
+    '\u0950'                                # OM
+    '\u0960\u0961\u0962\u0963'              # vocalic RR/LL letters and signs
+    '\u0964\u0965'                          # danda, double danda
+    '\u0966\u0967\u0968\u0969\u096A\u096B\u096C\u096D\u096E\u096F'  # digits
+)
+
+# Punctuation, digits and whitespace that legitimately appear in the sources.
+# Derived from a survey of the current corpus; each entry is attested and
+# meaningful (editorial parentheses, asterisked variants, verse numbering,
+# ranges, ellipses, and the pipe used as an ASCII danda).
+COMMON_ALLOWED = (
+    ' \t\n'
+    '0123456789'
+    '.,;:?!'
+    '()[]{}'
+    "-'\""
+    '*/+='
+    '|'         # ASCII stand-in for danda
+    '\u2013'    # en dash
+    '\u2014'    # em dash
+    '\u2026'    # horizontal ellipsis
+)
+
+TAMIL_RANGE = (0x0B80, 0x0BFF)
+
+BASE_ALLOWED = set(DEVANAGARI_ALLOWED) | set(COMMON_ALLOWED)
+TAMIL_ALLOWED = {chr(cp) for cp in range(TAMIL_RANGE[0], TAMIL_RANGE[1] + 1)}
+
+
+def is_tamil(ch: str) -> bool:
+    return TAMIL_RANGE[0] <= ord(ch) <= TAMIL_RANGE[1]
+
+
+# ---------------------------------------------------------------------------
+# Structural stripping (deliberately minimal)
+# ---------------------------------------------------------------------------
+
+# Order matters: <<<...>>> must be tried before <<...>>.
+_EN_RE = re.compile(r'<<<.*?>>>|<<.*?>>', re.DOTALL)
+_SECTION_LINE_RE = re.compile(r'^[ \t]*<[^<>\n]+>[ \t]*$', re.MULTILINE)
+
+
+def strip_structure(content: str) -> str:
+    """
+    Remove sigil-delimited English and standalone <Title> section lines,
+    leaving only material that should be pure Sanskrit.
+
+    Replaced with a single space rather than deleted outright, so that the
+    n-gram check does not fuse characters that were never adjacent.
+    """
+    content = _EN_RE.sub(' ', content)
+    content = _SECTION_LINE_RE.sub(' ', content)
+    return content
+
+
+def prepare(content: str) -> str:
+    """Strip structure and NFC-compose, the common front end for every check."""
+    return unicodedata.normalize('NFC', strip_structure(content))
+
+
+def check_unbalanced_sigils(content: str) -> list:
+    """
+    The one structural check worth keeping: unbalanced English sigils, which
+    would silently swallow (or fail to strip) large spans of text and so
+    invalidate the character check that follows.
+    """
+    errors = []
+    stripped = _EN_RE.sub('', content)
+    for stray, label in (('>>>', 'block English'), ('<<<', 'block English'),
+                         ('>>', 'inline English'), ('<<', 'inline English')):
+        if stray in stripped:
+            n = stripped.count(stray)
+            errors.append(f"Unbalanced {label} sigil {stray!r} ({n}x) — English may not be stripped correctly")
+            stripped = stripped.replace(stray, '')
+    return errors
+
+
+def check_normalization(content: str) -> list:
+    """
+    Report NFC-normalization drift.
+
+    Parts of the corpus store combining sequences decomposed (e.g. ग + U+093C
+    NUKTA rather than the composed ग़). The character check runs on NFC-composed
+    text so that such a sequence is judged as the single character it renders
+    as; this reports the drift separately as a warning, since inconsistent
+    normalization across files is itself worth knowing about.
+    """
+    warnings = []
+    if content != unicodedata.normalize('NFC', content):
+        decomposed = sorted({
+            ch for ch in content
+            if unicodedata.combining(ch) and ch not in DEVANAGARI_ALLOWED
+        })
+        detail = ', '.join(describe_char(c) for c in decomposed)
+        warnings.append(
+            'File is not NFC-normalized'
+            + (f'; stray combining marks: {detail}' if detail else '')
+        )
+    return warnings
+
+
+# ---------------------------------------------------------------------------
+# IAST reporting helpers
+# ---------------------------------------------------------------------------
+
+def make_transliterator():
+    return Transliterator(from_scheme='DEV', to_scheme='IAST')
+
+
+def to_iast(text: str, T) -> str:
+    text = text.replace(_OM_SIGN, _OM_PEDESTRIAN)
+    return T.transliterate(text, preserve_anunasika=True)
+
+
+def describe_char(ch: str, T=None) -> str:
+    """Describe an offending character by codepoint, name, and IAST value."""
+    try:
+        name = unicodedata.name(ch)
+    except ValueError:
+        name = '<unnamed control or unassigned>'
+    out = f"U+{ord(ch):04X} {ch!r} ({name})"
+    if T is not None:
+        iast = to_iast(ch, T)
+        if iast != ch:
+            out += f" IAST {iast!r}"
+    return out
+
+
+def ch_display(ch: str) -> str:
+    """Render the offending character inline, keeping invisibles visible."""
+    if ch.isspace() or unicodedata.category(ch) in ('Cc', 'Cf', 'Cn', 'Co'):
+        return f"U+{ord(ch):04X}"
+    return ch
+
+
+def make_context(content: str, idx: int, T) -> str:
+    """Return an IAST-transliterated context snippet with the offender marked."""
+    k = CONFIG['context_chars']
+    start, end = max(0, idx - k), min(len(content), idx + k + 1)
+    before, after = content[start:idx], content[idx + 1:end]
+    before, after = to_iast(before, T), to_iast(after, T)
+    # ►◄ rather than an ASCII marker: the flagged text may itself contain
+    # angle brackets, and the marker must stay visually distinct from them.
+    snippet = f"{before}►{ch_display(content[idx])}◄{after}"
+    return snippet.replace('\n', '\\n').replace('\t', '\\t')
+
+
+# ---------------------------------------------------------------------------
+# Tamil measurement
+# ---------------------------------------------------------------------------
+
+def tamil_stats(prepared: str) -> tuple:
+    """
+    Return (count, percent) of Tamil characters.
+
+    Whitespace is excluded from the denominator so the figure reflects script
+    mix rather than line-break density.
+
+    The percentage carries one decimal place normally, but gains precision (up
+    to `max_tamil_precision`) as needed so that a nonzero measurement never
+    displays as 0.0 — a single stray Tamil character in a long text is exactly
+    the case worth seeing. Only a true absence of Tamil yields 0.0, so the
+    percentage alone is a reliable presence test once computed this way.
+    """
+    considered = [c for c in prepared if not c.isspace()]
+    n_tamil = sum(1 for c in considered if is_tamil(c))
+    if not considered or not n_tamil:
+        return n_tamil, 0.0
+
+    raw = 100.0 * n_tamil / len(considered)
+    for places in range(1, CONFIG['max_tamil_precision'] + 1):
+        pct = round(raw, places)
+        if pct > 0.0:
+            return n_tamil, pct
+    # Vanishingly small but genuinely nonzero: report the smallest value
+    # representable at max precision rather than rounding it away to 0.0.
+    return n_tamil, round(10.0 ** -CONFIG['max_tamil_precision'], CONFIG['max_tamil_precision'])
+
+
+# ---------------------------------------------------------------------------
+# Content validation (whitelist)
+# ---------------------------------------------------------------------------
+
+def validate_content(prepared: str, allow_tamil: bool, T) -> tuple:
+    """
+    Returns (valid, errors). Every character outside the allowed inventory is
+    an error, grouped by character so a systematic problem reports once with
+    examples rather than thousands of times.
+    """
+    allowed = BASE_ALLOWED | TAMIL_ALLOWED if allow_tamil else BASE_ALLOWED
+
+    positions = {}
+    for i, ch in enumerate(prepared):
+        if ch not in allowed:
+            positions.setdefault(ch, []).append(i)
+
+    if not positions:
+        return True, []
+
+    errors = []
+    for ch, idxs in sorted(positions.items(), key=lambda kv: -len(kv[1])):
+        header = f"Illegal character {describe_char(ch, T)} — {len(idxs)}x"
+        lines = [header]
+        for idx in idxs[:CONFIG['max_reports_per_char']]:
+            lines.append(f"      at {idx}: {make_context(prepared, idx, T)}")
+        if len(idxs) > CONFIG['max_reports_per_char']:
+            lines.append(f"      ... and {len(idxs) - CONFIG['max_reports_per_char']} more")
+        errors.append('\n'.join(lines))
+
+    return False, errors
+
+
+# ---------------------------------------------------------------------------
+# Statistical validation (n-grams)
+# ---------------------------------------------------------------------------
+
+def get_ngrams(content: str, n: int) -> list:
+    return [content[i:i + n] for i in range(len(content) - n + 1)]
+
+
+def calculate_new_ngram_counts(content: str, n: int) -> Counter:
+    return Counter(get_ngrams(content, n))
+
+
+def load_ngram_counts(path: Path, max_n: int) -> dict:
+    try:
+        return json.loads(path.read_text(encoding='utf-8'))
+    except FileNotFoundError:
+        return {str(i): {} for i in range(1, max_n + 1)}
+
+
+def save_ngram_counts(counts: dict, path: Path) -> None:
+    path.write_text(json.dumps(counts, indent=4, ensure_ascii=False), encoding='utf-8')
+
+
+def upsert_ngram_counts(ref_counts: dict, new_counts: Counter, n: int) -> dict:
+    d = ref_counts.get(str(n), {})
+    for ngram, count in new_counts.items():
+        d[ngram] = d.get(ngram, 0) + count
+    ref_counts[str(n)] = dict(sorted(d.items(), key=lambda x: x[1], reverse=True))
+    return ref_counts
+
+
+def calculate_standardized_residuals(ref_counts: dict, new_counts: Counter, n: int) -> dict:
+    ref = ref_counts.get(str(n), {})
+    total_ref = sum(ref.values())
+    if not total_ref:
+        return {}
+    total_new = sum(new_counts.values())
+    residuals = {}
+    for ngram, count in ref.items():
+        expected = (count / total_ref) * total_new
+        if expected > 0:
+            residuals[ngram] = (new_counts.get(ngram, 0) - expected) / math.sqrt(expected)
+    return residuals
+
+
+def validate_ngrams(prepared: str, ref_counts: dict, T) -> tuple:
+    """
+    Returns (unfamiliar_reports, residual_reports, per_n_counts). Neither report
+    is fatal — these are signals for review, in keeping with the model's
+    treatment of residuals.
+    """
+    unfamiliar_reports, residual_reports, per_n_counts = [], [], {}
+
+    for n in range(1, CONFIG['max_ngram_size'] + 1):
+        new_counts = calculate_new_ngram_counts(prepared, n)
+        per_n_counts[n] = new_counts
+        known = ref_counts.get(str(n), {})
+
+        for ngram, count in sorted(new_counts.items(), key=lambda x: -x[1]):
+            if ngram not in known:
+                codes = ','.join(f"U+{ord(c):04X}" for c in ngram)
+                iast = to_iast(ngram, T).replace('\n', '\\n').replace('\t', '\\t')
+                unfamiliar_reports.append(
+                    f"Unfamiliar {n}-gram {ngram!r} [{codes}] IAST {iast!r} (count {count})"
+                )
+
+        residuals = calculate_standardized_residuals(ref_counts, new_counts, n)
+        ranked = sorted(residuals.items(), key=lambda kv: abs(kv[1]), reverse=True)
+        for ngram, residual in ranked[:CONFIG['residuals_ranking_k']]:
+            if abs(residual) > CONFIG['residual_threshold']:
+                iast = to_iast(ngram, T).replace('\n', '\\n').replace('\t', '\\t')
+                residual_reports.append(
+                    f"{n}-gram {ngram!r} IAST {iast!r} residual {residual:+.1f} "
+                    f"exceeds threshold ({CONFIG['residual_threshold']})"
+                )
+
+    return unfamiliar_reports, residual_reports, per_n_counts
+
+
+# ---------------------------------------------------------------------------
+# metadata.json access
+# ---------------------------------------------------------------------------
+
+def catalog_number(path: Path) -> str:
+    """Catalog number is the leading token of the filename stem."""
+    return path.stem.split(' - ')[0].split(' ')[0].strip()
+
+
+def load_metadata(root: Path) -> dict:
+    return json.loads((root / 'metadata.json').read_text(encoding='utf-8'))
+
+
+def save_metadata(root: Path, metadata: dict) -> None:
+    """
+    Write metadata.json exactly as render_md_to_json.py does (indent=4,
+    ensure_ascii=False, no trailing newline), so diffs stay minimal.
+    """
+    (root / 'metadata.json').write_text(
+        json.dumps(metadata, ensure_ascii=False, indent=4), encoding='utf-8'
+    )
+
+
+def tamil_is_allowed(record: dict) -> bool:
+    """
+    Tamil passes only when BOTH fields are present and the bool is True.
+    A percentage on its own is a measurement, not an approval.
+    """
+    return (
+        TAMIL_PERCENT_FIELD in record
+        and record.get(TAMIL_ALLOWED_FIELD) is True
+    )
+
+
+# ---------------------------------------------------------------------------
+# Driver
+# ---------------------------------------------------------------------------
+
+def gather_files(root: Path, input_filepath: str) -> list:
+    if input_filepath:
+        p = Path(input_filepath)
+        if not p.is_file():
+            print(f"ERROR: no such file: {p}")
+            sys.exit(1)
+        return [p]
+    src = root / 'content' / 'txt_DEV'
+    files = sorted(src.glob('*.txt'))
+    if not files:
+        print(f"ERROR: no .txt files found in {src}")
+        sys.exit(1)
+    return files
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(
+        description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter
+    )
+    parser.add_argument('root', nargs='?', default='.', help='Project root (default: .)')
+    parser.add_argument('-i', '--input-filepath', help='Validate a single .txt file')
+    parser.add_argument('--ngram', action='store_true',
+                        help='Also check n-grams against the statistical baseline')
+    parser.add_argument('--update-ngram', action='store_true',
+                        help='Fold current counts into the n-gram baseline (implies --ngram)')
+    parser.add_argument('-v', '--verbose', action='store_true',
+                        help='Also list files that passed')
+    args = parser.parse_args()
+
+    do_ngram = args.ngram or args.update_ngram
+
+    root = Path(args.root).resolve()
+    ref_path = root / CONFIG['reference_ngrams_filename']
+
+    files = gather_files(root, args.input_filepath)
+    metadata = load_metadata(root)
+    T = make_transliterator()
+
+    ref_counts = load_ngram_counts(ref_path, CONFIG['max_ngram_size']) if do_ngram else {}
+
+    # With no baseline yet, every n-gram is trivially "unfamiliar" — reporting
+    # thousands of them would bury the signal. Say so once and stay quiet.
+    baseline_empty = do_ngram and not any(ref_counts.get(str(n)) for n in
+                                          range(1, CONFIG['max_ngram_size'] + 1))
+    if baseline_empty:
+        print(
+            f"NOTE: no n-gram baseline yet ({ref_path.name}).\n"
+            f"      Suppressing unfamiliar-n-gram output; run --update-ngram to\n"
+            f"      record one from the texts that currently pass validation."
+        )
+
+    passing, failed, tamil_alerts = [], [], []
+    tamil_removals = set()
+    metadata_dirty = False
+
+    for path in files:
+        content = path.read_text(encoding='utf-8')
+        prepared = prepare(content)
+        cat = catalog_number(path)
+        record = metadata.get(cat)
+        reports = []
+
+        # --- Tamil accounting: always measure, then decide ---
+        n_tamil, pct = tamil_stats(prepared)
+        has_tamil = n_tamil > 0
+        allow_tamil = False
+
+        if record is None:
+            reports.append(f"  ERROR: no metadata.json entry for catalog number {cat!r}")
+        elif has_tamil:
+            # The percentage is a measurement, refreshed on every run.
+            if record.get(TAMIL_PERCENT_FIELD) != pct:
+                record[TAMIL_PERCENT_FIELD] = pct
+                metadata_dirty = True
+            # Seed the approval field alongside it, defaulting to False, so
+            # accepting a text is a one-word edit rather than typing out a new
+            # field. Only ever seeded — an existing value is never overwritten.
+            if TAMIL_ALLOWED_FIELD not in record:
+                record[TAMIL_ALLOWED_FIELD] = False
+                metadata_dirty = True
+            allow_tamil = tamil_is_allowed(record)
+
+            if not allow_tamil:
+                tamil_alerts.append((path.name, cat, pct, n_tamil))
+        else:
+            # No Tamil at all: both fields are meaningless here, so remove them
+            # rather than leaving a 0.0 and a stale approval behind. This also
+            # cleans up after Tamil being edited out of a text.
+            for field in (TAMIL_PERCENT_FIELD, TAMIL_ALLOWED_FIELD):
+                if field in record:
+                    del record[field]
+                    metadata_dirty = True
+                    tamil_removals.add(cat)
+
+        sigil_errors = check_unbalanced_sigils(content)
+        reports.extend(f"  ERROR: {e}" for e in sigil_errors)
+        reports.extend(f"  WARNING: {w}" for w in check_normalization(content))
+
+        content_ok, errors = validate_content(prepared, allow_tamil, T)
+        reports.extend(f"  ERROR: {e}" for e in errors)
+
+        if do_ngram and not baseline_empty:
+            unfamiliar, residuals, per_n = validate_ngrams(prepared, ref_counts, T)
+            reports.extend(f"  UNFAMILIAR: {u}" for u in unfamiliar)
+            reports.extend(f"  RESIDUAL: {r}" for r in residuals)
+
+        ok = content_ok and not sigil_errors and record is not None
+        (passing if ok else failed).append(path.name)
+
+        if reports:
+            print(f"\n{path.name}")
+            print('\n'.join(reports))
+        elif args.verbose:
+            print(f"{path.name}: OK")
+
+    # --- Loud, separate alert for unaccounted-for Tamil ---
+    if tamil_alerts:
+        print()
+        print('!' * 72)
+        print('! TAMIL FOUND BUT NOT ACCOUNTED FOR IN metadata.json')
+        print('!' * 72)
+        for name, cat, pct, n_tamil in tamil_alerts:
+            # Print the stored value as-is; a fixed .1f here would redisplay the
+            # small-but-nonzero measurements as 0.0, which is what the adaptive
+            # precision exists to avoid.
+            print(f"!  {cat}  {pct:>8}% Tamil ({n_tamil} chars)  {name}")
+        print('!')
+        print(f'!  "{TAMIL_PERCENT_FIELD}" has been updated in metadata.json.')
+        print(f'!  To accept a text, a human must additionally set')
+        print(f'!    "{TAMIL_ALLOWED_FIELD}": true')
+        print('!  on that entry. Until then these texts fail validation.')
+        print('!' * 72)
+
+    # --- Persist measurements ---
+    if metadata_dirty:
+        save_metadata(root, metadata)
+        print(f"\nUpdated \"{TAMIL_PERCENT_FIELD}\" in metadata.json.")
+        if tamil_removals:
+            print(
+                f"Removed the Tamil fields from {len(tamil_removals)} entry(s) "
+                f"containing no Tamil: {', '.join(sorted(tamil_removals))}"
+            )
+
+    # --- Baseline updates, only when explicitly requested ---
+    if args.update_ngram:
+        # Only learn from texts that pass. Folding in a failing text would bake
+        # its defects into the reference, so that the very mojibake and stray
+        # characters the whitelist rejects would later read as "familiar".
+        contributors = [p for p in files if p.name in set(passing)]
+        for path in contributors:
+            prepared = prepare(path.read_text(encoding='utf-8'))
+            for n in range(1, CONFIG['max_ngram_size'] + 1):
+                ref_counts = upsert_ngram_counts(
+                    ref_counts, calculate_new_ngram_counts(prepared, n), n
+                )
+        save_ngram_counts(ref_counts, ref_path)
+        skipped = len(files) - len(contributors)
+        print(
+            f"Updated n-gram baseline from {len(contributors)} passing text(s)"
+            + (f"; skipped {skipped} failing text(s)." if skipped else ".")
+        )
+
+    print()
+    if failed:
+        print(f"{len(failed)} of {len(files)} file(s) failed validation:")
+        for name in failed:
+            print(f"  {name}")
+        sys.exit(1)
+
+    print(f"All {len(files)} file(s) validated successfully.")
+    sys.exit(0)
+
+
+if __name__ == '__main__':
+    main()

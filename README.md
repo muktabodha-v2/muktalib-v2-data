@@ -41,6 +41,35 @@ make text_data
 
 The XML stage tokenizes source text into Sanskrit runs, English spans (`<<...>>` and `<<<...>>>`), and section markers (`<Title>`). The HTML stage transliterates only the Sanskrit runs and section markers, leaving English spans untouched.
 
+### Validating `txt_DEV` sources
+
+`validate_txt_dev.py` checks `content/txt_DEV/*.txt` for illegal characters and
+character combinations.
+
+```bash
+make validate               # character whitelist check (errors, exits non-zero)
+make validate-ngram         # ... plus n-gram check (advisory)
+make validate-update-ngram  # record n-gram counts from passing texts
+```
+
+All angle-bracket spans and lines are removed first. Every character that
+survives must be in the allowed inventory (Devanagari proper, plus attested
+punctuation and digits). This catches mojibake, stray Latin, BOMs, zero-width
+joiners, and non-breaking spaces. The `--ngram` check adds unigram/bigram
+comparison against a baseline, catching legal characters in illegal
+combinations, e.g., a colon standing in for visarga (`ा:`). Findings are
+reported in IAST.
+
+Texts intermixing Devanāgarī Sanskrit and Tamil — the latter using 
+Grantha-supplement letters in the Tamil block, NOT true Grantha Unicode —
+receive special handling via dedicated fields in `metadata.json`.
+The validator records `Tamil Percent` on every run,
+and a human-controlled boolean `Tamil Allowed for Validation` permits texts to validate despite Tamil content.
+Both metadata fields are removed automatically once a text has no Tamil at all.
+
+The n-gram baseline (`reference_ngrams_txt_dev.json`) is written only by the
+`-update-` target above, and learns only from texts that pass.
+
 ### Future direction
 
 Because the pipeline can now distinguish Sanskrit from non-Sanskrit content, it is in principle no longer necessary to pre-render four static copies of each text. The long-term goal is to store texts in a single scheme and generate per-scheme ZIP bundles at server startup (then serve from cache), eliminating the four-directory layout entirely. V1 texts will gradually be updated to participate in this flow, as well.
