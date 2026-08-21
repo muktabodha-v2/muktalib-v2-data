@@ -17,7 +17,7 @@ Everything else present in the record is included as-is, e.g. file_size,
 KSTS vols, Pandit Work ID.
 
 Usage:
-  python seed_markdown_from_metadata.py [root_folder]
+  python utils/seed_markdown_from_metadata.py [root_folder]
 """
 
 import json

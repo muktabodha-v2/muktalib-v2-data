@@ -1,0 +1,592 @@
+{
+    "description": "Character inventory accepted by utils/validate_txt_dev.py. Anything outside this set (plus the Tamil block, when a text is approved for Tamil in metadata.json) is reported as an illegal character. Hand-edit to accept a character permanently, or regenerate with `make validate-update-whitelist` to record what passing texts use.",
+    "devanagari": [
+        {
+            "char": "ँ",
+            "cp": "U+0901",
+            "name": "DEVANAGARI SIGN CANDRABINDU"
+        },
+        {
+            "char": "ं",
+            "cp": "U+0902",
+            "name": "DEVANAGARI SIGN ANUSVARA"
+        },
+        {
+            "char": "ः",
+            "cp": "U+0903",
+            "name": "DEVANAGARI SIGN VISARGA"
+        },
+        {
+            "char": "अ",
+            "cp": "U+0905",
+            "name": "DEVANAGARI LETTER A"
+        },
+        {
+            "char": "आ",
+            "cp": "U+0906",
+            "name": "DEVANAGARI LETTER AA"
+        },
+        {
+            "char": "इ",
+            "cp": "U+0907",
+            "name": "DEVANAGARI LETTER I"
+        },
+        {
+            "char": "ई",
+            "cp": "U+0908",
+            "name": "DEVANAGARI LETTER II"
+        },
+        {
+            "char": "उ",
+            "cp": "U+0909",
+            "name": "DEVANAGARI LETTER U"
+        },
+        {
+            "char": "ऊ",
+            "cp": "U+090A",
+            "name": "DEVANAGARI LETTER UU"
+        },
+        {
+            "char": "ऋ",
+            "cp": "U+090B",
+            "name": "DEVANAGARI LETTER VOCALIC R"
+        },
+        {
+            "char": "ऌ",
+            "cp": "U+090C",
+            "name": "DEVANAGARI LETTER VOCALIC L"
+        },
+        {
+            "char": "ए",
+            "cp": "U+090F",
+            "name": "DEVANAGARI LETTER E"
+        },
+        {
+            "char": "ऐ",
+            "cp": "U+0910",
+            "name": "DEVANAGARI LETTER AI"
+        },
+        {
+            "char": "ओ",
+            "cp": "U+0913",
+            "name": "DEVANAGARI LETTER O"
+        },
+        {
+            "char": "औ",
+            "cp": "U+0914",
+            "name": "DEVANAGARI LETTER AU"
+        },
+        {
+            "char": "क",
+            "cp": "U+0915",
+            "name": "DEVANAGARI LETTER KA"
+        },
+        {
+            "char": "ख",
+            "cp": "U+0916",
+            "name": "DEVANAGARI LETTER KHA"
+        },
+        {
+            "char": "ग",
+            "cp": "U+0917",
+            "name": "DEVANAGARI LETTER GA"
+        },
+        {
+            "char": "घ",
+            "cp": "U+0918",
+            "name": "DEVANAGARI LETTER GHA"
+        },
+        {
+            "char": "ङ",
+            "cp": "U+0919",
+            "name": "DEVANAGARI LETTER NGA"
+        },
+        {
+            "char": "च",
+            "cp": "U+091A",
+            "name": "DEVANAGARI LETTER CA"
+        },
+        {
+            "char": "छ",
+            "cp": "U+091B",
+            "name": "DEVANAGARI LETTER CHA"
+        },
+        {
+            "char": "ज",
+            "cp": "U+091C",
+            "name": "DEVANAGARI LETTER JA"
+        },
+        {
+            "char": "झ",
+            "cp": "U+091D",
+            "name": "DEVANAGARI LETTER JHA"
+        },
+        {
+            "char": "ञ",
+            "cp": "U+091E",
+            "name": "DEVANAGARI LETTER NYA"
+        },
+        {
+            "char": "ट",
+            "cp": "U+091F",
+            "name": "DEVANAGARI LETTER TTA"
+        },
+        {
+            "char": "ठ",
+            "cp": "U+0920",
+            "name": "DEVANAGARI LETTER TTHA"
+        },
+        {
+            "char": "ड",
+            "cp": "U+0921",
+            "name": "DEVANAGARI LETTER DDA"
+        },
+        {
+            "char": "ढ",
+            "cp": "U+0922",
+            "name": "DEVANAGARI LETTER DDHA"
+        },
+        {
+            "char": "ण",
+            "cp": "U+0923",
+            "name": "DEVANAGARI LETTER NNA"
+        },
+        {
+            "char": "त",
+            "cp": "U+0924",
+            "name": "DEVANAGARI LETTER TA"
+        },
+        {
+            "char": "थ",
+            "cp": "U+0925",
+            "name": "DEVANAGARI LETTER THA"
+        },
+        {
+            "char": "द",
+            "cp": "U+0926",
+            "name": "DEVANAGARI LETTER DA"
+        },
+        {
+            "char": "ध",
+            "cp": "U+0927",
+            "name": "DEVANAGARI LETTER DHA"
+        },
+        {
+            "char": "न",
+            "cp": "U+0928",
+            "name": "DEVANAGARI LETTER NA"
+        },
+        {
+            "char": "प",
+            "cp": "U+092A",
+            "name": "DEVANAGARI LETTER PA"
+        },
+        {
+            "char": "फ",
+            "cp": "U+092B",
+            "name": "DEVANAGARI LETTER PHA"
+        },
+        {
+            "char": "ब",
+            "cp": "U+092C",
+            "name": "DEVANAGARI LETTER BA"
+        },
+        {
+            "char": "भ",
+            "cp": "U+092D",
+            "name": "DEVANAGARI LETTER BHA"
+        },
+        {
+            "char": "म",
+            "cp": "U+092E",
+            "name": "DEVANAGARI LETTER MA"
+        },
+        {
+            "char": "य",
+            "cp": "U+092F",
+            "name": "DEVANAGARI LETTER YA"
+        },
+        {
+            "char": "र",
+            "cp": "U+0930",
+            "name": "DEVANAGARI LETTER RA"
+        },
+        {
+            "char": "ल",
+            "cp": "U+0932",
+            "name": "DEVANAGARI LETTER LA"
+        },
+        {
+            "char": "ळ",
+            "cp": "U+0933",
+            "name": "DEVANAGARI LETTER LLA"
+        },
+        {
+            "char": "व",
+            "cp": "U+0935",
+            "name": "DEVANAGARI LETTER VA"
+        },
+        {
+            "char": "श",
+            "cp": "U+0936",
+            "name": "DEVANAGARI LETTER SHA"
+        },
+        {
+            "char": "ष",
+            "cp": "U+0937",
+            "name": "DEVANAGARI LETTER SSA"
+        },
+        {
+            "char": "स",
+            "cp": "U+0938",
+            "name": "DEVANAGARI LETTER SA"
+        },
+        {
+            "char": "ह",
+            "cp": "U+0939",
+            "name": "DEVANAGARI LETTER HA"
+        },
+        {
+            "char": "ऽ",
+            "cp": "U+093D",
+            "name": "DEVANAGARI SIGN AVAGRAHA"
+        },
+        {
+            "char": "ा",
+            "cp": "U+093E",
+            "name": "DEVANAGARI VOWEL SIGN AA"
+        },
+        {
+            "char": "ि",
+            "cp": "U+093F",
+            "name": "DEVANAGARI VOWEL SIGN I"
+        },
+        {
+            "char": "ी",
+            "cp": "U+0940",
+            "name": "DEVANAGARI VOWEL SIGN II"
+        },
+        {
+            "char": "ु",
+            "cp": "U+0941",
+            "name": "DEVANAGARI VOWEL SIGN U"
+        },
+        {
+            "char": "ू",
+            "cp": "U+0942",
+            "name": "DEVANAGARI VOWEL SIGN UU"
+        },
+        {
+            "char": "ृ",
+            "cp": "U+0943",
+            "name": "DEVANAGARI VOWEL SIGN VOCALIC R"
+        },
+        {
+            "char": "ॄ",
+            "cp": "U+0944",
+            "name": "DEVANAGARI VOWEL SIGN VOCALIC RR"
+        },
+        {
+            "char": "े",
+            "cp": "U+0947",
+            "name": "DEVANAGARI VOWEL SIGN E"
+        },
+        {
+            "char": "ै",
+            "cp": "U+0948",
+            "name": "DEVANAGARI VOWEL SIGN AI"
+        },
+        {
+            "char": "ो",
+            "cp": "U+094B",
+            "name": "DEVANAGARI VOWEL SIGN O"
+        },
+        {
+            "char": "ौ",
+            "cp": "U+094C",
+            "name": "DEVANAGARI VOWEL SIGN AU"
+        },
+        {
+            "char": "्",
+            "cp": "U+094D",
+            "name": "DEVANAGARI SIGN VIRAMA"
+        },
+        {
+            "char": "ॐ",
+            "cp": "U+0950",
+            "name": "DEVANAGARI OM"
+        },
+        {
+            "char": "ॠ",
+            "cp": "U+0960",
+            "name": "DEVANAGARI LETTER VOCALIC RR"
+        },
+        {
+            "char": "ॡ",
+            "cp": "U+0961",
+            "name": "DEVANAGARI LETTER VOCALIC LL"
+        },
+        {
+            "char": "ॢ",
+            "cp": "U+0962",
+            "name": "DEVANAGARI VOWEL SIGN VOCALIC L"
+        },
+        {
+            "char": "ॣ",
+            "cp": "U+0963",
+            "name": "DEVANAGARI VOWEL SIGN VOCALIC LL"
+        },
+        {
+            "char": "।",
+            "cp": "U+0964",
+            "name": "DEVANAGARI DANDA"
+        },
+        {
+            "char": "॥",
+            "cp": "U+0965",
+            "name": "DEVANAGARI DOUBLE DANDA"
+        },
+        {
+            "char": "०",
+            "cp": "U+0966",
+            "name": "DEVANAGARI DIGIT ZERO"
+        },
+        {
+            "char": "१",
+            "cp": "U+0967",
+            "name": "DEVANAGARI DIGIT ONE"
+        },
+        {
+            "char": "२",
+            "cp": "U+0968",
+            "name": "DEVANAGARI DIGIT TWO"
+        },
+        {
+            "char": "३",
+            "cp": "U+0969",
+            "name": "DEVANAGARI DIGIT THREE"
+        },
+        {
+            "char": "४",
+            "cp": "U+096A",
+            "name": "DEVANAGARI DIGIT FOUR"
+        },
+        {
+            "char": "५",
+            "cp": "U+096B",
+            "name": "DEVANAGARI DIGIT FIVE"
+        },
+        {
+            "char": "६",
+            "cp": "U+096C",
+            "name": "DEVANAGARI DIGIT SIX"
+        },
+        {
+            "char": "७",
+            "cp": "U+096D",
+            "name": "DEVANAGARI DIGIT SEVEN"
+        },
+        {
+            "char": "८",
+            "cp": "U+096E",
+            "name": "DEVANAGARI DIGIT EIGHT"
+        },
+        {
+            "char": "९",
+            "cp": "U+096F",
+            "name": "DEVANAGARI DIGIT NINE"
+        }
+    ],
+    "common": [
+        {
+            "char": " ",
+            "cp": "U+0020",
+            "name": "SPACE"
+        },
+        {
+            "char": "\t",
+            "cp": "U+0009",
+            "name": "TAB"
+        },
+        {
+            "char": "\n",
+            "cp": "U+000A",
+            "name": "LINE FEED"
+        },
+        {
+            "char": "0",
+            "cp": "U+0030",
+            "name": "DIGIT ZERO"
+        },
+        {
+            "char": "1",
+            "cp": "U+0031",
+            "name": "DIGIT ONE"
+        },
+        {
+            "char": "2",
+            "cp": "U+0032",
+            "name": "DIGIT TWO"
+        },
+        {
+            "char": "3",
+            "cp": "U+0033",
+            "name": "DIGIT THREE"
+        },
+        {
+            "char": "4",
+            "cp": "U+0034",
+            "name": "DIGIT FOUR"
+        },
+        {
+            "char": "5",
+            "cp": "U+0035",
+            "name": "DIGIT FIVE"
+        },
+        {
+            "char": "6",
+            "cp": "U+0036",
+            "name": "DIGIT SIX"
+        },
+        {
+            "char": "7",
+            "cp": "U+0037",
+            "name": "DIGIT SEVEN"
+        },
+        {
+            "char": "8",
+            "cp": "U+0038",
+            "name": "DIGIT EIGHT"
+        },
+        {
+            "char": "9",
+            "cp": "U+0039",
+            "name": "DIGIT NINE"
+        },
+        {
+            "char": ".",
+            "cp": "U+002E",
+            "name": "FULL STOP"
+        },
+        {
+            "char": ",",
+            "cp": "U+002C",
+            "name": "COMMA"
+        },
+        {
+            "char": ";",
+            "cp": "U+003B",
+            "name": "SEMICOLON"
+        },
+        {
+            "char": ":",
+            "cp": "U+003A",
+            "name": "COLON"
+        },
+        {
+            "char": "?",
+            "cp": "U+003F",
+            "name": "QUESTION MARK"
+        },
+        {
+            "char": "!",
+            "cp": "U+0021",
+            "name": "EXCLAMATION MARK"
+        },
+        {
+            "char": "(",
+            "cp": "U+0028",
+            "name": "LEFT PARENTHESIS"
+        },
+        {
+            "char": ")",
+            "cp": "U+0029",
+            "name": "RIGHT PARENTHESIS"
+        },
+        {
+            "char": "[",
+            "cp": "U+005B",
+            "name": "LEFT SQUARE BRACKET"
+        },
+        {
+            "char": "]",
+            "cp": "U+005D",
+            "name": "RIGHT SQUARE BRACKET"
+        },
+        {
+            "char": "{",
+            "cp": "U+007B",
+            "name": "LEFT CURLY BRACKET"
+        },
+        {
+            "char": "}",
+            "cp": "U+007D",
+            "name": "RIGHT CURLY BRACKET"
+        },
+        {
+            "char": "-",
+            "cp": "U+002D",
+            "name": "HYPHEN-MINUS"
+        },
+        {
+            "char": "'",
+            "cp": "U+0027",
+            "name": "APOSTROPHE"
+        },
+        {
+            "char": "\"",
+            "cp": "U+0022",
+            "name": "QUOTATION MARK"
+        },
+        {
+            "char": "*",
+            "cp": "U+002A",
+            "name": "ASTERISK"
+        },
+        {
+            "char": "/",
+            "cp": "U+002F",
+            "name": "SOLIDUS"
+        },
+        {
+            "char": "+",
+            "cp": "U+002B",
+            "name": "PLUS SIGN"
+        },
+        {
+            "char": "=",
+            "cp": "U+003D",
+            "name": "EQUALS SIGN"
+        },
+        {
+            "char": "|",
+            "cp": "U+007C",
+            "name": "VERTICAL LINE"
+        },
+        {
+            "char": "–",
+            "cp": "U+2013",
+            "name": "EN DASH"
+        },
+        {
+            "char": "—",
+            "cp": "U+2014",
+            "name": "EM DASH"
+        },
+        {
+            "char": "…",
+            "cp": "U+2026",
+            "name": "HORIZONTAL ELLIPSIS"
+        },
+        {
+          "char": "“",
+          "cp": "U+201C",
+          "name": "LEFT DOUBLE QUOTATION MARK"
+        },
+        {
+          "char": "”",
+          "cp": "U+201D",
+          "name": "RIGHT DOUBLE QUOTATION MARK"
+        }
+    ]
+}

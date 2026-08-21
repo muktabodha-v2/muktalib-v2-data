@@ -12,13 +12,14 @@ This repository's files were initially scraped from the v1 site, but are becomin
 muktalib-v2-data/
 ├── content/
 │   ├── txt_DEV/    # Canonical source: Devanagari plain text with markup sigils
-│   ├── xml_DEV/    # Intermediate: structured XML (ephemeral output of render_txt_to_xml.py)
+│   ├── xml_DEV/    # Intermediate: structured XML (ephemeral output of utils/render_txt_to_xml.py)
 │   ├── DEV/        # Devanagari HTML fragments   ↑
-│   ├── HK/         # Harvard-Kyoto HTML fragments  | output of render_xml_to_html.py
+│   ├── HK/         # Harvard-Kyoto HTML fragments  | output of utils/render_xml_to_html.py
 │   ├── IAST/       # IAST HTML fragments            |
 │   └── VH/         # Velthuis HTML fragments      ↓
 ├── descriptions/   # JSON descriptions of genres, traditions, and the library
 ├── metadata/       # Per-text HTML header fragments
+├── utils/          # All pipeline, seeding, and validation scripts
 ├── metadata.json   # Master index of all texts
 └── VERSION         # Datestamp; bump this to invalidate the app's ZIP cache
 ```
@@ -28,9 +29,9 @@ muktalib-v2-data/
 V2 texts flow through a two-stage pipeline:
 
 ```
-txt_DEV/*.txt  →  render_txt_to_xml.py  →  xml_DEV/*.xml
-                                                 ↓
-               DEV/ HK/ IAST/ VH/  ←  render_xml_to_html.py
+txt_DEV/*.txt  →  utils/render_txt_to_xml.py  →  xml_DEV/*.xml
+                                                       ↓
+               DEV/ HK/ IAST/ VH/  ←  utils/render_xml_to_html.py
 ```
 
 Run both stages with:
@@ -40,6 +41,53 @@ make text_data
 ```
 
 The XML stage tokenizes source text into Sanskrit runs, English spans (`<<...>>` and `<<<...>>>`), and section markers (`<Title>`). The HTML stage transliterates only the Sanskrit runs and section markers, leaving English spans untouched.
+
+### Validating `txt_DEV` sources
+
+`utils/validate_txt_dev.py` checks `content/txt_DEV/*.txt` for illegal characters
+and character combinations.
+
+```bash
+make validate                          # character whitelist check (errors, exits non-zero)
+make validate-next-error               # ... stopping at the very first error
+make validate-next-file-with-errors    # ... stopping after the first failing text
+make validate-ngram                    # ... plus n-gram check (advisory)
+make validate-update-whitelist         # rewrite the whitelist from passing texts
+make validate-update-ngram             # record n-gram counts from passing texts
+```
+
+All angle-bracket spans and lines are removed first, as is a file-initial
+piḷḷaiyār cuḻi (உ, the scribal invocation mark to Gaṇeśa). Every character that
+survives must be in the allowed inventory, which lives in
+`whitelist_txt_dev.json` — Devanagari proper in one group, attested punctuation
+and digits in another. Edit that file to accept or reject a character; the
+script is never the place to change what the corpus allows. This catches mojibake, stray Latin, BOMs, zero-width
+joiners, and non-breaking spaces. The `--ngram` check adds unigram/bigram
+comparison against a baseline, catching legal characters in illegal
+combinations, e.g., a colon standing in for visarga (`ा:`). Findings are
+reported in IAST, with a line and column that match the source file so the
+offending character can be found directly in an editor.
+
+The two `validate-next-*` targets are for working through the corpus one fix at
+a time: `-error` reports a single error and stops, `-file-with-errors` reports
+everything wrong with the first failing text. Both omit the corpus-wide Tamil
+summary. Neither writes to `metadata.json` — nor does `-i` on a single file:
+only a full `make validate` has seen every text, and so only it may update the
+Tamil fields.
+
+Texts intermixing Devanāgarī Sanskrit and Tamil — the latter using 
+Grantha-supplement letters in the Tamil block, NOT true Grantha Unicode —
+receive special handling via dedicated fields in `metadata.json`.
+The validator records `Tamil Percent` on every run,
+and a human-controlled boolean `Tamil Allowed for Validation` permits texts to validate despite Tamil content.
+Both metadata fields are removed automatically once a text has no Tamil at all.
+
+Both `-update-` targets are optional and learn only from texts that pass, so a
+failing text's defects are never accepted as normal. `validate-update-whitelist`
+adds any characters passing texts use that the whitelist lacks; it never removes
+entries, since the whitelist encodes what is permitted rather than what the
+corpus happens to contain today. The n-gram baseline
+(`reference_ngrams_txt_dev.json`) is not committed.
 
 ### Future direction
 
@@ -64,7 +112,7 @@ Two strata:
 
 **V1 (legacy, static):** `DEV/`, `HK/`, `IAST/`, `VH/` were each independently scraped from v1 and are not derived from one another. Not actively maintained due to inherent transliteration inconsistencies in the source data. Therefore, if needed, edit `.htm` files in each scheme directory directly; changes do not propagate between schemes.
 
-To part of the audit process to understand a text on the way to promoting it to v2, prepare a `txt_DEV` source and run `render_txt_to_audit_html.py` to overwrite the four scheme directories. The output will not be correct (English spans are mangled, no XML markup awareness), but diffing it against the original reveals transliteration disagreements between the old v1 system and skrutable, and inconsistencies in the old system's handling of asterisk-prefixed lines. After making use of these insights, add the sigil markup and run it through `make text_data` instead.
+To part of the audit process to understand a text on the way to promoting it to v2, prepare a `txt_DEV` source and run `utils/render_txt_to_audit_html.py` to overwrite the four scheme directories. The output will not be correct (English spans are mangled, no XML markup awareness), but diffing it against the original reveals transliteration disagreements between the old v1 system and skrutable, and inconsistencies in the old system's handling of asterisk-prefixed lines. After making use of these insights, add the sigil markup and run it through `make text_data` instead.
 
 Content files are HTML fragments. The app makes two minor transformations at serve time:
 - **Web viewing:** `<pre>` tags replaced by `<p>`/`<br>` for responsive layout.

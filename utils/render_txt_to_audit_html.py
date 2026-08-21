@@ -18,7 +18,7 @@ Once a text has been audited and a txt_DEV source prepared, promote it to
 the v2 pipeline (render_txt_to_xml.py + render_xml_to_html.py) instead.
 
 Usage:
-  python render_txt_to_audit_html.py [--verbose] [root_folder]
+  python utils/render_txt_to_audit_html.py [--verbose] [root_folder]
 """
 
 import argparse

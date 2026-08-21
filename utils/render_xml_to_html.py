@@ -15,8 +15,8 @@ XML elements:
   Text nodes          Sanskrit (Devanagari); transliterated per scheme.
 
 Usage:
-  python render_xml_to_html.py [--verbose] [root_folder]
-  python render_xml_to_html.py --file path/to/file.xml [--out path/to/out_dir]
+  python utils/render_xml_to_html.py [--verbose] [root_folder]
+  python utils/render_xml_to_html.py --file path/to/file.xml [--out path/to/out_dir]
 """
 
 import argparse

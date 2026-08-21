@@ -18,8 +18,8 @@ Sigil markup recognized in source .txt files:
 Everything else is treated as Sanskrit (Devanagari) and passed through verbatim.
 
 Usage:
-  python render_txt_to_xml.py [--verbose] [root_folder]
-  python render_txt_to_xml.py --file path/to/file.txt [out.xml]
+  python utils/render_txt_to_xml.py [--verbose] [root_folder]
+  python utils/render_txt_to_xml.py --file path/to/file.txt [out.xml]
 """
 
 import argparse
