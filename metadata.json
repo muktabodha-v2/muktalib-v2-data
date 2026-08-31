@@ -2897,6 +2897,10 @@
             46,
             61
         ],
+        "Traditions": [
+            "Śākta General",
+            "Non-dual Śaivism of Kashmir"
+        ],
         "Genre": "Scriptural Commentary",
         "Pandit Work ID": "89263",
         "Pandit Author ID": "85365"
@@ -13253,7 +13257,10 @@
         "E-text HK URL": "https://muktalib7.com/DL_CATALOG_ROOT/DL_CATALOG/DL_CATALOG_USER_INTERFACE/dl_user_interface_create_hk_text.php?hk_file_url=..%2FTEXTS%2FETEXTS%2FVIRAKTOTPATTIKRIYALAKSANAHK.txt&miri_catalog_number=M00619",
         "legacy_catalog_scrape_filename": "M00619.htm",
         "filename": "M00619 - viraktotpattikriyAlakSaNa.htm",
-        "file_size": 151.4
+        "file_size": 151.4,
+        "Traditions": [
+            "Vīraśaiva"
+        ]
     },
     "M00620": {
         "Catalog number": "M00620",
