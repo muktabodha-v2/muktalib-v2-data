@@ -3554,7 +3554,7 @@
     },
     "M00062": {
         "Catalog number": "M00062",
-        "type": "manuscript",
+        "type": "printed edition",
         "Uniform title": "Parātantra",
         "Main title": "parātantram",
         "Subjects": [
@@ -3562,8 +3562,7 @@
             "tantra / āgama"
         ],
         "Notes": "Data entered by the staff of Muktabodha under the supervision of Mark S. G. Dyczkowski.",
-        "Publication year": "Pre-1900",
-        "Publication country": "India",
+        "Publication year": "1959",
         "E-text IAST URL": "https://muktalib7.com/DL_CATALOG_ROOT/DL_CATALOG/DL_CATALOG_USER_INTERFACE/dl_user_interface_create_utf8_text.php?hk_file_url=..%2FTEXTS%2FETEXTS%2FparaatantraHK.txt&miri_catalog_number=M00062",
         "E-text DEV URL": "https://muktalib7.com/DL_CATALOG_ROOT/DL_CATALOG/DL_CATALOG_USER_INTERFACE/dl_user_interface_create_dev_text.php?hk_file_url=..%2FTEXTS%2FETEXTS%2FparaatantraHK.txt&miri_catalog_number=M00062",
         "E-text VH URL": "https://muktalib7.com/DL_CATALOG_ROOT/DL_CATALOG/DL_CATALOG_USER_INTERFACE/dl_user_interface_create_velthuis_text.php?hk_file_url=..%2FTEXTS%2FETEXTS%2FparaatantraHK.txt&miri_catalog_number=M00062",
@@ -3627,7 +3626,7 @@
     },
     "M00065": {
         "Catalog number": "M00065",
-        "type": "printed edition",
+        "type": "manuscript",
         "Uniform title": "Pratiṣṭhālakṣaṇasārasamuccaya or Lakṣaṇasaṃgraha",
         "Main title": "pratiṣṭhālakṣaṇasārasamuccayaḥ",
         "Subjects": [
@@ -9922,8 +9921,8 @@
             "śākta",
             "śrī-vidyā"
         ],
-        "Notes": "Data entered by the staff of Muktabodha under the direction of Mark S. G. Dyczkowski.\n\nRevision 0: February 21, 2016.",
-        "Publication year": "Pre-1900",
+        "Notes": "Data entered by the staff of Muktabodha under the direction of Mark S. G. Dyczkowski.\n\nSecond edition: https://archive.org/details/TripuraRahasyamJnanaKhandaGopinathKaviraj/page/n3/mode/2up\n\nRevision 0: February 21, 2016.",
+        "Publication year": "1807-1808",
         "Publication country": "India",
         "E-text IAST URL": "https://muktalib7.com/DL_CATALOG_ROOT/DL_CATALOG/DL_CATALOG_USER_INTERFACE/dl_user_interface_create_utf8_text.php?hk_file_url=..%2FTEXTS%2FETEXTS%2FtripuraarahasyaHK.txt&miri_catalog_number=M00344",
         "E-text DEV URL": "https://muktalib7.com/DL_CATALOG_ROOT/DL_CATALOG/DL_CATALOG_USER_INTERFACE/dl_user_interface_create_dev_text.php?hk_file_url=..%2FTEXTS%2FETEXTS%2FtripuraarahasyaHK.txt&miri_catalog_number=M00344",
