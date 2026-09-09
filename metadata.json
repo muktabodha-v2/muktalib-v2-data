@@ -1,6 +1,7 @@
 {
     "E00002": {
         "Catalog number": "E00002",
+        "type": "manuscript",
         "Uniform title": "Cinmantramālinī",
         "Secondary title": "nityopāsanākrama",
         "Author": "Prakāśānanda",
@@ -26,6 +27,7 @@
     },
     "E00003": {
         "Catalog number": "E00003",
+        "type": "manuscript",
         "Uniform title": "Dattātreyabodha",
         "Subjects": [
             "tantric / āgamic literature",
@@ -50,6 +52,7 @@
     },
     "E00004": {
         "Catalog number": "E00004",
+        "type": "manuscript",
         "Uniform title": "Cinmayadīkṣāvidhāna",
         "Subjects": [
             "tantric / āgamic literature",
@@ -77,6 +80,7 @@
     },
     "E00005": {
         "Catalog number": "E00005",
+        "type": "manuscript",
         "Uniform title": "Jñānadīkṣā",
         "Subjects": [
             "tantric / āgamic literature"
@@ -100,6 +104,7 @@
     },
     "E00006": {
         "Catalog number": "E00006",
+        "type": "manuscript",
         "Uniform title": "Jñānasiddhyāgama",
         "Subjects": [
             "tantric / āgamic literature",
@@ -125,6 +130,7 @@
     },
     "E00007": {
         "Catalog number": "E00007",
+        "type": "manuscript",
         "Uniform title": "Kriyāsāra",
         "Secondary title": "nigamāgamasārasaṅgraha",
         "Subjects": [
@@ -150,6 +156,7 @@
     },
     "E00008": {
         "Catalog number": "E00008",
+        "type": "manuscript",
         "Uniform title": "Dhyānaratnāvali",
         "Subjects": [
             "tantric / āgamic literature",
@@ -174,6 +181,7 @@
     },
     "E00009": {
         "Catalog number": "E00009",
+        "type": "manuscript",
         "Uniform title": "Matatrayaikyaprakāśikā",
         "Author": "Aiyyaṇācārya",
         "Subjects": [
@@ -198,6 +206,7 @@
     },
     "E00010": {
         "Catalog number": "E00010",
+        "type": "manuscript",
         "Uniform title": "Vijayottaratantra",
         "Secondary title": "trisahasrasaṃhitā",
         "Subjects": [
@@ -224,6 +233,7 @@
     },
     "E00011": {
         "Catalog number": "E00011",
+        "type": "manuscript",
         "Uniform title": "Kālottara",
         "Main title": "kālottaratantra",
         "Secondary title": "kālottarāgama",
@@ -248,6 +258,7 @@
     },
     "E00012": {
         "Catalog number": "E00012",
+        "type": "manuscript",
         "Uniform title": "Kālottara",
         "Main title": "kāllotara mahātantra",
         "Secondary title": "bṛhadkālottara",
@@ -275,6 +286,7 @@
     },
     "I00001": {
         "Catalog number": "I00001",
+        "type": "manuscript",
         "Uniform title": "Kriyādīpikā",
         "Main title": "kriyādīpikā and minor works",
         "Author": "Śivāgrayogin",
@@ -298,6 +310,7 @@
     },
     "I00002": {
         "Catalog number": "I00002",
+        "type": "manuscript",
         "Uniform title": "Vāruṇapaddhati",
         "Main title": "varuṇapaddhati with commentary vilocana by nigamajñānadeva",
         "Author": "Varuṇaśiva <alias> Nigamajñānadeva",
@@ -322,6 +335,7 @@
     },
     "I00003": {
         "Catalog number": "I00003",
+        "type": "manuscript",
         "Uniform title": "Parārthapūjāvidhi",
         "Author": "Tyāgarāyaguru",
         "Subjects": [
@@ -345,6 +359,7 @@
     },
     "I00004": {
         "Catalog number": "I00004",
+        "type": "manuscript",
         "Uniform title": "Mahotsavavidhi Kriyākramadyotikā",
         "Author": "Aghoraśiva",
         "Subjects": [
@@ -368,6 +383,7 @@
     },
     "I00005": {
         "Catalog number": "I00005",
+        "type": "manuscript",
         "Uniform title": "Āśīrvādaparamparā, Samudrasnānavidhi, Kālaprakāśikā, Śuddhivilocana",
         "Subjects": [
             "śaiva",
@@ -390,6 +406,7 @@
     },
     "I00006": {
         "Catalog number": "I00006",
+        "type": "manuscript",
         "Uniform title": "Śrāddhakārikā",
         "Subjects": [
             "śaiva",
@@ -413,6 +430,7 @@
     },
     "I00007": {
         "Catalog number": "I00007",
+        "type": "manuscript",
         "Uniform title": "Śivasahasranāmastotra, Ādityapurāṇa, Aṣṭottarasahasraka",
         "Subjects": [
             "śaiva",
@@ -435,6 +453,7 @@
     },
     "I00008": {
         "Catalog number": "I00008",
+        "type": "manuscript",
         "Uniform title": "Candrajñāna Nityārcanavidhiḥ, Mantravāsam, etc.",
         "Subjects": [
             "śaiva",
@@ -458,6 +477,7 @@
     },
     "I00009": {
         "Catalog number": "I00009",
+        "type": "manuscript",
         "Uniform title": "Bheritāḍana, Cūrṇikā Devatāvāhana, Sandhyāvāhana, Ekāmranāthālaya",
         "Subjects": [
             "śaiva",
@@ -479,6 +499,7 @@
     },
     "I00010": {
         "Catalog number": "I00010",
+        "type": "manuscript",
         "Uniform title": "Śivajñānasiddhisvapakṣadṛṣṭāntasaṅgraha, Saptalakṣana Samānasandhivyākhyādi",
         "Subjects": [
             "tantric / āgamic literature",
@@ -503,6 +524,7 @@
     },
     "I00011": {
         "Catalog number": "I00011",
+        "type": "manuscript",
         "Uniform title": "Bhadrakālipratiṣṭhāvidhi Yāmalatantra",
         "Subjects": [
             "śaiva",
@@ -525,6 +547,7 @@
     },
     "I00012": {
         "Catalog number": "I00012",
+        "type": "manuscript",
         "Uniform title": "Vātulāgama",
         "Subjects": [
             "tantric / āgamic literature",
@@ -548,6 +571,7 @@
     },
     "I00013": {
         "Catalog number": "I00013",
+        "type": "manuscript",
         "Uniform title": "Bhaktavilāsa",
         "Subjects": [
             "śaiva",
@@ -570,6 +594,7 @@
     },
     "I00014": {
         "Catalog number": "I00014",
+        "type": "manuscript",
         "Uniform title": "Nīlakaṇṭhaṣaṭkarmaprayoga",
         "Subjects": [
             "tantric / āgamic literature",
@@ -593,6 +618,7 @@
     },
     "I00015": {
         "Catalog number": "I00015",
+        "type": "manuscript",
         "Uniform title": "Yogajāgama",
         "Subjects": [
             "tantric / āgamic literature",
@@ -616,6 +642,7 @@
     },
     "I00016": {
         "Catalog number": "I00016",
+        "type": "manuscript",
         "Uniform title": "Śatarudrīyabhāṣya",
         "Subjects": [
             "tantric / āgamic literature",
@@ -640,6 +667,7 @@
     },
     "I00017": {
         "Catalog number": "I00017",
+        "type": "manuscript",
         "Uniform title": "Bodhāyanaprayoga",
         "Subjects": [
             "tantric / āgamic literature",
@@ -663,6 +691,7 @@
     },
     "I00018": {
         "Catalog number": "I00018",
+        "type": "manuscript",
         "Uniform title": "Ātmārpaṇastava",
         "Secondary title": "śrīcakranirmāṇa",
         "Subjects": [
@@ -688,6 +717,7 @@
     },
     "I00019": {
         "Catalog number": "I00019",
+        "type": "manuscript",
         "Uniform title": "Ṇatvabādhāvidhūnanam <with commentary> Tattvamālāvyākhyā",
         "Author": "Ṣeṣaśāstrī",
         "Subjects": [
@@ -712,6 +742,7 @@
     },
     "I00020": {
         "Catalog number": "I00020",
+        "type": "manuscript",
         "Uniform title": "Āgamavacanasaṅgraha",
         "Subjects": [
             "tantric / āgamic literature",
@@ -735,6 +766,7 @@
     },
     "I00021": {
         "Catalog number": "I00021",
+        "type": "manuscript",
         "Uniform title": "Śivotsavavidhi",
         "Subjects": [
             "tantric / āgamic literature",
@@ -759,6 +791,7 @@
     },
     "I00022": {
         "Catalog number": "I00022",
+        "type": "manuscript",
         "Uniform title": "Siddhāntasārāvali <with the commentary of> Anantaśambhu",
         "Author": "Trilocanaśiva, Anantaśambhu",
         "Subjects": [
@@ -783,6 +816,7 @@
     },
     "I00023": {
         "Catalog number": "I00023",
+        "type": "manuscript",
         "Uniform title": "Nityārcanavidhi Vāsanārcanavidhi <from> Vātulatantra",
         "Subjects": [
             "tantric / āgamic literature",
@@ -806,6 +840,7 @@
     },
     "I00024": {
         "Catalog number": "I00024",
+        "type": "manuscript",
         "Uniform title": "Āgamavacanasaṅgraha",
         "Subjects": [
             "tantric / āgamic literature",
@@ -831,6 +866,7 @@
     },
     "I00025": {
         "Catalog number": "I00025",
+        "type": "manuscript",
         "Uniform title": "Śrīcakranavāvaraṇapūjā",
         "Subjects": [
             "tantric / āgamic literature",
@@ -857,6 +893,7 @@
     },
     "I00026": {
         "Catalog number": "I00026",
+        "type": "manuscript",
         "Uniform title": "Navagrahadhyāna",
         "Subjects": [
             "tantric / āgamic literature",
@@ -881,6 +918,7 @@
     },
     "I00027": {
         "Catalog number": "I00027",
+        "type": "manuscript",
         "Uniform title": "Śrīvidyāpūjākrama <and> Devīdhyāna",
         "Subjects": [
             "tantric / āgamic literature",
@@ -905,6 +943,7 @@
     },
     "I00028": {
         "Catalog number": "I00028",
+        "type": "manuscript",
         "Uniform title": "Jīrṇoddhāra",
         "Secondary title": "kāmikānusāri",
         "Subjects": [
@@ -929,6 +968,7 @@
     },
     "I00029": {
         "Catalog number": "I00029",
+        "type": "manuscript",
         "Uniform title": "Ekāmranāthāṣṭataka <and> Ekāmranāthaśataka",
         "Subjects": [
             "tantric / āgamic literature"
@@ -953,6 +993,7 @@
     },
     "I00030": {
         "Catalog number": "I00030",
+        "type": "manuscript",
         "Uniform title": "Bṛhattālavidhi",
         "Subjects": [
             "tantric / āgamic literature",
@@ -978,6 +1019,7 @@
     },
     "I00031": {
         "Catalog number": "I00031",
+        "type": "manuscript",
         "Uniform title": "Jñānapūjāvidhi <from the> Vātulāgama",
         "Subjects": [
             "tantric / āgamic literature",
@@ -1003,6 +1045,7 @@
     },
     "I00032": {
         "Catalog number": "I00032",
+        "type": "manuscript",
         "Uniform title": "Liṅgalakṣaṇa",
         "Subjects": [
             "tantric / āgamic literature"
@@ -1026,6 +1069,7 @@
     },
     "I00033": {
         "Catalog number": "I00033",
+        "type": "manuscript",
         "Uniform title": "Śaivabhūṣaṇa <with Tamiḷ commentary>",
         "Subjects": [
             "tantric / āgamic literature"
@@ -1049,6 +1093,7 @@
     },
     "I00034": {
         "Catalog number": "I00034",
+        "type": "manuscript",
         "Uniform title": "Mannāthaśyāmalāpratiṣṭhāvidhi <and> Cāmuṇḍāpūjāvidhi",
         "Subjects": [
             "tantric / āgamic literature",
@@ -1074,6 +1119,7 @@
     },
     "I00035": {
         "Catalog number": "I00035",
+        "type": "manuscript",
         "Uniform title": "Ṣoḍaśasubrahmaṇyadhyāna",
         "Subjects": [
             "tantric / āgamic literature"
@@ -1097,6 +1143,7 @@
     },
     "I00036": {
         "Catalog number": "I00036",
+        "type": "manuscript",
         "Uniform title": "Navakuṇḍavidhi",
         "Subjects": [
             "tantric / āgamic literature"
@@ -1119,6 +1166,7 @@
     },
     "I00037": {
         "Catalog number": "I00037",
+        "type": "manuscript",
         "Uniform title": "Śaktimaṇṭapapūjā",
         "Subjects": [
             "tantric / āgamic literature"
@@ -1141,6 +1189,7 @@
     },
     "I00038": {
         "Catalog number": "I00038",
+        "type": "manuscript",
         "Uniform title": "Aṣṭottaraśatakalaśasnāpanavidhi",
         "Subjects": [
             "tantric / āgamic literature"
@@ -1165,6 +1214,7 @@
     },
     "I00039": {
         "Catalog number": "I00039",
+        "type": "manuscript",
         "Uniform title": "Sakalāgamasārasaṅgraha",
         "Subjects": [
             "tantric / āgamic literature"
@@ -1189,6 +1239,7 @@
     },
     "I00040": {
         "Catalog number": "I00040",
+        "type": "manuscript",
         "Uniform title": "Vighneśvaramūlamantra",
         "Subjects": [
             "tantric / āgamic literature"
@@ -1211,6 +1262,7 @@
     },
     "I00041": {
         "Catalog number": "I00041",
+        "type": "manuscript",
         "Uniform title": "Āgamagrantha",
         "Subjects": [
             "tantric / āgamic literature"
@@ -1235,6 +1287,7 @@
     },
     "I00042": {
         "Catalog number": "I00042",
+        "type": "manuscript",
         "Uniform title": "Sahasrāgama",
         "Subjects": [
             "tantric / āgamic literature"
@@ -1257,6 +1310,7 @@
     },
     "I00043": {
         "Catalog number": "I00043",
+        "type": "manuscript",
         "Uniform title": "Śivagaṇapatisubrahmaṇyapratiṣṭhā",
         "Subjects": [
             "tantric / āgamic literature"
@@ -1281,6 +1335,7 @@
     },
     "I00044": {
         "Catalog number": "I00044",
+        "type": "manuscript",
         "Uniform title": "Bhaktotsava",
         "Subjects": [
             "tantric / āgamic literature"
@@ -1303,6 +1358,7 @@
     },
     "I00045": {
         "Catalog number": "I00045",
+        "type": "manuscript",
         "Uniform title": "Śaivarahasyam",
         "Subjects": [
             "tantric / āgamic literature"
@@ -1328,6 +1384,7 @@
     },
     "I00046": {
         "Catalog number": "I00046",
+        "type": "manuscript",
         "Uniform title": "Aṃśumattantraśaṅkhābhiṣekam",
         "Subjects": [
             "tantric / āgamic literature"
@@ -1353,6 +1410,7 @@
     },
     "I00047": {
         "Catalog number": "I00047",
+        "type": "manuscript",
         "Uniform title": "Śivotsavacaṇḍotsavabhaktotsavasahita",
         "Subjects": [
             "tantric / āgamic literature"
@@ -1378,6 +1436,7 @@
     },
     "I00048": {
         "Catalog number": "I00048",
+        "type": "manuscript",
         "Uniform title": "Viśeṣāntyeṣṭi",
         "Subjects": [
             "tantric / āgamic literature"
@@ -1402,6 +1461,7 @@
     },
     "I00049": {
         "Catalog number": "I00049",
+        "type": "manuscript",
         "Uniform title": "Antyeṣṭividhi",
         "Manuscript": "IFP manuscript bundle RE30578",
         "Description": "RE30578 Antyesthividhi. This palm-leaf manuscript bundle is a rare and well-preserved ceremonial text focusing on Viśeṣāntyeṣṭi. It specialises in final rites intended exclusively for those who have received Dīkṣā (initiation). It also addresses the second stage of initiation, known as Viśeṣadīkṣā, following the Putra-kannaku (the spiritual lineage/sonship) tradition.\n\nThe text is remarkable for its procedural clarity, providing a \"direct-facing\" (Ner-ethira) methodology for conducting the pūjā. It serves as a comprehensive guide to Adhvaśuddhi, meticulously mapping out the four Kalās: Śānti, Vidya, Pratiṣṭha, and Nivritti. For each Kalā, the manuscript provides a granular breakdown of its constituent Tattvas, Bhuvanas, Varṇas, Padas, and Mantras. Furthermore, it serves as a manual for the 12-day post-mortuary cycle, ensuring that every ritualistic requirement for the initiated soul is met with precision.\n\nThe codex is in excellent condition, showing no signs of decay or damage. Each folio is densely packed with information, containing between 6 and 11 lines of clearly inscribed script. The size is 3.8 cm x 18.5 cm.",
@@ -1419,6 +1479,7 @@
     },
     "I00050": {
         "Catalog number": "I00050",
+        "type": "manuscript",
         "Uniform title": "Aṣṭottaraśatanāmāni",
         "Manuscript": "IFP manuscript bundle RE31378",
         "Description": "RE31378 Astottarasatanamani. This bundle, entitled Devy­aṣṭottaraśatanāmāvalī, is a compact yet extensive collection of Aṣṭottaraśatanāmāvalīs (lists of 108 sacred names) dedicated to a wide range of deities. The contents include Śivāṣṭottaraśatam, Vināyakāṣṭottaraśatam, Ṣoḍaśagaṇapatināmāni (the sixteen forms of Gaṇapati), Vallīdevasenāsameta Śrīsubrahmaṇyāṣṭottaraśatam, Devyaṣṭottaraśatam, Durgāparameśvaryaṣṭottaraśatam, Lakṣmyaṣṭottaraśatanāmāvalī, Sarasvatyaṣṭottaraśatam, Ramāṣṭottaraśatam, Rāmāṣṭottaraśatam, Kṛṣṇāṣṭottaraśatam, Narasimhāṣṭottaraśatam, Viṣṇvaṣṭottaraśatam, Hariharāṣṭottaraśatam, Saptarṣiṛṣy­aṣṭottaraśatam, and Tripurasundary­aṣṭottaraśatam. The manuscript thus reflects a broad devotional spectrum encompassing Śaiva, Śākta, Vaiṣṇava, and Saura traditions.\n\nThe bundle consists of 43 folios, each measuring 11 cm × 1.5 cm, written in 7 lines per folio, arranged in 3–5 columns. Despite its small physical format, the manuscript preserves a rich liturgical collection intended for arcana and daily worship, making it an important source for understanding multi-deity devotional practices and name-recitation traditions.",
@@ -1436,6 +1497,7 @@
     },
     "I00051": {
         "Catalog number": "I00051",
+        "type": "manuscript",
         "Uniform title": "Kuṇḍasaṃskāravidhi",
         "Manuscript": "IFP manuscript bundle RE31372",
         "Description": "RE31372 - Kuṇḍasaṃskāravidhiḥ. The manuscript bundle deals with the ritual procedures for the consecration and performance of homa in various sacred fire-altars (kuṇḍas). The contents include sections on Āgneyakuṇḍam, Dakṣiṇakuṇḍa-homavidhiḥ, Nairṛtikuṇḍavidhiḥ, Uttarakuṇḍa-homavidhiḥ, Paścimakuṇḍa-homavidhiḥ, and Vāyukuṇḍa-homavidhiḥ, outlining the directional significance and ritual variations associated with each kuṇḍa. The manuscript appears to be incomplete, with the text breaking off before the full exposition of the rites.\n\nThe bundle comprises 12 folios, each measuring 16 cm × 1.5 cm, written in 7 lines per folio. Despite its fragmentary condition, the manuscript is an important source for understanding Śaivāgamic homa practices and the ritual of multi-directional kuṇḍa worship",
@@ -1453,6 +1515,7 @@
     },
     "I00052": {
         "Catalog number": "I00052",
+        "type": "manuscript",
         "Uniform title": "Devatādhyānavacanāni",
         "Manuscript": "IFP manuscript bundle RE32402",
         "Description": "RE32402 Devatādhyānavacanāni. The bundle RE32402, which is titled Devatādhyānavacanāni, is a text that focuses on the art of Dhyana (meditation), which in the Vedic and Agamic traditions involves the precise mental reconstruction of a deity’s form to invite their presence into a ritual space.\n\nThe text begins with the fundamental elements of ritual preparation. One of its more practical and unique sections concerns the Nālikera (coconut). The coconut is treated not merely as an offering but as a ritual instrument whose physical characteristics—shape, water content, and the pattern of lines on its shell—are analysed to determine the success or failure of a ceremony.\n\nThis is followed by a profound visualisation of the Yāgaśālā (sacrificial hall). The manual instructs the practitioner to view the physical architecture of the hall as a macrocosmic body. Every pillar, gate, and altar corresponds to a specific anatomical or spiritual limb of a divine entity, transforming the physical structure into a living, breathing sacred space. It is a core point that is a vast catalogue of Dhyāna Ślokas. These verses provide the \"blueprint\" for a deity’s appearance. For a ritual to be effective, the practitioner must visualise the deity with exacting detail, including: (1) Attributes and Weapons - The text lists specific items held in various hands, such as the Pāśa (noose), Aṅkuśa (goad), Triśūla (trident), and Padma (lotus). (2) Vāhanas (Mounts) - It describes the vehicles of the gods, such as the seven horses of Sūrya (the Sun) or the vulture associated with Śani (Saturn). (3) The Navagrahas - A significant portion of the text is dedicated to the Nine Planets. It details not just their appearance but also their astrological \"ID cards\"—their Gotra (lineage), Nakshatra (birth star), and the specific direction they must face during worship to balance cosmic energies.\n\nThe text is inclusive of multiple sectarian traditions, featuring deities from the Shaiva, Vaishnava, and Shakta lineages. (1) Shaiva: Includes descriptions of Sadāśiva, the five-faced form of Shiva, and Dakṣiṇāmūrti, the silent teacher. (2) Shakta: Provides vivid imagery for forms of the Goddess, such as Durgā (described in relation to the buffalo demon Mahishasura) and Bhāgyalakṣmī, who represents various forms of prosperity like Vīralakṣmī (valour) and Śauryalakṣmī (bravery). (3) Ancestral Rites: Toward the end, the text shifts to Pitṛ-Karma (ancestral rites). It contains moving passages regarding the offering of Piṇḍa (food oblations) to ancestors from both the maternal and paternal lines, as well as to \"forgotten\" ancestors or those who died without children to perform their rites.\n\nThe document is a transcription of a physical manuscript, likely palm-leaf (Grantha or Devanagari script). The transcriber has meticulously noted the original folio numbers (e.g., P. 4b, P. 57a) and used a system of brackets and dots to indicate areas where the original material was damaged or illegible. This suggests the text is part of a preservation effort to digitise or record fragile traditional knowledge. The text is incomplete, and the size is 3.4x26.5 cm. There are 59 folios and 5 to 7 lines per folio:",
@@ -1471,6 +1534,7 @@
     },
     "I00053": {
         "Catalog number": "I00053",
+        "type": "manuscript",
         "Uniform title": "Prāsādaṣaṭślokīvyākhyā",
         "Manuscript": "IFP manuscript bundle RE30592",
         "Description": "RE30592 Prāsādaṣaṭślokīvyākhyā. This text contains a commentary (vyākhyā) on six fundamental ślokas that expound the essence of the Prāsādamantra, revered as the supreme and all-encompassing mantra of Lord Śiva. The text elucidates the inner meaning, philosophical depth, and ritual significance of these six verses, presenting the Prāsādamantra as a central doctrinal and contemplative principle within the Śaiva tradition. Through concise explanations, the manuscript bridges mantra theology with metaphysical understanding, highlighting Śiva as the ultimate reality.\n\nThe manuscript comprises 18 folios, each measuring 3.7 cm × 31.6 cm, written in 6–8 lines per folio. Though brief in extent, the manuscript is of considerable doctrinal value, offering focused insight into one of the most significant Śaiva mantras and its interpretative tradition.",
@@ -1490,6 +1554,7 @@
     },
     "I00054": {
         "Catalog number": "I00054",
+        "type": "manuscript",
         "Uniform title": "Yatidharmabodhinīvyākhyā",
         "Manuscript": "IFP manuscript bundle RE31344",
         "Description": "RE31344 Yatidharmabodhinīvyākhyā. This text contains a commentary elucidating the niyama (disciplinary observances) and dharma (ethical and spiritual duties) prescribed for a yati (ascetic). Authored by Nīlakaṇṭhayati, the text offers guidance on the conduct, restraint, and spiritual responsibilities expected of renunciants within the Śaiva monastic tradition. Through its explanatory style, the manuscript seeks to clarify ascetic ideals and practical disciplines essential for a life of renunciation. The text appears to be incomplete, with the exposition breaking off before the completion of the subject.\n\nThe manuscript consists of 14 folios, each measuring 2 cm × 16 cm, written in 6–8 lines per folio. Despite its fragmentary condition, it remains an important source for understanding Śaiva ascetic ethics and the interpretative traditions surrounding yatidharma.",
@@ -1507,6 +1572,7 @@
     },
     "I00056": {
         "Catalog number": "I00056",
+        "type": "manuscript",
         "Uniform title": "Āśaucanirṇaya",
         "Manuscript": "IFP manuscript bundle RE30577",
         "Description": "RE30577 Āśaucanirṇayaḥ. The bundle, entitled Āśaucanirṇayaḥ, contains two main sections that address ritual discipline and devotional practice. The first section, which constitutes the majority of the bundle, is entitled Āśaucanirṇaya and discusses the niyama (rules) and ācāra (codes of conduct) to be observed in states of ritual impurity (āśauca). It outlines the prescribed regulations for purity, observance, and daily conduct. Composed in the Maṇipravāḷa style, this section employs a mixed use of Grantha and Tamil scripts, reflecting a traditional South Indian exegetical method. The second section comprises the complete Śrīlalitāsahasranāmāvalī, a celebrated devotional text central to Śākta worship.\n\nThe codex consists of 61 folios, each measuring 2.4 cm × 30.2 cm, written in 7–8 lines per folio. The text is complete and well structured, and its combination of prescriptive ritual discourse with foundational devotional hymns makes it a valuable source for understanding both normative religious practice and Śrīvidyā-oriented devotion.",
@@ -1525,6 +1591,7 @@
     },
     "I00057": {
         "Catalog number": "I00057",
+        "type": "manuscript",
         "Uniform title": "Stotrasaṅgraha",
         "Manuscript": "IFP manuscript bundle RE31139",
         "Description": "Bundle RE31139, entitled \"stotrasaṅgrahaḥ\", comprises two main sections, combining ritual practice and devotional hymnology. The first section is devoted to Ātmārthapūjā and details preparatory and worship procedures, including Astrasandhi, Śivasandhi, and Śivasūryapūjā. It also provides the complete Ātmārthapūjā sequence, which reflects personal worship performed for one’s own spiritual benefit. The second section is a collection of stotras primarily dedicated to Lord Śiva. This includes Sadāśivāṣṭakam, Hālāsyanāthāṣṭakam, Liṅgāṣṭakam, Bhairavāṣṭakam, Śrīsthalīśvarāṣṭakam, Śivapañcākṣarastotram, Bhujaṅgapriyākalpakam, and Kṣetrapālavāṣṭakam, as well as several other hymns. These illustrate the rich devotional and theological dimensions of Śaiva worship.\n\nThe manuscript consists of 55 folios, each measuring approximately 150 mm × 303 mm and containing 6–12 lines of text. By combining practical ritual manuals with a wide range of Śaivastotra literature, this collection is an important source for understanding the liturgical procedures and devotional expressions central to the Śaiva tradition.",
@@ -1544,6 +1611,7 @@
     },
     "I00058": {
         "Catalog number": "I00058",
+        "type": "manuscript",
         "Uniform title": "Parārthapūjā",
         "Manuscript": "IFP manuscript bundle RE31011",
         "Description": "RE31011 Parārthapūjā is a technical Śaiva manual written in Sanskrit and Tamil. It guides priests through Agamic temple rituals, traditional Hindu ceremonies performed for the welfare of the world.\n\nThe process begins with the seeking of permission from the site guardian (Kṣetrapāla), followed by the performance of extensive purification rituals for the environment, materials, and mantras. A key technical aspect is the preparation of Pañcagavya and Pañcāmṛta using precise geometric grids called Koṣṭhas. This action is preceded by worshipping the Sun and Gaṇeśa.\n\nThe core liturgy involves invoking Lord Śiva in the liṅga through a hierarchical ascent of five ritual seats (pañcāsana), using the prāsādamantra and specific mudras. The ceremony concludes with ritual bathing and the application of time-specific floral and cloth adornments, followed by final prayers for forgiveness to ensure the rite’s spiritual integrity.\n\nThe manuscript is in a damaged condition. It measures 3.3 cm x 35.5 cm.",
@@ -1563,6 +1631,7 @@
     },
     "I00059": {
         "Catalog number": "I00059",
+        "type": "manuscript",
         "Uniform title": "Dhyānaśloka, Navatriṃśatkalaśakrama, Nītisāra",
         "Manuscript": "IFP manuscript bundle RE32583",
         "Description": "RE32583, Dhyānaśloka, Navatriṃśatkalaśakramaśca and Nītisāra. This bundle comprises three distinct sections that blend devotional, ritual, and ethical literature. The first section contains Dhyānaśloka, describing the forms (rūpa) of deities such as Gaṇapati, Subrahmaṇya, Sadāśiva, and others, intended for meditative visualization. The second part, Navatriṃśatkalaśakrama, explains the order of the rituals and ceremonies for the 39-kalaśa snapanapūjā.  The final section, Nītisāraśloka-s, presents over 100 verses on ethical conduct and moral instruction, reflecting traditional wisdom literature.\n\nThe manuscript consists of 29 folios, each measuring 35.56 cm × 4.20 cm and containing 6–9 lines per folio. This collection provides a special mix of meditation, rituals, and moral lessons, giving important understanding of the combined spiritual and practical aspects of the tradition.",
@@ -1582,6 +1651,7 @@
     },
     "I00060": {
         "Catalog number": "I00060",
+        "type": "manuscript",
         "Uniform title": "Aṣṭādaśakriyā",
         "Manuscript": "IFP manuscript bundle RE31059",
         "Description": "RE31059 Aṣṭādaśakriyā. This bundle focuses on specific elements of the eighteen ritual processes (kriyās) connected with pratiṣṭhā (consecration). It includes the Pratiṣṭhādhivāsanavidhi, which details the preliminary sanctification rites performed before installation. This is followed by sections on Tattvārchanā and Sparśāhuti, which elaborate on the ritual worship of tattvas. The final section includes partial sections of the Gaurīpratiṣṭhā detailing procedures for installing the goddess Gaurī; however, it appears incomplete.\n\nThe manuscript comprises 39 folios, each measuring 41.5 cm × 3.5 cm and containing 7–8 lines of text per folio. This bundle offers focused insight into specific ritual segments within the broader framework of pratiṣṭhā, making it a useful source for understanding the procedural depth of Śaiva consecration practices.",
@@ -1599,6 +1669,7 @@
     },
     "I00061": {
         "Catalog number": "I00061",
+        "type": "manuscript",
         "Uniform title": "Dīkṣāvidhi",
         "Manuscript": "IFP manuscript bundle RE32578",
         "Description": "RE32578, Dīkṣāvidhiḥ. This bundle contains the \"Dīkṣāvidhi\" section up to the \"Nirvāṇadīkṣāvidhi\" from \"Kriyākramadyotikā\" by Śrīmadaghoraśivācārya. It elaborates on the procedures and ritual framework of initiation (dīkṣā) within the Śaiva tradition, including preparatory rites, ceremonial observances, and the higher initiatory process leading to Nirvāṇadīkṣā. Composed in the Maṇipravāḷa style, the text employs a mixed usage of Grantha and Tamil scripts, reflecting the traditional exegetical and liturgical practices of South Indian Śaiva scholarship.\n\nIt comprises 59 folios, each measuring 365 x 30 mm and containing 8–9 lines of text per folio. This bundle is an important source for the Dīkṣā section and the study of Śaiva initiation rituals, as well as the transmission of Āgamic traditions through bilingual scholastic expression.",
@@ -1618,6 +1689,7 @@
     },
     "M00001": {
         "Catalog number": "M00001",
+        "type": "printed edition",
         "Uniform title": "Āgamaprāmāṇya",
         "Main title": "āgamaprāmāṇyam",
         "Secondary title": "āgamaprāmāṇyam śrī yāmunāchāryaswāmin the paramaguru of ṣrībhāśyāchārya",
@@ -1646,6 +1718,7 @@
     },
     "M00002a": {
         "Catalog number": "M00002a",
+        "type": "printed edition",
         "Uniform title": "Ahirbudhnya Saṃhita <Volume 1>",
         "Main title": "ahirbudhnya saṃhita of the pāñcarātrāgama Volume 1",
         "Editor": "Pandit M. D. Ramanujacarya",
@@ -1672,6 +1745,7 @@
     },
     "M00002b": {
         "Catalog number": "M00002b",
+        "type": "printed edition",
         "Uniform title": "Ahirbudhnya Saṃhita <Volume 2>",
         "Main title": "ahirbudhnya saṃhita of the pāñcarātrāgama Volume 2",
         "Editor": "Pandit M. D. Ramanujacarya",
@@ -1698,6 +1772,7 @@
     },
     "M00003": {
         "Catalog number": "M00003",
+        "type": "printed edition",
         "Uniform title": "Akulavīratantra",
         "Main title": "akulavīratantram",
         "Secondary title": "kaulajñānanirṇaya and some minor texts of the school of matsyendranātha",
@@ -1728,6 +1803,7 @@
     },
     "M00004": {
         "Catalog number": "M00004",
+        "type": "printed edition",
         "Uniform title": "Anuttaraprakāśapañcāśikā",
         "Main title": "anuttaraprakāśapañcāśikā by ādyanātha from the KSTS series vol. 14 -- The bhāvopahāra of cakrapāṇinātha with commentary by ramyadevabhaṭṭa -- where it follows bhāvopahāra and bodhapañcadaśikā",
         "Author": "Ādyanātha",
@@ -1761,6 +1837,7 @@
     },
     "M00005": {
         "Catalog number": "M00005",
+        "type": "printed edition",
         "Uniform title": "Aṣṭaprakaraṇa Bhogakārikā",
         "Main title": "āṣṭaprakaraṇam bhogakārikā",
         "Secondary title": "From ratnatraya bhogakārikā nādakārikā mokṣakārikā paramokṣanirÄsakārikāḥ",
@@ -1792,6 +1869,7 @@
     },
     "M00006": {
         "Catalog number": "M00006",
+        "type": "printed edition",
         "Uniform title": "Aṣṭaprakaraṇa Mokṣakārikā",
         "Main title": "āṣṭaprakaraṇam mokṣakārikā",
         "Secondary title": "ratnatraya bhogakārikā nādakārikā mokṣakārikā paramokṣanirasakārikāḥ",
@@ -1823,6 +1901,7 @@
     },
     "M00007": {
         "Catalog number": "M00007",
+        "type": "printed edition",
         "Uniform title": "Aṣṭaprakaraṇa Nādakārikā",
         "Main title": "āṣṭaprakaraṇam nādakārikā",
         "Secondary title": "ratnatraya bhogakārikā nādakārikā mokṣakārikā paramokṣanirasakārikāḥ",
@@ -1854,6 +1933,7 @@
     },
     "M00008": {
         "Catalog number": "M00008",
+        "type": "printed edition",
         "Uniform title": "Aṣṭaprakaraṇa Paramokṣanirāsakārikā",
         "Main title": "āṣṭaprakaraṇam paramokṣanirāsakārikā",
         "Secondary title": "ratnatraya bhogakārikā nādakārikā mokṣakārikā paramokṣanirasakārikāḥ",
@@ -1885,6 +1965,7 @@
     },
     "M00009": {
         "Catalog number": "M00009",
+        "type": "printed edition",
         "Uniform title": "Aṣṭaprakaraṇa Ratnatrayaparīkṣā",
         "Main title": "āṣṭaprakaraṇam ratnatrayaparīkṣā",
         "Secondary title": "ratnatraya bhogakārikā nādakārikā mokṣakārikā paramokṣanirasakārikāḥ",
@@ -1916,6 +1997,7 @@
     },
     "M00010": {
         "Catalog number": "M00010",
+        "type": "printed edition",
         "Uniform title": "Aṣṭaprakaraṇa Tattvaprakāśa",
         "Main title": "āṣṭaprakaraṇam tattvaprakāśaḥ",
         "Secondary title": "tatvaprakāśikā-tatvasaṃgraha-tatvatrayanirṇayāḥ savyākhyāḥ aghoraśivācārya",
@@ -1947,6 +2029,7 @@
     },
     "M00011": {
         "Catalog number": "M00011",
+        "type": "printed edition",
         "Uniform title": "Aṣṭaprakaraṇa Tattvasaṃgraha",
         "Main title": "āṣṭaprakaraṇam tattvasaṃgrahaḥ",
         "Secondary title": "tatvaprakaśika-tatvasaṃgraha-tatvatrayanirṇayāḥ savyākhyāḥ aghoraśivācarya",
@@ -1978,6 +2061,7 @@
     },
     "M00012": {
         "Catalog number": "M00012",
+        "type": "printed edition",
         "Uniform title": "Aṣṭaprakaraṇa Tattvatrayanirṇaya",
         "Main title": "āṣṭaprakaraṇam tattvatrayanirṇayaḥ",
         "Secondary title": "tatvaprakasika-tatvasaṃgraha-tatvatrayanirṇayāḥ savyākhyāḥ aghoraśivācarya",
@@ -2009,6 +2093,7 @@
     },
     "M00013": {
         "Catalog number": "M00013",
+        "type": "printed edition",
         "Uniform title": "Bṛhattantrasāra",
         "Main title": "bṛhattantrasāraḥ",
         "Secondary title": "tantrasāra",
@@ -2037,6 +2122,7 @@
     },
     "M00014": {
         "Catalog number": "M00014",
+        "type": "printed edition",
         "Uniform title": "Cidgaganacandrikā",
         "Author": "Śrīvatsa",
         "Alternate name": "Avalon, Arthur",
@@ -2066,6 +2152,7 @@
     },
     "M00015": {
         "Catalog number": "M00015",
+        "type": "printed edition",
         "Uniform title": "Dīkṣāprakāśa",
         "Main title": "dīkṣāprakāśaḥ",
         "Author": "Jīvanātha",
@@ -2092,6 +2179,7 @@
     },
     "M00016": {
         "Catalog number": "M00016",
+        "type": "printed edition",
         "Uniform title": "Īśānaśivagurudevapaddhati <Volume 1>",
         "Main title": "īśānaśivagurudevapaddhatiḥ Volume 1",
         "Author": "Īśānaśivagurudeva",
@@ -2121,6 +2209,7 @@
     },
     "M00017": {
         "Catalog number": "M00017",
+        "type": "printed edition",
         "Uniform title": "Īśānaśivagurudevapaddhati <Volume 2>",
         "Main title": "īśānaśivagurudevapaddhatiḥ Volume 2",
         "Author": "Īśānaśivagurudeva",
@@ -2150,6 +2239,7 @@
     },
     "M00018": {
         "Catalog number": "M00018",
+        "type": "printed edition",
         "Uniform title": "Īśānaśivagurudevapaddhati <Volume 3>",
         "Main title": "īśānaśivagurudevapaddhatiḥ Volume 3",
         "Author": "Īśānaśivagurudeva",
@@ -2179,6 +2269,7 @@
     },
     "M00019": {
         "Catalog number": "M00019",
+        "type": "printed edition",
         "Uniform title": "Īśvarapratyabhijñāvimarśinī",
         "Secondary title": "īśvarapratyabhijñāvimarśinī by abhinavagupta including the bhāskarī commentary",
         "Author": "Abhinavagupta",
@@ -2214,6 +2305,7 @@
     },
     "M00020": {
         "Catalog number": "M00020",
+        "type": "printed edition",
         "Uniform title": "Īśvarapratyabhijñāvivṛtivimarśinī <Volume 1>",
         "Author": "Abhinavagupta",
         "Editor": "śāstrī m. k.",
@@ -2246,6 +2338,7 @@
     },
     "M00021": {
         "Catalog number": "M00021",
+        "type": "printed edition",
         "Uniform title": "Īśvarapratyabhijñāvivṛtivimarśinī <Volume 2>",
         "Author": "Abhinavagupta",
         "Editor": "śāstrī m. k.",
@@ -2278,6 +2371,7 @@
     },
     "M00022": {
         "Catalog number": "M00022",
+        "type": "printed edition",
         "Uniform title": "Īśvarapratyabhijñāvivṛtivimarśinī <Volume 3>",
         "Author": "Abhinavagupta",
         "Editor": "śāstrī m. k.",
@@ -2310,6 +2404,7 @@
     },
     "M00023": {
         "Catalog number": "M00023",
+        "type": "printed edition",
         "Uniform title": "Īśvarasiddhi",
         "Main title": "īśvarasiddhiḥ",
         "Secondary title": "siddhitrayī",
@@ -2344,6 +2439,7 @@
     },
     "M00024": {
         "Catalog number": "M00024",
+        "type": "printed edition",
         "Uniform title": "Jñānakārikā",
         "Secondary title": "kaulajñānanirṇaya and some minor texts of the school of matsyendranātha",
         "Author": "Matsyendranātha",
@@ -2373,6 +2469,7 @@
     },
     "M00025": {
         "Catalog number": "M00025",
+        "type": "printed edition",
         "Uniform title": "Kāmakalāvilāsa",
         "Main title": "kāmakalāvilāsa of puṇyānanda with the commentary cidvallī by naṭanānanda",
         "Secondary title": "cidvallī",
@@ -2408,6 +2505,7 @@
     },
     "M00026": {
         "Catalog number": "M00026",
+        "type": "printed edition",
         "Uniform title": "Kaṅkālamālinītantra",
         "Main title": "kaṅkālamālinītantram",
         "Editor": "Chatterjee",
@@ -2434,6 +2532,7 @@
     },
     "M00027": {
         "Catalog number": "M00027",
+        "type": "printed edition",
         "Uniform title": "Kaulajñānanirṇaya",
         "Main title": "kaulajñānanirṇaya and some minor texts of the school of matsyendranātha",
         "Author": "Matsyendranātha",
@@ -2463,6 +2562,7 @@
     },
     "M00028": {
         "Catalog number": "M00028",
+        "type": "printed edition",
         "Uniform title": "Kaulopaniṣad",
         "Main title": "kaula upanishads with commentaries by bhāskarāya",
         "Secondary title": "bhāvanopaniṣat śrīlalitāmahātripurasundaryupaniṣat and commentary called bahvṛcavedīyā, devyatharvaśīrṣopaniṣat, śrīkaulopaniṣat",
@@ -2491,6 +2591,7 @@
     },
     "M00029": {
         "Catalog number": "M00029",
+        "type": "printed edition",
         "Uniform title": "Kramadīpikā",
         "Secondary title": "tantrasārādivividhatantrasaṃgraha",
         "Author": "Kāśmīrika Keśavabhaṭṭācārya",
@@ -2517,6 +2618,7 @@
     },
     "M00030": {
         "Catalog number": "M00030",
+        "type": "printed edition",
         "Uniform title": "Kubjikātantra",
         "Main title": "kubjikātantram",
         "Editor": "Chatterjee",
@@ -2543,6 +2645,7 @@
     },
     "M00031": {
         "Catalog number": "M00031",
+        "type": "printed edition",
         "Uniform title": "Kulārṇavatantra",
         "Main title": "kulārṇavatantram",
         "Editor": "Malaviya, Sudhakar",
@@ -2570,6 +2673,7 @@
     },
     "M00032": {
         "Catalog number": "M00032",
+        "type": "printed edition",
         "Uniform title": "Lalleśvarīvākyāni <with the commentary of> Bhāskara",
         "Author": "Lalleśvarī / Lal Ded, Bhāskara",
         "Alternate name": "lal ded",
@@ -2602,6 +2706,7 @@
     },
     "M00033": {
         "Catalog number": "M00033",
+        "type": "printed edition",
         "Uniform title": "Mahānayaprakāśa",
         "Main title": "mahanayaprakāśaḥ",
         "Author": "Śitikaṇṭha",
@@ -2636,6 +2741,7 @@
     },
     "M00034": {
         "Catalog number": "M00034",
+        "type": "printed edition",
         "Uniform title": "Mahānayaprakāśa <(II)>",
         "Main title": "mahanayaprakāśaḥ",
         "Editor": "śāstrī k. s.",
@@ -2664,6 +2770,7 @@
     },
     "M00035": {
         "Catalog number": "M00035",
+        "type": "printed edition",
         "Uniform title": "Mahārthamañjarī <with> Parimala",
         "Main title": "mahārthamañjarī with the parimala commentary",
         "Author": "Maheśvarānanda",
@@ -2698,6 +2805,7 @@
     },
     "M00036": {
         "Catalog number": "M00036",
+        "type": "printed edition",
         "Uniform title": "Makuṭāgama",
         "Main title": "makuṭāgama chapters 1 - 11",
         "Editor": "Dyczkowski Mark S. G.",
@@ -2726,6 +2834,7 @@
     },
     "M00037": {
         "Catalog number": "M00037",
+        "type": "printed edition",
         "Uniform title": "Mṛgendrāgama",
         "Main title": "mṛgendrāgama with vṛtti by bhaṭṭa nārāyaṇakaṇṭha and dīpikā by aghoraśivācārya",
         "Secondary title": "mṛgendratantra",
@@ -2762,6 +2871,7 @@
     },
     "M00038": {
         "Catalog number": "M00038",
+        "type": "printed edition",
         "Uniform title": "Netratantra",
         "Main title": "netratantra with commentary by kṣemarāja",
         "Commentator": "Kṣemarāja",
@@ -2787,12 +2897,17 @@
             46,
             61
         ],
+        "Traditions": [
+            "Śākta General",
+            "Non-dual Śaivism of Kashmir"
+        ],
         "Genre": "Scriptural Commentary",
         "Pandit Work ID": "89263",
         "Pandit Author ID": "85365"
     },
     "M00039": {
         "Catalog number": "M00039",
+        "type": "printed edition",
         "Uniform title": "Nareśvaraparīkṣā",
         "Main title": "nareśvaraparīkṣā of sadyojyoti with prakāśa commentary by rāmakaṇṭha",
         "Author": "Sadyojyotis, Rāmakaṇṭha <II>",
@@ -2828,6 +2943,7 @@
     },
     "M00040": {
         "Catalog number": "M00040",
+        "type": "printed edition",
         "Uniform title": "Pāñcarātrarakṣā",
         "Author": "Vedāntadeśika",
         "Editor": "Pandit T. Venugopalacharya",
@@ -2855,6 +2971,7 @@
     },
     "M00041": {
         "Catalog number": "M00041",
+        "type": "printed edition",
         "Uniform title": "Paramārthasāra",
         "Main title": "paramārthasāra of abhinavagupta with the commentary by yogarāja",
         "Author": "Abhinavagupta",
@@ -2889,6 +3006,7 @@
     },
     "M00042": {
         "Catalog number": "M00042",
+        "type": "printed edition",
         "Uniform title": "Parātriśikālaghuvṛtti",
         "Commentator": "Abhinavagupta",
         "Editor": "śāstrī j z",
@@ -2924,6 +3042,7 @@
     },
     "M00043": {
         "Catalog number": "M00043",
+        "type": "printed edition",
         "Uniform title": "Parātriśikātātparyadīpikā <and> Śāktavijñāna",
         "Main title": "parātriśikātātparyadīpikā",
         "Secondary title": "śāktavijñāna",
@@ -2958,6 +3077,7 @@
     },
     "M00044": {
         "Catalog number": "M00044",
+        "type": "printed edition",
         "Uniform title": "Parātriśikāvivṛti",
         "Secondary title": "parātriśikā",
         "Author": "Rājānaka Lakṣmīrāma",
@@ -2993,6 +3113,7 @@
     },
     "M00045": {
         "Catalog number": "M00045",
+        "type": "printed edition",
         "Uniform title": "Puraścaryārṇava <Volume 1>",
         "Main title": "puraścaryārṇavaḥ volume 1",
         "Editor": "muralidhara jhā",
@@ -3021,6 +3142,7 @@
     },
     "M00046": {
         "Catalog number": "M00046",
+        "type": "printed edition",
         "Uniform title": "Puraścaryārṇava <Volume 2>",
         "Main title": "puraścaryārṇavaḥ volume 2",
         "Editor": "muralidhara jhā",
@@ -3049,6 +3171,7 @@
     },
     "M00047": {
         "Catalog number": "M00047",
+        "type": "printed edition",
         "Uniform title": "Puraścaryārṇava <Volume 3>",
         "Main title": "puraścaryārṇavaḥ volume 3",
         "Editor": "muralidhara jhā",
@@ -3077,6 +3200,7 @@
     },
     "M00048": {
         "Catalog number": "M00048",
+        "type": "printed edition",
         "Uniform title": "Parāprāveśikā",
         "Author": "Kṣemarāja",
         "Subjects": [
@@ -3108,6 +3232,7 @@
     },
     "M00049": {
         "Catalog number": "M00049",
+        "type": "printed edition",
         "Uniform title": "Mahānirvānatantra",
         "Main title": "mahānirvānatantra with the commentary of hariharānanda bharati",
         "Commentator": "Hariharānanda Bharati",
@@ -3136,6 +3261,7 @@
     },
     "M00050": {
         "Catalog number": "M00050",
+        "type": "printed edition",
         "Uniform title": "Kriyāsāra <Volume 2>",
         "Author": "Nīlakaṇṭha",
         "Alternate name": "nilakaṇṭhaśivācārya v r",
@@ -3162,6 +3288,7 @@
     },
     "M00051": {
         "Catalog number": "M00051",
+        "type": "manuscript",
         "Uniform title": "Kalpavṛkṣa",
         "Author": "Sāhib Kaul",
         "Alternate name": "sāhiba kaula",
@@ -3185,6 +3312,7 @@
     },
     "M00052": {
         "Catalog number": "M00052",
+        "type": "printed edition",
         "Uniform title": "Nityāṣoḍaśikārṇavatantra <with the commentary called> Setubandha",
         "Main title": "nityāṣoḍaśikārṇava",
         "Secondary title": "setubandha",
@@ -3216,6 +3344,7 @@
     },
     "M00053": {
         "Catalog number": "M00053",
+        "type": "manuscript",
         "Uniform title": "Īśvarapratyabhijñākaumudī",
         "Author": "Bhaṭṭāraka Sundara",
         "Subjects": [
@@ -3241,6 +3370,7 @@
     },
     "M00054": {
         "Catalog number": "M00054",
+        "type": "printed edition",
         "Uniform title": "Śāktapramoda",
         "Author": "Devanandanasiṃha",
         "Subjects": [
@@ -3265,6 +3395,7 @@
     },
     "M00055": {
         "Catalog number": "M00055",
+        "type": "printed edition",
         "Uniform title": "Tārābhaktisudhārṇava",
         "Main title": "tārābhaktisudhārṇavaḥ",
         "Author": "Narasiṃha Ṭhakkura",
@@ -3294,6 +3425,7 @@
     },
     "M00057": {
         "Catalog number": "M00057",
+        "type": "printed edition",
         "Uniform title": "Saubhāgyabhāskara <commentary on> Lalitāsahasranāma",
         "Author": "Bhāskararāya",
         "Main title": "lalitāsahasranāmastotram with the commentary saubhāgyabhāskara",
@@ -3323,6 +3455,7 @@
     },
     "M00058": {
         "Catalog number": "M00058",
+        "type": "manuscript",
         "Uniform title": "Śivāgamādimāhātmya",
         "Main title": "śivāgamādimāhātmyasaṅgrama",
         "Author": "Jñānaprakāśa Śālivāṭipuranivāsi",
@@ -3348,6 +3481,7 @@
     },
     "M00059": {
         "Catalog number": "M00059",
+        "type": "manuscript",
         "Uniform title": "Vyomavyāpistava",
         "Main title": "vyomavyāpistava with the commentary laghuṭīkā",
         "Author": "Rāmakaṇṭha <II>",
@@ -3374,6 +3508,7 @@
     },
     "M00060": {
         "Catalog number": "M00060",
+        "type": "printed edition",
         "Uniform title": "Prāṇatoṣiṇī Bhaktikāṇḍa",
         "Author": "Rāmatoṣaṇa",
         "Subjects": [
@@ -3398,6 +3533,7 @@
     },
     "M00061": {
         "Catalog number": "M00061",
+        "type": "printed edition",
         "Uniform title": "Prāṇatoṣiṇī <Part 6>",
         "Author": "Rāmatoṣaṇa",
         "Subjects": [
@@ -3422,6 +3558,7 @@
     },
     "M00062": {
         "Catalog number": "M00062",
+        "type": "printed edition",
         "Uniform title": "Parātantra",
         "Main title": "parātantram",
         "Subjects": [
@@ -3429,8 +3566,7 @@
             "tantra / āgama"
         ],
         "Notes": "Data entered by the staff of Muktabodha under the supervision of Mark S. G. Dyczkowski.",
-        "Publication year": "Pre-1900",
-        "Publication country": "India",
+        "Publication year": "1959",
         "E-text IAST URL": "https://muktalib7.com/DL_CATALOG_ROOT/DL_CATALOG/DL_CATALOG_USER_INTERFACE/dl_user_interface_create_utf8_text.php?hk_file_url=..%2FTEXTS%2FETEXTS%2FparaatantraHK.txt&miri_catalog_number=M00062",
         "E-text DEV URL": "https://muktalib7.com/DL_CATALOG_ROOT/DL_CATALOG/DL_CATALOG_USER_INTERFACE/dl_user_interface_create_dev_text.php?hk_file_url=..%2FTEXTS%2FETEXTS%2FparaatantraHK.txt&miri_catalog_number=M00062",
         "E-text VH URL": "https://muktalib7.com/DL_CATALOG_ROOT/DL_CATALOG/DL_CATALOG_USER_INTERFACE/dl_user_interface_create_velthuis_text.php?hk_file_url=..%2FTEXTS%2FETEXTS%2FparaatantraHK.txt&miri_catalog_number=M00062",
@@ -3444,6 +3580,7 @@
     },
     "M00063": {
         "Catalog number": "M00063",
+        "type": "manuscript",
         "Uniform title": "Sakalāgamasārasaṅgraha",
         "Subjects": [
             "tantric / āgamic literature",
@@ -3468,6 +3605,7 @@
     },
     "M00064": {
         "Catalog number": "M00064",
+        "type": "printed edition",
         "Uniform title": "Yoginītantra",
         "Main title": "yoginiitantram",
         "Subjects": [
@@ -3492,6 +3630,7 @@
     },
     "M00065": {
         "Catalog number": "M00065",
+        "type": "manuscript",
         "Uniform title": "Pratiṣṭhālakṣaṇasārasamuccaya or Lakṣaṇasaṃgraha",
         "Main title": "pratiṣṭhālakṣaṇasārasamuccayaḥ",
         "Subjects": [
@@ -3514,6 +3653,7 @@
     },
     "M00066": {
         "Catalog number": "M00066",
+        "type": "manuscript",
         "Uniform title": "Ānandatantra",
         "Main title": "ānandatantram",
         "Editor": "Dyczkowski, Mark S. G.",
@@ -3540,6 +3680,7 @@
     },
     "M00067": {
         "Catalog number": "M00067",
+        "type": "printed edition",
         "Uniform title": "Spandakārikā <with> Vṛtti <and> Vivṛti",
         "Main title": "spandakārikā",
         "Secondary title": "spandakārikā with vṛtti by kallaṭa bhaṭṭa, tippaṇī and vivṛti by rāmakaṇṭha",
@@ -3575,6 +3716,7 @@
     },
     "M00068": {
         "Catalog number": "M00068",
+        "type": "manuscript",
         "Uniform title": "Kulapradīpa",
         "Main title": "kulapradīpa",
         "Author": "Śivānanda Bhaṭṭa Gosvāmī",
@@ -3601,6 +3743,7 @@
     },
     "M00069": {
         "Catalog number": "M00069",
+        "type": "printed edition",
         "Uniform title": "Jñānārṇavatantra",
         "Main title": "jñānārṇavatantram",
         "Editor": "malaviya, sudhakar",
@@ -3626,6 +3769,7 @@
     },
     "M00070": {
         "Catalog number": "M00070",
+        "type": "printed edition",
         "Uniform title": "Prāṇatoṣiṇī Sargakāṇḍa",
         "Author": "Rāmatoṣaṇa",
         "Subjects": [
@@ -3650,6 +3794,7 @@
     },
     "M00071": {
         "Catalog number": "M00071",
+        "type": "printed edition",
         "Uniform title": "Prāṇatoṣiṇī Dharmakāṇḍa",
         "Author": "Rāmatoṣaṇa",
         "Subjects": [
@@ -3674,6 +3819,7 @@
     },
     "M00072": {
         "Catalog number": "M00072",
+        "type": "printed edition",
         "Uniform title": "Prāṇatoṣiṇī Arthakāṇḍa",
         "Author": "Rāmatoṣaṇa",
         "Subjects": [
@@ -3698,6 +3844,7 @@
     },
     "M00073": {
         "Catalog number": "M00073",
+        "type": "printed edition",
         "Uniform title": "Prāṇatoṣiṇī Kāmyakāṇḍa",
         "Author": "Rāmatoṣaṇa",
         "Subjects": [
@@ -3722,6 +3869,7 @@
     },
     "M00074": {
         "Catalog number": "M00074",
+        "type": "printed edition",
         "Uniform title": "Rudrayamalatantra Uttarakāṇḍa",
         "Editor": "Malaviya S.",
         "Subjects": [
@@ -3748,6 +3896,7 @@
     },
     "M00075": {
         "Catalog number": "M00075",
+        "type": "printed edition",
         "Uniform title": "Śaivasiddhāntaparibhāṣā",
         "Secondary title": "śaivasiddhāntaśaivaparibhāsā",
         "Author": "Śivāgrayogin",
@@ -3774,6 +3923,7 @@
     },
     "M00076": {
         "Catalog number": "M00076",
+        "type": "printed edition",
         "Uniform title": "Sāmbapañcāśikā <with> Ṭīkā",
         "Main title": "sāmbapañcāśikā with the commentary of kṣemarāja",
         "Commentator": "Kṣemarāja",
@@ -3803,6 +3953,7 @@
     },
     "M00077": {
         "Catalog number": "M00077",
+        "type": "printed edition",
         "Uniform title": "Śāradātilaka",
         "Main title": "śāradātilakam with the commentary of rāghavabhaṭṭa",
         "Author": "Lakṣmaṇa Deśikendra",
@@ -3831,6 +3982,7 @@
     },
     "M00078": {
         "Catalog number": "M00078",
+        "type": "printed edition",
         "Uniform title": "Śataratnasaṃgraha",
         "Author": "Umāpatiśivācārya",
         "Subjects": [
@@ -3857,6 +4009,7 @@
     },
     "M00079": {
         "Catalog number": "M00079",
+        "type": "printed edition",
         "Uniform title": "Śivārcanacandrikā",
         "Author": "Appayadīkṣita",
         "Subjects": [
@@ -3885,6 +4038,7 @@
     },
     "M00080": {
         "Catalog number": "M00080",
+        "type": "printed edition",
         "Uniform title": "Sambandhasiddhi",
         "Secondary title": "siddhitrayī",
         "Author": "Utpaladeva",
@@ -3917,6 +4071,7 @@
     },
     "M00081": {
         "Catalog number": "M00081",
+        "type": "printed edition",
         "Uniform title": "Śivadṛṣṭi",
         "Secondary title": "śivadṛṣṭivṛtti",
         "Author": "Somānanda",
@@ -3951,6 +4106,7 @@
     },
     "M00082": {
         "Catalog number": "M00082",
+        "type": "printed edition",
         "Uniform title": "Śivasaṃhitā",
         "Subjects": [
             "tantric / āgamic literature",
@@ -3975,6 +4131,7 @@
     },
     "M00083": {
         "Catalog number": "M00083",
+        "type": "printed edition",
         "Uniform title": "Śivasūtravārttika",
         "Secondary title": "śivasūtra",
         "Commentator": "Bhāskara",
@@ -4009,6 +4166,7 @@
     },
     "M00084": {
         "Catalog number": "M00084",
+        "type": "printed edition",
         "Uniform title": "Spandasandoha",
         "Secondary title": "spandasaṃdoha (alternate spelling title)",
         "Commentator": "Kṣemarāja",
@@ -4044,6 +4202,7 @@
     },
     "M00085": {
         "Catalog number": "M00085",
+        "type": "printed edition",
         "Uniform title": "Śrītattvacintāmaṇi <Chapters> 01 thru 05>",
         "Author": "Pūrṇānanda",
         "Commentator": "Bhuvanmohan Sāṃkhyatīrtha",
@@ -4069,6 +4228,7 @@
     },
     "M00086": {
         "Catalog number": "M00086",
+        "type": "printed edition",
         "Uniform title": "Śrītattvacintāmaṇi <Chapters> 06 thru 10>",
         "Author": "Pūrṇānanda",
         "Commentator": "Bhuvanmohan Sāṃkhyatīrtha",
@@ -4094,6 +4254,7 @@
     },
     "M00087": {
         "Catalog number": "M00087",
+        "type": "printed edition",
         "Uniform title": "Śrītattvacintāmaṇi <Chapters> 11 thru 15>",
         "Author": "Pūrṇānanda",
         "Commentator": "Bhuvanmohan Sāṃkhyatīrtha",
@@ -4119,6 +4280,7 @@
     },
     "M00088": {
         "Catalog number": "M00088",
+        "type": "printed edition",
         "Uniform title": "Śrītattvacintāmaṇi <Chapters 16 thru end>",
         "Author": "Pūrṇānanda",
         "Commentator": "Bhuvanmohan Sāṃkhyatīrtha",
@@ -4144,6 +4306,7 @@
     },
     "M00089": {
         "Catalog number": "M00089",
+        "type": "printed edition",
         "Uniform title": "Stavacintāmaṇi",
         "Secondary title": "stavacintāmaṇi of bhaṭṭanārāyaṇa with commentary by kṣemarāja",
         "Author": "Bhaṭṭanārāyaṇa",
@@ -4179,6 +4342,7 @@
     },
     "M00090": {
         "Catalog number": "M00090",
+        "type": "printed edition",
         "Uniform title": "Suprabhedāgama",
         "Main title": "suprabhedāgama (kriyāpāda and caryāpāda)",
         "Subjects": [
@@ -4204,6 +4368,7 @@
     },
     "M00091": {
         "Catalog number": "M00091",
+        "type": "printed edition",
         "Uniform title": "Svacchandatantra <with> Uddyota",
         "Main title": "svacchandatantra with the commentary of kṣemarāja",
         "Commentator": "Kṣemarāja",
@@ -4242,6 +4407,7 @@
     },
     "M00092": {
         "Catalog number": "M00092",
+        "type": "printed edition",
         "Uniform title": "Tantrāloka <Chapters 1 thru 14 with> Viveka",
         "Main title": "tantrāloka of abhinavagupta with the commentary of jayaratha chapters 1 thru 14",
         "Secondary title": "tantrālokaprakāśa",
@@ -4288,6 +4454,7 @@
     },
     "M00093": {
         "Catalog number": "M00093",
+        "type": "printed edition",
         "Uniform title": "Tantrāloka <Chapters 15 thru 38 with> Viveka",
         "Main title": "tantrāloka of abhinavagupta with the commentary of jayaratha chapters 15 thru 38",
         "Secondary title": "tantrālokaprakāśa",
@@ -4334,6 +4501,7 @@
     },
     "M00094": {
         "Catalog number": "M00094",
+        "type": "printed edition",
         "Uniform title": "Tāratantra",
         "Subjects": [
             "tantric / āgamic literature",
@@ -4356,6 +4524,7 @@
     },
     "M00095": {
         "Catalog number": "M00095",
+        "type": "printed edition",
         "Uniform title": "Tārārahasya",
         "Author": "Brahmānanda",
         "Alternate name": "brahmānandagiri",
@@ -4380,6 +4549,7 @@
     },
     "M00096": {
         "Catalog number": "M00096",
+        "type": "printed edition",
         "Uniform title": "Tārārahasyavṛttikā",
         "Commentator": "Gauḍīyaśaṅkara",
         "Alternate name": "gauḍīyaśaṅkarācārya",
@@ -4407,6 +4577,7 @@
     },
     "M00097": {
         "Catalog number": "M00097",
+        "type": "printed edition",
         "Uniform title": "Vāmakeśvarīmata <with> Vivaraṇa",
         "Main title": "vāmakeśvarīmata with the commentary of jayaratha",
         "Secondary title": "nityāṣoḍaśikārṇava (alternate title)",
@@ -4444,6 +4615,7 @@
     },
     "M00098": {
         "Catalog number": "M00098",
+        "type": "printed edition",
         "Uniform title": "Varivasyārahasya",
         "Main title": "varivasyārahasya with autocommentary prakāśa",
         "Author": "Bhāskararāya",
@@ -4472,6 +4644,7 @@
     },
     "M00099": {
         "Catalog number": "M00099",
+        "type": "printed edition",
         "Uniform title": "Vātūlanāthasūtra",
         "Main title": "vatūlanāthasūtra with vṛtti by anantaśaktipāda",
         "Secondary title": "vatūlanāthasūtravṛtti",
@@ -4506,6 +4679,7 @@
     },
     "M00101": {
         "Catalog number": "M00101",
+        "type": "printed edition",
         "Uniform title": "Viśvasāratantra",
         "Editor": "Chatterji",
         "Subjects": [
@@ -4530,6 +4704,7 @@
     },
     "M00102": {
         "Catalog number": "M00102",
+        "type": "printed edition",
         "Uniform title": "Advayatārakopaniṣad <with commentary>",
         "Main title": "yoga upaniṣads with the commentary of śrī upaniṣad brahmayogin",
         "Secondary title": "advayatārakā upaniṣat",
@@ -4563,6 +4738,7 @@
     },
     "M00103": {
         "Catalog number": "M00103",
+        "type": "printed edition",
         "Uniform title": "Amṛtabindūpaniṣad <with commentary>",
         "Main title": "yoga upaniṣads with the commentary of śrī upaniṣad brahmayogin",
         "Secondary title": "amṛtabindu upaniṣat",
@@ -4596,6 +4772,7 @@
     },
     "M00104": {
         "Catalog number": "M00104",
+        "type": "printed edition",
         "Uniform title": "Amṛtanādopaniṣad <with commentary>",
         "Main title": "yoga upaniṣads with the commentary of śrī upaniṣad brahmayogin",
         "Secondary title": "amṛtanāda upaniṣat",
@@ -4629,6 +4806,7 @@
     },
     "M00105": {
         "Catalog number": "M00105",
+        "type": "printed edition",
         "Uniform title": "Brahmavidyopaniṣad <with commentary>",
         "Main title": "yoga upaniṣads with the commentary of śrī upaniṣad brahmayogin",
         "Secondary title": "brahmavidya upaniṣat",
@@ -4662,6 +4840,7 @@
     },
     "M00106": {
         "Catalog number": "M00106",
+        "type": "printed edition",
         "Uniform title": "Dhyānabindūpaniṣad <with commentary>",
         "Main title": "yoga upaniṣads with the commentary of śrī upaniṣad brahmayogin",
         "Secondary title": "dhyānabindu upaniṣat",
@@ -4695,6 +4874,7 @@
     },
     "M00107": {
         "Catalog number": "M00107",
+        "type": "printed edition",
         "Uniform title": "Haṃsopaniṣad <with commentary>",
         "Main title": "yoga upaniṣads with the commentary of śrī upaniṣad brahmayogin",
         "Secondary title": "haṃsa upaniṣat",
@@ -4728,6 +4908,7 @@
     },
     "M00108": {
         "Catalog number": "M00108",
+        "type": "printed edition",
         "Uniform title": "Kṣurikopaniṣad <with commentary>",
         "Main title": "yoga upaniṣads with the commentary of śrī upaniṣad brahmayogin",
         "Secondary title": "kṣurika upaniṣat",
@@ -4761,6 +4942,7 @@
     },
     "M00109": {
         "Catalog number": "M00109",
+        "type": "printed edition",
         "Uniform title": "Mahāvākyopaniṣad <with commentary>",
         "Main title": "yoga upaniṣads with the commentary of śrī upaniṣad brahmayogin",
         "Secondary title": "mahāvākya upaniṣat",
@@ -4794,6 +4976,7 @@
     },
     "M00110": {
         "Catalog number": "M00110",
+        "type": "printed edition",
         "Uniform title": "Maṇḍalabrāhmaṇopaniṣad <with commentary>",
         "Main title": "yoga upaniṣads with the commentary of śrī upaniṣad brahmayogin",
         "Secondary title": "maṇḍalabrāhmaṇa upaniṣat",
@@ -4827,6 +5010,7 @@
     },
     "M00111": {
         "Catalog number": "M00111",
+        "type": "printed edition",
         "Uniform title": "Nādabindūpaniṣad <with commentary>",
         "Main title": "yoga upaniṣads with the commentary of śrī upaniṣad brahmayogin",
         "Secondary title": "nādabindu upaniṣat",
@@ -4860,6 +5044,7 @@
     },
     "M00112": {
         "Catalog number": "M00112",
+        "type": "printed edition",
         "Uniform title": "Pāśupatabrahmopaniṣad <with commentary>",
         "Main title": "yoga upaniṣads with the commentary of śrī upaniṣad brahmayogin",
         "Secondary title": "pāśupatabrahma upaniṣat",
@@ -4893,6 +5078,7 @@
     },
     "M00113": {
         "Catalog number": "M00113",
+        "type": "printed edition",
         "Uniform title": "Śāṇḍilyopaniṣad <with commentary>",
         "Main title": "yoga upaniṣads with the commentary of śrī upaniṣad brahmayogin",
         "Secondary title": "śāṇḍilya upaniṣat",
@@ -4926,6 +5112,7 @@
     },
     "M00114": {
         "Catalog number": "M00114",
+        "type": "printed edition",
         "Uniform title": "Tejobindūpaniṣad <with commentary>",
         "Main title": "yoga upaniṣads with the commentary of śrī upaniṣad brahmayogin",
         "Secondary title": "tejobindu upaniṣat",
@@ -4959,6 +5146,7 @@
     },
     "M00115": {
         "Catalog number": "M00115",
+        "type": "printed edition",
         "Uniform title": "Yoginīhṛdaya <with> Dīpikā",
         "Main title": "yoginīhṛdaya with the dīpikā by amṛtānanda",
         "Commentator": "Amṛtānanda",
@@ -4989,6 +5177,7 @@
     },
     "M00116": {
         "Catalog number": "M00116",
+        "type": "printed edition",
         "Uniform title": "Bṛhannīlatantra",
         "Editor": "kaul madhusudan",
         "Subjects": [
@@ -5012,6 +5201,7 @@
     },
     "M00117": {
         "Catalog number": "M00117",
+        "type": "manuscript",
         "Uniform title": "Āgamakalpalatā",
         "Main title": "āgamakalpalatā",
         "Author": "Yādunātha",
@@ -5039,6 +5229,7 @@
     },
     "M00118": {
         "Catalog number": "M00118",
+        "type": "printed edition",
         "Uniform title": "Kriyāsāra <Volume 1>",
         "Author": "Nīlakaṇṭha",
         "Alternate name": "nilakaṇṭhaśivācārya v r",
@@ -5065,6 +5256,7 @@
     },
     "M00119": {
         "Catalog number": "M00119",
+        "type": "printed edition",
         "Uniform title": "Śaktisaṃgamatantra Tārākhanda",
         "Editor": "baṭṭācārya b",
         "Subjects": [
@@ -5091,6 +5283,7 @@
     },
     "M00120": {
         "Catalog number": "M00120",
+        "type": "printed edition",
         "Uniform title": "Sarvollāsatantra",
         "Author": "Sarvānanda",
         "Alternate name": "sarvānandanātha",
@@ -5115,6 +5308,7 @@
     },
     "M00121": {
         "Catalog number": "M00121",
+        "type": "printed edition",
         "Uniform title": "Yogaviṣaya",
         "Secondary title": "kaulajñānanirṇaya and some minor texts of the school of matsyendranātha",
         "Author": "Matsyendranātha",
@@ -5144,6 +5338,7 @@
     },
     "M00122": {
         "Catalog number": "M00122",
+        "type": "printed edition",
         "Uniform title": "Tantrarājatantra <with> Manoramāṭīkā",
         "Main title": "tantrarājatantra with commentary manorama",
         "Commentator": "Subhagānandanātha",
@@ -5171,6 +5366,7 @@
     },
     "M00123": {
         "Catalog number": "M00123",
+        "type": "printed edition",
         "Uniform title": "Jayākhyasaṃhitā",
         "Editor": "kṛṣṇamācārya embar",
         "Subjects": [
@@ -5197,6 +5393,7 @@
     },
     "M00124": {
         "Catalog number": "M00124",
+        "type": "printed edition",
         "Uniform title": "Kāmikāgama Pūrvabhāga",
         "Subjects": [
             "tantric / āgamic literature",
@@ -5223,6 +5420,7 @@
     },
     "M00125": {
         "Catalog number": "M00125",
+        "type": "printed edition",
         "Uniform title": "Kāmikāgama Uttarabhāga",
         "Subjects": [
             "tantric / āgamic literature",
@@ -5249,6 +5447,7 @@
     },
     "M00126": {
         "Catalog number": "M00126",
+        "type": "printed edition",
         "Uniform title": "Krīyakramādyotikā (incomplete)",
         "Author": "Aghoraśiva",
         "Subjects": [
@@ -5276,6 +5475,7 @@
     },
     "M00127": {
         "Catalog number": "M00127",
+        "type": "manuscript",
         "Uniform title": "Nirvāṇatantra",
         "Subjects": [
             "tantric / āgamic literature",
@@ -5301,6 +5501,7 @@
     },
     "M00128": {
         "Catalog number": "M00128",
+        "type": "printed edition",
         "Uniform title": "Śaktisaṃgamatantra Kālīkhaṇḍa",
         "Editor": "baṭṭācārya b",
         "Subjects": [
@@ -5327,6 +5528,7 @@
     },
     "M00129": {
         "Catalog number": "M00129",
+        "type": "printed edition",
         "Uniform title": "Śaktisaṃgamatantra Sundarīkhaṇḍa",
         "Editor": "baṭṭācārya b",
         "Subjects": [
@@ -5352,6 +5554,7 @@
     },
     "M00130": {
         "Catalog number": "M00130",
+        "type": "printed edition",
         "Uniform title": "Bhūtaśuddhitantra",
         "Editor": "chatterjee",
         "Subjects": [
@@ -5376,6 +5579,7 @@
     },
     "M00131": {
         "Catalog number": "M00131",
+        "type": "printed edition",
         "Uniform title": "Mahotsavavidhikrama",
         "Author": "Aghoraśiva",
         "Editor": "Richard Davis",
@@ -5403,6 +5607,7 @@
     },
     "M00132": {
         "Catalog number": "M00132",
+        "type": "printed edition",
         "Uniform title": "Kāmākhyātantra",
         "Editor": "r m caṭṭopādhyāya",
         "Subjects": [
@@ -5426,6 +5631,7 @@
     },
     "M00133": {
         "Catalog number": "M00133",
+        "type": "printed edition",
         "Uniform title": "Kāmadhenutantra",
         "Editor": "r m caṭṭopādhyāya",
         "Subjects": [
@@ -5449,6 +5655,7 @@
     },
     "M00134": {
         "Catalog number": "M00134",
+        "type": "printed edition",
         "Uniform title": "Śāktānandataraṅgiṇī",
         "Author": "Brahmānandagiri",
         "Editor": "pañcānana śāstrī",
@@ -5472,6 +5679,7 @@
     },
     "M00151": {
         "Catalog number": "M00151",
+        "type": "printed edition",
         "Uniform title": "Ṣaṭtriṃśattattvasandoha <with commentary>",
         "Main title": "ṣaṭtriṃśāttattvasandoha with commentary by rājānakānanda",
         "Commentator": "Rājānakānanda",
@@ -5505,6 +5713,7 @@
     },
     "M00153": {
         "Catalog number": "M00153",
+        "type": "printed edition",
         "Uniform title": "Tantrasāra",
         "Author": "Abhinavagupta",
         "Subjects": [
@@ -5536,6 +5745,7 @@
     },
     "M00154": {
         "Catalog number": "M00154",
+        "type": "printed edition",
         "Uniform title": "Parātriśikāvivṛtī",
         "Main title": "parātriśikāvivaraṇa",
         "Secondary title": "parātriṃśikāvivṛtī",
@@ -5570,6 +5780,7 @@
     },
     "M00155": {
         "Catalog number": "M00155",
+        "type": "printed edition",
         "Uniform title": "Janmamaṛanavicāra",
         "Author": "Vāmadeva",
         "Editor": "śāstrī m r",
@@ -5601,6 +5812,7 @@
     },
     "M00158": {
         "Catalog number": "M00158",
+        "type": "printed edition",
         "Uniform title": "Mālinīvijayavārttika",
         "Author": "Abhinavagupta",
         "Subjects": [
@@ -5632,6 +5844,7 @@
     },
     "M00160": {
         "Catalog number": "M00160",
+        "type": "printed edition",
         "Uniform title": "Mālinīvijayottaratantra",
         "Main title": "mālinīvijayatantra",
         "Editor": "śāstrī M.R.",
@@ -5662,6 +5875,7 @@
     },
     "M00163": {
         "Catalog number": "M00163",
+        "type": "printed edition",
         "Uniform title": "Spandanirṇaya",
         "Main title": "spandakārikā with commentary nirṇaya",
         "Secondary title": "spandakārikā",
@@ -5698,6 +5912,7 @@
     },
     "M00166": {
         "Catalog number": "M00166",
+        "type": "printed edition",
         "Uniform title": "Devīnāmavilāsa",
         "Author": "Kaul Sahib",
         "Alternate name": "kaul sahib",
@@ -5729,6 +5944,7 @@
     },
     "M00167": {
         "Catalog number": "M00167",
+        "type": "printed edition",
         "Uniform title": "Bhagavadgītā <and> Sarvatobhadravivaraṇa",
         "Main title": "bhagavadgītā with commentary sarvatobhadra",
         "Author": "<Unknown>, Rāmakaṇṭha",
@@ -5761,6 +5977,7 @@
     },
     "M00169": {
         "Catalog number": "M00169",
+        "type": "printed edition",
         "Uniform title": "Uḍḍāmeśvaratantra",
         "Editor": "Zadoo J. D.",
         "Subjects": [
@@ -5790,6 +6007,7 @@
     },
     "M00170": {
         "Catalog number": "M00170",
+        "type": "printed edition",
         "Uniform title": "Prāsādamaṇḍana",
         "Author": "Sūtradhāramaṇḍana",
         "Editor": "śāstrī j z",
@@ -5820,6 +6038,7 @@
     },
     "M00173": {
         "Catalog number": "M00173",
+        "type": "printed edition",
         "Uniform title": "Bodhapañcadaśikā",
         "Main title": "bodhapañcadaśikā with commentary by harabhaṭṭaśāstrī",
         "Author": "Abhinavagupta",
@@ -5854,6 +6073,7 @@
     },
     "M00181": {
         "Catalog number": "M00181",
+        "type": "printed edition",
         "Uniform title": "Śaivakalāviveka",
         "Subjects": [
             "tantric / āgamic literature",
@@ -5881,6 +6101,7 @@
     },
     "M00190": {
         "Catalog number": "M00190",
+        "type": "printed edition",
         "Uniform title": "Phetkāriṇītantra",
         "Main title": "phetkāriṇītantra",
         "Editor": "caṭṭopādhyāya, rasika mohana",
@@ -5903,6 +6124,7 @@
     },
     "M00191": {
         "Catalog number": "M00191",
+        "type": "printed edition",
         "Uniform title": "Jñānasaṅkalinītantra",
         "Editor": "caṭṭopādhyāya, rasika mohana",
         "Subjects": [
@@ -5924,6 +6146,7 @@
     },
     "M00193": {
         "Catalog number": "M00193",
+        "type": "manuscript",
         "Uniform title": "Kālānalatantra",
         "Subjects": [
             "tantra / āgama",
@@ -5946,6 +6169,7 @@
     },
     "M00194": {
         "Catalog number": "M00194",
+        "type": "manuscript",
         "Uniform title": "Svacchandapaddhati",
         "Author": "Cidānandanātha",
         "Editor": "Prof. Sītalāprasad ūpādhyāya",
@@ -5971,6 +6195,7 @@
     },
     "M00195": {
         "Catalog number": "M00195",
+        "type": "printed edition",
         "Uniform title": "Merutantra",
         "Main title": "merutantra with ṭippani",
         "Commentator": "Raghunāthaśāstri",
@@ -5996,6 +6221,7 @@
     },
     "M00196": {
         "Catalog number": "M00196",
+        "type": "manuscript",
         "Uniform title": "Pauṣkaravṛtti",
         "Author": "Jñānaprakāśa Śālivāṭipuranivāsi",
         "Alternate name": "jñānaprakāśa",
@@ -6023,6 +6249,7 @@
     },
     "M00197": {
         "Catalog number": "M00197",
+        "type": "manuscript",
         "Uniform title": "Īśvarapratyabhijñāvimarśinīvyākhyā",
         "Subjects": [
             "tantric / āgamic literature",
@@ -6046,6 +6273,7 @@
     },
     "M00198": {
         "Catalog number": "M00198",
+        "type": "manuscript",
         "Uniform title": "Aṃśumatkāśyapāgama",
         "Main title": "aṃśumadāgama",
         "Subjects": [
@@ -6070,6 +6298,7 @@
     },
     "M00199": {
         "Catalog number": "M00199",
+        "type": "manuscript",
         "Uniform title": "Kiñcitatantra",
         "Subjects": [
             "tantric / āgamic literature",
@@ -6093,6 +6322,7 @@
     },
     "M00200": {
         "Catalog number": "M00200",
+        "type": "manuscript",
         "Uniform title": "Dviśatikālottara",
         "Main title": "dviśatikālottara with commentary by aghoraśivācārya",
         "Commentator": "Aghoraśivācārya",
@@ -6119,6 +6349,7 @@
     },
     "M00201": {
         "Catalog number": "M00201",
+        "type": "printed edition",
         "Uniform title": "Candrajñānāgama Vīraśaiva Rescension",
         "Main title": "candrajñānāgama vīraśaiva rescension",
         "Secondary title": "candrajñānāgama kriyācaryāpādau",
@@ -6143,6 +6374,7 @@
     },
     "M00202": {
         "Catalog number": "M00202",
+        "type": "printed edition",
         "Uniform title": "Makuṭāgama Vīraśaiva Rescension",
         "Main title": "makuṭāgama vīraśaiva rescension kriyācaryāpāadau",
         "Subjects": [
@@ -6168,6 +6400,7 @@
     },
     "M00203": {
         "Catalog number": "M00203",
+        "type": "manuscript",
         "Uniform title": "Tridaśaḍāmaratantre Siddhikaalīstotra",
         "Subjects": [
             "tantric / āgamic literature",
@@ -6190,6 +6423,7 @@
     },
     "M00204": {
         "Catalog number": "M00204",
+        "type": "manuscript",
         "Uniform title": "Tridaśaḍāmarapratyaṅgirāviśayakanānātantra",
         "Subjects": [
             "tantric / āgamic literature",
@@ -6211,6 +6445,7 @@
     },
     "M00205": {
         "Catalog number": "M00205",
+        "type": "printed edition",
         "Uniform title": "Mahāyāgakrama",
         "Author": "Bhāskararāya",
         "Subjects": [
@@ -6234,6 +6469,7 @@
     },
     "M00206": {
         "Catalog number": "M00206",
+        "type": "printed edition",
         "Uniform title": "Lakṣmītantra",
         "Main title": "lakṣmītantra edited with sanskrit gloss by: paṇḍita kṛṣṇamacarya",
         "Editor": "Paṇḍita Kṛṣṇamacarya",
@@ -6260,6 +6496,7 @@
     },
     "M00207": {
         "Catalog number": "M00207",
+        "type": "printed edition",
         "Uniform title": "Siddhāntaśikhāmaṇi",
         "Main title": "siddhāntaśikhāmaṇi with commentary tattvapradīpika chapters 1-15",
         "Author": "Śivayogi <alias> Śivayogiśivācārya",
@@ -6287,6 +6524,7 @@
     },
     "M00208": {
         "Catalog number": "M00208",
+        "type": "printed edition",
         "Uniform title": "Karaṇāgama",
         "Main title": "karaṇāgama kriyāpāda",
         "Subjects": [
@@ -6311,6 +6549,7 @@
     },
     "M00209": {
         "Catalog number": "M00209",
+        "type": "manuscript",
         "Uniform title": "Śivadharma",
         "Subjects": [
             "śaiva"
@@ -6334,6 +6573,7 @@
     },
     "M00210": {
         "Catalog number": "M00210",
+        "type": "manuscript",
         "Uniform title": "Śivadharma Nandiprokta",
         "Subjects": [
             "śaiva"
@@ -6357,6 +6597,7 @@
     },
     "M00211": {
         "Catalog number": "M00211",
+        "type": "manuscript",
         "Uniform title": "Śivadharmaśāstra",
         "Subjects": [
             "śaiva"
@@ -6380,6 +6621,7 @@
     },
     "M00212": {
         "Catalog number": "M00212",
+        "type": "manuscript",
         "Uniform title": "Mṛgendrapaddhati <with> Ṭīkā",
         "Commentator": "Vaktraśambhu",
         "Subjects": [
@@ -6409,6 +6651,7 @@
     },
     "M00213": {
         "Catalog number": "M00213",
+        "type": "manuscript",
         "Uniform title": "Yogasārasaṃgraha",
         "Commentator": "Vaktraśambhu",
         "Subjects": [
@@ -6436,6 +6679,7 @@
     },
     "M00214": {
         "Catalog number": "M00214",
+        "type": "printed edition",
         "Uniform title": "Paraśurāmakalpasūtra <with> Saubhāgyodaya",
         "Main title": "paraśurāmakalpasūtra with commentary by rāmeśvara",
         "Commentator": "Rāmeśvara",
@@ -6464,6 +6708,7 @@
     },
     "M00215": {
         "Catalog number": "M00215",
+        "type": "manuscript",
         "Uniform title": "Parātriśikāvivṛti",
         "Commentator": "Lakṣmirāma",
         "Subjects": [
@@ -6487,6 +6732,7 @@
     },
     "M00216": {
         "Catalog number": "M00216",
+        "type": "manuscript",
         "Uniform title": "Gurustutiratnāvalī",
         "Author": "Govindakaula",
         "Subjects": [
@@ -6510,6 +6756,7 @@
     },
     "M00217": {
         "Catalog number": "M00217",
+        "type": "printed edition",
         "Uniform title": "Śrīvidyārṇavatantra",
         "Author": "Śrīvidyāraṇyayati",
         "Editor": "Harabhatta Shastri",
@@ -6536,6 +6783,7 @@
     },
     "M00218": {
         "Catalog number": "M00218",
+        "type": "manuscript",
         "Uniform title": "Parameśvarīmatatantra",
         "Subjects": [
             "tantric / āgamic literature",
@@ -6557,6 +6805,7 @@
     },
     "M00219": {
         "Catalog number": "M00219",
+        "type": "manuscript",
         "Uniform title": "Vātullotarāgama",
         "Main title": "vatullotaratantra",
         "Subjects": [
@@ -6579,6 +6828,7 @@
     },
     "M00220": {
         "Catalog number": "M00220",
+        "type": "manuscript",
         "Uniform title": "Somaśambhupaddhativyākhyā",
         "Subjects": [
             "śaiva",
@@ -6603,6 +6853,7 @@
     },
     "M00221": {
         "Catalog number": "M00221",
+        "type": "printed edition",
         "Uniform title": "Tripurārahasya Māhatmyakaṇḍa",
         "Main title": "tripurārahasyam māhatmyakaṇḍham",
         "Subjects": [
@@ -6626,6 +6877,7 @@
     },
     "M00222": {
         "Catalog number": "M00222",
+        "type": "manuscript",
         "Uniform title": "Jñānaratnāvalī",
         "Author": "Jñānaśiva",
         "Subjects": [
@@ -6650,6 +6902,7 @@
     },
     "M00223": {
         "Catalog number": "M00223",
+        "type": "manuscript",
         "Uniform title": "Vāruṇapaddhati",
         "Secondary title": "ātmārthapuujāpaddhati",
         "Author": "Varuṇaśiva",
@@ -6674,6 +6927,7 @@
     },
     "M00225": {
         "Catalog number": "M00225",
+        "type": "printed edition",
         "Uniform title": "Māheśvaratantra",
         "Main title": "śriimāheśvaratantra",
         "Subjects": [
@@ -6697,6 +6951,7 @@
     },
     "M00226": {
         "Catalog number": "M00226",
+        "type": "manuscript",
         "Uniform title": "Śivajñānasiddhi",
         "Main title": "śivajñānasiddhi svapakṣa ḍṛṣtāntasaṅgrahaḥ",
         "Subjects": [
@@ -6720,6 +6975,7 @@
     },
     "M00227": {
         "Catalog number": "M00227",
+        "type": "manuscript",
         "Uniform title": "Sarvajñānottaravṛtti",
         "Author": "Aghoraśiva",
         "Subjects": [
@@ -6742,6 +6998,7 @@
     },
     "M00228": {
         "Catalog number": "M00228",
+        "type": "manuscript",
         "Uniform title": "Śaivāgamādimāhātmya",
         "Author": "Jñānaprakāśa Śālivāṭipuranivāsi",
         "Subjects": [
@@ -6765,6 +7022,7 @@
     },
     "M00229": {
         "Catalog number": "M00229",
+        "type": "printed edition",
         "Uniform title": "Mantrakaumudī",
         "Author": "Devanātha Thakkur",
         "Subjects": [
@@ -6788,6 +7046,7 @@
     },
     "M00230": {
         "Catalog number": "M00230",
+        "type": "manuscript",
         "Uniform title": "Kuladīpikā",
         "Main title": "Kuladīpikā uttaraṣaṭkam ṣaḍvidyāprakāśikā",
         "Author": "Tryambakabhaṭṭāraka",
@@ -6811,6 +7070,7 @@
     },
     "M00231": {
         "Catalog number": "M00231",
+        "type": "printed edition",
         "Uniform title": "Kaulāvalīnirṇaya",
         "Author": "Jñānānandaparamahaṃsa",
         "Editor": "Arthur Avalon",
@@ -6834,6 +7094,7 @@
     },
     "M00232": {
         "Catalog number": "M00232",
+        "type": "manuscript",
         "Uniform title": "Kriyāsāratattvaprakāśinīvyākhyā",
         "Commentator": "Nārāyaṇa",
         "Subjects": [
@@ -6856,6 +7117,7 @@
     },
     "M00233": {
         "Catalog number": "M00233",
+        "type": "printed edition",
         "Uniform title": "Īśānaśivagurudevapaddhati <Volume 4>",
         "Main title": "īśānaśivagurudevapaddhatiḥ Volume 4",
         "Author": "Īśānaśivagurudeva",
@@ -6885,6 +7147,7 @@
     },
     "M00234": {
         "Catalog number": "M00234",
+        "type": "manuscript",
         "Uniform title": "Dīkṣādarśa",
         "Author": "Vedajñāna",
         "Subjects": [
@@ -6908,6 +7171,7 @@
     },
     "M00235": {
         "Catalog number": "M00235",
+        "type": "manuscript",
         "Uniform title": "Kālahastīśavilāsa",
         "Subjects": [
             "śaiva",
@@ -6929,6 +7193,7 @@
     },
     "M00236": {
         "Catalog number": "M00236",
+        "type": "printed edition",
         "Uniform title": "Karpūrādistotra",
         "Editor": "Arthur Avalon",
         "Alternate name": "Sir John Woodroffe",
@@ -6953,6 +7218,7 @@
     },
     "M00237": {
         "Catalog number": "M00237",
+        "type": "manuscript",
         "Uniform title": "Āśaucyadīpikā",
         "Author": "Vedajñāna",
         "Subjects": [
@@ -6976,6 +7242,7 @@
     },
     "M00238": {
         "Catalog number": "M00238",
+        "type": "printed edition",
         "Uniform title": "Śrītattvanidhi",
         "Author": "Kṛṣṇarāja Vodeyar",
         "Subjects": [
@@ -6999,6 +7266,7 @@
     },
     "M00239": {
         "Catalog number": "M00239",
+        "type": "printed edition",
         "Uniform title": "Kāmaratnatantra",
         "Editor": "Hemachandra Goswami Tattabhusan",
         "Subjects": [
@@ -7022,6 +7290,7 @@
     },
     "M00240": {
         "Catalog number": "M00240",
+        "type": "manuscript",
         "Uniform title": "Varuṇpaddhativyākhyā",
         "Main title": "varuṇpaddhativyākhyā with commentary vilocana by nigamajñāna 2",
         "Commentator": "Nigamajñāna 2",
@@ -7049,6 +7318,7 @@
     },
     "M00241": {
         "Catalog number": "M00241",
+        "type": "manuscript",
         "Uniform title": "Vāruṇapaddhativyākhyānam",
         "Commentator": "Bhaṭṭa Śivottama",
         "Subjects": [
@@ -7073,6 +7343,7 @@
     },
     "M00242": {
         "Catalog number": "M00242",
+        "type": "manuscript",
         "Uniform title": "Kālikārahasya",
         "Subjects": [
             "tantric / āgamic literature",
@@ -7095,6 +7366,7 @@
     },
     "M00243": {
         "Catalog number": "M00243",
+        "type": "printed edition",
         "Uniform title": "Haṭhayogapradīpikā <with> Jyotsnā",
         "Main title": "haṭhayogapradīpika with commentary called jyotsna",
         "Author": "Svātmārāma, Brahmānanda",
@@ -7119,6 +7391,7 @@
     },
     "M00244": {
         "Catalog number": "M00244",
+        "type": "printed edition",
         "Uniform title": "Bhagavadgītā <and> Gītārthasaṃgraha",
         "Main title": "bhagavadgītārthasaṃgraha",
         "Secondary title": "Bhagavadgīta with the Commentary of Abhinavagupta",
@@ -7147,6 +7420,7 @@
     },
     "M00245": {
         "Catalog number": "M00245",
+        "type": "manuscript",
         "Uniform title": "Dīkṣāpaddhati",
         "Subjects": [
             "śaiva",
@@ -7170,6 +7444,7 @@
     },
     "M00246": {
         "Catalog number": "M00246",
+        "type": "manuscript",
         "Uniform title": "Agnikāryapaddhati",
         "Subjects": [
             "tantric / āgamic literature",
@@ -7196,6 +7471,7 @@
     },
     "M00247": {
         "Catalog number": "M00247",
+        "type": "printed edition",
         "Uniform title": "Uddhārakośa",
         "Main title": "uddhārakośa śrīdakṣiṇaamūrti viracita",
         "Secondary title": "A Dictionary of the Secret Tantric Syllabic Code: Daksinamurti Uddarakosa",
@@ -7221,6 +7497,7 @@
     },
     "M00248": {
         "Catalog number": "M00248",
+        "type": "manuscript",
         "Uniform title": "Kālottara",
         "Main title": "kālottarāgama",
         "Subjects": [
@@ -7243,6 +7520,7 @@
     },
     "M00249": {
         "Catalog number": "M00249",
+        "type": "manuscript",
         "Uniform title": "Ṣaṭsahasrakālottarāgama",
         "Subjects": [
             "tantric / āgamic literature",
@@ -7266,6 +7544,7 @@
     },
     "M00250": {
         "Catalog number": "M00250",
+        "type": "manuscript",
         "Uniform title": "Yogajāgama",
         "Subjects": [
             "tantric / āgamic literature",
@@ -7289,6 +7568,7 @@
     },
     "M00251": {
         "Catalog number": "M00251",
+        "type": "manuscript",
         "Uniform title": "Niśvāsakārikā",
         "Main title": "niśvāsakārikātantra",
         "Subjects": [
@@ -7313,6 +7593,7 @@
     },
     "M00252": {
         "Catalog number": "M00252",
+        "type": "manuscript",
         "Uniform title": "Lalitāgama",
         "Main title": "lalitāgamaḥ saṃprokṣaṇavidhimātram",
         "Subjects": [
@@ -7338,6 +7619,7 @@
     },
     "M00253": {
         "Catalog number": "M00253",
+        "type": "manuscript",
         "Uniform title": "Vīrāgama",
         "Subjects": [
             "tantric / āgamic literature",
@@ -7362,6 +7644,7 @@
     },
     "M00254": {
         "Catalog number": "M00254",
+        "type": "manuscript",
         "Uniform title": "Śaivasiddhāntaparibhāṣāmañjarī",
         "Author": "Vedajñāna",
         "Subjects": [
@@ -7387,6 +7670,7 @@
     },
     "M00255": {
         "Catalog number": "M00255",
+        "type": "manuscript",
         "Uniform title": "Mṛgendravṛttidīpikā",
         "Author": "Aghoraśivācārya",
         "Subjects": [
@@ -7412,6 +7696,7 @@
     },
     "M00256": {
         "Catalog number": "M00256",
+        "type": "manuscript",
         "Uniform title": "Prodgītāgama",
         "Main title": "prodgītāgamaḥ vivāhavidhimātram",
         "Subjects": [
@@ -7436,6 +7721,7 @@
     },
     "M00257": {
         "Catalog number": "M00257",
+        "type": "manuscript",
         "Uniform title": "Siddhalakṣmīpūjāpaddhati",
         "Main title": "siddhalakṣṃīpūjāpaddhati",
         "Secondary title": "vanadurgā pūjāna",
@@ -7463,6 +7749,7 @@
     },
     "M00258": {
         "Catalog number": "M00258",
+        "type": "manuscript",
         "Uniform title": "Timirodghāṭatantra",
         "Subjects": [
             "tantra / āgama",
@@ -7485,6 +7772,7 @@
     },
     "M00259": {
         "Catalog number": "M00259",
+        "type": "printed edition",
         "Uniform title": "Pauṣkara Saṃhitā",
         "Main title": "pauṣkara saṃhitā one of the three gems of the pañjarātra",
         "Editor": "śrī yātirāja sampatkumāra rāmānujamuni",
@@ -7511,6 +7799,7 @@
     },
     "M00260": {
         "Catalog number": "M00260",
+        "type": "printed edition",
         "Uniform title": "Stutikusumāñjali",
         "Author": "Jagaddhara Bhaṭṭa",
         "Editor": "premavallabha tripāṭhī",
@@ -7537,6 +7826,7 @@
     },
     "M00261": {
         "Catalog number": "M00261",
+        "type": "manuscript",
         "Uniform title": "Ṣaṭcakranirṇaya",
         "Subjects": [
             "tantric / āgamic literature"
@@ -7558,6 +7848,7 @@
     },
     "M00262": {
         "Catalog number": "M00262",
+        "type": "manuscript",
         "Uniform title": "Brahmasandhāna",
         "Subjects": [
             "tantric / āgamic literature"
@@ -7578,6 +7869,7 @@
     },
     "M00263": {
         "Catalog number": "M00263",
+        "type": "manuscript",
         "Uniform title": "Candrajñānāgama",
         "Subjects": [
             "tantric / āgamic literature"
@@ -7598,6 +7890,7 @@
     },
     "M00264": {
         "Catalog number": "M00264",
+        "type": "manuscript",
         "Uniform title": "Haṃsasāra",
         "Subjects": [
             "tantric / āgamic literature"
@@ -7618,6 +7911,7 @@
     },
     "M00265": {
         "Catalog number": "M00265",
+        "type": "manuscript",
         "Uniform title": "Jñānasāra",
         "Subjects": [
             "tantric / āgamic literature"
@@ -7638,6 +7932,7 @@
     },
     "M00266": {
         "Catalog number": "M00266",
+        "type": "manuscript",
         "Uniform title": "Niruttaravāda",
         "Subjects": [
             "tantric / āgamic literature"
@@ -7658,6 +7953,7 @@
     },
     "M00267": {
         "Catalog number": "M00267",
+        "type": "manuscript",
         "Uniform title": "Nirvāṇayogottara",
         "Subjects": [
             "tantric / āgamic literature"
@@ -7678,6 +7974,7 @@
     },
     "M00268": {
         "Catalog number": "M00268",
+        "type": "manuscript",
         "Uniform title": "Prāṇāgnihotra",
         "Subjects": [
             "tantric / āgamic literature"
@@ -7698,6 +7995,7 @@
     },
     "M00269": {
         "Catalog number": "M00269",
+        "type": "manuscript",
         "Uniform title": "Subodhamañjarī",
         "Author": "Vāmanadatta",
         "Subjects": [
@@ -7719,6 +8017,7 @@
     },
     "M00270": {
         "Catalog number": "M00270",
+        "type": "manuscript",
         "Uniform title": "Śukavākya",
         "Subjects": [
             "tantric / āgamic literature"
@@ -7739,6 +8038,7 @@
     },
     "M00271": {
         "Catalog number": "M00271",
+        "type": "manuscript",
         "Uniform title": "Vijñānabhairava",
         "Subjects": [
             "tantric / āgamic literature"
@@ -7759,6 +8059,7 @@
     },
     "M00272": {
         "Catalog number": "M00272",
+        "type": "manuscript",
         "Uniform title": "Acintyaviśvasādākhya",
         "Subjects": [
             "tantra / āgama",
@@ -7781,6 +8082,7 @@
     },
     "M00273": {
         "Catalog number": "M00273",
+        "type": "manuscript",
         "Uniform title": "Candrajñānāgama",
         "Subjects": [
             "tantric / āgamic literature",
@@ -7804,6 +8106,7 @@
     },
     "M00274": {
         "Catalog number": "M00274",
+        "type": "manuscript",
         "Uniform title": "Kulālaśāstra",
         "Subjects": [
             "tantric / āgamic literature",
@@ -7826,6 +8129,7 @@
     },
     "M00275": {
         "Catalog number": "M00275",
+        "type": "manuscript",
         "Uniform title": "Unmattabhairava",
         "Subjects": [
             "tantric / āgamic literature",
@@ -7848,6 +8152,7 @@
     },
     "M00276": {
         "Catalog number": "M00276",
+        "type": "manuscript",
         "Uniform title": "Umāsaṃhitā",
         "Subjects": [
             "vaiṣṇava"
@@ -7871,6 +8176,7 @@
     },
     "M00277": {
         "Catalog number": "M00277",
+        "type": "manuscript",
         "Uniform title": "Bhāvacūḍāmaṇi",
         "Subjects": [
             "tantric / āgamic literature",
@@ -7894,6 +8200,7 @@
     },
     "M00278": {
         "Catalog number": "M00278",
+        "type": "manuscript",
         "Uniform title": "Kriyākālaguṇottara",
         "Subjects": [
             "tantric / āgamic literature",
@@ -7916,6 +8223,7 @@
     },
     "M00279": {
         "Catalog number": "M00279",
+        "type": "manuscript",
         "Uniform title": "Dīkṣottara",
         "Main title": "dīkṣottara of the nisvāsakārika",
         "Subjects": [
@@ -7940,6 +8248,7 @@
     },
     "M00280": {
         "Catalog number": "M00280",
+        "type": "manuscript",
         "Uniform title": "Nisvāsakārikā",
         "Subjects": [
             "tantric / āgamic literature",
@@ -7963,6 +8272,7 @@
     },
     "M00281": {
         "Catalog number": "M00281",
+        "type": "manuscript",
         "Uniform title": "Yogapīṭhakramodaya",
         "Secondary title": "kramodaya",
         "Subjects": [
@@ -7988,6 +8298,7 @@
     },
     "M00282": {
         "Catalog number": "M00282",
+        "type": "printed edition",
         "Uniform title": "Kāmakalāvilāsa",
         "Main title": "kāmakalāvilāsa of puṇyānanda with the commentary cidvallī by naṭanānanda",
         "Secondary title": "cidvallī",
@@ -8021,6 +8332,7 @@
     },
     "M00283": {
         "Catalog number": "M00283",
+        "type": "manuscript",
         "Uniform title": "Hāhārāvatantra",
         "Subjects": [
             "tantric / āgamic literature",
@@ -8044,6 +8356,7 @@
     },
     "M00284": {
         "Catalog number": "M00284",
+        "type": "manuscript",
         "Uniform title": "Kulānandādi",
         "Subjects": [
             "tantric / āgamic literature",
@@ -8068,6 +8381,7 @@
     },
     "M00285": {
         "Catalog number": "M00285",
+        "type": "manuscript",
         "Uniform title": "Kulasāra",
         "Secondary title": "kulācāranirṇaya",
         "Subjects": [
@@ -8092,6 +8406,7 @@
     },
     "M00286": {
         "Catalog number": "M00286",
+        "type": "manuscript",
         "Uniform title": "Āścaryayogamālā",
         "Main title": "āścaryayogamālā with commentary laghuvṛtti",
         "Secondary title": "yogaratnāvalī",
@@ -8117,6 +8432,7 @@
     },
     "M00287": {
         "Catalog number": "M00287",
+        "type": "manuscript",
         "Uniform title": "Kākacaṇḍeśvarīmata",
         "Subjects": [
             "tantric / āgamic literature"
@@ -8138,6 +8454,7 @@
     },
     "M00288": {
         "Catalog number": "M00288",
+        "type": "manuscript",
         "Uniform title": "Gorakṣayogaśāstram",
         "Secondary title": "mūlasāra",
         "Author": "Gorakṣanātha <attributed to>",
@@ -8162,6 +8479,7 @@
     },
     "M00289": {
         "Catalog number": "M00289",
+        "type": "manuscript",
         "Uniform title": "Gorakṣamudgara",
         "Author": "Gorakṣanātha",
         "Subjects": [
@@ -8184,6 +8502,7 @@
     },
     "M00290": {
         "Catalog number": "M00290",
+        "type": "manuscript",
         "Uniform title": "Tattvaratnāvalī",
         "Author": "Vimalaśiva",
         "Subjects": [
@@ -8208,6 +8527,7 @@
     },
     "M00291": {
         "Catalog number": "M00291",
+        "type": "manuscript",
         "Uniform title": "Gorakṣaguṭikā",
         "Author": "Gorakṣanātha",
         "Subjects": [
@@ -8231,6 +8551,7 @@
     },
     "M00292": {
         "Catalog number": "M00292",
+        "type": "manuscript",
         "Uniform title": "Mantrakośa",
         "Author": "Āśāditya Tripāṭhi",
         "Subjects": [
@@ -8253,6 +8574,7 @@
     },
     "M00293": {
         "Catalog number": "M00293",
+        "type": "manuscript",
         "Uniform title": "Kālīkalpalatā",
         "Secondary title": "dakṣiṇakālīkalpalatā",
         "Author": "Vimarśānandanātha",
@@ -8278,6 +8600,7 @@
     },
     "M00294": {
         "Catalog number": "M00294",
+        "type": "manuscript",
         "Uniform title": "Kulasāra",
         "Subjects": [
             "tantric / āgamic literature",
@@ -8301,6 +8624,7 @@
     },
     "M00295": {
         "Catalog number": "M00295",
+        "type": "manuscript",
         "Uniform title": "Vimalāvatītantra",
         "Author": "Vimalaśiva",
         "Subjects": [
@@ -8327,6 +8651,7 @@
     },
     "M00296": {
         "Catalog number": "M00296",
+        "type": "printed edition",
         "Uniform title": "Darśanopaniṣad",
         "Main title": "yoga upaniṣads with the commentary of śrī upaniṣad brahmayogin",
         "Secondary title": "darśana upaniṣat",
@@ -8360,6 +8685,7 @@
     },
     "M00297": {
         "Catalog number": "M00297",
+        "type": "printed edition",
         "Uniform title": "Triśikhibrāhmaṇopaniṣad",
         "Main title": "yoga upaniṣads with the commentary of śrī upaniṣad brahmayogin",
         "Secondary title": "triśikhibrāhmaṇa upaniṣat",
@@ -8393,6 +8719,7 @@
     },
     "M00298": {
         "Catalog number": "M00298",
+        "type": "printed edition",
         "Uniform title": "Vārāhopaniṣad",
         "Main title": "yoga upaniṣads with the commentary of śrī upaniṣad brahmayogin",
         "Secondary title": "vārāha upaniṣat",
@@ -8426,6 +8753,7 @@
     },
     "M00299": {
         "Catalog number": "M00299",
+        "type": "printed edition",
         "Uniform title": "Yogacūḍāmaṇyupaniṣad",
         "Main title": "yoga upaniṣads with the commentary of śrī upaniṣad brahmayogin",
         "Secondary title": "yogacūḍāmaṇi upaniṣat",
@@ -8459,6 +8787,7 @@
     },
     "M00300": {
         "Catalog number": "M00300",
+        "type": "printed edition",
         "Uniform title": "Yogakuṇḍalyupaniṣad",
         "Main title": "yoga upaniṣads with the commentary of śrī upaniṣad brahmayogin",
         "Secondary title": "yogakuṇḍalī upaniṣat",
@@ -8492,6 +8821,7 @@
     },
     "M00301": {
         "Catalog number": "M00301",
+        "type": "printed edition",
         "Uniform title": "Yogaśikhopaniṣad",
         "Main title": "yoga upaniṣads with the commentary of śrī upaniṣad brahmayogin",
         "Secondary title": "yogaśikhā upaniṣat",
@@ -8525,6 +8855,7 @@
     },
     "M00302": {
         "Catalog number": "M00302",
+        "type": "printed edition",
         "Uniform title": "Yogatattvopaniṣad",
         "Main title": "yoga upaniṣads with the commentary of śrī upaniṣad brahmayogin",
         "Secondary title": "yogatattva upaniṣat",
@@ -8558,6 +8889,7 @@
     },
     "M00303": {
         "Catalog number": "M00303",
+        "type": "manuscript",
         "Uniform title": "Prāyaścittasamuccaya",
         "Main title": "prāyaścittasamuccaya",
         "Subjects": [
@@ -8585,6 +8917,7 @@
     },
     "M00304": {
         "Catalog number": "M00304",
+        "type": "manuscript",
         "Uniform title": "Mohacūḍottara",
         "Main title": "mohacūḍottara",
         "Subjects": [
@@ -8609,6 +8942,7 @@
     },
     "M00305": {
         "Catalog number": "M00305",
+        "type": "manuscript",
         "Uniform title": "Piṅgalāmata NGMP manuscript",
         "Secondary title": "jayadrathādhikara",
         "Subjects": [
@@ -8636,6 +8970,7 @@
     },
     "M00306": {
         "Catalog number": "M00306",
+        "type": "printed edition",
         "Uniform title": "Laghustava",
         "Commentator": "Harabhaṭṭa Sastrī",
         "Subjects": [
@@ -8666,6 +9001,7 @@
     },
     "M00307": {
         "Catalog number": "M00307",
+        "type": "printed edition",
         "Uniform title": "Carcāstava",
         "Commentator": "Harabhatta Sastrī",
         "Subjects": [
@@ -8697,6 +9033,7 @@
     },
     "M00308": {
         "Catalog number": "M00308",
+        "type": "manuscript",
         "Uniform title": "Parākramapūjā",
         "Subjects": [
             "tantric / āgamic literature",
@@ -8720,6 +9057,7 @@
     },
     "M00309": {
         "Catalog number": "M00309",
+        "type": "printed edition",
         "Uniform title": "Bhuvaneśvarīmahāstotra",
         "Author": "Pṛthvīdharācārya",
         "Commentator": "Kavi Padmanābha",
@@ -8749,6 +9087,7 @@
     },
     "M00310": {
         "Catalog number": "M00310",
+        "type": "printed edition",
         "Uniform title": "Devīrahasya",
         "Main title": "devī rahasya with pariśiṣṭas",
         "Editor": "harrabaṭṭa śastrī",
@@ -8776,6 +9115,7 @@
     },
     "M00311": {
         "Catalog number": "M00311",
+        "type": "manuscript",
         "Uniform title": "Aśeṣakulavallarī",
         "Author": "Gaṇanāthabhaṭṭa",
         "Subjects": [
@@ -8801,6 +9141,7 @@
     },
     "M00312": {
         "Catalog number": "M00312",
+        "type": "manuscript",
         "Uniform title": "Saubhāgyataraṅgiṇī",
         "Author": "Mukunda",
         "Subjects": [
@@ -8825,6 +9166,7 @@
     },
     "M00313": {
         "Catalog number": "M00313",
+        "type": "manuscript",
         "Uniform title": "Troṭalātantra",
         "Subjects": [
             "tantric / āgamic literature",
@@ -8848,6 +9190,7 @@
     },
     "M00314": {
         "Catalog number": "M00314",
+        "type": "manuscript",
         "Uniform title": "Tantracintāmaṇi",
         "Main title": "tantracintāmaṇipañjikāsahita",
         "Author": "Navamīsiṃha",
@@ -8873,6 +9216,7 @@
     },
     "M00315": {
         "Catalog number": "M00315",
+        "type": "manuscript",
         "Uniform title": "Mokṣasopāna",
         "Main title": "mokṣasopāna with commentary tīkā",
         "Author": "Kāṇḍadvayātītayogī",
@@ -8898,6 +9242,7 @@
     },
     "M00316": {
         "Catalog number": "M00316",
+        "type": "manuscript",
         "Uniform title": "Nityākaulatantra",
         "Secondary title": "nityātantra",
         "Subjects": [
@@ -8923,6 +9268,7 @@
     },
     "M00317": {
         "Catalog number": "M00317",
+        "type": "manuscript",
         "Uniform title": "Vārāhītantra",
         "Subjects": [
             "compendium",
@@ -8947,6 +9293,7 @@
     },
     "M00318": {
         "Catalog number": "M00318",
+        "type": "manuscript",
         "Uniform title": "Kulamuktikallolinī",
         "Author": "Navamīsiṃha",
         "Alternate name": "adyananda",
@@ -8973,6 +9320,7 @@
     },
     "M00319": {
         "Catalog number": "M00319",
+        "type": "manuscript",
         "Uniform title": "Brahmayāmala",
         "Subjects": [
             "tantric / āgamic literature",
@@ -8995,6 +9343,7 @@
     },
     "M00320": {
         "Catalog number": "M00320",
+        "type": "manuscript",
         "Uniform title": "Kalasaṃkarṣinīmatatantraṭippaṇī",
         "Subjects": [
             "tantric / āgamic literature",
@@ -9018,6 +9367,7 @@
     },
     "M00321": {
         "Catalog number": "M00321",
+        "type": "manuscript",
         "Uniform title": "Nigamasāranirṇaya",
         "Author": "Ramāramaṇadeva",
         "Subjects": [
@@ -9043,6 +9393,7 @@
     },
     "M00322": {
         "Catalog number": "M00322",
+        "type": "manuscript",
         "Uniform title": "Śaktisūtra",
         "Subjects": [
             "tantric / āgamic literature",
@@ -9066,6 +9417,7 @@
     },
     "M00323": {
         "Catalog number": "M00323",
+        "type": "manuscript",
         "Uniform title": "Tārārahasyavṛtti <2>",
         "Author": "Brahmānanda",
         "Subjects": [
@@ -9089,6 +9441,7 @@
     },
     "M00324": {
         "Catalog number": "M00324",
+        "type": "manuscript",
         "Uniform title": "Kriyākramadyotikāvyākhyā",
         "Author": "Kacchapeśvaraśivācārya",
         "Subjects": [
@@ -9113,6 +9466,7 @@
     },
     "M00326": {
         "Catalog number": "M00326",
+        "type": "manuscript",
         "Uniform title": "Kaularahasya",
         "Subjects": [
             "tantric / āgamic literature",
@@ -9136,6 +9490,7 @@
     },
     "M00327": {
         "Catalog number": "M00327",
+        "type": "manuscript",
         "Uniform title": "Sarvajñānottara",
         "Subjects": [
             "tantric / āgamic literature",
@@ -9157,6 +9512,7 @@
     },
     "M00328": {
         "Catalog number": "M00328",
+        "type": "manuscript",
         "Uniform title": "Siddhāntārthasamuccaya",
         "Subjects": [
             "tantric / āgamic literature",
@@ -9180,6 +9536,7 @@
     },
     "M00329": {
         "Catalog number": "M00329",
+        "type": "manuscript",
         "Uniform title": "Sūkṣmāgama",
         "Subjects": [
             "tantra / āgama"
@@ -9201,6 +9558,7 @@
     },
     "M00330": {
         "Catalog number": "M00330",
+        "type": "printed edition",
         "Uniform title": "Bhagavadgītā",
         "Main title": "bhagavadgītāvīraśaivabhāṣya",
         "Author": "Siddappārādhya",
@@ -9227,6 +9585,7 @@
     },
     "M00331": {
         "Catalog number": "M00331",
+        "type": "manuscript",
         "Uniform title": "Kulavṛtti",
         "Author": "Pūrṇānanda",
         "Subjects": [
@@ -9253,6 +9612,7 @@
     },
     "M00332": {
         "Catalog number": "M00332",
+        "type": "printed edition",
         "Uniform title": "Lakṣmītantra",
         "Editor": "Pandit V. Krishnamacharya",
         "Subjects": [
@@ -9276,6 +9636,7 @@
     },
     "M00333": {
         "Catalog number": "M00333",
+        "type": "printed edition",
         "Uniform title": "Liṅgadhāraṇacandrikā",
         "Author": "Nandikeśvara",
         "Commentator": "Śivakumāraśāstri",
@@ -9300,6 +9661,7 @@
     },
     "M00334": {
         "Catalog number": "M00334",
+        "type": "printed edition",
         "Uniform title": "Saṃnyāsa Upaniṣads",
         "Main title": "The saṃnyāsa upaniṣads with the commentary of śrī upaniṣad brahmayogin",
         "Commentator": "Upaniṣad Brahmendra",
@@ -9325,6 +9687,7 @@
     },
     "M00335": {
         "Catalog number": "M00335",
+        "type": "printed edition",
         "Uniform title": "Yogavāsiṣṭha <Part 1 with commentary> Tātparyaprakāśa",
         "Main title": "yogavāsiṣṭha part 1 with commentary tātparyaprakāśa",
         "Author": "Vālmīki",
@@ -9350,6 +9713,7 @@
     },
     "M00336": {
         "Catalog number": "M00336",
+        "type": "printed edition",
         "Uniform title": "Yogavāsiṣṭha <Part 2 with commentary> Tātparyaprakāśa",
         "Main title": "yogavāsiṣṭha part 2 with commentary tātparyaprakāśa",
         "Author": "Vālmīki",
@@ -9375,6 +9739,7 @@
     },
     "M00337": {
         "Catalog number": "M00337",
+        "type": "printed edition",
         "Uniform title": "Yogavāsiṣṭha <Part 3 with commentary> Tātparyaprakāśa",
         "Main title": "yogavāsiṣṭha part 3 with commentary tātparyaprakāśa",
         "Author": "Vālmīki",
@@ -9400,6 +9765,7 @@
     },
     "M00338": {
         "Catalog number": "M00338",
+        "type": "printed edition",
         "Uniform title": "Yogavāsiṣṭha <Part 4 with commentary> Tātparyaprakāśa",
         "Main title": "yogavāsiṣṭha part 4 with commentary tātparyaprakāśa",
         "Author": "Vālmīki",
@@ -9425,6 +9791,7 @@
     },
     "M00339": {
         "Catalog number": "M00339",
+        "type": "printed edition",
         "Uniform title": "Yogavāsiṣṭha <Part 5 with commentary> Tātparyaprakāśa",
         "Main title": "yogavāsiṣṭha part 5 with commentary tātparyaprakāśa",
         "Author": "Vālmīki",
@@ -9450,6 +9817,7 @@
     },
     "M00340": {
         "Catalog number": "M00340",
+        "type": "printed edition",
         "Uniform title": "Durgārcanaṣṛti",
         "Author": "Lakṣmīnārāyaṇa Gosvāmī",
         "Subjects": [
@@ -9474,6 +9842,7 @@
     },
     "M00341": {
         "Catalog number": "M00341",
+        "type": "printed edition",
         "Uniform title": "Mātṛkācakraviveka",
         "Author": "Svatantrānandanātha",
         "Editor": "Pandit Lalita Prasada Dabral",
@@ -9499,6 +9868,7 @@
     },
     "M00342": {
         "Catalog number": "M00342",
+        "type": "printed edition",
         "Uniform title": "Sādhanamālā <Vol. 1>",
         "Subjects": [
             "tantric / āgamic literature"
@@ -9522,6 +9892,7 @@
     },
     "M00343": {
         "Catalog number": "M00343",
+        "type": "printed edition",
         "Uniform title": "Sādhanamālā <Vol. 2>",
         "Subjects": [
             "tantric / āgamic literature"
@@ -9545,6 +9916,7 @@
     },
     "M00344": {
         "Catalog number": "M00344",
+        "type": "printed edition",
         "Uniform title": "Tripurārahasya Jñānakhaṇḍa <with> Tātparyadīpikāvyākhyā",
         "Author": "Hāritāyana, Śrīnivāsa",
         "Commentator": "Śrīnivāsa son of Vaidyanātha Dīkṣita",
@@ -9553,8 +9925,8 @@
             "śākta",
             "śrī-vidyā"
         ],
-        "Notes": "Data entered by the staff of Muktabodha under the direction of Mark S. G. Dyczkowski.\n\nRevision 0: February 21, 2016.",
-        "Publication year": "Pre-1900",
+        "Notes": "Data entered by the staff of Muktabodha under the direction of Mark S. G. Dyczkowski.\n\nSecond edition: https://archive.org/details/TripuraRahasyamJnanaKhandaGopinathKaviraj/page/n3/mode/2up\n\nRevision 0: February 21, 2016.",
+        "Publication year": "1807-1808",
         "Publication country": "India",
         "E-text IAST URL": "https://muktalib7.com/DL_CATALOG_ROOT/DL_CATALOG/DL_CATALOG_USER_INTERFACE/dl_user_interface_create_utf8_text.php?hk_file_url=..%2FTEXTS%2FETEXTS%2FtripuraarahasyaHK.txt&miri_catalog_number=M00344",
         "E-text DEV URL": "https://muktalib7.com/DL_CATALOG_ROOT/DL_CATALOG/DL_CATALOG_USER_INTERFACE/dl_user_interface_create_dev_text.php?hk_file_url=..%2FTEXTS%2FETEXTS%2FtripuraarahasyaHK.txt&miri_catalog_number=M00344",
@@ -9569,6 +9941,7 @@
     },
     "M00345": {
         "Catalog number": "M00345",
+        "type": "printed edition",
         "Uniform title": "Yogavāsiṣṭha <Part 6 with commentary> Tātparyaprakāśa",
         "Main title": "yogavāsiṣṭha part 6 with commentary tātparyaprakāśa",
         "Author": "<Unknown>, Ānandabodhendra",
@@ -9594,6 +9967,7 @@
     },
     "M00346": {
         "Catalog number": "M00346",
+        "type": "printed edition",
         "Uniform title": "Śrīkarabhāṣya",
         "Main title": "śrīkarabhāsya vedāntasūtrāṇām vīraśaivabhāṣyam",
         "Secondary title": "Being the Virashaiva Commentary on the Vedantasutras by Shreepati",
@@ -9621,6 +9995,7 @@
     },
     "M00347": {
         "Catalog number": "M00347",
+        "type": "printed edition",
         "Uniform title": "Vijñānabhairava <with commentary> Kaumudī",
         "Commentator": "Ānandabhaṭṭa",
         "Editor": "Pandit Mukunda Rama Shastri",
@@ -9652,6 +10027,7 @@
     },
     "M00348": {
         "Catalog number": "M00348",
+        "type": "printed edition",
         "Uniform title": "Śivastotrāvalī <with> Vivṛti",
         "Author": "Utpaladeva, Kṣemarāja",
         "Commentator": "Kṣemarāya",
@@ -9678,6 +10054,7 @@
     },
     "M00349": {
         "Catalog number": "M00349",
+        "type": "printed edition",
         "Uniform title": "Śivasūtravimarśinī <text version>",
         "Secondary title": "śivasūtra",
         "Commentator": "Kṣemarāja",
@@ -9712,6 +10089,7 @@
     },
     "M00350": {
         "Catalog number": "M00350",
+        "type": "printed edition",
         "Uniform title": "Pratyabhijñāhṛdaya",
         "Commentator": "Kṣemarāja",
         "Editor": "Chatterji J C",
@@ -9745,6 +10123,7 @@
     },
     "M00351": {
         "Catalog number": "M00351",
+        "type": "printed edition",
         "Uniform title": "Laghuyogavāsiṣṭha <with> Vāsiṣṭhacandrikā",
         "Editor": "Vasudeva Sharma Panasikara",
         "Subjects": [
@@ -9768,6 +10147,7 @@
     },
     "M00352": {
         "Catalog number": "M00352",
+        "type": "printed edition",
         "Uniform title": "Spandakārikā <with> Vivṛti",
         "Author": "<Unknown>, Rāmakaṇṭha",
         "Commentator": "Rāmakaṇṭha",
@@ -9801,6 +10181,7 @@
     },
     "M00353": {
         "Catalog number": "M00353",
+        "type": "printed edition",
         "Uniform title": "Aniruddhasaṃhitā",
         "Editor": "A. Shrinivasa Iyengar",
         "Subjects": [
@@ -9824,6 +10205,7 @@
     },
     "M00355": {
         "Catalog number": "M00355",
+        "type": "printed edition",
         "Uniform title": "Laghustuti <with> Vṛtti",
         "Author": "Laghubhaṭṭāraka",
         "Commentator": "Rāgavānanda",
@@ -9849,6 +10231,7 @@
     },
     "M00357": {
         "Catalog number": "M00357",
+        "type": "printed edition",
         "Uniform title": "Parānandasūtra",
         "Author": "Parānanda Muni",
         "Editor": "Swami trivikrama tīrtha",
@@ -9874,6 +10257,7 @@
     },
     "M00358": {
         "Catalog number": "M00358",
+        "type": "printed edition",
         "Uniform title": "Paraśambhumahimnastava",
         "Author": "Durvāsa <alias> Krodhabhaṭṭāraka",
         "Subjects": [
@@ -9898,6 +10282,7 @@
     },
     "M00359": {
         "Catalog number": "M00359",
+        "type": "printed edition",
         "Uniform title": "Nāṭyaśāstram <Vol. 1 with> Abhinavabhāratī",
         "Main title": "nāṭyaśaāstram with the commentary of Abhinavagupta ch. 1 - 7",
         "Commentator": "Abhinavagupta",
@@ -9924,6 +10309,7 @@
     },
     "M00360": {
         "Catalog number": "M00360",
+        "type": "printed edition",
         "Uniform title": "Guhyasamājatantra",
         "Secondary title": "tathāgataguhyaka",
         "Editor": "Benoytosh Bhattacharya",
@@ -9948,6 +10334,7 @@
     },
     "M00361": {
         "Catalog number": "M00361",
+        "type": "printed edition",
         "Uniform title": "Nāṭyaśāstram <Vol. 2 with> Abhinavabhāratī",
         "Main title": "nāṭyaśaāstram with the commentary of Abhinavagupta ch. 8 - 18",
         "Commentator": "Abhinavagupta",
@@ -9974,6 +10361,7 @@
     },
     "M00362": {
         "Catalog number": "M00362",
+        "type": "printed edition",
         "Uniform title": "Nāṭyaśāstram <Vol. 3 with> Abhinavabhāratī",
         "Main title": "nāṭyaśaāstram with the commentary of Abhinavagupta ch. 19-27",
         "Commentator": "Abhinavagupta",
@@ -10000,6 +10388,7 @@
     },
     "M00363": {
         "Catalog number": "M00363",
+        "type": "printed edition",
         "Uniform title": "Āryamañjuśrīmūlakalpam <Part 1>",
         "Editor": "T. Gaṇapatiśāstrī",
         "Subjects": [
@@ -10023,6 +10412,7 @@
     },
     "M00364": {
         "Catalog number": "M00364",
+        "type": "printed edition",
         "Uniform title": "Āryamañjuśrīmūlakalpam <Part 2>",
         "Editor": "T. Gaṇapatiśāstrī",
         "Subjects": [
@@ -10047,6 +10437,7 @@
     },
     "M00365": {
         "Catalog number": "M00365",
+        "type": "printed edition",
         "Uniform title": "Āryamañjuśrīmūlakalpam <Part 3>",
         "Editor": "T. Gaṇapatiśāstrī",
         "Subjects": [
@@ -10071,6 +10462,7 @@
     },
     "M00366": {
         "Catalog number": "M00366",
+        "type": "printed edition",
         "Uniform title": "Tantrābhidhāna",
         "Editor": "pañcānana bhaṭṭacārya tarkasāṃkhyavedāntatīrtha",
         "Subjects": [
@@ -10095,6 +10487,7 @@
     },
     "M00400": {
         "Catalog number": "M00400",
+        "type": "manuscript",
         "Uniform title": "Kāmyakarmakamalā",
         "Secondary title": "kamalā",
         "Author": "Prāṇamañjarī",
@@ -10118,6 +10511,7 @@
     },
     "M00401": {
         "Catalog number": "M00401",
+        "type": "printed edition",
         "Uniform title": "Hayaśīrṣapañcarātra",
         "Secondary title": "The Hayasirsa Paancharatram",
         "Editor": "Pandit Bhuban Mohan Sankhyatiratha",
@@ -10143,6 +10537,7 @@
     },
     "M00402": {
         "Catalog number": "M00402",
+        "type": "printed edition",
         "Uniform title": "Kulacūḍāmaṇi",
         "Editor": "John Woodroffe",
         "Subjects": [
@@ -10167,6 +10562,7 @@
     },
     "M00403": {
         "Catalog number": "M00403",
+        "type": "manuscript",
         "Uniform title": "Mahāguhyakālīvidhāna",
         "Subjects": [
             "tantric / āgamic literature"
@@ -10188,6 +10584,7 @@
     },
     "M00404": {
         "Catalog number": "M00404",
+        "type": "manuscript",
         "Uniform title": "Mahālakṣmīdīpadānavidhi",
         "Subjects": [
             "tantric / āgamic literature",
@@ -10211,6 +10608,7 @@
     },
     "M00405": {
         "Catalog number": "M00405",
+        "type": "printed edition",
         "Uniform title": "Kālikāpurāṇam",
         "Editor": "pañcānana tarkavāgīśa",
         "Subjects": [
@@ -10234,6 +10632,7 @@
     },
     "M00407": {
         "Catalog number": "M00407",
+        "type": "manuscript",
         "Uniform title": "Mahālakṣmīpūjāvidhi",
         "Subjects": [
             "tantric / āgamic literature",
@@ -10257,6 +10656,7 @@
     },
     "M00408": {
         "Catalog number": "M00408",
+        "type": "manuscript",
         "Uniform title": "Mahādānavidhi",
         "Subjects": [
             "tantric / āgamic literature"
@@ -10278,6 +10678,7 @@
     },
     "M00409": {
         "Catalog number": "M00409",
+        "type": "printed edition",
         "Uniform title": "Parātriṃśikāvivaraṇa",
         "Secondary title": "The Parātrimshikā with commentary. The latter by Abhinavagupta",
         "Commentator": "Abhinavagupta",
@@ -10308,6 +10709,7 @@
     },
     "M00410": {
         "Catalog number": "M00410",
+        "type": "manuscript",
         "Uniform title": "Kālāgniyajñavidhi",
         "Subjects": [
             "tantric / āgamic literature",
@@ -10330,6 +10732,7 @@
     },
     "M00413": {
         "Catalog number": "M00413",
+        "type": "manuscript",
         "Uniform title": "Mṛtyuñjayakalpa",
         "Subjects": [
             "tantra / āgama"
@@ -10351,6 +10754,7 @@
     },
     "M00414": {
         "Catalog number": "M00414",
+        "type": "manuscript",
         "Uniform title": "Pheṭakapratiṣṭhācaṇḍikāgnividhi",
         "Subjects": [
             "tantra / āgama",
@@ -10373,6 +10777,7 @@
     },
     "M00415": {
         "Catalog number": "M00415",
+        "type": "manuscript",
         "Uniform title": "Siddhilakṣmī Ārāmika",
         "Subjects": [
             "tantra / āgama",
@@ -10395,6 +10800,7 @@
     },
     "M00416": {
         "Catalog number": "M00416",
+        "type": "manuscript",
         "Uniform title": "Siddhilakṣmīdevyārcana",
         "Subjects": [
             "tantra / āgama",
@@ -10417,6 +10823,7 @@
     },
     "M00417": {
         "Catalog number": "M00417",
+        "type": "manuscript",
         "Uniform title": "Siddhilakṣmīkoṭyāhutidinakṛtya",
         "Subjects": [
             "tantra / āgama",
@@ -10439,6 +10846,7 @@
     },
     "M00418": {
         "Catalog number": "M00418",
+        "type": "manuscript",
         "Uniform title": "Siddhilakṣmīkyutākṣaramālāmantra",
         "Subjects": [
             "tantra / āgama",
@@ -10461,6 +10869,7 @@
     },
     "M00419": {
         "Catalog number": "M00419",
+        "type": "manuscript",
         "Uniform title": "Ucchiṣṭacāṇḍālinīkalpa",
         "Subjects": [
             "tantra / āgama",
@@ -10483,6 +10892,7 @@
     },
     "M00420": {
         "Catalog number": "M00420",
+        "type": "manuscript",
         "Uniform title": "Ugracaṇḍapūjāpaddhati",
         "Subjects": [
             "tantra / āgama",
@@ -10506,6 +10916,7 @@
     },
     "M00421": {
         "Catalog number": "M00421",
+        "type": "manuscript",
         "Uniform title": "Ūrddhvāmnāya Damanārohaṇapaddhati",
         "Subjects": [
             "tantra / āgama",
@@ -10529,6 +10940,7 @@
     },
     "M00422": {
         "Catalog number": "M00422",
+        "type": "manuscript",
         "Uniform title": "Ūrddhvāmnāyapūjāvidhi",
         "Subjects": [
             "tantra / āgama",
@@ -10551,6 +10963,7 @@
     },
     "M00424": {
         "Catalog number": "M00424",
+        "type": "manuscript",
         "Uniform title": "Mukuṭāgama",
         "Secondary title": "makuṭāgama",
         "Subjects": [
@@ -10573,6 +10986,7 @@
     },
     "M00501": {
         "Catalog number": "M00501",
+        "type": "manuscript",
         "Uniform title": "Haṭhapradīpakā, Ācārasāratantra, Samayācāra, <etc.>",
         "Main title": "ācārasāratantram",
         "Secondary title": "samayācāra",
@@ -10598,6 +11012,7 @@
     },
     "M00502": {
         "Catalog number": "M00502",
+        "type": "printed edition",
         "Uniform title": "Ajaḍapramātṛsiddhi",
         "Author": "Utpaladeva",
         "Commentator": "Haribhaṭṭa Śāstrī",
@@ -10631,6 +11046,7 @@
     },
     "M00503": {
         "Catalog number": "M00503",
+        "type": "manuscript",
         "Uniform title": "Yogasārasamuccaya",
         "Secondary title": "akulāgamatantra",
         "Subjects": [
@@ -10655,6 +11071,7 @@
     },
     "M00504": {
         "Catalog number": "M00504",
+        "type": "manuscript",
         "Uniform title": "Amṛteśatantra",
         "Secondary title": "netratantra",
         "Subjects": [
@@ -10679,6 +11096,7 @@
     },
     "M00505": {
         "Catalog number": "M00505",
+        "type": "printed edition",
         "Uniform title": "Bhairavastava",
         "Secondary title": "śivastuti",
         "Author": "Abhinavagupta",
@@ -10703,6 +11121,7 @@
     },
     "M00506": {
         "Catalog number": "M00506",
+        "type": "manuscript",
         "Uniform title": "Candrāvalokanam",
         "Subjects": [
             "yoga"
@@ -10724,6 +11143,7 @@
     },
     "M00507": {
         "Catalog number": "M00507",
+        "type": "printed edition",
         "Uniform title": "Devīpūjā",
         "Subjects": [
             "tantric / āgamic literature"
@@ -10746,6 +11166,7 @@
     },
     "M00508": {
         "Catalog number": "M00508",
+        "type": "printed edition",
         "Uniform title": "Gaṇakārikā",
         "Author": "Bhāsarvajña",
         "Editor": "C. D. Dalal",
@@ -10771,6 +11192,7 @@
     },
     "M00509": {
         "Catalog number": "M00509",
+        "type": "printed edition",
         "Uniform title": "Gaurīkāñcalikātantra",
         "Author": "Mantramahādeva",
         "Subjects": [
@@ -10795,6 +11217,7 @@
     },
     "M00510": {
         "Catalog number": "M00510",
+        "type": "printed edition",
         "Uniform title": "Advayavajrasaṃgraha",
         "Author": "Advayavajra <alias> Maitrīpāda",
         "Subjects": [
@@ -10819,6 +11242,7 @@
     },
     "M00511": {
         "Catalog number": "M00511",
+        "type": "manuscript",
         "Uniform title": "Kalaśārcanavidhi",
         "Subjects": [
             "tantric / āgamic literature"
@@ -10839,6 +11263,7 @@
     },
     "M00512": {
         "Catalog number": "M00512",
+        "type": "printed edition",
         "Uniform title": "Kriyoḍḍīśamahātantrarāja",
         "Subjects": [
             "tantra / āgama"
@@ -10862,6 +11287,7 @@
     },
     "M00513": {
         "Catalog number": "M00513",
+        "type": "printed edition",
         "Uniform title": "Kulānanda",
         "Main title": "kulānandatantra",
         "Author": "Matsyendranātha",
@@ -10887,6 +11313,7 @@
     },
     "M00514": {
         "Catalog number": "M00514",
+        "type": "manuscript",
         "Uniform title": "Liṅgārcanatantra",
         "Subjects": [
             "tantra / āgama"
@@ -10908,6 +11335,7 @@
     },
     "M00515": {
         "Catalog number": "M00515",
+        "type": "manuscript",
         "Uniform title": "Madhyapīṭhapūjāvidhi",
         "Subjects": [
             "tantric / āgamic literature"
@@ -10928,6 +11356,7 @@
     },
     "M00516": {
         "Catalog number": "M00516",
+        "type": "manuscript",
         "Uniform title": "Mahāguhyakālīvidhāna",
         "Subjects": [
             "tantric / āgamic literature",
@@ -10950,6 +11379,7 @@
     },
     "M00517": {
         "Catalog number": "M00517",
+        "type": "printed edition",
         "Uniform title": "Anuttaraprakāśapañcāśikā",
         "Author": "Ādyanātha",
         "Subjects": [
@@ -10975,6 +11405,7 @@
     },
     "M00520": {
         "Catalog number": "M00520",
+        "type": "printed edition",
         "Uniform title": "Basavapurāṇa",
         "Subjects": [
             "śaiva",
@@ -10998,6 +11429,7 @@
     },
     "M00521": {
         "Catalog number": "M00521",
+        "type": "manuscript",
         "Uniform title": "Dāśarathīyatantra",
         "Subjects": [
             "tantric / āgamic literature",
@@ -11020,6 +11452,7 @@
     },
     "M00522": {
         "Catalog number": "M00522",
+        "type": "printed edition",
         "Uniform title": "Gorakṣaśataka",
         "Author": "Gorakṣanātha <attributed to>",
         "Subjects": [
@@ -11043,6 +11476,7 @@
     },
     "M00523": {
         "Catalog number": "M00523",
+        "type": "manuscript",
         "Uniform title": "Kamalānāmnī Tripurasundarīpaddhati",
         "Subjects": [
             "tantric / āgamic literature",
@@ -11065,6 +11499,7 @@
     },
     "M00524": {
         "Catalog number": "M00524",
+        "type": "manuscript",
         "Uniform title": "Mahābhairavapūjā",
         "Subjects": [
             "tantric / āgamic literature",
@@ -11088,6 +11523,7 @@
     },
     "M00525": {
         "Catalog number": "M00525",
+        "type": "manuscript",
         "Uniform title": "Makuṭottararahasya",
         "Main title": "mantrayogoddhāra",
         "Secondary title": "chapter 3 of makuṭottararahasya",
@@ -11112,6 +11548,7 @@
     },
     "M00526": {
         "Catalog number": "M00526",
+        "type": "manuscript",
         "Uniform title": "Nādānusandhāna",
         "Subjects": [
             "tantric / āgamic literature",
@@ -11134,6 +11571,7 @@
     },
     "M00527": {
         "Catalog number": "M00527",
+        "type": "printed edition",
         "Uniform title": "Nityakarmavidhi",
         "Author": "Laugākṣi",
         "Editor": "keśava baṭṭa",
@@ -11160,6 +11598,7 @@
     },
     "M00528": {
         "Catalog number": "M00528",
+        "type": "manuscript",
         "Uniform title": "Prāsādacandrikā",
         "Author": "Jñānaprakāśa Śālivāṭipuranivāsi",
         "Subjects": [
@@ -11184,6 +11623,7 @@
     },
     "M00529": {
         "Catalog number": "M00529",
+        "type": "manuscript",
         "Uniform title": "Prāsādaṣaṭślokīvyākhyā",
         "Subjects": [
             "tantric / āgamic literature"
@@ -11206,6 +11646,7 @@
     },
     "M00530": {
         "Catalog number": "M00530",
+        "type": "printed edition",
         "Uniform title": "Sanatkumāratantra",
         "Subjects": [
             "tantra / āgama",
@@ -11230,6 +11671,7 @@
     },
     "M00531": {
         "Catalog number": "M00531",
+        "type": "manuscript",
         "Uniform title": "Siddhāntasārapaddhati",
         "Author": "Bhojadeva",
         "Subjects": [
@@ -11255,6 +11697,7 @@
     },
     "M00532": {
         "Catalog number": "M00532",
+        "type": "printed edition",
         "Uniform title": "Spandapradīpikā",
         "Author": "Bhagavad Utpala",
         "Editor": "Mark S. G. Dyczkowski",
@@ -11281,6 +11724,7 @@
     },
     "M00533": {
         "Catalog number": "M00533",
+        "type": "manuscript",
         "Uniform title": "Svātantryadīpikā",
         "Author": "Mānasarāma",
         "Subjects": [
@@ -11303,6 +11747,7 @@
     },
     "M00534": {
         "Catalog number": "M00534",
+        "type": "manuscript",
         "Uniform title": "Troṭalottara",
         "Secondary title": "tottalottara",
         "Subjects": [
@@ -11325,6 +11770,7 @@
     },
     "M00535": {
         "Catalog number": "M00535",
+        "type": "printed edition",
         "Uniform title": "Virūpākṣapañcaśikā",
         "Commentator": "Vidyācakraavartin",
         "Editor": "T. Gaṇapati śāstrī",
@@ -11354,6 +11800,7 @@
     },
     "M00536": {
         "Catalog number": "M00536",
+        "type": "manuscript",
         "Uniform title": "Yogacintāmaṇi",
         "Author": "Śivānanda",
         "Subjects": [
@@ -11376,6 +11823,7 @@
     },
     "M00537": {
         "Catalog number": "M00537",
+        "type": "printed edition",
         "Uniform title": "Muṇḍamālātantra <Volume 1>",
         "Editor": "rasika mohana caṭṭopādhyāya",
         "Subjects": [
@@ -11398,6 +11846,7 @@
     },
     "M00538": {
         "Catalog number": "M00538",
+        "type": "printed edition",
         "Uniform title": "Muṇḍamālātantra <Volume 2>",
         "Editor": "rasika mohana caṭṭopādhyāya",
         "Subjects": [
@@ -11420,6 +11869,7 @@
     },
     "M00539": {
         "Catalog number": "M00539",
+        "type": "manuscript",
         "Uniform title": "Amṛteśvaradīkṣāvidhi",
         "Subjects": [
             "tantric / āgamic literature",
@@ -11442,6 +11892,7 @@
     },
     "M00540": {
         "Catalog number": "M00540",
+        "type": "manuscript",
         "Uniform title": "Aṣṭamātṛkāpūjā",
         "Subjects": [
             "tantric / āgamic literature",
@@ -11465,6 +11916,7 @@
     },
     "M00541": {
         "Catalog number": "M00541",
+        "type": "manuscript",
         "Uniform title": "Dakṣiṇakālīpūjāpaddhati",
         "Subjects": [
             "tantric / āgamic literature",
@@ -11488,6 +11940,7 @@
     },
     "M00542": {
         "Catalog number": "M00542",
+        "type": "manuscript",
         "Uniform title": "Dhvajārohaṇavarṣavarddhanavidhi",
         "Subjects": [
             "tantric / āgamic literature",
@@ -11511,6 +11964,7 @@
     },
     "M00543": {
         "Catalog number": "M00543",
+        "type": "manuscript",
         "Uniform title": "Dīkṣāvidhi",
         "Subjects": [
             "tantric / āgamic literature",
@@ -11534,6 +11988,7 @@
     },
     "M00544": {
         "Catalog number": "M00544",
+        "type": "manuscript",
         "Uniform title": "Dīpajāgavidhi, Gurustava, Pratyāraṃbhavidhi, Tripurāsundarī Stotra of Jagadānanda",
         "Subjects": [
             "tantric / āgamic literature",
@@ -11558,6 +12013,7 @@
     },
     "M00545": {
         "Catalog number": "M00545",
+        "type": "manuscript",
         "Uniform title": "Durgānityārcanakrama",
         "Subjects": [
             "tantric / āgamic literature",
@@ -11581,6 +12037,7 @@
     },
     "M00546": {
         "Catalog number": "M00546",
+        "type": "manuscript",
         "Uniform title": "Kāmeśvarīpūjā",
         "Subjects": [
             "tantric / āgamic literature",
@@ -11603,6 +12060,7 @@
     },
     "M00547": {
         "Catalog number": "M00547",
+        "type": "manuscript",
         "Uniform title": "Kubjikāguhyeśvarīpūjāpaddhati",
         "Subjects": [
             "tantric / āgamic literature",
@@ -11626,6 +12084,7 @@
     },
     "M00548": {
         "Catalog number": "M00548",
+        "type": "manuscript",
         "Uniform title": "Kubjikāgurumaṇḍalapūjā",
         "Subjects": [
             "tantric / āgamic literature",
@@ -11649,6 +12108,7 @@
     },
     "M00549": {
         "Catalog number": "M00549",
+        "type": "manuscript",
         "Uniform title": "Kubjikāpūjā",
         "Subjects": [
             "tantric / āgamic literature",
@@ -11672,6 +12132,7 @@
     },
     "M00550": {
         "Catalog number": "M00550",
+        "type": "manuscript",
         "Uniform title": "Kubjikāsamayanirvāṇadīkṣāvidhi",
         "Subjects": [
             "tantric / āgamic literature",
@@ -11695,6 +12156,7 @@
     },
     "M00551": {
         "Catalog number": "M00551",
+        "type": "manuscript",
         "Uniform title": "Kubjikāṣṭaviṃśatikarmārcana",
         "Subjects": [
             "tantric / āgamic literature",
@@ -11718,6 +12180,7 @@
     },
     "M00552": {
         "Catalog number": "M00552",
+        "type": "manuscript",
         "Uniform title": "Mahāpratyaṅgīrā",
         "Manuscript": "NGMCP manuscript4-346 Reel no: B 107/13",
         "Description": "Buddhist",
@@ -11736,6 +12199,7 @@
     },
     "M00553": {
         "Catalog number": "M00553",
+        "type": "manuscript",
         "Uniform title": "Mṛtyuñjayanityārcanavidhi",
         "Subjects": [
             "tantra / āgama",
@@ -11759,6 +12223,7 @@
     },
     "M00554": {
         "Catalog number": "M00554",
+        "type": "manuscript",
         "Uniform title": "Mṛtyuñjayapūjāpaddhati",
         "Subjects": [
             "tantra / āgama",
@@ -11782,6 +12247,7 @@
     },
     "M00555": {
         "Catalog number": "M00555",
+        "type": "manuscript",
         "Uniform title": "Navapīṭhāṣṭamātṛkārādhanavidhi",
         "Subjects": [
             "tantra / āgama",
@@ -11805,6 +12271,7 @@
     },
     "M00556": {
         "Catalog number": "M00556",
+        "type": "manuscript",
         "Uniform title": "Ṣaḍāmnāyapūjāvidhi",
         "Subjects": [
             "tantra / āgama",
@@ -11828,6 +12295,7 @@
     },
     "M00557": {
         "Catalog number": "M00557",
+        "type": "manuscript",
         "Uniform title": "Nirvāṇaguhyakālīpūjā",
         "Subjects": [
             "tantra / āgama",
@@ -11851,6 +12319,7 @@
     },
     "M00558": {
         "Catalog number": "M00558",
+        "type": "manuscript",
         "Uniform title": "Paścimāmnāyāṣṭāviṃśatikramārcana",
         "Subjects": [
             "tantra / āgama",
@@ -11874,6 +12343,7 @@
     },
     "M00559": {
         "Catalog number": "M00559",
+        "type": "manuscript",
         "Uniform title": "Pīṭhapūjāvidhi",
         "Subjects": [
             "tantra / āgama",
@@ -11897,6 +12367,7 @@
     },
     "M00560": {
         "Catalog number": "M00560",
+        "type": "manuscript",
         "Uniform title": "Paścimāmnāyasamayadīkṣāvidhi",
         "Subjects": [
             "tantra / āgama",
@@ -11920,6 +12391,7 @@
     },
     "M00561": {
         "Catalog number": "M00561",
+        "type": "manuscript",
         "Uniform title": "Pratyaṅgirāpūjāvidhi",
         "Subjects": [
             "tantra / āgama",
@@ -11943,6 +12415,7 @@
     },
     "M00562": {
         "Catalog number": "M00562",
+        "type": "manuscript",
         "Uniform title": "Pūrvāmnāyanityadevārcanavidhi",
         "Subjects": [
             "tantra / āgama",
@@ -11966,6 +12439,7 @@
     },
     "M00563": {
         "Catalog number": "M00563",
+        "type": "manuscript",
         "Uniform title": "Revantapūjā",
         "Subjects": [
             "tantra / āgama",
@@ -11989,6 +12463,7 @@
     },
     "M00564": {
         "Catalog number": "M00564",
+        "type": "manuscript",
         "Uniform title": "Samayadīkṣādhivāsanavidhi",
         "Subjects": [
             "tantra / āgama",
@@ -12012,6 +12487,7 @@
     },
     "M00565": {
         "Catalog number": "M00565",
+        "type": "manuscript",
         "Uniform title": "Siddhilakṣmyadhivāsanasthaṇḍilārcanavidhi",
         "Subjects": [
             "tantra / āgama",
@@ -12034,6 +12510,7 @@
     },
     "M00566": {
         "Catalog number": "M00566",
+        "type": "manuscript",
         "Uniform title": "Paścimajyeṣṭhāmnāyakarmārcanapaddhati",
         "Subjects": [
             "tantra / āgama",
@@ -12057,6 +12534,7 @@
     },
     "M00567": {
         "Catalog number": "M00567",
+        "type": "manuscript",
         "Uniform title": "Siddhilakṣmīkavaca",
         "Subjects": [
             "tantra / āgama",
@@ -12079,6 +12557,7 @@
     },
     "M00568": {
         "Catalog number": "M00568",
+        "type": "manuscript",
         "Uniform title": "Siddhilakṣmīkramārcanā",
         "Subjects": [
             "tantra / āgama",
@@ -12101,6 +12580,7 @@
     },
     "M00569": {
         "Catalog number": "M00569",
+        "type": "manuscript",
         "Uniform title": "Siddhilakṣmīkramasthaṇḍilārcanavidhi",
         "Subjects": [
             "tantra / āgama",
@@ -12123,6 +12603,7 @@
     },
     "M00570": {
         "Catalog number": "M00570",
+        "type": "manuscript",
         "Uniform title": "Siddhilakṣmīmantroddhāra",
         "Subjects": [
             "tantra / āgama",
@@ -12145,6 +12626,7 @@
     },
     "M00571": {
         "Catalog number": "M00571",
+        "type": "manuscript",
         "Uniform title": "Siddhilakṣmīnityapūjāpaddhati",
         "Subjects": [
             "tantra / āgama",
@@ -12167,6 +12649,7 @@
     },
     "M00572": {
         "Catalog number": "M00572",
+        "type": "manuscript",
         "Uniform title": "Siddhilakṣmīvidhāna",
         "Subjects": [
             "tantra / āgama",
@@ -12189,6 +12672,7 @@
     },
     "M00573": {
         "Catalog number": "M00573",
+        "type": "manuscript",
         "Uniform title": "Siddhilakṣmyayutākṣarī",
         "Subjects": [
             "tantra / āgama",
@@ -12211,6 +12695,7 @@
     },
     "M00574": {
         "Catalog number": "M00574",
+        "type": "manuscript",
         "Uniform title": "Agastyasaṃhitā",
         "Subjects": [
             "tantric / āgamic literature"
@@ -12231,6 +12716,7 @@
     },
     "M00575": {
         "Catalog number": "M00575",
+        "type": "manuscript",
         "Uniform title": "Bhāvacūḍāmaṇi",
         "Commentator": "Vidyākaṇṭha",
         "Subjects": [
@@ -12253,6 +12739,7 @@
     },
     "M00576": {
         "Catalog number": "M00576",
+        "type": "manuscript",
         "Uniform title": "Sarasvatīstotram, Mantrabhāṣyam, Aṣṭādaśajātinirṇaya",
         "Subjects": [
             "tantric / āgamic literature",
@@ -12275,6 +12762,7 @@
     },
     "M00577": {
         "Catalog number": "M00577",
+        "type": "manuscript",
         "Uniform title": "Saubhāgyaratnākara",
         "Author": "Vidyānandanātha",
         "Subjects": [
@@ -12298,6 +12786,7 @@
     },
     "M00578": {
         "Catalog number": "M00578",
+        "type": "manuscript",
         "Uniform title": "Siddhāntaleśasaṃgrahaṭīkā",
         "Subjects": [
             "tantric / āgamic literature"
@@ -12318,6 +12807,7 @@
     },
     "M00601": {
         "Catalog number": "M00601",
+        "type": "manuscript",
         "Uniform title": "Caturvedārthatātparyasaṃgraha",
         "Subjects": [
             "vīraśaiva"
@@ -12339,6 +12829,7 @@
     },
     "M00602": {
         "Catalog number": "M00602",
+        "type": "printed edition",
         "Uniform title": "Kaivalyasāra",
         "Subjects": [
             "śaiva",
@@ -12362,6 +12853,7 @@
     },
     "M00603": {
         "Catalog number": "M00603",
+        "type": "manuscript",
         "Uniform title": "Pañcaratnavyākhyā",
         "Subjects": [
             "śaiva",
@@ -12384,6 +12876,7 @@
     },
     "M00604": {
         "Catalog number": "M00604",
+        "type": "manuscript",
         "Uniform title": "Vīraśaivasiddhāntottarakaumudī",
         "Secondary title": "vīraśaivasiddhāntottarakaumudī from IFP transcript T00342",
         "Subjects": [
@@ -12408,6 +12901,7 @@
     },
     "M00605": {
         "Catalog number": "M00605",
+        "type": "manuscript",
         "Uniform title": "Vīraśaivasiddhāntottarakaumudī",
         "Secondary title": "vīraśaivasiddhāntottarakaumudī from IFP transcript T00343",
         "Subjects": [
@@ -12432,6 +12926,7 @@
     },
     "M00606": {
         "Catalog number": "M00606",
+        "type": "printed edition",
         "Uniform title": "Śivādvaitadarpaṇa",
         "Author": "Śivānubhavaśivācārya",
         "Subjects": [
@@ -12455,6 +12950,7 @@
     },
     "M00607": {
         "Catalog number": "M00607",
+        "type": "printed edition",
         "Uniform title": "Śivādvaitamañjarī",
         "Author": "Svaprabhānandaśivācārya",
         "Main title": "śivādvaitamañarī and svaprabhānanda and śaivasiddhāntadīpikā",
@@ -12480,6 +12976,7 @@
     },
     "M00608": {
         "Catalog number": "M00608",
+        "type": "manuscript",
         "Uniform title": "Vīrāgama",
         "Subjects": [
             "tantra / āgama",
@@ -12503,6 +13000,7 @@
     },
     "M00609": {
         "Catalog number": "M00609",
+        "type": "printed edition",
         "Uniform title": "Vīraśaivācārapradīpikā",
         "Subjects": [
             "śaiva",
@@ -12527,6 +13025,7 @@
     },
     "M00610": {
         "Catalog number": "M00610",
+        "type": "manuscript",
         "Uniform title": "Vīraśaivāgama",
         "Subjects": [
             "tantra / āgama",
@@ -12548,6 +13047,7 @@
     },
     "M00611": {
         "Catalog number": "M00611",
+        "type": "printed edition",
         "Uniform title": "Vīraśaivānandacandrikā",
         "Author": "Maritoṇṭadārya",
         "Subjects": [
@@ -12572,6 +13072,7 @@
     },
     "M00612": {
         "Catalog number": "M00612",
+        "type": "printed edition",
         "Uniform title": "Vīraśaivotkarṣapradīpikā",
         "Author": "Cennabasaveśvara <attributed to>",
         "Subjects": [
@@ -12595,6 +13096,7 @@
     },
     "M00613": {
         "Catalog number": "M00613",
+        "type": "manuscript",
         "Uniform title": "Vīratantra",
         "Subjects": [
             "tantra / āgama",
@@ -12616,6 +13118,7 @@
     },
     "M00614": {
         "Catalog number": "M00614",
+        "type": "printed edition",
         "Uniform title": "Viśeṣārthaprakāśikā",
         "Subjects": [
             "tantric / āgamic literature",
@@ -12639,6 +13142,7 @@
     },
     "M00615": {
         "Catalog number": "M00615",
+        "type": "printed edition",
         "Uniform title": "Anādivīraśaivasaṅgraha",
         "Author": "Saṃpādanasiddhavīraṇaśivayogin",
         "Subjects": [
@@ -12663,6 +13167,7 @@
     },
     "M00616": {
         "Catalog number": "M00616",
+        "type": "printed edition",
         "Uniform title": "Hariharatāratamya",
         "Author": "Haradatta <attributed to>",
         "Subjects": [
@@ -12687,6 +13192,7 @@
     },
     "M00617": {
         "Catalog number": "M00617",
+        "type": "printed edition",
         "Uniform title": "Śivasiddhāntacandrikā",
         "Author": "Siddhanañjeśaśivācārya",
         "Subjects": [
@@ -12711,6 +13217,7 @@
     },
     "M00618": {
         "Catalog number": "M00618",
+        "type": "printed edition",
         "Uniform title": "Vedāntasāravīraśaivacintāmaṇi",
         "Subjects": [
             "śaiva",
@@ -12733,6 +13240,7 @@
     },
     "M00619": {
         "Catalog number": "M00619",
+        "type": "printed edition",
         "Uniform title": "Viraktotpattikriyālakṣaṇa",
         "Subjects": [
             "śaiva",
@@ -12749,10 +13257,14 @@
         "E-text HK URL": "https://muktalib7.com/DL_CATALOG_ROOT/DL_CATALOG/DL_CATALOG_USER_INTERFACE/dl_user_interface_create_hk_text.php?hk_file_url=..%2FTEXTS%2FETEXTS%2FVIRAKTOTPATTIKRIYALAKSANAHK.txt&miri_catalog_number=M00619",
         "legacy_catalog_scrape_filename": "M00619.htm",
         "filename": "M00619 - viraktotpattikriyAlakSaNa.htm",
-        "file_size": 151.4
+        "file_size": 151.4,
+        "Traditions": [
+            "Vīraśaiva"
+        ]
     },
     "M00620": {
         "Catalog number": "M00620",
+        "type": "printed edition",
         "Uniform title": "Vivekacintāmaṇi",
         "Author": "Liṅgarāja",
         "Subjects": [
@@ -12777,6 +13289,7 @@
     },
     "M00621": {
         "Catalog number": "M00621",
+        "type": "printed edition",
         "Uniform title": "Prabhuliṅgalīlā",
         "Subjects": [
             "śaiva",
@@ -12800,6 +13313,7 @@
     },
     "M00622": {
         "Catalog number": "M00622",
+        "type": "manuscript",
         "Uniform title": "Ajñānadhvāntadīpikā",
         "Author": "Somanātha",
         "Subjects": [
@@ -12822,6 +13336,7 @@
     },
     "M00623": {
         "Catalog number": "M00623",
+        "type": "manuscript",
         "Uniform title": "Bagalāmukhīpañcāṅgam",
         "Subjects": [
             "śaiva"
@@ -12843,6 +13358,7 @@
     },
     "M00624": {
         "Catalog number": "M00624",
+        "type": "manuscript",
         "Uniform title": "Ānandeśvarapaddhati",
         "Subjects": [
             "śaiva"
@@ -12865,6 +13381,7 @@
     },
     "M00625": {
         "Catalog number": "M00625",
+        "type": "manuscript",
         "Uniform title": "Dakṣiṇāmūrtisaṃhitā",
         "Subjects": [
             "śaiva"
@@ -12886,6 +13403,7 @@
     },
     "M00626": {
         "Catalog number": "M00626",
+        "type": "manuscript",
         "Uniform title": "Mātṛkārṇanighaṇṭu",
         "Author": "Bhānudīkṣita",
         "Subjects": [
@@ -12908,6 +13426,7 @@
     },
     "M00627": {
         "Catalog number": "M00627",
+        "type": "manuscript",
         "Uniform title": "Mudrāprakāśa",
         "Subjects": [
             "śaiva"
@@ -12929,6 +13448,7 @@
     },
     "M00628": {
         "Catalog number": "M00628",
+        "type": "manuscript",
         "Uniform title": "Navārṇavacaṇḍipañjāṅga",
         "Subjects": [
             "śaiva"
@@ -12950,6 +13470,7 @@
     },
     "M00629": {
         "Catalog number": "M00629",
+        "type": "manuscript",
         "Uniform title": "Parāmbārcanacandrikā",
         "Subjects": [
             "śaiva"
@@ -12971,6 +13492,7 @@
     },
     "M00630": {
         "Catalog number": "M00630",
+        "type": "manuscript",
         "Uniform title": "Bhuvaneśvarī Pañcāṅgam Rudrayāmale",
         "Subjects": [
             "tantric / āgamic literature",
@@ -12993,6 +13515,7 @@
     },
     "M00631": {
         "Catalog number": "M00631",
+        "type": "manuscript",
         "Uniform title": "Kātyāyanītantraṭīka",
         "Secondary title": "mantravyākhyāprakāśikā",
         "Author": "Nīlakaṇṭha",
@@ -13017,6 +13540,7 @@
     },
     "M00632": {
         "Catalog number": "M00632",
+        "type": "manuscript",
         "Uniform title": "Dattātreyatantra",
         "Subjects": [
             "tantric / āgamic literature",
@@ -13038,6 +13562,7 @@
     },
     "M00633": {
         "Catalog number": "M00633",
+        "type": "manuscript",
         "Uniform title": "Kaulārcanadīpikā Śrījñānatantra",
         "Author": "Tota Kaul",
         "Subjects": [
@@ -13061,6 +13586,7 @@
     },
     "M00634": {
         "Catalog number": "M00634",
+        "type": "manuscript",
         "Uniform title": "Mātṛkātantra",
         "Subjects": [
             "tantric / āgamic literature",
@@ -13083,6 +13609,7 @@
     },
     "M00635": {
         "Catalog number": "M00635",
+        "type": "manuscript",
         "Uniform title": "Mantracandrikā",
         "Author": "Janārdana Bhaṭṭa Gosvāmī",
         "Subjects": [
@@ -13105,6 +13632,7 @@
     },
     "M00636": {
         "Catalog number": "M00636",
+        "type": "manuscript",
         "Uniform title": "Tārābhaktitaraṅgiṇī",
         "Author": "Vimalānanda",
         "Subjects": [
@@ -13127,6 +13655,7 @@
     },
     "M00637": {
         "Catalog number": "M00637",
+        "type": "manuscript",
         "Uniform title": "Tripurabhairavīpañcāṅga",
         "Subjects": [
             "tantric / āgamic literature",
@@ -13148,6 +13677,7 @@
     },
     "M00638": {
         "Catalog number": "M00638",
+        "type": "manuscript",
         "Uniform title": "Tārāsahasranāmavyākhyābhidhārthacintāmaṇi",
         "Subjects": [
             "tantric / āgamic literature",
@@ -13171,6 +13701,7 @@
     },
     "M00639": {
         "Catalog number": "M00639",
+        "type": "manuscript",
         "Uniform title": "Tripurasundarīsahasranāmastotra",
         "Subjects": [
             "tantric / āgamic literature",
@@ -13192,6 +13723,7 @@
     },
     "M00640": {
         "Catalog number": "M00640",
+        "type": "manuscript",
         "Uniform title": "Ūrdhvāmnāya",
         "Subjects": [
             "tantric / āgamic literature",
@@ -13213,6 +13745,7 @@
     },
     "M00641": {
         "Catalog number": "M00641",
+        "type": "manuscript",
         "Uniform title": "Vāñchākalpalatā",
         "Subjects": [
             "tantric / āgamic literature",
@@ -13234,6 +13767,7 @@
     },
     "M00642": {
         "Catalog number": "M00642",
+        "type": "manuscript",
         "Uniform title": "Ḍākinīkalpa",
         "Subjects": [
             "tantric / āgamic literature"
@@ -13254,6 +13788,7 @@
     },
     "M00643": {
         "Catalog number": "M00643",
+        "type": "manuscript",
         "Uniform title": "Śābaratantramantrasaṃgraha",
         "Subjects": [
             "tantra / āgama"
@@ -13274,6 +13809,7 @@
     },
     "M00644": {
         "Catalog number": "M00644",
+        "type": "manuscript",
         "Uniform title": "Mṛtitattvānusmaraṇa in Bhṛṅgīśasaṃhitā",
         "Subjects": [
             "tantra / āgama"
@@ -13295,6 +13831,7 @@
     },
     "M00645": {
         "Catalog number": "M00645",
+        "type": "manuscript",
         "Uniform title": "Śabdārthacintāmaṇi",
         "Subjects": [
             "tantra / āgama"
@@ -13315,6 +13852,7 @@
     },
     "M00646": {
         "Catalog number": "M00646",
+        "type": "printed edition",
         "Uniform title": "Gandharvatantra",
         "Subjects": [
             "tantra / āgama"
@@ -13338,6 +13876,7 @@
     },
     "M00647": {
         "Catalog number": "M00647",
+        "type": "manuscript",
         "Uniform title": "Gautamatantra",
         "Subjects": [
             "tantra / āgama"
@@ -13358,6 +13897,7 @@
     },
     "M00648": {
         "Catalog number": "M00648",
+        "type": "manuscript",
         "Uniform title": "Saubhāgyakalpadruma",
         "Subjects": [
             "tantra / āgama"
@@ -13379,6 +13919,7 @@
     },
     "M00649": {
         "Catalog number": "M00649",
+        "type": "manuscript",
         "Uniform title": "Saubhāgyatantra",
         "Subjects": [
             "tantra / āgama"
@@ -13399,6 +13940,7 @@
     },
     "M00650": {
         "Catalog number": "M00650",
+        "type": "manuscript",
         "Uniform title": "Śivajīvadaśakam",
         "Secondary title": "śivakavacam",
         "Author": "Sāhib Kaul",
@@ -13422,6 +13964,7 @@
     },
     "M00651": {
         "Catalog number": "M00651",
+        "type": "manuscript",
         "Uniform title": "Nirvāṇapaddhati",
         "Secondary title": "bījākṣaramantrasahita śivanirvāṇa",
         "Subjects": [
@@ -13443,6 +13986,7 @@
     },
     "M00652": {
         "Catalog number": "M00652",
+        "type": "manuscript",
         "Uniform title": "Śrīcakrasādhanam",
         "Subjects": [
             "tantric / āgamic literature"
@@ -13463,6 +14007,7 @@
     },
     "M00653": {
         "Catalog number": "M00653",
+        "type": "manuscript",
         "Uniform title": "Śrīgurustutiratnāvalī",
         "Author": "Govinda Kaul",
         "Subjects": [
@@ -13484,6 +14029,7 @@
     },
     "M00654": {
         "Catalog number": "M00654",
+        "type": "manuscript",
         "Uniform title": "Śrīvidyānityapaddhati",
         "Author": "Sāhib Kaul",
         "Subjects": [
@@ -13507,6 +14053,7 @@
     },
     "M00655": {
         "Catalog number": "M00655",
+        "type": "manuscript",
         "Uniform title": "Tatvaśodhanam",
         "Subjects": [
             "tantric / āgamic literature"
@@ -13527,6 +14074,7 @@
     },
     "M00656": {
         "Catalog number": "M00656",
+        "type": "manuscript",
         "Uniform title": "Vīracūḍāmaṇi",
         "Subjects": [
             "tantric / āgamic literature"
@@ -13547,6 +14095,7 @@
     },
     "M00657": {
         "Catalog number": "M00657",
+        "type": "manuscript",
         "Uniform title": "Yantracintāmaṇi",
         "Author": "Dāmodara",
         "Subjects": [
@@ -13568,6 +14117,7 @@
     },
     "M00658": {
         "Catalog number": "M00658",
+        "type": "printed edition",
         "Uniform title": "Ajaḍapramātṛsiddhi",
         "Author": "Utpaladeva",
         "Subjects": [
@@ -13593,6 +14143,7 @@
     },
     "M00659": {
         "Catalog number": "M00659",
+        "type": "manuscript",
         "Uniform title": "Āgamakalpalatā <from Dogra Collection>",
         "Subjects": [
             "tantric / āgamic literature"
@@ -13614,6 +14165,7 @@
     },
     "M00660": {
         "Catalog number": "M00660",
+        "type": "printed edition",
         "Uniform title": "Īśvarasiddhiḥ",
         "Author": "Utpaladeva",
         "Subjects": [
@@ -13639,6 +14191,7 @@
     },
     "M00661": {
         "Catalog number": "M00661",
+        "type": "manuscript",
         "Uniform title": "Kaumārasaṃhitā",
         "Subjects": [
             "tantric / āgamic literature",
@@ -13663,6 +14216,7 @@
     },
     "M00662": {
         "Catalog number": "M00662",
+        "type": "printed edition",
         "Uniform title": "Mātṛkābhedatantra",
         "Subjects": [
             "tantric / āgamic literature"
@@ -13686,6 +14240,7 @@
     },
     "M00663": {
         "Catalog number": "M00663",
+        "type": "manuscript",
         "Uniform title": "Mṛgendravṛtti",
         "Author": "Bhaṭṭanārāyaṇakaṇṭha",
         "Subjects": [
@@ -13708,6 +14263,7 @@
     },
     "M00664": {
         "Catalog number": "M00664",
+        "type": "manuscript",
         "Uniform title": "Paramahaṃsapaddati",
         "Subjects": [
             "tantric / āgamic literature",
@@ -13731,6 +14287,7 @@
     },
     "M00665": {
         "Catalog number": "M00665",
+        "type": "manuscript",
         "Uniform title": "Rāmārcanacandrikā",
         "Author": "Ānandavana",
         "Subjects": [
@@ -13755,6 +14312,7 @@
     },
     "M00666": {
         "Catalog number": "M00666",
+        "type": "printed edition",
         "Uniform title": "Śivarahasya <Part 1>",
         "Editor": "Sundaresvara Shastri",
         "Subjects": [
@@ -13777,6 +14335,7 @@
     },
     "M00667": {
         "Catalog number": "M00667",
+        "type": "manuscript",
         "Uniform title": "Śivasūtravṛtti",
         "Subjects": [
             "śaiva"
@@ -13799,6 +14358,7 @@
     },
     "M00668": {
         "Catalog number": "M00668",
+        "type": "manuscript",
         "Uniform title": "Svātantryadīpikā",
         "Author": "Mansārām Mongā",
         "Subjects": [
@@ -13821,6 +14381,7 @@
     },
     "M00669": {
         "Catalog number": "M00669",
+        "type": "printed edition",
         "Uniform title": "Tripurāsārasamuccaya",
         "Author": "Nāgabhaṭṭa",
         "Editor": "govindācāryya",
@@ -13847,6 +14408,7 @@
     },
     "M00670": {
         "Catalog number": "M00670",
+        "type": "manuscript",
         "Uniform title": "Navarṇacaṇḍīpañcaṅga",
         "Subjects": [
             "tantric / āgamic literature"
@@ -13868,6 +14430,7 @@
     },
     "M00671": {
         "Catalog number": "M00671",
+        "type": "printed edition",
         "Uniform title": "Kedārakalpa",
         "Editor": "S",
         "Subjects": [
@@ -13891,6 +14454,7 @@
     },
     "M00672": {
         "Catalog number": "M00672",
+        "type": "printed edition",
         "Uniform title": "Saundaryalaharī",
         "Author": "Śaṃkarācārya <attributed to>",
         "Commentator": "Lakṣmīdhara",
@@ -13915,6 +14479,7 @@
     },
     "M00673": {
         "Catalog number": "M00673",
+        "type": "manuscript",
         "Uniform title": "Nityādisaṅgraha",
         "Author": "Takṣakavarta",
         "Manuscript": "Aurel Stein collection, Oxford University Library, Stein Or. d. 43, Śāradā script; 149 folios.",
@@ -13934,6 +14499,7 @@
     },
     "M00674": {
         "Catalog number": "M00674",
+        "type": "manuscript",
         "Uniform title": "Śambhunirṇaya",
         "Manuscript": "GOML ms # R3203 c, paper; Nagari Script, 55 pages (77-131)",
         "Notes": "Data-entered by the staff of Muktabodha under the supervision of Anirban Dash.\n\nVaranasi team metadata:\nR. 3203 (C)\n\nRevision 0: Apr 9, 2026",
@@ -13950,6 +14516,7 @@
     },
     "M00675": {
         "Catalog number": "M00675",
+        "type": "manuscript",
         "Uniform title": "Śambhunirṇayadīpaka",
         "Author": "Śivānandanātha",
         "Manuscript": "GOML ms # R3203 c; paper; Nagari Script, 33 pages (132-165)",
@@ -13968,6 +14535,7 @@
     },
     "M00676": {
         "Catalog number": "M00676",
+        "type": "manuscript",
         "Uniform title": "Padyavāhinī",
         "Author": "Śaṅkara",
         "Manuscript": "GOML Chennai, ms # R3203 a, paper; Nagari script; 75 pages (1-75)",
@@ -13988,6 +14556,7 @@
     },
     "M00677": {
         "Catalog number": "M00677",
+        "type": "manuscript",
         "Uniform title": "Mahārahasyasaṃpradāya",
         "Author": "Vimalaprabodha",
         "Manuscript": "Kaiser Library ms # 79 (part 2), Uttara Licchavi script, 44 folios",
@@ -14004,6 +14573,7 @@
     },
     "M00678": {
         "Catalog number": "M00678",
+        "type": "manuscript",
         "Uniform title": "Paścimārcanapaddhati",
         "Author": "Vimalaprabodha",
         "Manuscript": "Kaiser Library ms # 79, Uttara Licchavi script; palm leaf; 88 folios",
@@ -14021,6 +14591,7 @@
     },
     "M00679": {
         "Catalog number": "M00679",
+        "type": "manuscript",
         "Uniform title": "Pāśupatagurukrama",
         "Manuscript": "Kaiser Library ms #257, C 28B, Newari script; 48 pages",
         "Notes": "Data-entered by the staff of Muktabodha under the supervision of Anirban Dash.\n\nVaranasi team metadata:\nNEPAL-GERMAN MANUSCRIPT PRESERVATION PROJECT\nSubject : तन्त्र\nManuscript Name : तन्त्रविषय पूजास्तोत्र\nManuscript No: 257\nReel No: C 28/3\nNo. of Leaves: 48\nSize in c.m. : 20.1 x 6.9\nScript : Newari\nतन्त्रविषये पूजास्तोत्र\nपत्र पाको\nअक्षर- नेवारी\nनं0- 257\nतन्त्रविषये पूजास्तोत्र\n\nRevision 0: Apr 9, 2026",
@@ -14039,6 +14610,7 @@
     },
     "M00680": {
         "Catalog number": "M00680",
+        "type": "manuscript",
         "Uniform title": "Jayadrathayāmala Ṣaṭka 3",
         "Manuscript": "NAK 5-1975, NGMPP A152/9, paper; Newari script; 236 folios; scribed in A.D. 1686/7",
         "Notes": "Data-entered by the staff of Muktabodha under the supervision of Anirban Dash.\n\nVaranasi team metadata:\nNEPAL-GERMAN MANUSCRIPT PRESERVATION PROJECT\nNATIONAL ARCHIVES, KATHMANDU, NEPAL\nSubject : शैवतन्त्र\nManuscript Name : जयद्रथयामल\nManuscript No: 5-1975\nReel No:  A 152/9\nNo. of Leaves: 236\nSize in c.m. : 31 x 9\nScript : Newari\n\nRevision 0: Apr 9, 2026",
@@ -14057,6 +14629,7 @@
     },
     "M00681": {
         "Catalog number": "M00681",
+        "type": "manuscript",
         "Uniform title": "Jayadrathayāmala Ṣaṭka 4",
         "Manuscript": "NAK 1.1468, NGMPP b122/4; paper; Newari script; 237 folios; scribed in A.D. 1626/7",
         "Notes": "Data-entered by the staff of Muktabodha under the supervision of Anirban Dash.\n\nVaranasi team metadata:\nNATIONAL ARCHIVES NEPAL\nSubject : \"saivatantra\nJayadrathayaamala\nManuscript No. 1-1468\nReel No. : B122/4\nNo. of leaves: 239\nRemarks: Paper, Newaariiscript\nSize: 33x8cm\n\nRevision 0: Apr 9, 2026",
@@ -14075,6 +14648,7 @@
     },
     "M00682": {
         "Catalog number": "M00682",
+        "type": "manuscript",
         "Uniform title": "Gurukalā",
         "Author": "Bhāskararāya",
         "Manuscript": "Bhandarkar Oriental Research Institute (BORI), no 7439, Devanāgarī, 28 folios.",
@@ -14091,6 +14665,7 @@
     },
     "M00683": {
         "Catalog number": "M00683",
+        "type": "manuscript",
         "Uniform title": "Vīraśaivācārakaustubha",
         "Author": "Maunappa-Paṇḍita",
         "Manuscript": "Jangamwadi Math Collection (digitized by eGangotri), Devanāgarī, 25 folios.",
