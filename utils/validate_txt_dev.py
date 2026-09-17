@@ -2,7 +2,8 @@
 """
 validate_txt_dev.py
 
-Character-level validation for content/txt_DEV/*.txt.
+Character-level validation for the canonical text sources:
+content/txt_DEV/*.txt (Devanagari) and content/txt_IAST/*.txt (IAST).
 
 Modelled on hansel-data/utils/validation/txt/validate.py, but with the
 structural component reduced to near-nothing: this repo's sigil markup carries
@@ -17,9 +18,15 @@ catching *legal characters in illegal combinations* — e.g. a colon standing in
 for visarga — which the whitelist alone cannot see. N-gram findings are
 advisory and never fail the run.
 
-Reporting is always in IAST, even though the source is Devanagari: both the
-offending character and its context are transliterated via skrutable so a
-reviewer can read them at a glance.
+Reporting is always in IAST, whatever the source scheme: a Devanagari
+source has its offending character and context transliterated via skrutable
+so a reviewer can read them at a glance, while for an IAST source the step is
+the identity and the text is simply shown as written.
+
+Each scheme carries its own accepted inventory -- `whitelist_txt_dev.json`
+and `whitelist_txt_iast.json` -- because what is legal in one is meaningless
+in the other. A stem present in BOTH source directories is rejected outright
+before any validation (see utils/sources.py).
 
 Tamil handling
 --------------
@@ -46,6 +53,7 @@ from texts that pass, so a failing text's defects never become "familiar".
 
 Usage:
   python utils/validate_txt_dev.py                       # validate all files
+  python utils/validate_txt_dev.py --scheme IAST         # only IAST sources
   python utils/validate_txt_dev.py -i "content/txt_DEV/M00673 - ....txt"
   python utils/validate_txt_dev.py --first-error         # one error, then stop
   python utils/validate_txt_dev.py --first-file-with-errors
@@ -64,6 +72,15 @@ from pathlib import Path
 
 from skrutable.transliteration import Transliterator
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from sources import (
+    SOURCE_DIRS,
+    SOURCE_SCHEMES,
+    assert_no_stem_collisions,
+    scheme_of,
+    source_dir,
+)
+
 
 # ---------------------------------------------------------------------------
 # Config
@@ -73,6 +90,22 @@ CONFIG = {
     'max_ngram_size': 2,          # unigrams and bigrams
     'reference_ngrams_filename': 'reference_ngrams_txt_dev.json',
     'whitelist_filename': 'whitelist_txt_dev.json',
+    # Per-scheme overrides; the keys above remain the DEV defaults so existing
+    # filenames and their git history are untouched.
+    'per_scheme': {
+        'DEV': {
+            'whitelist_filename': 'whitelist_txt_dev.json',
+            'reference_ngrams_filename': 'reference_ngrams_txt_dev.json',
+            'script_group': 'devanagari',
+            'script_range': (0x0900, 0x097F),
+        },
+        'IAST': {
+            'whitelist_filename': 'whitelist_txt_iast.json',
+            'reference_ngrams_filename': 'reference_ngrams_txt_iast.json',
+            'script_group': 'iast',
+            'script_range': (0x0000, 0x024F),  # ASCII + Latin-1/Ext-A/B diacritics
+        },
+    },
     'residuals_ranking_k': 10,
     'residual_threshold': 100,
     'context_chars': 30,          # context shown either side of a violation
@@ -114,7 +147,10 @@ _OM_PEDESTRIAN = 'ओं'
 TAMIL_RANGE = (0x0B80, 0x0BFF)
 TAMIL_ALLOWED = {chr(cp) for cp in range(TAMIL_RANGE[0], TAMIL_RANGE[1] + 1)}
 
-WHITELIST_GROUPS = ('devanagari', 'common')
+# A whitelist file has a script group (scheme-specific) and a 'common' group
+# (punctuation/digits/whitespace). Both script group names are accepted on read
+# so either file loads through the same code path.
+WHITELIST_GROUPS = ('devanagari', 'iast', 'common')
 WHITESPACE_NAMES = {' ': 'SPACE', '\t': 'TAB', '\n': 'LINE FEED'}
 
 WHITELIST_DESCRIPTION = (
@@ -124,6 +160,18 @@ WHITELIST_DESCRIPTION = (
     'reject a character, or regenerate with `make validate-update-whitelist` '
     'to record the characters used by texts that currently pass.'
 )
+
+
+def scheme_config(scheme: str) -> dict:
+    """Per-scheme validation settings (whitelist file, n-gram baseline, script
+    range). Unknown schemes are a caller bug, not a data problem."""
+    try:
+        return CONFIG['per_scheme'][scheme]
+    except KeyError:
+        raise ValueError(
+            f"unknown source scheme {scheme!r}; expected one of "
+            + ', '.join(CONFIG['per_scheme'])
+        ) from None
 
 
 def is_tamil(ch: str) -> bool:
@@ -164,17 +212,25 @@ def whitelist_entry(ch: str) -> dict:
     return {'char': ch, 'cp': f'U+{ord(ch):04X}', 'name': name}
 
 
-def save_whitelist(path: Path, allowed: set) -> None:
+def save_whitelist(path: Path, allowed: set, scheme: str = 'DEV') -> None:
     """Rewrite the whitelist, split into its two groups and sorted by codepoint
-    so the diff stays stable across runs."""
-    def is_dev(c):
-        return 0x0900 <= ord(c) <= 0x097F
+    so the diff stays stable across runs.
 
-    dev = sorted((c for c in allowed if is_dev(c)), key=ord)
-    common = sorted((c for c in allowed if not is_dev(c)), key=ord)
+    The script group holds the scheme's own letters; everything else (shared
+    punctuation, digits, whitespace) goes to 'common'.
+    """
+    cfg = scheme_config(scheme)
+    lo, hi = cfg['script_range']
+    group = cfg['script_group']
+
+    def in_script(c):
+        return lo <= ord(c) <= hi
+
+    script = sorted((c for c in allowed if in_script(c)), key=ord)
+    common = sorted((c for c in allowed if not in_script(c)), key=ord)
     payload = {
         'description': WHITELIST_DESCRIPTION,
-        'devanagari': [whitelist_entry(c) for c in dev],
+        group: [whitelist_entry(c) for c in script],
         'common': [whitelist_entry(c) for c in common],
     }
     path.write_text(
@@ -316,26 +372,39 @@ def check_normalization(content: str, allowed: set) -> list:
 # IAST reporting helpers
 # ---------------------------------------------------------------------------
 
-def make_transliterator():
-    return Transliterator(from_scheme='DEV', to_scheme='IAST')
+def make_transliterator(scheme: str = 'DEV'):
+    """Transliterator into IAST for reporting.
+
+    An IAST source is already IAST, so there is nothing to convert: None means
+    "report the text as written".
+    """
+    if scheme == 'IAST':
+        return None
+    return Transliterator(from_scheme=scheme, to_scheme='IAST')
 
 
 def to_iast(text: str, T) -> str:
+    if T is None:
+        return text
     text = text.replace(_OM_SIGN, _OM_PEDESTRIAN)
     return T.transliterate(text, preserve_anunasika=True)
 
 
 def describe_char(ch: str, T=None) -> str:
-    """Describe an offending character by codepoint, name, and IAST value."""
+    """Describe an offending character by codepoint, name, and IAST value.
+
+    T is None both when no transliterator was supplied and when the source is
+    already IAST; either way to_iast is the identity, so the annotation is
+    dropped by the equality check below rather than by a separate guard.
+    """
     try:
         name = unicodedata.name(ch)
     except ValueError:
         name = '<unnamed control or unassigned>'
     out = f"U+{ord(ch):04X} {ch!r} ({name})"
-    if T is not None:
-        iast = to_iast(ch, T)
-        if iast != ch:
-            out += f" IAST {iast!r}"
+    iast = to_iast(ch, T)
+    if iast != ch:
+        out += f" IAST {iast!r}"
     return out
 
 
@@ -580,17 +649,39 @@ def tamil_is_allowed(record: dict) -> bool:
 # Driver
 # ---------------------------------------------------------------------------
 
-def gather_files(root: Path, input_filepath: str) -> list:
+def gather_files(root: Path, input_filepath: str, scheme: str = None) -> list:
+    """Source files to validate.
+
+    A single -i file is taken as given. Otherwise every source in `scheme`, or
+    -- with no scheme named -- every source in each directory that has one,
+    after rejecting any stem present in both.
+    """
     if input_filepath:
         p = Path(input_filepath)
         if not p.is_file():
             print(f"ERROR: no such file: {p}")
             sys.exit(1)
         return [p]
-    src = root / 'content' / 'txt_DEV'
-    files = sorted(src.glob('*.txt'))
+
+    # Refuse to validate anything while a text is authored in two schemes at
+    # once: the same stem would render to the same output file twice.
+    assert_no_stem_collisions(root)
+
+    schemes = [scheme] if scheme else list(SOURCE_SCHEMES)
+    files = []
+    for sc in schemes:
+        files.extend(sorted(source_dir(root, sc).glob('*.txt')))
     if not files:
-        print(f"ERROR: no .txt files found in {src}")
+        # A scheme with no texts yet is a normal state, not a failure: until
+        # the first text is authored in it, `make validate` must still succeed.
+        # Only a total absence of sources means something is actually wrong.
+        if scheme and any(
+            any(source_dir(root, sc).glob('*.txt')) for sc in SOURCE_SCHEMES
+        ):
+            print(f"No .txt files in content/{SOURCE_DIRS[scheme]}/ — nothing to validate.")
+            sys.exit(0)
+        where = ' or '.join(str(source_dir(root, sc)) for sc in schemes)
+        print(f"ERROR: no .txt files found in {where}")
         sys.exit(1)
     return files
 
@@ -601,6 +692,9 @@ def main() -> None:
     )
     parser.add_argument('root', nargs='?', default='.', help='Project root (default: .)')
     parser.add_argument('-i', '--input-filepath', help='Validate a single .txt file')
+    parser.add_argument('--scheme', choices=list(SOURCE_SCHEMES),
+                        help='Validate only sources authored in this scheme '
+                             '(default: whichever directory has files)')
     parser.add_argument('--ngram', action='store_true',
                         help='Also check n-grams against the statistical baseline')
     parser.add_argument('--first-file-with-errors', action='store_true',
@@ -636,13 +730,29 @@ def main() -> None:
         sys.exit(2)
 
     root = Path(args.root).resolve()
-    ref_path = root / CONFIG['reference_ngrams_filename']
-    whitelist_path = root / CONFIG['whitelist_filename']
 
-    files = gather_files(root, args.input_filepath)
+    files = gather_files(root, args.input_filepath, args.scheme)
+
+    # Every file in one run must share a scheme: the whitelist, the n-gram
+    # baseline and the reporting transliterator are all scheme-specific.
+    schemes = {scheme_of(f) for f in files}
+    if len(schemes) > 1:
+        print(
+            "ERROR: this run spans more than one source scheme "
+            f"({', '.join(sorted(schemes))}).\n"
+            "       Each scheme validates against its own whitelist and n-gram\n"
+            "       baseline, so run them separately with --scheme."
+        )
+        sys.exit(2)
+    scheme = schemes.pop() if schemes else 'DEV'
+    cfg = scheme_config(scheme)
+
+    ref_path = root / cfg['reference_ngrams_filename']
+    whitelist_path = root / cfg['whitelist_filename']
+
     metadata = load_metadata(root)
     base_allowed = load_whitelist(whitelist_path)
-    T = make_transliterator()
+    T = make_transliterator(scheme)
 
     ref_counts = load_ngram_counts(ref_path, CONFIG['max_ngram_size']) if do_ngram else {}
 
@@ -797,7 +907,7 @@ def main() -> None:
 
         added = sorted(observed - base_allowed, key=ord)
         dropped = sorted(base_allowed - observed, key=ord)
-        save_whitelist(whitelist_path, base_allowed | observed)
+        save_whitelist(whitelist_path, base_allowed | observed, scheme)
 
         print(f"\nUpdated {whitelist_path.name} from {len(passing)} passing text(s).")
         if added:

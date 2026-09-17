@@ -2,7 +2,16 @@
 """
 render_txt_to_xml.py
 
-Converts content/txt_DEV/*.txt to content/xml_DEV/*.xml.
+Converts source .txt files to content/xml_DEV/*.xml or content/xml_IAST/*.xml.
+
+Reads both canonical sources -- content/txt_DEV/ (Devanagari) and
+content/txt_IAST/ (IAST). A text is authored in exactly one of them; see
+utils/sources.py. Tokenization is scheme-agnostic, so both are handled by the
+same code path: only the sigils below are interpreted, and all other content is
+passed through verbatim. Each source renders into its OWN intermediate
+directory (txt_DEV -> xml_DEV, txt_IAST -> xml_IAST), and the authoring scheme
+is additionally recorded on the root element so each XML file is
+self-describing even when read on its own.
 
 Sigil markup recognized in source .txt files:
 
@@ -15,7 +24,8 @@ Sigil markup recognized in source .txt files:
   <<<...>>>        Block English (multiline editorial note, etc.).
                    → <en type="block">...)</en>
 
-Everything else is treated as Sanskrit (Devanagari) and passed through verbatim.
+Everything else is treated as Sanskrit and passed through verbatim, in
+whatever scheme the source is authored in.
 
 Usage:
   python utils/render_txt_to_xml.py [--verbose] [root_folder]
@@ -24,9 +34,13 @@ Usage:
 
 import argparse
 import re
+import sys
 import xml.etree.ElementTree as ET
 from pathlib import Path
 from tqdm import tqdm
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from sources import XML_DIRS, iter_sources, scheme_of, xml_dir
 
 
 # ---------------------------------------------------------------------------
@@ -80,8 +94,8 @@ def tokenize(src: str) -> list:
 # XML builder
 # ---------------------------------------------------------------------------
 
-def build_xml(tokens: list, stem: str) -> ET.Element:
-    root = ET.Element('text', name=stem)
+def build_xml(tokens: list, stem: str, scheme: str = 'DEV') -> ET.Element:
+    root = ET.Element('text', name=stem, scheme=scheme)
     for kind, content in tokens:
         if kind == 'text':
             _append_text(root, content)
@@ -133,11 +147,18 @@ def serialize(root: ET.Element) -> str:
 # File-level processing
 # ---------------------------------------------------------------------------
 
-def process_file(txt_path: Path, out_path: Path) -> None:
+def process_file(txt_path: Path, out_path: Path, scheme: str = None) -> None:
+    """Render one source .txt to XML.
+
+    `scheme` is the authoring scheme; when omitted it is inferred from the
+    file's parent directory, so --file mode needs no extra flag.
+    """
+    if scheme is None:
+        scheme = scheme_of(txt_path)
     raw = txt_path.read_text(encoding='utf-8').lstrip('﻿')
     stem = txt_path.stem
     tokens = tokenize(raw)
-    root = build_xml(tokens, stem)
+    root = build_xml(tokens, stem, scheme)
     out_path.parent.mkdir(parents=True, exist_ok=True)
     out_path.write_text(serialize(root), encoding='utf-8')
 
@@ -147,20 +168,25 @@ def process_file(txt_path: Path, out_path: Path) -> None:
 # ---------------------------------------------------------------------------
 
 def run_batch(root_dir: Path, verbose: bool = False) -> None:
-    src_dir = root_dir / 'content' / 'txt_DEV'
-    out_dir = root_dir / 'content' / 'xml_DEV'
-    txt_files = sorted(src_dir.glob('*.txt'))
-    if not txt_files:
-        print(f'No .txt files found in {src_dir}')
+    # iter_sources refuses to yield anything while a stem exists in both
+    # source directories, so a collision stops the run before any output.
+    sources = list(iter_sources(root_dir))
+    if not sources:
+        print('No .txt files found in content/txt_DEV/ or content/txt_IAST/')
         return
-    it = txt_files if verbose else tqdm(txt_files, desc='txt→xml')
-    for txt_file in it:
-        out_path = out_dir / (txt_file.stem + '.xml')
-        process_file(txt_file, out_path)
+    it = sources if verbose else tqdm(sources, desc='txt→xml')
+    counts = {}
+    for scheme, txt_file in it:
+        out_path = xml_dir(root_dir, scheme) / (txt_file.stem + '.xml')
+        process_file(txt_file, out_path, scheme)
+        counts[scheme] = counts.get(scheme, 0) + 1
         if verbose:
-            print(f'  {txt_file.name} → {out_path.name}')
+            print(f'  [{scheme}] {txt_file.name} → {out_path.name}')
     if verbose:
-        print(f'\nProcessed {len(txt_files)} files → {out_dir}')
+        tally = ', '.join(
+            f'{n} → content/{XML_DIRS[s]}/' for s, n in sorted(counts.items())
+        )
+        print(f'\nProcessed {len(sources)} files ({tally})')
 
 
 # ---------------------------------------------------------------------------
