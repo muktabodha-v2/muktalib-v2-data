@@ -51,17 +51,22 @@ validate-scheme:
 	@test -n "$(SCHEME)" || { echo 'Usage: make validate-scheme SCHEME=DEV|IAST'; exit 1; }
 	python3 utils/validate_txt_dev.py --scheme $(SCHEME)
 
+# The targets below work on ONE scheme at a time, since each has its own
+# whitelist and n-gram baseline. They default to DEV; add SCHEME=IAST to
+# work through the IAST sources instead, e.g.
+#   make validate-next-error SCHEME=IAST
+
 # Stop at the very first error, reporting only that one.
 validate-next-error:
-	python3 utils/validate_txt_dev.py --first-error
+	python3 utils/validate_txt_dev.py --first-error --scheme $(or $(SCHEME),DEV)
 
 # Stop at the first failing text, reporting all of its errors.
 validate-next-file-with-errors:
-	python3 utils/validate_txt_dev.py --first-file-with-errors
+	python3 utils/validate_txt_dev.py --first-file-with-errors --scheme $(or $(SCHEME),DEV)
 
-# Additionally check n-grams against reference_ngrams_txt_dev.json (advisory).
+# Additionally check n-grams against the scheme's baseline (advisory).
 validate-ngram:
-	python3 utils/validate_txt_dev.py --ngram
+	python3 utils/validate_txt_dev.py --ngram --scheme $(or $(SCHEME),DEV)
 
 # Rewrite a scheme's whitelist from the characters used by passing texts.
 # Optional: the whitelist is normally hand-edited. Review the diff afterwards.
@@ -73,7 +78,7 @@ validate-update-whitelist:
 # Fold current counts into the n-gram baseline (passing texts only).
 # Run only after addressing outstanding findings.
 validate-update-ngram:
-	python3 utils/validate_txt_dev.py --update-ngram
+	python3 utils/validate_txt_dev.py --update-ngram --scheme $(or $(SCHEME),DEV)
 
 # content/IAST/*.htm → content/DEV/ HK/ VH/
 # DO NOT USE: old data has inherent transliteration problems
