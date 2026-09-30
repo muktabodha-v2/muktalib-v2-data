@@ -28,4 +28,4 @@ From the Haṭha Yoga Project, input by James Mallinson.
 
 # What's New Timeframe
 
-2026-10-01 - 2027-04-01
+2026-09-30 - 2027-04-01
