@@ -30,3 +30,7 @@ Chapters 1-13 and 55.
 # What's New Timeframe
 
 2026-09-21 - 2027-03-21
+
+# Hidden
+
+true
