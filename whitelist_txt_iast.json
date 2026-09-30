@@ -162,6 +162,11 @@
             "name": "LATIN SMALL LETTER L WITH LINE BELOW"
         },
         {
+            "char": "ṁ",
+            "cp": "U+1E41",
+            "name": "LATIN SMALL LETTER M WITH DOT ABOVE"
+        },
+        {
             "char": "ṃ",
             "cp": "U+1E43",
             "name": "LATIN SMALL LETTER M WITH DOT BELOW"
@@ -364,6 +369,11 @@
             "name": "RIGHT CURLY BRACKET"
         },
         {
+            "char": "×",
+            "cp": "U+00D7",
+            "name": "MULTIPLICATION SIGN"
+        },
+        {
             "char": "–",
             "cp": "U+2013",
             "name": "EN DASH"
@@ -372,6 +382,16 @@
             "char": "—",
             "cp": "U+2014",
             "name": "EM DASH"
+        },
+        {
+            "char": "‘",
+            "cp": "U+2018",
+            "name": "LEFT SINGLE QUOTATION MARK"
+        },
+        {
+            "char": "’",
+            "cp": "U+2019",
+            "name": "RIGHT SINGLE QUOTATION MARK"
         },
         {
             "char": "“",
