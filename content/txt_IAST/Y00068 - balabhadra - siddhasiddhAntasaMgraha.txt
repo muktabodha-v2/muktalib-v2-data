@@ -37,7 +37,7 @@ nirantaratvaṃ nairaṃśyaṃ naiścalyaṃ niścayatvakam |
 nirvikalpatvameva syāt sūkṣmāyā guṇapañcakam || 1.10 ||
 
 pūrṇatvaṃ prativimbatvaṃ tathā prakṛtirūpatā |
-pratyaṅ‌mukhatvamauccalyaṃ pañcaite bhogināṃ guṇāḥ || 1.11 ||
+pratyaṅmukhatvamauccalyaṃ pañcaite bhogināṃ guṇāḥ || 1.11 ||
 
 śaktipañcakasaṃbhūtapañcaviṃśatisaṃśrayāt |
 parapiṇḍasamutpattiḥ siddhāntajñaiḥ samīritā || 1.12 ||
@@ -127,7 +127,7 @@ mahāsākārapiṇḍasya mūrtyaṣṭakamidaṃ smṛtam |
 brahmaṇaḥ prākkṛtaṃ dṛṣṭvā naranāryyātmapiṇḍakam || 1.37 ||
 
 pañcapañcātmakaṃ tacca śarīramidamucyate |
-asthitvaṅ‌māṃsalomāni nāḍyaḥ pṛthvyaṃśakā ime || 1.38 ||
+asthitvaṅmāṃsalomāni nāḍyaḥ pṛthvyaṃśakā ime || 1.38 ||
 
 lālāmūtre asṛksvedau śukramityaṃśakā apām |
 kṣudhātṛṣālasyanidrākāntaryo'śā vibhāvasoḥ || 1.39 ||
@@ -579,7 +579,7 @@ vindhyādrirdakṣiṇe karṇe vāme mainākaparvataḥ |
 śrīparvato lalāṭe syādevamaṣṭau kulācalāḥ || 3.26 ||
 
 catuḥṣaṣṭirmatā varṇā yoginyaḥ sakalāstathā |
-hastāṅguliṣu rājante sarva evopaparvatāḥ || ‌3.27 ||
+hastāṅguliṣu rājante sarva evopaparvatāḥ || 3.27 ||
 
 gaṅgā sarayūryamunā candrabhāgā sarasvatī |
 vitastā śatarudrā ca narmadairāvatī śirāḥ || 3.28 ||
@@ -706,7 +706,7 @@ cidacidrūpametadyajjagadbhavati santatam |
 mūlādhārakasaṃvittiprasaratvena tanmatam || 4.22 ||
 
 mūlādhārādisakalacakreṣu nava śaktayaḥ |
-nāthena yadapi proktāstathāpyekāsti tatra sā || ‌4.23 ||
+nāthena yadapi proktāstathāpyekāsti tatra sā || 4.23 ||
 
 śaktiprasarasaṅkocau jagataḥ sṛṣṭisaṃhṛtī |
 bhavato nātra sandehastasmāttanmūlamucyate || 4.24 ||
@@ -947,13 +947,13 @@ icchāvegī svayaṃ karttā līlayaivājarāmaraḥ || 5.48 ||
 
 [śloka 49 missing]
 
-avadhyo devadaityānāṃ krīḍa़te bhairavo yathā |
+avadhyo devadaityānāṃ krīḍate bhairavo yathā |
 ityevaṃ niścayo yo'sau kramādāpnoti līlayā || 5.50 ||
 
 asādhyāḥ siddhayaḥ sarvāḥ satyamīśvarabhāṣitam |
 prathame roganirmuktaḥ sarvalokapriyo bhavet || 5.51 ||
 
-kāṅkṣate darśanaṃ tasya svātmā gūḍha़sya nityaśaḥ |
+kāṅkṣate darśanaṃ tasya svātmā gūḍhasya nityaśaḥ |
 dvitīye vatsare kāvyaṃ kurute tattvabhāṣayā || 5.52 ||
 
 prajāyate divyayogī dūraśrāvī na saṃśayaḥ |

@@ -649,26 +649,26 @@ kathayasva prasā............................ ||
 
 ( saptatriṃśaṃ patram )
 
-ū~ aghore amoghe vimale varade kaumārī vicce namaḥ |
+ūṁ aghore amoghe vimale varade kaumārī vicce namaḥ |
 tṛtīyaṃ padamākhyātaṃ mātarāṇāṃ varānane ||
 
 ekaviṃśativarṇānāṃ kathitaṃ ca mayā tava |
-ū~ aghore amoghe vimale varade vaiṣṇavī vicce namaḥ ||
+ūṁ aghore amoghe vimale varade vaiṣṇavī vicce namaḥ ||
 
 caturthaṃ padamākhyātaṃ varṇasaṃkhyāṃ vadāmyaham |
 ekaviṃśati varṇāni caturthasya padasya ca ||
 
-ū~ aghore amoghe vimale varade varāhī vicce namaḥ |
+ūṁ aghore amoghe vimale varade varāhī vicce namaḥ |
 pañcamaṃ padamākhyātaṃ vārāhyāśca varānane ||
 
 varṇaviṃśādhikaṃ devi kathitaṃ ca guṇāvaham |
-ū~ aghore amoghe vimale varade aiṃdrī vicce namaḥ ||
+ūṁ aghore amoghe vimale varade aiṃdrī vicce namaḥ ||
 
 ṣaṣṭamaṃ [ṣṭhaṃ ca] padamākhyātaṃ varṇānyekonaviṃśati |
-ū~ aghore amoghe vimale varade cāmuṇḍe vicce namaḥ ||
+ūṁ aghore amoghe vimale varade cāmuṇḍe vicce namaḥ ||
 
 saptamaṃ ca padaṃ devi varṇānāṃ viṃśati priye |
-ū~ aghore amoghe vimale varade āgneyī vicce namaḥ ||
+ūṁ aghore amoghe vimale varade āgneyī vicce namaḥ ||
 
 aṣṭamaṃ ca samākhyātaṃ varṇānāṃ viṃśati priye |
 padāṣṭakaṃ samākhyātaṃ madhyakhaṇḍe varānane ||
@@ -3730,7 +3730,7 @@ buddhiḥ kāryā ca dhātrī ca bhrāmiṇī mohinī jarā || 12.58 ||
 kalāstrayodaśa khyātāstatrāvasthāḥ prapūjayet |
 gāyatryārghyaṃ tato dadyādalinā udakena vā || 12.59 ||
 
-ū~ śikhānāthāya vidmahe svacchandāya ca dhīmahi |
+ūṁ śikhānāthāya vidmahe svacchandāya ca dhīmahi |
 tanno vīraḥ pracodayāt || 12.60 ||
 
 gāyatryā tarpayeddevaṃ yathāvidhiranukramāt |
@@ -4801,7 +4801,7 @@ puramadhye likhennāma ātmanastu parasya vā || 13.165 ||
 jīvamadhyagataṃ nāma daśaikādaśasaṃyutam |
 mantreṇa veṣṭayennāma aghoreṇa dviṣoḍaśaiḥ || 13.166 ||
 
-vidikṣu cāṅkuśaṃ dadyāt ā~ krā~ hrīṃ ca samālikhet |
+vidikṣu cāṅkuśaṃ dadyāt āṁ krāṁ hrīṃ ca samālikhet |
 mekhalāṃ ca tato dadyāttadbāhye mātṛkāṃ likhet || 13.167 ||
 
 nādabindukalākrāntaṃ veṣṭayedyāvatpūryate |
@@ -5629,8 +5629,8 @@ aghorāstraṃ pravakṣyāmi pūrvoktaṃ yanmayā tava || 14.218 ||
 svacchandasya mahāstraṃ tu svacchande tu vinirgate |
 vilomenoddhariṣyāmi yathāgamapracoditam || 14.219 ||
 
-“ṭaṭaṭa 3 phaṭ hu~ 2 yatayā 2 mava 2 haka 2 ṭacapra 2
-yarūnu[2 ya ṭa cā nu trū śa] tara ghora 2 ghora 2 rasphupra hrā~hrīṃ hrāṃ ū~” || 14.220 ||
+“ṭaṭaṭa 3 phaṭ huṁ 2 yatayā 2 mava 2 haka 2 ṭacapra 2
+yarūnu[2 ya ṭa cā nu trū śa] tara ghora 2 ghora 2 rasphupra hrāṁhrīṃ hrāṃ ūṁ” || 14.220 ||
 
 vilomaṃ kathitaṃ devi aghorāstraṃ sudurjayam |
 devasya dakṣiṇe mūrtau lakṣamekaṃ japetpriye || 14.221 ||
@@ -9101,7 +9101,7 @@ kṣayā ca vivitā[cipiṭā] kṛṣṇā tathā caiva sulālasā || 20.204 ||
 helā līlā tathā lolā suptā lubdhā ca lampaṭā |
 laṅkeśvarī ca vimalā tathā caiva hutāśanī || 20.205 ||
 
-viḍālākṣī ca hu~kārī tathā ca vaḍavāmukhī |
+viḍālākṣī ca huṁkārī tathā ca vaḍavāmukhī |
 siṃhanādā ca revatyā krodhanā ca bhayānanā || 20.206 ||
 
 sarvajñā pecakī śāntā ṛgvedā ca śubhānanā |
@@ -9206,55 +9206,55 @@ kādyapāśadharā vāme sūtraṃ śūlaṃ ca dakṣiṇe || 20.237 ||
 ete caivāyudhā divyā ekaikāyāḥ svarūpataḥ |
 vāhanāni pṛthak teṣāṃ[tāsāṃ] kathayāmi samāsataḥ || 20.238 ||
 
-rākṣasī rākṣasārūḍha़ā kṣayā [pā] vānarasaṃsthitā |
-gṛdhrārūḍha़ā kṣamā[yā] devī cipiṭā barhisaṃsthitā || 20.239 ||
+rākṣasī rākṣasārūḍhā kṣayā [pā] vānarasaṃsthitā |
+gṛdhrārūḍhā kṣamā[yā] devī cipiṭā barhisaṃsthitā || 20.239 ||
 
-vārāhapṛṣṭhamārūḍha़ā kṛṣṇā devī mahābalā |
+vārāhapṛṣṭhamārūḍhā kṛṣṇā devī mahābalā |
 sulālasā parā devī meṣārūḍhā balotkaṭā || 20.240 ||
 
 nakulasthā tato helā līlā citrakasaṃsthitā |
 ulūkasthā tato lolā luptā cihna[lha] samāśritā || 20.241 ||
 
-lubdhā ca khagamārūḍha़ā gajārūḍha़ā ca lampaṭā |
-laṅkeśī rākṣasārūḍha़ā vimalā kākasaṃsthitā || 20.242 ||
+lubdhā ca khagamārūḍhā gajārūḍhā ca lampaṭā |
+laṅkeśī rākṣasārūḍhā vimalā kākasaṃsthitā || 20.242 ||
 
 hutāśanī ca meṣasthā viḍālā vyāghrasaṃsthitā |
-huṅkārī vainateyasthā aśvasthā baḍa़vāmukhī || 20.243 ||
+huṅkārī vainateyasthā aśvasthā baḍavāmukhī || 20.243 ||
 
 siṃhanādā tu siṃhasthā revatī jambukāśritā |
 krodhā caiva vṛkasthā ca mahiṣasthā bhayānanā || 20.244 ||
 
 <<(p.254)>>
 
-sarvajñā haṃsamārūḍha़ā pecakī śvānasaṃsthitā |
-śāntyā ca paṅkajārūḍha़ā ṛgvedā krauñcamāśritā || 20.245 ||
+sarvajñā haṃsamārūḍhā pecakī śvānasaṃsthitā |
+śāntyā ca paṅkajārūḍhā ṛgvedā krauñcamāśritā || 20.245 ||
 
-cakravākasamārūḍha़ā śubhānanā mahābalā |
+cakravākasamārūḍhā śubhānanā mahābalā |
 sārā ca piṅgalārūḍhā viśvarūpā śukasthitā || 20.246 ||
 
 sarasvatī tu citrasthā tālajaṅghā ca rāsabhe |
-vṛṣārūḍha़ā bṛhatkukṣī[kṣiḥ] pretasthā vidyujjihvikā || 20.247 ||
+vṛṣārūḍhā bṛhatkukṣī[kṣiḥ] pretasthā vidyujjihvikā || 20.247 ||
 
 bhayaṅkarī ca gṛdhrasthā meghanādānta[tu] kacchape |
-mārjāre tu samārūḍha़ā pracaṇḍā nāma mātaraḥ || 20.248 ||
+mārjāre tu samārūḍhā pracaṇḍā nāma mātaraḥ || 20.248 ||
 
-kālakarṇī tu uṣṭrasthā ṛkṣārūḍha़ā tu rūpahā |
-siṃhārūḍha़ā tu campā vai campāvatī gajāsanā || 20.249 ||
+kālakarṇī tu uṣṭrasthā ṛkṣārūḍhā tu rūpahā |
+siṃhārūḍhā tu campā vai campāvatī gajāsanā || 20.249 ||
 
-prapañcā pretamārūḍha़ā kapolasthā layāntikā |
+prapañcā pretamārūḍhā kapolasthā layāntikā |
 picuvaktrā caṭakasthā piśācī śūkarasthitā || 20.250 ||
 
 pretākṣī caiva pretasthā lolupā vānarasthitā |
-vāmā ca vesarārūḍha़ā vāmanī garuḍasthitā || 20.251 ||
+vāmā ca vesarārūḍhā vāmanī garuḍasthitā || 20.251 ||
 
 grāhasthā vakranāsā ca sallakasthā kṛtānanā |
-vāyuvegā mṛgārūḍha़ā ugranāgasamāśritā || 20.252 ||
+vāyuvegā mṛgārūḍhā ugranāgasamāśritā || 20.252 ||
 
-vicitrā citrakārūḍha़ā viśvarūpī ajānugā |
+vicitrā citrakārūḍhā viśvarūpī ajānugā |
 yamajihvā tu kolasthā jayanti[ntī] śaśakasthitā || 20.253 ||
 
-durjayā kharamārūḍha़ā raudrārūḍha़ā jayantikā |
-pralayāntikā mahāghorā ārūḍha़ā śavakopari || 20.254 ||
+durjayā kharamārūḍhā raudrārūḍhā jayantikā |
+pralayāntikā mahāghorā ārūḍhā śavakopari || 20.254 ||
 
 viḍālī ca viḍālasthā asanī vāmamāsthitā |
 pūtanā balayārūḍhā catuḥṣaṣṭimahābalāḥ || 20.255 ||
@@ -9544,7 +9544,7 @@ nindake vyasani[-ni] krūre jñānacaure [rya] parāyaṇe || 20.338 ||
 paraśiṣye na dātavyaṃ cumbake samayadviṣe |
 bhakṣayanti gurordravyaṃ yoginīdravyabhakṣakāḥ || 20.339 ||
 
-vañcakā mūrkhakārūḍha़ā darśanasya tu nindakāḥ |
+vañcakā mūrkhakārūḍhā darśanasya tu nindakāḥ |
 varjanīyāḥ prayatnena yadīccheccirajīvitam || 20.340 ||
 
 anyathā kurute yastu sa vidviṣṭo marīcibhiḥ |
@@ -12605,7 +12605,7 @@ niścāpaṃ vṛddhakaṃ brūyāt cāturvarṇyaṃ tu yājñikam |
 ajāgnikaṃ pravaktavyaṃ rapaśuścaivetaretaram |
 kaṃsaṃ sūkaṃ vacā kesā netrau candrikakaṃ vadet || 24.184 ||
 
-ghrāṇaṃ chidraṃ haḍha़ā gallā karṇau digvatarau vadet |
+ghrāṇaṃ chidraṃ haḍhā gallā karṇau digvatarau vadet |
 drī mukhaṃ phrū vadejjihvāṃ khādakā daśanāḥ smṛtāḥ || 24.185 ||
 
 grī galaṃ kaṃ svīti bāhū hastau mitrau prabhāṣayet |
@@ -14631,22 +14631,22 @@ nānālaṅkārasaṃyuktā nānāvastravibhūṣitāḥ |
 ekarātraṃ dvirātraṃ vā trirātraṃ pañcarātrikam || 27.24 ||
 
 ṣaṭsaptāṣṭanavarātraṃ vā yajedātmārthasiddhaye |
-ā~ hrā~ brahmāṇi yoginīṃ pūjayetkramaśaḥ priye || 27.25 ||
+āṁ hrāṁ brahmāṇi yoginīṃ pūjayetkramaśaḥ priye || 27.25 ||
 
-i~hrīṃ caiva māheśīṃ yoginīṃ ca samarcayet |
-ū~ hrū~ ca iti kaumārīṃ yoginīṃ pūjayetpriye || 27.26 ||
+iṁhrīṃ caiva māheśīṃ yoginīṃ ca samarcayet |
+ūṁ hrūṁ ca iti kaumārīṃ yoginīṃ pūjayetpriye || 27.26 ||
 
-ṛ~ hra~ ca eva vaiṣṇavyā navaite pūjayetkramāt |
-lṝ~ hrai~ vārāhya[hi] deveśi navaite kāmadā yajet || 27.27 ||
+ṛṁ hraṁ ca eva vaiṣṇavyā navaite pūjayetkramāt |
+lṝṁ hraiṁ vārāhya[hi] deveśi navaite kāmadā yajet || 27.27 ||
 
-e~ hrī~ indrāṇi saṃpūjya nānāyogini pūjayet |
-o~ hrau~ cāmuṇḍā ādyastu navabhiḥ saṃprapūjayet || 27.28 ||
+eṁ hrīṁ indrāṇi saṃpūjya nānāyogini pūjayet |
+oṁ hrauṁ cāmuṇḍā ādyastu navabhiḥ saṃprapūjayet || 27.28 ||
 
-a~ḥ hra~ caṇḍikā pūjyā krameṇa navabhiḥ priye |
-u~ lā~ kṣā~ hrī~ namaḥ........................ || 27.29 ||
+aṁḥ hraṁ caṇḍikā pūjyā krameṇa navabhiḥ priye |
+uṁ lāṁ kṣāṁ hrīṁ namaḥ........................ || 27.29 ||
 
 madhyacakraṃ prapūjyeta lakṣādau kramaśaḥ priye |
-u~kārādi namaścānte mūlaṃ cakraṃ prapūjayet || 27.30 ||
+uṁkārādi namaścānte mūlaṃ cakraṃ prapūjayet || 27.30 ||
 
 brāhmī caiva tu akṣobhyā ṛkṣakarṇī ca rākṣasī |
 kṣayākṣayā ca cipiṭā kṛṣṇā vai kṛṣṇalālasā || 27.31 ||
@@ -14660,7 +14660,7 @@ laṅkeśī lālasā devī vimalā māheśvarī parā || 27.33 ||
 <<(p.401)>>
 
 rurunāthasamāyuktā navamīṃ madhyato yajet |
-hutāśanī viḍālākṣī hu~kārī vaḍavāmukhī || 27.34 ||
+hutāśanī viḍālākṣī huṁkārī vaḍavāmukhī || 27.34 ||
 
 siṃhalā bhairavī caiva krodhanāmā bhayāvahā |
 kaumāryā ca samāyuktā caṇḍanāthasamanvitā || 27.35 ||
