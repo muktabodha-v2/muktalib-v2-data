@@ -8,7 +8,7 @@ Vivekamukura
 
 # Edition
 
-Padma Padmanabhan (Ed.), “Vivekamukura of Nṛsiṃha Bhāratī (Edited with Introduction, Notes and Index)”, The Adyar Library Bulletin, vols. 78-79, 2014-2015, pp. 617-665.
+Padma Padmanabhan (Ed.), "Vivekamukura of Nṛsiṃha Bhāratī (Edited with Introduction, Notes and Index)", The Adyar Library Bulletin, vols. 78–79. Chennai: The Adyar Library and Research Centre, 2014–2015, pp. 617–665.
 
 # type
 
@@ -20,8 +20,7 @@ printed edition
 
 # Notes
 
-From the Haṭha Yoga Project, input by Ramya Rajagopal.
-Text not proofread.
+From the Haṭha Yoga Project, original input by Ramya Rajagopal.
 
 # Traditions
 

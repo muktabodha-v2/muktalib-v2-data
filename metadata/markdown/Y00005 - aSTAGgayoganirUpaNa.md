@@ -8,7 +8,7 @@ Aṣṭāṅgayoganirūpaṇa
 
 # Manuscript
 
-The Adyar Library and Research Centre. Ms. No. TR470. See pages 293-294 in: Parameswara, Aithal K, T H Visvanathan and Prof. A A Ramanathan (Eds.), "Descriptive Catalogue of Sanskrit Manuscripts in the Adyar Library: Vol. 8 (Sāṃkhya, Yoga, Vaiśeṣika and Nyāya)." Adyar, 1972.
+The Adyar Library and Research Centre. Ms. No. TR470. See pages 293–294 in: K. Parameswara Aithal, T. H. Visvanathan and A. A. Ramanathan (Eds.), "Descriptive Catalogue of Sanskrit Manuscripts in the Adyar Library: Vol. 8 (Sāṃkhya, Yoga, Vaiśeṣika and Nyāya)". Adyar: The Adyar Library and Research Centre, 1972.
 
 # type
 
@@ -20,8 +20,7 @@ manuscript
 
 # Notes
 
-From the Haṭha Yoga Project, input by Ramya Rajagopal.
-Text not proofread.
+From the Haṭha Yoga Project, original input by Ramya Rajagopal.
 
 # Traditions
 

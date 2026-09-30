@@ -8,7 +8,7 @@ Yogaviṣaya
 
 # Edition
 
-Mallik's 1954 ed. of SSP etc. Govt. Oriental MSS. Library, Tirupati Madras. MS No. D. 4367, 60 granthas, 4 pages
+Kalyani Mallik (Ed.), "Siddha-Siddhānta-Paddhati and Other Works of the Nātha Yogīs". Poona: Poona Oriental Book House, 1954. Edited from Government Oriental Manuscripts Library, Madras (obtained from Tirupati), Ms. No. D. 4367, 60 granthas, 4 pages.
 
 # type
 
@@ -20,7 +20,9 @@ printed edition
 
 # Notes
 
-From the Haṭha Yoga Project, input by James Mallinson, EFEO, Pondicherry, 2002-08-12.
+From the Haṭha Yoga Project, original input by James Mallinson, EFEO, Pondicherry, August 12, 2002.
+
+Attributed to Mīnanātha in Mallik's edition.
 
 # Traditions
 

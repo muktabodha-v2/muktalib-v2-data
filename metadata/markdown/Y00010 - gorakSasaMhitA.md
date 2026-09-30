@@ -8,7 +8,7 @@ Gorakṣasaṃhitā
 
 # Edition
 
-Janārdana Pāṇḍeya (Ed.), Varanasi: Sarasvati Bhavana Pustakalaya, Sampurananda Sanskrit Vishvavidyalaya, 1976.
+Janārdana Pāṇḍeya (Ed.), "Gorakṣasaṃhitā, Part 1 (Prathamo Bhāgaḥ)", Sarasvatībhavana Granthamālā 110. Varanasi: Sampurnanand Sanskrit Vishvavidyalaya, 1976.
 
 # type
 
@@ -20,9 +20,7 @@ printed edition
 
 # Notes
 
-From the Haṭha Yoga Project, input by Ramya Rajagopal.
-Text not proofread.
-part 1
+From the Haṭha Yoga Project, original input by Ramya Rajagopal.
 
 # Traditions
 

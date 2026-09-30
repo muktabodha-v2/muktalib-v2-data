@@ -8,7 +8,7 @@ Dattātreyayogaśāstra
 
 # Edition
 
-Ed. James Mallinson. 2024
+James Mallinson (Ed.), "The Dattātreyayogaśāstra", Collection Indologie 162, Haṭha Yoga Series 5. Pondicherry: Institut Français de Pondichéry / École française d'Extrême-Orient, 2024.
 
 # type
 
@@ -20,7 +20,7 @@ printed edition
 
 # Notes
 
-From the Haṭha Yoga Project, input by James Mallinson (?), 2022-11-27.
+From the Haṭha Yoga Project, original input by James Mallinson, November 11, 2022.
 
 # Traditions
 

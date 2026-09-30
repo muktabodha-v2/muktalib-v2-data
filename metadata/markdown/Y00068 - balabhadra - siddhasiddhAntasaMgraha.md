@@ -12,7 +12,7 @@ Balabhadra
 
 # Edition
 
-Gopī Nātha Kavirāja (Ed.), "Siddha Siddhānta Sangraha of Balabhadra", The Prince of Wales, Sarasvati Bhavana Texts. Benares: Vidya Vilas Press, 1925.
+Gopīnātha Kavirāja (Ed.), "Siddha Siddhānta Sangraha of Balabhadra", Princess of Wales Sarasvati Bhavana Texts 13. Benares: Vidya Vilas Press, 1925.
 
 # type
 
@@ -24,9 +24,9 @@ printed edition
 
 # Notes
 
-From the Haṭha Yoga Project, input by Ramya Rajagopal.
-Text not proofread.
-Summary of the Siddhasiddhāntapaddhati by Nityānanda
+From the Haṭha Yoga Project, original input by Ramya Rajagopal.
+
+A summary of the Siddhasiddhāntapaddhati by Nityānanda.
 
 # Traditions
 

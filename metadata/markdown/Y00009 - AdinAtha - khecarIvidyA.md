@@ -12,7 +12,7 @@ Khecarīvidyā
 
 # Edition
 
-Ed. J. Mallinson. London: Routledge. 2007. Pdf supplied
+James Mallinson (Ed.), "The Khecarīvidyā of Ādinātha: A Critical Edition and Annotated Translation of an Early Text of Haṭhayoga", Routledge Studies in Tantric Traditions. London: Routledge, 2007.
 
 # type
 
@@ -24,7 +24,7 @@ printed edition
 
 # Notes
 
-From the Haṭha Yoga Project, input by Ramya Rajagopal.
+From the Haṭha Yoga Project, original input by Ramya Rajagopal.
 
 # Traditions
 

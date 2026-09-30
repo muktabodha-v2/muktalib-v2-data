@@ -20,8 +20,7 @@ printed edition
 
 # Notes
 
-From the Haṭha Yoga Project, input by HYP team.
-Text not proofread.
+From the Haṭha Yoga Project, original input by HYP team.
 
 # Traditions
 

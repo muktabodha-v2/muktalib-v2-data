@@ -12,7 +12,7 @@ Haribhadra
 
 # Edition
 
-Kāmeśvaranātha Miśraḥ (Ed.), Varanasi: Caukhambā Saṃskṛta Sīrīja Āphisa, 1979.
+Kāmeśvaranātha Miśraḥ (Ed.), "Ṣaḍdarśanasamuccaya". Varanasi: Caukhambā Saṃskṛta Sīrīja Āphisa, 1979.
 
 # type
 
@@ -24,8 +24,7 @@ printed edition
 
 # Notes
 
-From the Haṭha Yoga Project, input by Ramya Rajagopal.
-Text not proofread.
+From the Haṭha Yoga Project, original input by Ramya Rajagopal.
 
 # Traditions
 

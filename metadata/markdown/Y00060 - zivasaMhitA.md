@@ -8,7 +8,7 @@ Śivasaṃhitā
 
 # Edition
 
-Mallinson, James. "The Śiva Saṃhitā: A Critical Edition and an English Translation", Woodstock, NY: YogaVidya.com, 2007.
+James Mallinson (Ed.), "The Śiva Saṃhitā: A Critical Edition and an English Translation". Woodstock, NY: YogaVidya.com, 2007.
 
 # type
 
@@ -20,7 +20,7 @@ printed edition
 
 # Notes
 
-From the Haṭha Yoga Project, input by James Mallinson.
+From the Haṭha Yoga Project, original input by James Mallinson.
 
 # Traditions
 

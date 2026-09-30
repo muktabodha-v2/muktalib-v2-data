@@ -8,7 +8,7 @@ Vimānārcanākalpa 96
 
 # Edition
 
-Raghunāthacakravārtin and Setu Mādhavācārya (Eds.), Madras: Venkateshwar Press, 1926.
+Prayāgadāsajī, Raghunāthacakravarti Bhaṭṭācārya and Setu Mādhavācārya (Eds.), "Śrī Vimānārcanākalpaḥ". Madras: Śrī Veṅkateśvara Mudraṇālaya, 1926, pp. 510–520.
 
 # type
 
@@ -20,9 +20,9 @@ printed edition
 
 # Notes
 
-From the Haṭha Yoga Project, input by Ramya Rajagopal.
-Text not proofread.
-pp. 510-520
+From the Haṭha Yoga Project, original input by Ramya Rajagopal.
+
+Contains chapter 96 of the Vimānārcanākalpa, on yoga.
 
 # Traditions
 

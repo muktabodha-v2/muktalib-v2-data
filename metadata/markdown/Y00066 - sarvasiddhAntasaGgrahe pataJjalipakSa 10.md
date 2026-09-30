@@ -8,7 +8,7 @@ Sarvasiddhāntasaṅgrahe Patañjalipakṣa 10
 
 # Edition
 
-M Raṅgācārya, MA, Rao Bahadur (Eds.), "The Sarva-siddhānta-saṅgraha of Śaṅkarācārya" Edited with an English Translation under the orders of the Government of Madras. Madras: Superintendent, Government Press, 1909.
+M. Raṅgācārya, M.A., Rao Bahadur (Ed.), "The Sarva-siddhānta-saṅgraha of Śaṅkarācārya, Edited with an English Translation under the Orders of the Government of Madras". Madras: Superintendent, Government Press, 1909.
 
 # type
 
@@ -20,8 +20,7 @@ printed edition
 
 # Notes
 
-From the Haṭha Yoga Project, input by Ramya Rajagopal.
-Text not proofread.
+From the Haṭha Yoga Project, original input by Ramya Rajagopal.
 
 # Traditions
 

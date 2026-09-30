@@ -12,7 +12,7 @@ Rājaśekharasūri
 
 # Edition
 
-Kāmeśvaranātha Miśraḥ (Ed.), Varanasi: Caukhambā Saṃskṛta Sīrīja Āphisa, 1979, pp. 71-83.
+Kāmeśvaranātha Miśraḥ (Ed.), Varanasi: Caukhambā Saṃskṛta Sīrīja Āphisa, 1979, pp. 71–83.
 
 # type
 
@@ -24,8 +24,7 @@ printed edition
 
 # Notes
 
-From the Haṭha Yoga Project, input by Ramya Rajagopal.
-Text not proofread.
+From the Haṭha Yoga Project, original input by Ramya Rajagopal.
 
 # Traditions
 

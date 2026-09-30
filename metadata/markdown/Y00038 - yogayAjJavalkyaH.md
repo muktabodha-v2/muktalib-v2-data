@@ -4,11 +4,11 @@ Y00038
 
 # Uniform title
 
-Yogayājñavalkyaḥ
+Yogayājñavalkya
 
 # Edition
 
-Sri Prahlad Divanji (Ed.), Bombay: Bombay Branch Royal Asiatic Society, 1954.
+Prahlad C. Divanji (Ed.), "Yoga-yājñavalkya: A Treatise on Yoga as Taught by Yogī Yājñavalkya", B.B.R.A. Society Monograph No. 3. Bombay: Bombay Branch of the Royal Asiatic Society, 1954.
 
 # type
 
@@ -20,8 +20,7 @@ printed edition
 
 # Notes
 
-From the Haṭha Yoga Project, input by Jason Birch.
-Text not proofread.
+From the Haṭha Yoga Project, original input by Jason Birch.
 
 # Traditions
 

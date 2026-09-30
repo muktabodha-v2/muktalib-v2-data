@@ -8,7 +8,7 @@ Yogabīja
 
 # Edition
 
-Rāmlāla Śrīvāstava (Ed.), Gorakhpur: Gorakhanāth Mandir, 1982.
+Rāmlāl Śrīvāstav (Ed.), "Yogabīja". Gorakhpur: Gorakhnāth Mandir, 1982.
 
 # type
 
@@ -20,8 +20,7 @@ printed edition
 
 # Notes
 
-From the Haṭha Yoga Project, input by James Mallinson.
-Text not proofread.
+From the Haṭha Yoga Project, original input by James Mallinson.
 
 # Traditions
 

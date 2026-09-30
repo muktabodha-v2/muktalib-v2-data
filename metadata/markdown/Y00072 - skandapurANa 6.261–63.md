@@ -8,7 +8,7 @@ Skandapurāṇa 6.261–63
 
 # Edition
 
-Śrīskandamahāpurāṇam, vols 1-7. Delhi: Nag Publishers, 1987.
+"Śrīskandamahāpurāṇam", vols. 1–7. Delhi: Nag Publishers, 1987.
 
 # type
 
@@ -20,8 +20,7 @@ printed edition
 
 # Notes
 
-From the Haṭha Yoga Project, input by Ramya Rajagopal.
-Text not proofread.
+From the Haṭha Yoga Project, original input by Ramya Rajagopal.
 
 # Traditions
 
