@@ -16,7 +16,7 @@ printed edition
 
 # file_size
 
-24.5
+25.1
 
 # Notes
 

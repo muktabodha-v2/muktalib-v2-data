@@ -16,7 +16,7 @@ manuscript
 
 # file_size
 
-6.3
+5.9
 
 # Notes
 
