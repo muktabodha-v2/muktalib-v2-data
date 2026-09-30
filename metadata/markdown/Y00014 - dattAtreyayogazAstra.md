@@ -29,7 +29,3 @@ From the Haṭha Yoga Project, input by James Mallinson (?), 2022-11-27.
 # What's New Timeframe
 
 2026-10-01 - 2027-04-01
-
-# Hidden
-
-true

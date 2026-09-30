@@ -39,9 +39,11 @@ def main(folder='.'):
         if 'file_size' in record:
             record['file_size'] = float(record['file_size'])
 
-        # Stored as JSON true; "false" becomes False and is dropped below.
+        # Stored as JSON true; "false" or a removed field unhides the text.
         if 'Hidden' in record:
             record['Hidden'] = parse_hidden(md_file, record['Hidden'])
+        else:
+            data[catalog_number].pop('Hidden', None)
 
         # Never store empty values (e.g. a blank .md field, or "[]"/""
         # inherited from a v1 scrape) — omit the key entirely instead.

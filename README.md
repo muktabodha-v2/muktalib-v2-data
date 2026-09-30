@@ -187,4 +187,5 @@ ln -s /path/to/muktalib-v2-data /path/to/muktalib-v2-app/static/data/text_data
 **Hiding a text:** Add `# Hidden` with value `true` to its `metadata/markdown/*.md`
 and run `make metadata`. The app then leaves it off the index page, the ZIP
 bundles, and the exported metadata CSV/JSON; its direct `/texts/...` URL still
-works. The field is not shown in the rendered `metadata/*.htm` header.
+works. The field is not shown in the rendered `metadata/*.htm` header. To
+unhide, delete the field (or set it to `false`) and re-run `make metadata`.

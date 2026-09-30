@@ -35,7 +35,3 @@ Summary of the Siddhasiddhāntapaddhati by Nityānanda
 # What's New Timeframe
 
 2026-10-01 - 2027-04-01
-
-# Hidden
-
-true
