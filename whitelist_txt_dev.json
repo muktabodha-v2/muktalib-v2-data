@@ -1,5 +1,5 @@
 {
-    "description": "Character inventory accepted by utils/validate_txt_dev.py. Anything outside this set (plus the Tamil block, when a text is approved for Tamil in metadata.json) is reported as an illegal character. Hand-edit to accept a character permanently, or regenerate with `make validate-update-whitelist` to record what passing texts use.",
+    "description": "Character inventory accepted by utils/validate_txt.py. Anything outside this set (plus the Tamil block, when a text is approved for Tamil in metadata.json) is reported as an illegal character. Hand-edit to accept a character permanently, or regenerate with `make validate-update-whitelist` to record what passing texts use.",
     "devanagari": [
         {
             "char": "ँ",

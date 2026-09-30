@@ -1,5 +1,5 @@
 {
-    "description": "Character inventory accepted by utils/validate_txt_dev.py for IAST sources (content/txt_IAST/). Anything outside this set is reported as an illegal character; the Tamil block is handled separately, per text, via metadata.json. Derived from whitelist_txt_dev.json by transliterating each permitted Devanagari character to IAST, so the two files permit the same corpus. Hand-edit to accept or reject a character, or regenerate with `make validate-update-whitelist SCHEME=IAST`.",
+    "description": "Character inventory accepted by utils/validate_txt.py for IAST sources (content/txt_IAST/). Anything outside this set is reported as an illegal character; the Tamil block is handled separately, per text, via metadata.json. Derived from whitelist_txt_dev.json by transliterating each permitted Devanagari character to IAST, so the two files permit the same corpus. Hand-edit to accept or reject a character, or regenerate with `make validate-update-whitelist SCHEME=IAST`.",
     "iast": [
         {
             "char": "a",

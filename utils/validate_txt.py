@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-validate_txt_dev.py
+validate_txt.py
 
 Character-level validation for the canonical text sources:
 content/txt_DEV/*.txt (Devanagari) and content/txt_IAST/*.txt (IAST).
@@ -52,13 +52,13 @@ into reference_ngrams_txt_dev.json only when explicitly asked, and learns only
 from texts that pass, so a failing text's defects never become "familiar".
 
 Usage:
-  python utils/validate_txt_dev.py                       # validate all files
-  python utils/validate_txt_dev.py --scheme IAST         # only IAST sources
-  python utils/validate_txt_dev.py -i "content/txt_DEV/M00673 - ....txt"
-  python utils/validate_txt_dev.py --first-error         # one error, then stop
-  python utils/validate_txt_dev.py --first-file-with-errors
-  python utils/validate_txt_dev.py --ngram               # + n-gram check
-  python utils/validate_txt_dev.py --ngram --update-ngram
+  python utils/validate_txt.py                       # validate all files
+  python utils/validate_txt.py --scheme IAST         # only IAST sources
+  python utils/validate_txt.py -i "content/txt_DEV/M00673 - ....txt"
+  python utils/validate_txt.py --first-error         # one error, then stop
+  python utils/validate_txt.py --first-file-with-errors
+  python utils/validate_txt.py --ngram               # + n-gram check
+  python utils/validate_txt.py --ngram --update-ngram
 """
 
 import argparse
@@ -154,7 +154,7 @@ WHITELIST_GROUPS = ('devanagari', 'iast', 'common')
 WHITESPACE_NAMES = {' ': 'SPACE', '\t': 'TAB', '\n': 'LINE FEED'}
 
 WHITELIST_DESCRIPTION = (
-    'Character inventory accepted by utils/validate_txt_dev.py. Anything '
+    'Character inventory accepted by utils/validate_txt.py. Anything '
     'outside this set is reported as an illegal character; the Tamil block is '
     'handled separately, per text, via metadata.json. Hand-edit to accept or '
     'reject a character, or regenerate with `make validate-update-whitelist` '

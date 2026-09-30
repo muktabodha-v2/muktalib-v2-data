@@ -65,7 +65,7 @@ not canonical. See `utils/sources.py`.
 
 ### Validating sources
 
-`utils/validate_txt_dev.py` checks the canonical sources for illegal characters
+`utils/validate_txt.py` checks the canonical sources for illegal characters
 and character combinations. Each scheme validates against its own whitelist —
 `whitelist_txt_dev.json` and `whitelist_txt_iast.json` — since what is legal in
 one is meaningless in the other, so the two run as separate passes. A scheme
