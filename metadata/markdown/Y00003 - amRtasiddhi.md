@@ -28,7 +28,7 @@ From the Haṭha Yoga Project, Extracted from publication input file by James Ma
 
 # What's New Timeframe
 
-2026-09-21 - 2027-03-21
+2026-10-01 - 2027-04-01
 
 # Hidden
 

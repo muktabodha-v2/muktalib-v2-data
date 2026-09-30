@@ -28,7 +28,7 @@ From the Haṭha Yoga Project, input by Shubha Shanthamurthy, 2017-11-11.
 
 # What's New Timeframe
 
-2026-09-21 - 2027-03-21
+2026-10-01 - 2027-04-01
 
 # Hidden
 

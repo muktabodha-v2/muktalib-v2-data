@@ -30,7 +30,7 @@ based on manuscript
 
 # What's New Timeframe
 
-2026-09-21 - 2027-03-21
+2026-10-01 - 2027-04-01
 
 # Hidden
 
