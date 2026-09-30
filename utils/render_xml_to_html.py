@@ -25,13 +25,14 @@ XML elements:
                       into each target scheme.
 
 Usage:
-  python utils/render_xml_to_html.py [--verbose] [root_folder]
+  python utils/render_xml_to_html.py [--verbose] [--workers N] [root_folder]
   python utils/render_xml_to_html.py --file path/to/file.xml [--out path/to/out_dir]
 """
 
 import argparse
 import sys
 import xml.etree.ElementTree as ET
+from concurrent.futures import ProcessPoolExecutor, as_completed
 from pathlib import Path
 
 from skrutable.transliteration import Transliterator
@@ -156,15 +157,23 @@ def process_file(xml_path: Path, out_dirs: dict, transliterators=None, verbose: 
 # Batch mode
 # ---------------------------------------------------------------------------
 
-def run_batch(root_dir: Path, verbose: bool = False) -> None:
+DEFAULT_WORKERS = 10
+
+# One cache per worker process: transliterators are built lazily per source
+# scheme on first use and reused for every file that worker renders.
+_worker_transliterators = {}
+
+
+def _render_in_worker(xml_file: Path, out_dirs: dict, verbose: bool) -> None:
+    process_file(xml_file, out_dirs, _worker_transliterators, verbose=verbose)
+
+
+def run_batch(root_dir: Path, verbose: bool = False, workers: int = DEFAULT_WORKERS) -> None:
     # Rejects a stem left behind in both intermediate directories.
     xml_files = [path for _, path in iter_xml(root_dir)]
     if not xml_files:
         print('No .xml files found in content/xml_DEV/ or content/xml_IAST/')
         return
-
-    # Built lazily per source scheme and reused across files.
-    transliterators = {}
 
     out_dirs = {}
     for scheme in SCHEMES:
@@ -172,9 +181,14 @@ def run_batch(root_dir: Path, verbose: bool = False) -> None:
         d.mkdir(parents=True, exist_ok=True)
         out_dirs[scheme] = d
 
-    it = xml_files if verbose else tqdm(xml_files, desc='xml→html')
-    for xml_file in it:
-        process_file(xml_file, out_dirs, transliterators, verbose=verbose)
+    # Each file writes only its own four outputs, so files render independently.
+    with ProcessPoolExecutor(max_workers=workers) as pool:
+        futures = [pool.submit(_render_in_worker, f, out_dirs, verbose) for f in xml_files]
+        done = as_completed(futures)
+        if not verbose:
+            done = tqdm(done, total=len(futures), desc='xml→html')
+        for future in done:
+            future.result()  # re-raise any worker failure
 
     if verbose:
         print(f'\nProcessed {len(xml_files)} files.')
@@ -191,6 +205,8 @@ def main() -> None:
     parser.add_argument('--out', metavar='DIR',
                         help='Output directory for --file mode (default: content/<scheme>/)')
     parser.add_argument('--verbose', action='store_true')
+    parser.add_argument('--workers', type=int, default=DEFAULT_WORKERS,
+                        help=f'Parallel worker processes for batch mode (default: {DEFAULT_WORKERS})')
     args = parser.parse_args()
 
     if args.file:
@@ -206,7 +222,7 @@ def main() -> None:
             d.mkdir(parents=True, exist_ok=True)
         process_file(xml_path, out_dirs, transliterators, verbose=True)
     else:
-        run_batch(Path(args.root).resolve(), verbose=args.verbose)
+        run_batch(Path(args.root).resolve(), verbose=args.verbose, workers=args.workers)
 
 
 if __name__ == '__main__':
