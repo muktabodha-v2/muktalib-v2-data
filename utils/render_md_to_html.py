@@ -9,6 +9,7 @@ _EXCLUDED_FROM_HTM = {"What's New Timeframe", "Hidden"}
 # (display_label, value_suffix)
 _RENAMED_IN_HTM = {
     "file_size": ("File Size", " KB"),
+    "type": ("Type", ""),
 }
 
 
