@@ -26,8 +26,6 @@ printed edition
 
 From the Haṭha Yoga Project, original input by Ramya Rajagopal.
 
-A summary of the Siddhasiddhāntapaddhati by Nityānanda.
-
 # Traditions
 
 - Yoga
