@@ -3,7 +3,7 @@ import json
 import sys
 from pathlib import Path
 from utils import parse_markdown_fields_as_dict, transliterate_stem
-from validate_metadata import validate, validate_catalog_number, parse_hidden
+from validate_metadata import validate, validate_catalog_number
 
 
 def main(folder='.'):
@@ -38,12 +38,6 @@ def main(folder='.'):
 
         if 'file_size' in record:
             record['file_size'] = float(record['file_size'])
-
-        # Stored as JSON true; "false" or a removed field unhides the text.
-        if 'Hidden' in record:
-            record['Hidden'] = parse_hidden(md_file, record['Hidden'])
-        else:
-            data[catalog_number].pop('Hidden', None)
 
         # Never store empty values (e.g. a blank .md field, or "[]"/""
         # inherited from a v1 scrape) — omit the key entirely instead.

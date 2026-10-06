@@ -30,6 +30,3 @@ From the Haṭha Yoga Project, input by James Mallinson (?), 2025-09-10.
 
 2026-09-30 - 2027-04-01
 
-# Hidden
-
-true

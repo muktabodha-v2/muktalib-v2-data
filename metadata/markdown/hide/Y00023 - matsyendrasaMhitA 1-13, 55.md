@@ -31,6 +31,3 @@ Chapters 1-13 and 55.
 
 2026-09-30 - 2027-04-01
 
-# Hidden
-
-true

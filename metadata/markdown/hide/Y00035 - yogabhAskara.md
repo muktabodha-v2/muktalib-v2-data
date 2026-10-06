@@ -31,6 +31,3 @@ verses marked with % are from Nowotny's Gorakṣaśataka edition. Where VM has t
 
 2026-09-30 - 2027-04-01
 
-# Hidden
-
-true

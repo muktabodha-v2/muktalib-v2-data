@@ -32,6 +32,3 @@ middle Hindi
 
 2026-09-30 - 2027-04-01
 
-# Hidden
-
-true

@@ -184,8 +184,8 @@ ln -s /path/to/muktalib-v2-data /path/to/muktalib-v2-app/static/data/text_data
 
 **Old-stratum edit:** Edit the `.htm` directly in each of the four scheme directories.
 
-**Hiding a text:** Add `# Hidden` with value `true` to its `metadata/markdown/*.md`
-and run `make metadata`. The app then leaves it off the index page, the ZIP
-bundles, and the exported metadata CSV/JSON; its direct `/texts/...` URL still
-works. The field is not shown in the rendered `metadata/*.htm` header. To
-unhide, delete the field (or set it to `false`) and re-run `make metadata`.
+**Holding a text back:** Keep its metadata in `metadata/markdown/hide/` instead of
+`metadata/markdown/`. `make metadata` only reads the top-level `*.md` files, so a
+text in `hide/` gets no `metadata.json` record and no `metadata/*.htm` header, and
+the app does not know it exists. To release it, move the `.md` up into
+`metadata/markdown/` and run `make metadata`.

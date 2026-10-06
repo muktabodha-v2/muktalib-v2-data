@@ -18,15 +18,6 @@ def validate_catalog_number(md_file: Path, record: dict) -> None:
         sys.exit(1)
 
 
-def parse_hidden(md_file: Path, raw: str) -> bool:
-    """Parse the optional Hidden field; exit loudly on anything but true/false."""
-    value = raw.strip().lower()
-    if value not in ("true", "false"):
-        print(f"ERROR: {md_file.name}: Hidden must be 'true' or 'false', got {raw!r}.")
-        sys.exit(1)
-    return value == "true"
-
-
 def validate_curator_catalog_number(md_file: Path, cat_num: str, metadata: dict) -> None:
     """Exit loudly if a curator overview file references a catalog number not in metadata.json."""
     if cat_num not in metadata:

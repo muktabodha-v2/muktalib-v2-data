@@ -14680,66 +14680,6 @@
         "filename": "M00683 - maunappa-paNDita - vIrazaivAcArakaustubha.htm",
         "curator_overview": true
     },
-    "Y00001": {
-        "Catalog number": "Y00001",
-        "Uniform title": "Aparokṣānubhūti",
-        "Edition": "aparokṣā'nubhūtiḥ, śrīmatparamaṃhaṃsaparivrājakācārya śaṅkarācāryaviracitā, śrīswāmividyāraṇyamunikṛtayā dīpikayā śrīyutabholānāthātmajapaṇḍitarāmasvarūpadvivedikṛtabhāṣānuvadena ca samalaṃkṛtā | seyaṃ śrīkṛṣṇadāsātmajakhemarājena Mumbayyāṃ mudrayitvā prakāśitā | bhādrapada saṃvat 1965, śake 1830.",
-        "type": "printed edition",
-        "file_size": 88.8,
-        "Notes": "From the Haṭha Yoga Project, input by Ramya Rajagopal.\nText not proofread.\nwith commentary",
-        "Traditions": [
-            "Yoga"
-        ],
-        "What's New Timeframe": "2026-09-30 - 2027-04-01",
-        "filename": "Y00001 - aparokSAnubhUti.htm",
-        "legacy_catalog_scrape_filename": "Y00001.htm",
-        "Hidden": true
-    },
-    "Y00002": {
-        "Catalog number": "Y00002",
-        "Uniform title": "Amanaskayoga",
-        "Edition": "Birch, Jason (Ed.), from \"The Amanaska: King of All Yogas. A Critical Edition and Annotated Translation with a Monographic Introduction\", DPhil. thesis, University of Oxford, 2013.",
-        "type": "printed edition",
-        "file_size": 28.0,
-        "Notes": "From the Haṭha Yoga Project, input by Jason Birch.\nText proofread.",
-        "Traditions": [
-            "Yoga"
-        ],
-        "What's New Timeframe": "2026-09-30 - 2027-04-01",
-        "filename": "Y00002 - amanaskayoga.htm",
-        "legacy_catalog_scrape_filename": "Y00002.htm",
-        "Hidden": true
-    },
-    "Y00003": {
-        "Catalog number": "Y00003",
-        "Uniform title": "Amṛtasiddhi",
-        "Edition": "(Eds.) James Mallinson and Péter-Dániel Szántó. The Amṛtasiddhi and Amṛtasiddhimūla: The Earliest Texts of the Haṭhayoga Tradition, Collection Indologie 150, Haṭha Yoga Series 2, Institut Français de Pondichéry/École française d’Extrême-Orient, Pondicherry 2021)",
-        "type": "printed edition",
-        "file_size": 39.0,
-        "Notes": "From the Haṭha Yoga Project, Extracted from publication input file by James Mallinson, 2021-11.",
-        "Traditions": [
-            "Yoga"
-        ],
-        "What's New Timeframe": "2026-09-30 - 2027-04-01",
-        "filename": "Y00003 - amRtasiddhi.htm",
-        "legacy_catalog_scrape_filename": "Y00003.htm",
-        "Hidden": true
-    },
-    "Y00004": {
-        "Catalog number": "Y00004",
-        "Uniform title": "Amauraghaprabodha",
-        "Edition": "Mallik, Kalyani (Ed.), in: \"Siddha-siddhānta-paddhati and other works of the Nātha yogīs\", Pune: Oriental Book House, 1954.",
-        "type": "printed edition",
-        "file_size": 10.5,
-        "Notes": "From the Haṭha Yoga Project, input by James Mallinson.\nText not proofread.",
-        "Traditions": [
-            "Yoga"
-        ],
-        "What's New Timeframe": "2026-09-30 - 2027-04-01",
-        "filename": "Y00004 - amauraghaprabodha.htm",
-        "legacy_catalog_scrape_filename": "Y00004.htm",
-        "Hidden": true
-    },
     "Y00005": {
         "Catalog number": "Y00005",
         "Uniform title": "Aṣṭāṅgayoganirūpaṇa",
@@ -14754,51 +14694,6 @@
         "filename": "Y00005 - aSTAGgayoganirUpaNa.htm",
         "legacy_catalog_scrape_filename": "Y00005.htm",
         "curator_overview": true
-    },
-    "Y00006": {
-        "Catalog number": "Y00006",
-        "Uniform title": "Kadalīmañjunāthamāhātmya",
-        "Edition": "Edition Śambhu Śarmā Kaḍava (Ed.), Kāśī: Gorakṣa Ṭilla Yoga Pracāriṇī, 1957.",
-        "type": "printed edition",
-        "file_size": 377.6,
-        "Notes": "From the Haṭha Yoga Project, input by HYP team.\nText not proofread.\nJM: pdf supplied",
-        "Traditions": [
-            "Yoga"
-        ],
-        "What's New Timeframe": "2026-09-30 - 2027-04-01",
-        "filename": "Y00006 - kadalImanMjunAthamAhAtmya.htm",
-        "legacy_catalog_scrape_filename": "Y00006.htm",
-        "Hidden": true
-    },
-    "Y00007": {
-        "Catalog number": "Y00007",
-        "Uniform title": "Kumbhakapaddhati",
-        "Edition": "Gharote, M. L., & Devnath, P. (Eds.), \"Kumbhaka paddhati of Raghuvira: Science of Prānāyāma\", Lonavla: Lonavla Yoga Institute, 2000.",
-        "type": "printed edition",
-        "file_size": 36.6,
-        "Notes": "From the Haṭha Yoga Project, input by Ramya Rajagopal.\nText not proofread.",
-        "Traditions": [
-            "Yoga"
-        ],
-        "What's New Timeframe": "2026-09-30 - 2027-04-01",
-        "filename": "Y00007 - kumbhakapaddhati.htm",
-        "legacy_catalog_scrape_filename": "Y00007.htm",
-        "Hidden": true
-    },
-    "Y00008": {
-        "Catalog number": "Y00008",
-        "Uniform title": "Kokaśāstra 10",
-        "Edition": "Ratirahasya of Kokkoka. Edited with 'Dipika' Sanskrit Commentary of Kanchinatha & 'Prakasha' Hindi Commentary by Dr Ramananda Sharma. Varanasi: Krishnadas Academy, 1994.",
-        "type": "printed edition",
-        "file_size": 11.2,
-        "Notes": "From the Haṭha Yoga Project, input by Ramya Rajagopal.\nText not proofread.",
-        "Traditions": [
-            "Yoga"
-        ],
-        "What's New Timeframe": "2026-09-30 - 2027-04-01",
-        "filename": "Y00008 - kokazAstra 10.htm",
-        "legacy_catalog_scrape_filename": "Y00008.htm",
-        "Hidden": true
     },
     "Y00009": {
         "Catalog number": "Y00009",
@@ -14831,52 +14726,6 @@
         "legacy_catalog_scrape_filename": "Y00010.htm",
         "curator_overview": true
     },
-    "Y00011": {
-        "Catalog number": "Y00011",
-        "Uniform title": "Gorakh–bānī",
-        "Edition": "Pītāmbaradatta Baṛathvāla (Ed.), Prayāga: Hindī Sāhitya Sammelana, 1946.",
-        "type": "printed edition",
-        "file_size": 192.4,
-        "Notes": "From the Haṭha Yoga Project, input by Ramya Rajagopal.\nText not proofread.\ncomplete, Hindi",
-        "Traditions": [
-            "Yoga"
-        ],
-        "What's New Timeframe": "2026-09-30 - 2027-04-01",
-        "filename": "Y00011 - gorakh–bAnI.htm",
-        "legacy_catalog_scrape_filename": "Y00011.htm",
-        "Hidden": true
-    },
-    "Y00012": {
-        "Catalog number": "Y00012",
-        "Uniform title": "Jogpradīpakā",
-        "Edition": "M. Gharote (Ed.), Jodhpur: Rajasthan Oriental Research Institute, 1999.",
-        "type": "printed edition",
-        "file_size": 157.2,
-        "Notes": "From the Haṭha Yoga Project, input by Swift IT.\nText not proofread.\nmiddle Hindi",
-        "Traditions": [
-            "Yoga"
-        ],
-        "What's New Timeframe": "2026-09-30 - 2027-04-01",
-        "filename": "Y00012 - jogpradIpakA.htm",
-        "legacy_catalog_scrape_filename": "Y00012.htm",
-        "Hidden": true
-    },
-    "Y00013": {
-        "Catalog number": "Y00013",
-        "Uniform title": "Jñānārṇava",
-        "Author": "Śubhacandra",
-        "Edition": "Mālavīya, Sudhākara and Mālavīya, Rāmarañjana (Eds.), \"Īśvaraproktaṃ Jñānārṇavatantram: Śrīvidyāvivaraṇātmakam\", Varanasi: Kṛṣṇadāsa Akādamī, 2001.",
-        "type": "printed edition",
-        "file_size": 322.0,
-        "Notes": "From the Haṭha Yoga Project, input by Ramya Rajagopal, Giles Hooper and Jason Birch.\nText not proofread.\ncomplete",
-        "Traditions": [
-            "Yoga"
-        ],
-        "What's New Timeframe": "2026-09-30 - 2027-04-01",
-        "filename": "Y00013 - zubhacandra - jJAnArNava.htm",
-        "legacy_catalog_scrape_filename": "Y00013.htm",
-        "Hidden": true
-    },
     "Y00014": {
         "Catalog number": "Y00014",
         "Uniform title": "Dattātreyayogaśāstra",
@@ -14891,157 +14740,6 @@
         "filename": "Y00014 - dattAtreyayogazAstra.htm",
         "legacy_catalog_scrape_filename": "Y00014.htm",
         "curator_overview": true
-    },
-    "Y00015": {
-        "Catalog number": "Y00015",
-        "Uniform title": "Darśanopaniṣat",
-        "Edition": "Sastri, Pandit A. Mahadeva (Ed.), \"Yoga Upaniṣads with the Commentary of Śrī Upaniṣad-Brahmayogin\", Madras: The Adyar Library and Research Centre, 1968.",
-        "type": "printed edition",
-        "file_size": 35.0,
-        "Notes": "From the Haṭha Yoga Project, input by Ramya Rajagopal.\nText not proofread.",
-        "Traditions": [
-            "Yoga"
-        ],
-        "What's New Timeframe": "2026-09-30 - 2027-04-01",
-        "filename": "Y00015 - darzanopaniSat.htm",
-        "legacy_catalog_scrape_filename": "Y00015.htm",
-        "Hidden": true
-    },
-    "Y00016": {
-        "Catalog number": "Y00016",
-        "Uniform title": "Pampāmāhātmya Aṣṭāṅgayoganirūpaṇam",
-        "Edition": "Pampāmāhātmya, ed. K.V. Śāstri as Skāndapurāṇantargata Hēmakūtạ khaṇḍātmaka Saptarṣi Yātra Prakāśaka Pampā Māhātmyamu 1933. In Telugu script.",
-        "type": "printed edition",
-        "file_size": 17.1,
-        "Notes": "From the Haṭha Yoga Project, input by Shubha Shanthamurthy, 2017-11-11.",
-        "Traditions": [
-            "Yoga"
-        ],
-        "What's New Timeframe": "2026-09-30 - 2027-04-01",
-        "filename": "Y00016 - pampAmAhAtmya aSTAGgayoganirUpaNam.htm",
-        "legacy_catalog_scrape_filename": "Y00016.htm",
-        "Hidden": true
-    },
-    "Y00017": {
-        "Catalog number": "Y00017",
-        "Uniform title": "Pampāmāhātmya Uttarabhāga 12 Pāśupatavratanirūpaṇam",
-        "Edition": "Pampāmāhātmya, ed. K.V. Śāstri as Skāndapurāṇantargata Hēmakūtạ khaṇḍātmaka Saptarṣi Yātra Prakāśaka Pampā Māhātmyamu 1933. In Telugu script.",
-        "type": "printed edition",
-        "file_size": 3.8,
-        "Notes": "From the Haṭha Yoga Project, input by Shubha Shanthamurthy I think (JM).",
-        "Traditions": [
-            "Yoga"
-        ],
-        "What's New Timeframe": "2026-09-30 - 2027-04-01",
-        "filename": "Y00017 - pampAmAhAtmya uttarabhAga 12 pAzupatavratanirUpaNam.htm",
-        "legacy_catalog_scrape_filename": "Y00017.htm",
-        "Hidden": true
-    },
-    "Y00018": {
-        "Catalog number": "Y00018",
-        "Uniform title": "Pātañjalabhāṣyavārttika",
-        "Author": "Vijñānabhikṣu",
-        "Edition": "Yogavārtikam Mahāmahopāyādhyāyaśrīvijñānabhikṣuviracitaṃ YogabhāṣyavyākhyārūpaṃaYogavārtikam Mahāmahopāyādhyāyaśrīvijñānabhikṣuviracitaṃ Yogabhāṣyavyākhyārūpaṃ Kāśīstharājakīapradhānapāṭhaśālāyāṃ sāṅkhyayogādhāpakena tātyāśāstryaparanāmnā paṭavardhanopanāmakena rāmakṛṣṇaśāstriṇā jyautiṣaśāstrādhyāpakena keśavaśāstriṇā ca pariṣkṛtya saṃśodhitaṃ tayor saṃmatyā ca. Śrīmatā ḍākṛralājarasākhyasāhibena Kāśyām, Meḍikalhālnāmake yantrālaye saṃmudrā prakāśitam. Khrīṣṭābda 1884",
-        "type": "printed edition",
-        "file_size": 668.0,
-        "Notes": "From the Haṭha Yoga Project, input by Ramya Rajagopal.\nText not proofread.\n[missing pages p.134, 135, 256, 257, 268, 269, 302, 303]",
-        "Traditions": [
-            "Yoga"
-        ],
-        "What's New Timeframe": "2026-09-30 - 2027-04-01",
-        "filename": "Y00018 - vijJAnabhikSu - pAtaJjalabhASyavArttika.htm",
-        "legacy_catalog_scrape_filename": "Y00018.htm",
-        "Hidden": true
-    },
-    "Y00019": {
-        "Catalog number": "Y00019",
-        "Uniform title": "Bṛhadyogasopāna",
-        "Edition": "Rāmanareśa Miśra Śāstrī, Khemarāja Śrīkṛṣṇadāsa (Eds.), Bombay: Śrīveṅkateśvara Stīm Press, Saṃvat 1992.",
-        "type": "printed edition",
-        "file_size": 237.4,
-        "Notes": "From the Haṭha Yoga Project, input by Ramya Rajagopal.\nText not proofread.\n(includes Hindi commentary)",
-        "Traditions": [
-            "Yoga"
-        ],
-        "What's New Timeframe": "2026-09-30 - 2027-04-01",
-        "filename": "Y00019 - bRhadyogasopAna.htm",
-        "legacy_catalog_scrape_filename": "Y00019.htm",
-        "Hidden": true
-    },
-    "Y00020": {
-        "Catalog number": "Y00020",
-        "Uniform title": "Bṛhadyogiyājñavalkyasmṛti",
-        "Edition": "Swami Kuvalayananda, Pandit Raghunathashastri Kokaje (Eds.), \"Bṛhadyogiyājñavalkyasmṛti: For the first time critically edited with Introduction, Notes, etc.\", Lonavla: Kaivalyadhama S.M.Y.M Samiti, 1976.",
-        "type": "printed edition",
-        "file_size": 121.5,
-        "Notes": "From the Haṭha Yoga Project, input by Ramya Rajagopal.\nText not proofread.",
-        "Traditions": [
-            "Yoga"
-        ],
-        "What's New Timeframe": "2026-09-30 - 2027-04-01",
-        "filename": "Y00020 - bRhadyogiyAjnMavalkyasmRti.htm",
-        "legacy_catalog_scrape_filename": "Y00020.htm",
-        "Hidden": true
-    },
-    "Y00021": {
-        "Catalog number": "Y00021",
-        "Uniform title": "Bhāvanāpuruṣottama",
-        "Edition": "Siromani S. Swaminatha Sastri (Ed.), Tañjāvūr: Sarasvatīmahālaya Nirvāhakasamiti, 1979.",
-        "type": "printed edition",
-        "file_size": 224.8,
-        "Notes": "From the Haṭha Yoga Project, input by Ramya Rajagopal.\nText not proofread.",
-        "Traditions": [
-            "Yoga"
-        ],
-        "What's New Timeframe": "2026-09-30 - 2027-04-01",
-        "filename": "Y00021 - bhAvanApuruSottama.htm",
-        "legacy_catalog_scrape_filename": "Y00021.htm",
-        "Hidden": true
-    },
-    "Y00022": {
-        "Catalog number": "Y00022",
-        "Uniform title": "Matsyendrasaṃhitā",
-        "Edition": "Etext by Kiss from his edition of the entire text, some of which has been published by the EFEO. We'll need to get details from Csaba.",
-        "type": "printed edition",
-        "file_size": 307.4,
-        "Notes": "From the Haṭha Yoga Project, input by Csaba Kiss.",
-        "Traditions": [
-            "Yoga"
-        ],
-        "What's New Timeframe": "2026-09-30 - 2027-04-01",
-        "filename": "Y00022 - matsyendrasaMhitA.htm",
-        "legacy_catalog_scrape_filename": "Y00022.htm",
-        "Hidden": true
-    },
-    "Y00023": {
-        "Catalog number": "Y00023",
-        "Uniform title": "Matsyendrasaṃhitā 1-13, 55",
-        "Edition": "Kiss, Csaba (Ed.), “The Yoga of the Matsyendrasaṃhitā: A Critical Edition and Annotated Translation of Chapter 1-13 and 55”, Collection Indologie n° 146 / Haṭha Yoga Series n° 1, Institut Français de Pondichéry / École française d’Extrême-Orient, 2021.",
-        "type": "printed edition",
-        "file_size": 116.7,
-        "Notes": "From the Haṭha Yoga Project, input by Csaba Kiss.\nChapters 1-13 and 55.",
-        "Traditions": [
-            "Yoga"
-        ],
-        "What's New Timeframe": "2026-09-30 - 2027-04-01",
-        "filename": "Y00023 - matsyendrasaMhitA 1-13, 55.htm",
-        "legacy_catalog_scrape_filename": "Y00023.htm",
-        "Hidden": true
-    },
-    "Y00024": {
-        "Catalog number": "Y00024",
-        "Uniform title": "Mallapurāṇa",
-        "Edition": "Bhogilal Jayachandbhai Sandesara, Ramanlal Nagarji Mehta (Eds.), \"Mallapurāṇa: A Rare Sanskrit Text on Indian Wrestling especially as Practised by the Jyeṣṭhimallas\", Baroda: Oriental Institute, 1964.",
-        "type": "printed edition",
-        "file_size": 115.0,
-        "Notes": "From the Haṭha Yoga Project, input by Ramya Rajagopal.\nText not proofread.",
-        "Traditions": [
-            "Yoga"
-        ],
-        "What's New Timeframe": "2026-09-30 - 2027-04-01",
-        "filename": "Y00024 - mallapurANa.htm",
-        "legacy_catalog_scrape_filename": "Y00024.htm",
-        "Hidden": true
     },
     "Y00025": {
         "Catalog number": "Y00025",
@@ -15058,69 +14756,6 @@
         "legacy_catalog_scrape_filename": "Y00025.htm",
         "curator_overview": true
     },
-    "Y00026": {
-        "Catalog number": "Y00026",
-        "Uniform title": "Mahākālasaṃhitā, Guhyakālīkhaṇḍa <chapter> 11",
-        "Edition": "Kiśoranāth Jhā (Ed.), Allahabad: Gaṅgānāth Jhā Kendrīya Saṃskṛta Vidyāpīṭha, 1976, 1977, 1979.",
-        "type": "printed edition",
-        "file_size": 53.6,
-        "Notes": "From the Haṭha Yoga Project, input by Ramya Rajagopal.\nText not proofread.",
-        "Traditions": [
-            "Yoga"
-        ],
-        "What's New Timeframe": "2026-09-30 - 2027-04-01",
-        "filename": "Y00026 - mahAkAlasaMhitA, guhyakAlIkhaNDa 11.htm",
-        "legacy_catalog_scrape_filename": "Y00026.htm",
-        "Hidden": true
-    },
-    "Y00027": {
-        "Catalog number": "Y00027",
-        "Uniform title": "Yuktabhavadeva",
-        "Author": "Bhavadevamiśra",
-        "Edition": "M. L. Gharote and V. K. Jha (Eds.). Lonavla: The Lonavla Yoga Institute, 2002.",
-        "type": "printed edition",
-        "file_size": 242.1,
-        "Notes": "From the Haṭha Yoga Project, input by Jason Birch (chapters 1-2) and Ramya Rajagopal (chapters 3-11).\nText not proofread.",
-        "Traditions": [
-            "Yoga"
-        ],
-        "What's New Timeframe": "2026-09-30 - 2027-04-01",
-        "filename": "Y00027 - bhavadevamizra - yuktabhavadeva.htm",
-        "legacy_catalog_scrape_filename": "Y00027.htm",
-        "Hidden": true
-    },
-    "Y00028": {
-        "Catalog number": "Y00028",
-        "Uniform title": "Yogakalpadruma",
-        "Author": "Paramahaṃsasvāmibrahmānanda",
-        "Edition": "Śrīyogakalpadrumaḥ ayaṃ śrīparamahaṃsasvāmibrahmānandaviracitaḥ sa ca Govardhanakhoḍā Kāchīyena muṃbayyāṃ Nirṇayasāgarākhyamudraṇālaye mudrāpitaḥ. śakābdāḥ 1810.",
-        "type": "printed edition",
-        "file_size": 79.9,
-        "Notes": "From the Haṭha Yoga Project, input by Ramya Rajagopal.\nText not proofread.",
-        "Traditions": [
-            "Yoga"
-        ],
-        "What's New Timeframe": "2026-09-30 - 2027-04-01",
-        "filename": "Y00028 - paramahaMsasvAmibrahmAnanda - yogakalpadruma.htm",
-        "legacy_catalog_scrape_filename": "Y00028.htm",
-        "Hidden": true
-    },
-    "Y00029": {
-        "Catalog number": "Y00029",
-        "Uniform title": "Yogacintāmaṇi",
-        "Author": "Godāvaramiśra",
-        "Manuscript": "BORI Ms No. 220 of 1882-83; incomplete; saṃvat 1772",
-        "type": "manuscript",
-        "file_size": 34.5,
-        "Notes": "From the Haṭha Yoga Project, input by Priyanka Avula, 2019.",
-        "Traditions": [
-            "Yoga"
-        ],
-        "What's New Timeframe": "2026-09-30 - 2027-04-01",
-        "filename": "Y00029 - godAvaramizra - yogacintAmaNi.htm",
-        "legacy_catalog_scrape_filename": "Y00029.htm",
-        "Hidden": true
-    },
     "Y00031": {
         "Catalog number": "Y00031",
         "Uniform title": "Yogatārāvalī",
@@ -15134,22 +14769,6 @@
         "What's New Timeframe": "2026-09-30 - 2027-04-01",
         "filename": "Y00031 - yogatArAvalI.htm",
         "legacy_catalog_scrape_filename": "Y00031.htm"
-    },
-    "Y00033": {
-        "Catalog number": "Y00033",
-        "Uniform title": "Yogabindu",
-        "Author": "Haribhadra",
-        "Edition": "Kumāra Dīkṣita (Ed.), Ahmedabad: Lālabhāī Dalapatabhāī Bhāratīya Saṃskṛti Vidyāmandira, 1968.",
-        "type": "printed edition",
-        "file_size": 60.9,
-        "Notes": "From the Haṭha Yoga Project, input by Ramya Rajagopal.\nText not proofread.",
-        "Traditions": [
-            "Yoga"
-        ],
-        "What's New Timeframe": "2026-09-30 - 2027-04-01",
-        "filename": "Y00033 - haribhadra - yogabindu.htm",
-        "legacy_catalog_scrape_filename": "Y00033.htm",
-        "Hidden": true
     },
     "Y00034": {
         "Catalog number": "Y00034",
@@ -15165,51 +14784,6 @@
         "filename": "Y00034 - yogabIja.htm",
         "legacy_catalog_scrape_filename": "Y00034.htm"
     },
-    "Y00035": {
-        "Catalog number": "Y00035",
-        "Uniform title": "Yogabhāskara",
-        "Manuscript": "Almira 5, Basta 265, Grant 2269",
-        "type": "manuscript",
-        "file_size": 18.1,
-        "Notes": "From the Haṭha Yoga Project, input by James Mallinson, Jaipur, 2019-01.\nverses marked with % are from Nowotny's Gorakṣaśataka edition. Where VM has the verse, GŚ verse is only given if there is a significant difference",
-        "Traditions": [
-            "Yoga"
-        ],
-        "What's New Timeframe": "2026-09-30 - 2027-04-01",
-        "filename": "Y00035 - yogabhAskara.htm",
-        "legacy_catalog_scrape_filename": "Y00035.htm",
-        "Hidden": true
-    },
-    "Y00036": {
-        "Catalog number": "Y00036",
-        "Uniform title": "Yogamārgaprakāśikā",
-        "Edition": "Giridhara Śāstrī (Ed.), Bombay: Śrīveṅkateśvara Steam Press, 1904.",
-        "type": "printed edition",
-        "file_size": 32.2,
-        "Notes": "From the Haṭha Yoga Project, input by Péter-Dániel Szántó.\nYogarahasya grantha",
-        "Traditions": [
-            "Yoga"
-        ],
-        "What's New Timeframe": "2026-09-30 - 2027-04-01",
-        "filename": "Y00036 - yogamArgaprakAzikA.htm",
-        "legacy_catalog_scrape_filename": "Y00036.htm",
-        "Hidden": true
-    },
-    "Y00037": {
-        "Catalog number": "Y00037",
-        "Uniform title": "Yogamārgapradīpa",
-        "Edition": "Yogamārgapradīpa, Bhāga Pajilā. heṃ pustaka Bhīmāvadhūta yāneṃ yogījanahitārtha tayāra keleṃ teṃ puṇeṃ yetheṃ sana 1906",
-        "type": "printed edition",
-        "file_size": 35.9,
-        "Notes": "From the Haṭha Yoga Project.",
-        "Traditions": [
-            "Yoga"
-        ],
-        "What's New Timeframe": "2026-09-30 - 2027-04-01",
-        "filename": "Y00037 - yogamArgapradIpa.htm",
-        "legacy_catalog_scrape_filename": "Y00037.htm",
-        "Hidden": true
-    },
     "Y00038": {
         "Catalog number": "Y00038",
         "Uniform title": "Yogayājñavalkya",
@@ -15224,38 +14798,6 @@
         "filename": "Y00038 - yogayAjJavalkyaH.htm",
         "legacy_catalog_scrape_filename": "Y00038.htm",
         "curator_overview": true
-    },
-    "Y00039": {
-        "Catalog number": "Y00039",
-        "Uniform title": "Yogarasāyana",
-        "Author": "Brahmānanda",
-        "Edition": "Mumbai: Nirnaya Sagar Press, 1947.",
-        "type": "printed edition",
-        "file_size": 42.4,
-        "Notes": "From the Haṭha Yoga Project, input by Ramya Rajagopal.\nText not proofread.\nBrahmānanda of Puṣkaratīrtha?",
-        "Traditions": [
-            "Yoga"
-        ],
-        "What's New Timeframe": "2026-09-30 - 2027-04-01",
-        "filename": "Y00039 - brahmAnanda - yogarasAyana.htm",
-        "legacy_catalog_scrape_filename": "Y00039.htm",
-        "Hidden": true
-    },
-    "Y00040": {
-        "Catalog number": "Y00040",
-        "Uniform title": "Yogarahasya",
-        "Author": "Nāthamuni",
-        "Edition": "Nāthamuni, and Tirumalai Krishnamacharya (Ed.), \"Nāthamuni's Yoga Rahasya\", Chennai: Krishnamacharya Yoga Mandiram, 2004.",
-        "type": "printed edition",
-        "file_size": 38.1,
-        "Notes": "From the Haṭha Yoga Project, input by Ramya Rajagopal.\nText not proofread.",
-        "Traditions": [
-            "Yoga"
-        ],
-        "What's New Timeframe": "2026-09-30 - 2027-04-01",
-        "filename": "Y00040 - nAthamuni - yogarahasya.htm",
-        "legacy_catalog_scrape_filename": "Y00040.htm",
-        "Hidden": true
     },
     "Y00041": {
         "Catalog number": "Y00041",
@@ -15288,111 +14830,6 @@
         "legacy_catalog_scrape_filename": "Y00042.htm",
         "curator_overview": true
     },
-    "Y00043": {
-        "Catalog number": "Y00043",
-        "Uniform title": "Yogasandhyā",
-        "Edition": "Gaṅgāviṣṇu Śrīkṛṣṇadāsa (Ed.), \"Yogasandhyā bhāṣāṭīkāsahitā |(sādhana karanevāloṃko amṛtakī latā) vedaśāstrasaṃpanna dharmamūrti śrīyuta jagannātha caitanya brahmacārījīke caraṇāravindānurāgī aṣṭāṅga yogameṃ kuśala śrīsadāśiva nārāyaṇa brahmacārī nirmita\", Mumbai: Lakṣmīvenkaṭeśvara Steam Press, 1954.",
-        "type": "printed edition",
-        "file_size": 89.0,
-        "Notes": "From the Haṭha Yoga Project, input by Ramya Rajagopal.\nText not proofread.",
-        "Traditions": [
-            "Yoga"
-        ],
-        "What's New Timeframe": "2026-09-30 - 2027-04-01",
-        "filename": "Y00043 - yogasandhyA.htm",
-        "legacy_catalog_scrape_filename": "Y00043.htm",
-        "Hidden": true
-    },
-    "Y00044": {
-        "Catalog number": "Y00044",
-        "Uniform title": "Yogasiddhāntacandrikā",
-        "Edition": "Vimalā Karnāṭak (Ed.), \"Pātañjalayogasūtravyākhyā paramahaṃsaparivrājakācāryaśrīnārāyaṇatīrthaviracitā yogasiddhāntacandrikā\", Chowkhambā Sanskrit Series Office (No 108).Varanasi: Benares Hindu University, 2000.",
-        "type": "printed edition",
-        "file_size": 392.8,
-        "Notes": "From the Haṭha Yoga Project, input by Ramya Rajagopal.\nText not proofread.",
-        "Traditions": [
-            "Yoga"
-        ],
-        "What's New Timeframe": "2026-09-30 - 2027-04-01",
-        "filename": "Y00044 - yogasiddhAntacandrikA.htm",
-        "legacy_catalog_scrape_filename": "Y00044.htm",
-        "Hidden": true
-    },
-    "Y00046": {
-        "Catalog number": "Y00046",
-        "Uniform title": "Yogitoṣiṇī",
-        "Edition": "Gorakṣagranthamālāyāṃ pañcasaptatitamam puṣpam 75 Śivagorakṣanāthaoditaḥ Vivekamārttaṇḍaḥ Prakāśaka: Śrīrājācandranātha Yogī Karṇāṭaka: Yogīśvaramaṭha Viṭthal. Samvat 2015, śāke 1880 śivarātrau",
-        "type": "printed edition",
-        "file_size": 121.4,
-        "Notes": "From the Haṭha Yoga Project, input by Ramya Rajagopal.\nText not proofread.",
-        "Traditions": [
-            "Yoga"
-        ],
-        "What's New Timeframe": "2026-09-30 - 2027-04-01",
-        "filename": "Y00046 - yogitoSiNI.htm",
-        "legacy_catalog_scrape_filename": "Y00046.htm",
-        "Hidden": true
-    },
-    "Y00047": {
-        "Catalog number": "Y00047",
-        "Uniform title": "Rājayogabhāṣya",
-        "Edition": "Mahadeva Sastri (Ed.), \"Maṇḍalabrahmaṇopaniṣad with a Commentary (Rājayogabhāṣya)\", Government Oriental Library Series. Mysore: Government Branch Press, 1896.",
-        "type": "printed edition",
-        "file_size": 39.5,
-        "Notes": "From the Haṭha Yoga Project, input by Ramya Rajagopal.\nText not proofread.",
-        "Traditions": [
-            "Yoga"
-        ],
-        "What's New Timeframe": "2026-09-30 - 2027-04-01",
-        "filename": "Y00047 - rAjayogabhASya.htm",
-        "legacy_catalog_scrape_filename": "Y00047.htm",
-        "Hidden": true
-    },
-    "Y00048": {
-        "Catalog number": "Y00048",
-        "Uniform title": "Rājayogasiddhāntarahasyam",
-        "Manuscript": "GOML R 635/10447; copied by P.V.Ramana Rao in 1968-69, from GOML manuscript  D 4377",
-        "type": "manuscript",
-        "file_size": 14.5,
-        "Notes": "From the Haṭha Yoga Project, input by Jason Birch.\nThis text shares verses with the rājayogāmṛta and is probably the source of the latter.",
-        "Traditions": [
-            "Yoga"
-        ],
-        "What's New Timeframe": "2026-09-30 - 2027-04-01",
-        "filename": "Y00048 - rAjayogasiddhAntarahasyam.htm",
-        "legacy_catalog_scrape_filename": "Y00048.htm",
-        "Hidden": true
-    },
-    "Y00049": {
-        "Catalog number": "Y00049",
-        "Uniform title": "Vajroliyoga",
-        "Manuscript": "MS Wai Prajñāpāṭhaśālā L.No.6-4/399",
-        "type": "manuscript",
-        "file_size": 6.3,
-        "Notes": "From the Haṭha Yoga Project, input by HYP team.\nText not proofread.\nbased on manuscript",
-        "Traditions": [
-            "Yoga"
-        ],
-        "What's New Timeframe": "2026-09-30 - 2027-04-01",
-        "filename": "Y00049 - vajroliyoga.htm",
-        "legacy_catalog_scrape_filename": "Y00049.htm",
-        "Hidden": true
-    },
-    "Y00050": {
-        "Catalog number": "Y00050",
-        "Uniform title": "Vasiṣṭhasaṃhitāyāṃ Yogakāṇḍa",
-        "Edition": "Swami Maheshananda, Dr. B.R. Sharma, Shri G.S. Sahay, Shri R.K. Bodhe (Eds.), Lonavla: Kaivalyadhama S.M.Y.M. Samiti, 2005.",
-        "type": "printed edition",
-        "file_size": 68.9,
-        "Notes": "From the Haṭha Yoga Project, input by James Mallinson, Jason Birch and Mark Singleton.\nText not proofread.",
-        "Traditions": [
-            "Yoga"
-        ],
-        "What's New Timeframe": "2026-09-30 - 2027-04-01",
-        "filename": "Y00050 - vasiSThasaMhitAyAM yogakANDa.htm",
-        "legacy_catalog_scrape_filename": "Y00050.htm",
-        "Hidden": true
-    },
     "Y00051": {
         "Catalog number": "Y00051",
         "Uniform title": "Vimānārcanākalpa 96",
@@ -15407,37 +14844,6 @@
         "filename": "Y00051 - vimAnArcanAkalpa 96.htm",
         "legacy_catalog_scrape_filename": "Y00051.htm",
         "curator_overview": true
-    },
-    "Y00052": {
-        "Catalog number": "Y00052",
-        "Uniform title": "Vivekamārtāṇḍa",
-        "Edition": "K Sāmbaśiva, (Ed.), Trivandrum: Printed by the Superintendent, Government Press, 1935.",
-        "type": "printed edition",
-        "file_size": 88.6,
-        "Notes": "From the Haṭha Yoga Project, input by Ramya Rajagopal (chapters 1-3,5,6) and Lubomír Ondračka (chapter 4).\nText not proofread.",
-        "Traditions": [
-            "Yoga"
-        ],
-        "What's New Timeframe": "2026-09-30 - 2027-04-01",
-        "filename": "Y00052 - vivekamArtANDa.htm",
-        "legacy_catalog_scrape_filename": "Y00052.htm",
-        "Hidden": true
-    },
-    "Y00053": {
-        "Catalog number": "Y00053",
-        "Uniform title": "Vivekamārttaṇḍa",
-        "Author": "Gorakṣa",
-        "Manuscript": "James Mallison working edition 2026 supplied. Based on, among other mss.: Central Library, Baroda Acc. No. 4110; saṃvat 1534",
-        "type": "manuscript",
-        "file_size": 40.0,
-        "Notes": "From the Haṭha Yoga Project, input by James Mallinson, 2009.",
-        "Traditions": [
-            "Yoga"
-        ],
-        "What's New Timeframe": "2026-09-30 - 2027-04-01",
-        "filename": "Y00053 - gorakSa - vivekamArttaNDa.htm",
-        "legacy_catalog_scrape_filename": "Y00053.htm",
-        "Hidden": true
     },
     "Y00054": {
         "Catalog number": "Y00054",
@@ -15454,81 +14860,6 @@
         "legacy_catalog_scrape_filename": "Y00054.htm",
         "curator_overview": true
     },
-    "Y00055": {
-        "Catalog number": "Y00055",
-        "Uniform title": "Vivekasindhu",
-        "Edition": "M. V. Gokhale (Ed.), Puṇe: Yaśavanta Prakāśana, 1977.",
-        "type": "printed edition",
-        "file_size": 225.9,
-        "Notes": "From the Haṭha Yoga Project, input by Ramya Rajagopal.\nText not proofread.\nOld Marathi with Hindi commentary",
-        "Traditions": [
-            "Yoga"
-        ],
-        "What's New Timeframe": "2026-09-30 - 2027-04-01",
-        "filename": "Y00055 - vivekasindhu.htm",
-        "legacy_catalog_scrape_filename": "Y00055.htm",
-        "Hidden": true
-    },
-    "Y00056": {
-        "Catalog number": "Y00056",
-        "Uniform title": "Viṣṇudharmāḥ <Yoga chapters>",
-        "Edition": "Reinhold Grünendahl (Ed.), \"Viṣṇudharmāḥ: Precepts for the Worship of Viṣṇu, Part 3, Adhyāyas 82-105 (with a Pāda-Index of Adhyāyas 1-105)\", Wiesbaden: Otto Harrassowitz, 1989.",
-        "type": "printed edition",
-        "file_size": 17.5,
-        "Notes": "From the Haṭha Yoga Project, input by Ramya Rajagopal.\nText not proofread.",
-        "Traditions": [
-            "Yoga"
-        ],
-        "What's New Timeframe": "2026-09-30 - 2027-04-01",
-        "filename": "Y00056 - viSNudharmAH.htm",
-        "legacy_catalog_scrape_filename": "Y00056.htm",
-        "Hidden": true
-    },
-    "Y00057": {
-        "Catalog number": "Y00057",
-        "Uniform title": "Śārṅgadharapaddhati <section on Yoga>",
-        "Edition": "Peterson, Peter (Ed.), Bombay: Bombay Government Central Book Depot, Bombay Sanskrit Series No. XXXVII, 1888.",
-        "type": "printed edition",
-        "file_size": 47.7,
-        "Notes": "From the Haṭha Yoga Project, input by Ramya Rajagopal and James Mallinson.\nText not proofread.",
-        "Traditions": [
-            "Yoga"
-        ],
-        "What's New Timeframe": "2026-09-30 - 2027-04-01",
-        "filename": "Y00057 - zArGgadharapaddhati.htm",
-        "legacy_catalog_scrape_filename": "Y00057.htm",
-        "Hidden": true
-    },
-    "Y00058": {
-        "Catalog number": "Y00058",
-        "Uniform title": "Śivayogadīpikā",
-        "Edition": "Gaṇapatarāva Yādavarāva (Ed.),The Anandasrama Sanskrit Series 139, Puṇyākhyapattanam: Ānandāśramaḥ, 1978.",
-        "type": "printed edition",
-        "file_size": 44.0,
-        "Notes": "From the Haṭha Yoga Project, input by Jason Birch.\nText not proofread.\nMantra-laya-haṭha-rājākhyacaturvidhayogānāṃ vivaraṇam",
-        "Traditions": [
-            "Yoga"
-        ],
-        "What's New Timeframe": "2026-09-30 - 2027-04-01",
-        "filename": "Y00058 - zivayogadIpikA.htm",
-        "legacy_catalog_scrape_filename": "Y00058.htm",
-        "Hidden": true
-    },
-    "Y00059": {
-        "Catalog number": "Y00059",
-        "Uniform title": "Śivayogaratna",
-        "Edition": "Tara Michaël (Ed.), \"Le joyau du Śiva-yoga = Śivayogaratna de Jñānaprakāśa\", Pondichéry : Institut français d'indologie, 1975. (Series: Publications de l'Institut français d'indologie, no 53.)",
-        "type": "printed edition",
-        "file_size": 34.9,
-        "Notes": "From the Haṭha Yoga Project, input by Raghavendra R. (from freelancer.com), proofread by Ramya Rajagopal.\nText proofread.",
-        "Traditions": [
-            "Yoga"
-        ],
-        "What's New Timeframe": "2026-09-30 - 2027-04-01",
-        "filename": "Y00059 - zivayogaratna.htm",
-        "legacy_catalog_scrape_filename": "Y00059.htm",
-        "Hidden": true
-    },
     "Y00060": {
         "Catalog number": "Y00060",
         "Uniform title": "Śivasaṃhitā",
@@ -15542,21 +14873,6 @@
         "What's New Timeframe": "2026-09-30 - 2027-04-01",
         "filename": "Y00060 - zivasaMhitA.htm",
         "legacy_catalog_scrape_filename": "Y00060.htm"
-    },
-    "Y00061": {
-        "Catalog number": "Y00061",
-        "Uniform title": "Śrīnāthatīrthāvalī",
-        "Edition": "Yogīśaṅkaranāthaḥ (Ed.), Curu (Churu): Rājasthānam, Yūnāḍaṭek Karmaśiyak Pres  Li., Kalakattā (Calcutta), Vikrama Saṃvat 2007 (c. 1950).",
-        "type": "printed edition",
-        "file_size": 55.5,
-        "Notes": "From the Haṭha Yoga Project, input by Ramya Rajagopal.\nText not proofread.",
-        "Traditions": [
-            "Yoga"
-        ],
-        "What's New Timeframe": "2026-09-30 - 2027-04-01",
-        "filename": "Y00061 - zrInAthatIrthAvalI.htm",
-        "legacy_catalog_scrape_filename": "Y00061.htm",
-        "Hidden": true
     },
     "Y00062": {
         "Catalog number": "Y00062",
@@ -15590,36 +14906,6 @@
         "legacy_catalog_scrape_filename": "Y00063.htm",
         "curator_overview": true
     },
-    "Y00064": {
-        "Catalog number": "Y00064",
-        "Uniform title": "Satkarmasaṅgraha",
-        "Manuscript": "MS Satkarmasaṅgraha BORI No. 953/1891-95, Karmapaddhati BORI No. 559/1884-87.",
-        "type": "manuscript",
-        "file_size": 19.6,
-        "Notes": "From the Haṭha Yoga Project, input by Jason Birch.\nText not proofread.\nbased on manuscript",
-        "Traditions": [
-            "Yoga"
-        ],
-        "What's New Timeframe": "2026-09-30 - 2027-04-01",
-        "filename": "Y00064 - satkarmasaGgraha.htm",
-        "legacy_catalog_scrape_filename": "Y00064.htm",
-        "Hidden": true
-    },
-    "Y00065": {
-        "Catalog number": "Y00065",
-        "Uniform title": "Sarvadarśanasaṅgrahe Pātañjaladarśanam",
-        "Edition": "Vasudeva Śāstrī Abhyankar (Ed.), Śrīmatsāyaṇamādhavācāryapraṇītaḥ Sarvadarśanasaṃgrahaḥ Abhyaṃkaropāhvavāsudevaśāstriviracitayā Darśanāṅkurābhidhayā Vyākhyayā Sametaḥ. Rājakīya Prācya(Hindu)granthaśreṇiḥ 1. Puṇyapattana: Prācyavidyāsaṃśodhanamandira; Bhandarkar Oriental Research Institute, 1924.",
-        "type": "printed edition",
-        "file_size": 44.9,
-        "Notes": "From the Haṭha Yoga Project, input by Ramya Rajagopal.\nText not proofread.\ncommentary not included",
-        "Traditions": [
-            "Yoga"
-        ],
-        "What's New Timeframe": "2026-09-30 - 2027-04-01",
-        "filename": "Y00065 - sarvadarzanasaGgrahe pAtaJjaladarzanam.htm",
-        "legacy_catalog_scrape_filename": "Y00065.htm",
-        "Hidden": true
-    },
     "Y00066": {
         "Catalog number": "Y00066",
         "Uniform title": "Sarvasiddhāntasaṅgrahe Patañjalipakṣa 10",
@@ -15634,21 +14920,6 @@
         "filename": "Y00066 - sarvasiddhAntasaGgrahe pataJjalipakSa 10.htm",
         "legacy_catalog_scrape_filename": "Y00066.htm",
         "curator_overview": true
-    },
-    "Y00067": {
-        "Catalog number": "Y00067",
-        "Uniform title": "Siddhasiddhāntapaddhati",
-        "Edition": "M.L. Gharote, G.K. Pai (Eds.), \"Siddhasiddhāntapaddhatiḥ: a treatise on the Nātha Philosophy\", Lonavla: Lonavla Yoga Institute, 2005.",
-        "type": "printed edition",
-        "file_size": 59.6,
-        "Notes": "From the Haṭha Yoga Project, input by James Mallinson.\nText not proofread.",
-        "Traditions": [
-            "Yoga"
-        ],
-        "What's New Timeframe": "2026-09-30 - 2027-04-01",
-        "filename": "Y00067 - siddhasiddhAntapaddhati.htm",
-        "legacy_catalog_scrape_filename": "Y00067.htm",
-        "Hidden": true
     },
     "Y00068": {
         "Catalog number": "Y00068",
@@ -15665,21 +14936,6 @@
         "filename": "Y00068 - balabhadra - siddhasiddhAntasaMgraha.htm",
         "legacy_catalog_scrape_filename": "Y00068.htm",
         "curator_overview": true
-    },
-    "Y00069": {
-        "Catalog number": "Y00069",
-        "Uniform title": "Sūtasaṃhitāyāṃ Jñānayogakhaṇḍa 12-20",
-        "Edition": "Śrīmatsūtasaṃhitā tātparyadīpikāsahitā, Mylapore, Madras: Sri Balamanorama Press, 1932.",
-        "type": "printed edition",
-        "file_size": 38.3,
-        "Notes": "From the Haṭha Yoga Project, input by Ramya Rajagopal.\nText not proofread.",
-        "Traditions": [
-            "Yoga"
-        ],
-        "What's New Timeframe": "2026-09-30 - 2027-04-01",
-        "filename": "Y00069 - sUtasaMhitAyAM jJAnayogakhaNDa 12-20.htm",
-        "legacy_catalog_scrape_filename": "Y00069.htm",
-        "Hidden": true
     },
     "Y00070": {
         "Catalog number": "Y00070",
@@ -15725,111 +14981,5 @@
         "filename": "Y00072 - skandapurANa 6.261–63.htm",
         "legacy_catalog_scrape_filename": "Y00072.htm",
         "curator_overview": true
-    },
-    "Y00073": {
-        "Catalog number": "Y00073",
-        "Uniform title": "Haṭhatattvakaumudī",
-        "Edition": "M.L Gharote, Parimal Devnath and Vijay Kant Jha (Eds.), Haṭhatattvakaumudī “A Treatise on Haṭha-yoga by Sundaradeva”, Lonavla: The Lonavla Yoga Institute, 2007.",
-        "type": "printed edition",
-        "file_size": 356.2,
-        "Notes": "From the Haṭha Yoga Project, input by Ramya Rajagopal.\nText not proofread.",
-        "Traditions": [
-            "Yoga"
-        ],
-        "What's New Timeframe": "2026-09-30 - 2027-04-01",
-        "filename": "Y00073 - haThatattvakaumudI.htm",
-        "legacy_catalog_scrape_filename": "Y00073.htm",
-        "Hidden": true
-    },
-    "Y00074": {
-        "Catalog number": "Y00074",
-        "Uniform title": "Haṭhapradīpikā",
-        "Edition": "2025 critical edition produced by Birch, Demoto, Hanneder, Liersch, Mallinson",
-        "type": "printed edition",
-        "file_size": 57.0,
-        "Notes": "From the Haṭha Yoga Project, input by James Mallinson (?), 2025-09-10.",
-        "Traditions": [
-            "Yoga"
-        ],
-        "What's New Timeframe": "2026-09-30 - 2027-04-01",
-        "filename": "Y00074 - haThapradIpikA.htm",
-        "legacy_catalog_scrape_filename": "Y00074.htm",
-        "Hidden": true
-    },
-    "Y00075": {
-        "Catalog number": "Y00075",
-        "Uniform title": "Haṭhayogamañjarī",
-        "Edition": "Hatha Yoga Manjari, Lonavla: Kaivalyadhama S.M.Y.M. Samiti, 2006.",
-        "type": "printed edition",
-        "file_size": 78.8,
-        "Notes": "From the Haṭha Yoga Project, input by Ramya Rajagopal.\nText not proofread.\nHindi",
-        "Traditions": [
-            "Yoga"
-        ],
-        "What's New Timeframe": "2026-09-30 - 2027-04-01",
-        "filename": "Y00075 - haThayogamaJjarI.htm",
-        "legacy_catalog_scrape_filename": "Y00075.htm",
-        "Hidden": true
-    },
-    "Y00076": {
-        "Catalog number": "Y00076",
-        "Uniform title": "Haṭhayogasaṃhitā",
-        "Edition": "Paṃ. Nārāyaṇarādha Agnihotrī (Ed.), \"Haṭhayoga Saṃhitā, Bhāṣānuvāda sahita\", Varanasi: Śrībhāratadharma Press, 1921.",
-        "type": "printed edition",
-        "file_size": 50.5,
-        "Notes": "From the Haṭha Yoga Project, input by Ramya Rajagopal.\nText not proofread.",
-        "Traditions": [
-            "Yoga"
-        ],
-        "What's New Timeframe": "2026-09-30 - 2027-04-01",
-        "filename": "Y00076 - haThayogasaMhitA.htm",
-        "legacy_catalog_scrape_filename": "Y00076.htm",
-        "Hidden": true
-    },
-    "Y00077": {
-        "Catalog number": "Y00077",
-        "Uniform title": "Haṭharatnāvalī",
-        "Edition": "M.L. Gharote, Parimal Devnath, Vijay Kant Jha (Eds.), Lonavala: Lonavala Yoga Institute, 2002.",
-        "type": "printed edition",
-        "file_size": 57.6,
-        "Notes": "From the Haṭha Yoga Project, input by Jason Birch and James Mallinson.\nText not proofread.",
-        "Traditions": [
-            "Yoga"
-        ],
-        "What's New Timeframe": "2026-09-30 - 2027-04-01",
-        "filename": "Y00077 - haTharatnAvalI.htm",
-        "legacy_catalog_scrape_filename": "Y00077.htm",
-        "Hidden": true
-    },
-    "Y00078": {
-        "Catalog number": "Y00078",
-        "Uniform title": "Haṭhasaṃketacandrikā",
-        "Author": "Sundaradeva",
-        "Manuscript": "Manuscript No. 2244, folios 145, Devanāgarī, at the Man Singh Pustak Prakash, Jodhpur",
-        "type": "manuscript",
-        "file_size": 362.9,
-        "Notes": "From the Haṭha Yoga Project, input by Ramya Rajagopal, 2019-02-08.\nText not proofread.",
-        "Traditions": [
-            "Yoga"
-        ],
-        "What's New Timeframe": "2026-09-30 - 2027-04-01",
-        "filename": "Y00078 - sundaradeva - haThasaMketacandrikA.htm",
-        "legacy_catalog_scrape_filename": "Y00078.htm",
-        "Hidden": true
-    },
-    "Y00079": {
-        "Catalog number": "Y00079",
-        "Uniform title": "Hamsavilāsa",
-        "Edition": "Tirtha Trivikrama and Hathibhai Shastri (Eds.), \"Haṁsavilāsa of Srī Hamṡamiṭṭhu\", Gaekwad's Oriental Series, 81, Baroda: Oriental Institute, 1937.",
-        "type": "printed edition",
-        "file_size": 679.6,
-        "Notes": "From the Haṭha Yoga Project, input by Ramya Rajagopal.\nText not proofread.",
-        "Traditions": [
-            "Yoga"
-        ],
-        "What's New Timeframe": "2026-09-30 - 2027-04-01",
-        "filename": "Y00079 - hamsavilAsa.htm",
-        "legacy_catalog_scrape_filename": "Y00079.htm",
-        "Hidden": true
     }
 }

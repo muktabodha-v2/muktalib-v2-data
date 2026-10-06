@@ -31,6 +31,3 @@ This text shares verses with the rājayogāmṛta and is probably the source of 
 
 2026-09-30 - 2027-04-01
 
-# Hidden
-
-true

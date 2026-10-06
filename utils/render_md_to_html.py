@@ -4,7 +4,7 @@ from pathlib import Path
 import sys
 from utils import parse_markdown_fields_as_tuples, transliterate_stem
 
-_EXCLUDED_FROM_HTM = {"What's New Timeframe", "Hidden"}
+_EXCLUDED_FROM_HTM = {"What's New Timeframe"}
 
 # (display_label, value_suffix)
 _RENAMED_IN_HTM = {
