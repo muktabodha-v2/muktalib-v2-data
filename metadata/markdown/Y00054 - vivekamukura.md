@@ -25,6 +25,7 @@ From the Haṭha Yoga Project, original input by Ramya Rajagopal.
 # Traditions
 
 - Yoga
+- Vedānta
 
 # What's New Timeframe
 

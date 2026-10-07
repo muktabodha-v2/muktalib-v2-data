@@ -27,6 +27,7 @@ Contains chapter 96 of the Vimānārcanākalpa, on yoga.
 # Traditions
 
 - Yoga
+- Vaiṣṇava General
 
 # What's New Timeframe
 

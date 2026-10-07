@@ -27,6 +27,7 @@ Attributed to Mīnanātha in Mallik's edition.
 # Traditions
 
 - Yoga
+- Kaula General
 
 # What's New Timeframe
 

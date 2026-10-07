@@ -25,6 +25,7 @@ From the Haṭha Yoga Project, original input by James Mallinson, November 11, 2
 # Traditions
 
 - Yoga
+- Vaiṣṇava General
 
 # What's New Timeframe
 

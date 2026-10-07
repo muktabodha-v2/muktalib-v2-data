@@ -25,6 +25,11 @@ From the Haṭha Yoga Project, original input by HYP team.
 # Traditions
 
 - Yoga
+- Vedānta
+
+# Genre
+
+Stotra
 
 # What's New Timeframe
 

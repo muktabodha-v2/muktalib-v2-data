@@ -25,6 +25,7 @@ From the Haṭha Yoga Project, original input by Jason Birch.
 # Traditions
 
 - Yoga
+- Smārta
 
 # What's New Timeframe
 

@@ -4,7 +4,7 @@ Y00066
 
 # Uniform title
 
-Sarvasiddhāntasaṅgrahe Patañjalipakṣa 10
+Sarvasiddhāntasaṅgraha Patañjalipakṣa 10
 
 # Edition
 
@@ -25,6 +25,7 @@ From the Haṭha Yoga Project, original input by Ramya Rajagopal.
 # Traditions
 
 - Yoga
+- Vedānta
 
 # What's New Timeframe
 

@@ -14688,7 +14688,8 @@
         "file_size": 5.9,
         "Notes": "From the Haṭha Yoga Project, original input by Ramya Rajagopal.",
         "Traditions": [
-            "Yoga"
+            "Yoga",
+            "Vaiṣṇava General"
         ],
         "What's New Timeframe": "2026-09-30 - 2027-04-01",
         "filename": "Y00005 - aSTAGgayoganirUpaNa.htm",
@@ -14704,7 +14705,8 @@
         "file_size": 37.1,
         "Notes": "From the Haṭha Yoga Project, original input by Ramya Rajagopal.",
         "Traditions": [
-            "Yoga"
+            "Yoga",
+            "Kaula General"
         ],
         "What's New Timeframe": "2026-09-30 - 2027-04-01",
         "filename": "Y00009 - AdinAtha - khecarIvidyA.htm",
@@ -14719,7 +14721,8 @@
         "file_size": 611.3,
         "Notes": "From the Haṭha Yoga Project, original input by Ramya Rajagopal.",
         "Traditions": [
-            "Yoga"
+            "Yoga",
+            "Kubjikā"
         ],
         "What's New Timeframe": "2026-09-30 - 2027-04-01",
         "filename": "Y00010 - gorakSasaMhitA.htm",
@@ -14734,7 +14737,8 @@
         "file_size": 25.1,
         "Notes": "From the Haṭha Yoga Project, original input by James Mallinson, November 11, 2022.",
         "Traditions": [
-            "Yoga"
+            "Yoga",
+            "Vaiṣṇava General"
         ],
         "What's New Timeframe": "2026-09-30 - 2027-04-01",
         "filename": "Y00014 - dattAtreyayogazAstra.htm",
@@ -14749,7 +14753,8 @@
         "file_size": 12.6,
         "Notes": "From the Haṭha Yoga Project, original input by Ramya Rajagopal.\n\nContains only the chapter on yoga, paṭala 247 (Homavidhiyogaprayoga) of the Kāmakalākhaṇḍa, beginning on p. 69 of the edition.\n\nThe edition itself contains incorrect inter-word spacing, e.g. \"atyanta nirmmalāṃ śuddhā mādi madhyānta varjjitām\", not corrected here.",
         "Traditions": [
-            "Yoga"
+            "Yoga",
+            "Nepalese Ṣaḍāmnāya and Sarvāmnāya"
         ],
         "What's New Timeframe": "2026-09-30 - 2027-04-01",
         "filename": "Y00025 - mahAkAlasaMhitA kAmakalAkhaNDa.htm",
@@ -14764,11 +14769,13 @@
         "file_size": 4.8,
         "Notes": "From the Haṭha Yoga Project, original input by HYP team.",
         "Traditions": [
-            "Yoga"
+            "Yoga",
+            "Vedānta"
         ],
         "What's New Timeframe": "2026-09-30 - 2027-04-01",
         "filename": "Y00031 - yogatArAvalI.htm",
-        "legacy_catalog_scrape_filename": "Y00031.htm"
+        "legacy_catalog_scrape_filename": "Y00031.htm",
+        "Genre": "Stotra"
     },
     "Y00034": {
         "Catalog number": "Y00034",
@@ -14792,7 +14799,8 @@
         "file_size": 67.9,
         "Notes": "From the Haṭha Yoga Project, original input by Jason Birch.",
         "Traditions": [
-            "Yoga"
+            "Yoga",
+            "Smārta"
         ],
         "What's New Timeframe": "2026-09-30 - 2027-04-01",
         "filename": "Y00038 - yogayAjJavalkyaH.htm",
@@ -14807,7 +14815,8 @@
         "file_size": 4.4,
         "Notes": "From the Haṭha Yoga Project, original input by James Mallinson, EFEO, Pondicherry, August 12, 2002.\n\nAttributed to Mīnanātha in Mallik's edition.",
         "Traditions": [
-            "Yoga"
+            "Yoga",
+            "Kaula General"
         ],
         "What's New Timeframe": "2026-09-30 - 2027-04-01",
         "filename": "Y00041 - yogaviSaya.htm",
@@ -14838,7 +14847,8 @@
         "file_size": 14.0,
         "Notes": "From the Haṭha Yoga Project, original input by Ramya Rajagopal.\n\nContains chapter 96 of the Vimānārcanākalpa, on yoga.",
         "Traditions": [
-            "Yoga"
+            "Yoga",
+            "Vaiṣṇava General"
         ],
         "What's New Timeframe": "2026-09-30 - 2027-04-01",
         "filename": "Y00051 - vimAnArcanAkalpa 96.htm",
@@ -14853,7 +14863,8 @@
         "file_size": 13.8,
         "Notes": "From the Haṭha Yoga Project, original input by Ramya Rajagopal.",
         "Traditions": [
-            "Yoga"
+            "Yoga",
+            "Vedānta"
         ],
         "What's New Timeframe": "2026-09-30 - 2027-04-01",
         "filename": "Y00054 - vivekamukura.htm",
@@ -14911,13 +14922,14 @@
     },
     "Y00066": {
         "Catalog number": "Y00066",
-        "Uniform title": "Sarvasiddhāntasaṅgrahe Patañjalipakṣa 10",
+        "Uniform title": "Sarvasiddhāntasaṅgraha Patañjalipakṣa 10",
         "Edition": "M. Raṅgācārya, M.A., Rao Bahadur (Ed.), \"The Sarva-siddhānta-saṅgraha of Śaṅkarācārya, Edited with an English Translation under the Orders of the Government of Madras\". Madras: Superintendent, Government Press, 1909.",
         "type": "printed edition",
         "file_size": 8.5,
         "Notes": "From the Haṭha Yoga Project, original input by Ramya Rajagopal.",
         "Traditions": [
-            "Yoga"
+            "Yoga",
+            "Vedānta"
         ],
         "What's New Timeframe": "2026-09-30 - 2027-04-01",
         "filename": "Y00066 - sarvasiddhAntasaGgrahe pataJjalipakSa 10.htm",
@@ -14948,7 +14960,8 @@
         "file_size": 18.9,
         "Notes": "From the Haṭha Yoga Project, original input by Ramya Rajagopal.",
         "Traditions": [
-            "Yoga"
+            "Yoga",
+            "Śaiva General"
         ],
         "What's New Timeframe": "2026-09-30 - 2027-04-01",
         "filename": "Y00070 - skandapurANa 1.2.55.htm",
@@ -14978,7 +14991,8 @@
         "file_size": 27.5,
         "Notes": "From the Haṭha Yoga Project, original input by Ramya Rajagopal.",
         "Traditions": [
-            "Yoga"
+            "Yoga",
+            "Vaiṣṇava General"
         ],
         "What's New Timeframe": "2026-09-30 - 2027-04-01",
         "filename": "Y00072 - skandapurANa 6.261–63.htm",

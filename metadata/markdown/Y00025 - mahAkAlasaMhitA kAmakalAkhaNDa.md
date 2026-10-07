@@ -29,6 +29,7 @@ The edition itself contains incorrect inter-word spacing, e.g. "atyanta nirmmal�
 # Traditions
 
 - Yoga
+- Nepalese Ṣaḍāmnāya and Sarvāmnāya
 
 # What's New Timeframe
 
