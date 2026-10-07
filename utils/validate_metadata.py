@@ -5,6 +5,7 @@ Validation functions for the metadata pipeline.
 - validate_catalog_number(md_file, record): called per-file in render_md_to_json.py
 - validate_curator_catalog_number(md_file, cat_num, metadata): called per-file in render_curators_overviews.py
 - validate(root): called after render_md_to_json.py writes metadata.json
+- validate_ascii_filenames(root, metadata): called by validate(); rejects non-ASCII filenames
 - validate_precomposed(root): called by validate(); rejects decomposed Latin diacritics
 - fix_precomposed(root): run via --fix-diacritic-composition; rewrites those diacritics as precomposed
 """
@@ -26,6 +27,10 @@ PRECOMPOSED_GLOBS = (
     "curators_overviews/markdown/*.md",
     "descriptions/*.json",
 )
+
+# Directories whose filenames (at any depth) must be ASCII-only: stems are HK,
+# so anything else (e.g. an en dash) is a typo that breaks URLs and tooling.
+ASCII_FILENAME_DIRS = ("metadata", "curators_overviews", "content")
 
 # A Latin letter followed by combining diacritics. Deliberately narrower than a
 # whole-file NFC check: NFC would also DEcompose Devanagari nukta letters.
@@ -107,6 +112,23 @@ def validate_curator_catalog_number(md_file: Path, cat_num: str, metadata: dict)
         sys.exit(1)
 
 
+def validate_ascii_filenames(root: Path, metadata: dict) -> list:
+    """Errors for every non-ASCII filename under ASCII_FILENAME_DIRS or named in metadata.json."""
+    def describe(name: str) -> str:
+        return ", ".join(sorted({f"{c!r} U+{ord(c):04X}" for c in name if not c.isascii()}))
+
+    errors = []
+    for dirname in ASCII_FILENAME_DIRS:
+        for path in sorted((root / dirname).rglob("*")):
+            if not path.name.isascii():
+                errors.append(f"  {path.relative_to(root)}: non-ASCII filename ({describe(path.name)})")
+    for cat, record in metadata.items():
+        filename = record.get("filename", "")
+        if not filename.isascii():
+            errors.append(f"  {cat}: non-ASCII filename {filename!r} in metadata.json ({describe(filename)})")
+    return errors
+
+
 def validate(root: Path) -> bool:
     metadata = json.loads((root / "metadata.json").read_text(encoding="utf-8"))
     tradition_keys = set(json.loads((root / "descriptions" / "tradition_descriptions.json").read_text(encoding="utf-8")).keys())
@@ -122,6 +144,8 @@ def validate(root: Path) -> bool:
         if genre and genre not in genre_keys:
             errors.append(f"  {cat}: Genre {repr(genre)} not in genre_descriptions.json")
 
+    errors.extend(validate_ascii_filenames(root, metadata))
+
     decomposed = validate_precomposed(root)
     errors.extend(decomposed)
 
@@ -136,7 +160,7 @@ def validate(root: Path) -> bool:
         return False
 
     print(f"Metadata valid: all Traditions and Genre values match description keys; "
-          f"all diacritics are precomposed.")
+          f"all filenames are ASCII; all diacritics are precomposed.")
     return True
 
 

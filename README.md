@@ -125,6 +125,9 @@ python3 utils/validate_metadata.py --fix-diacritic-composition
 # then review the diff, re-run make metadata
 ```
 
+It also fails on non-ASCII filenames (e.g. an en dash) under `metadata/`,
+`curators_overviews/` and `content/`; rename those by hand.
+
 ### Future direction
 
 Because the pipeline can now distinguish Sanskrit from non-Sanskrit content, it is in principle no longer necessary to pre-render four static copies of each text. The long-term goal is to store texts in a single scheme and generate per-scheme ZIP bundles at server startup (then serve from cache), eliminating the four-directory layout entirely. V1 texts will gradually be updated to participate in this flow, as well.
