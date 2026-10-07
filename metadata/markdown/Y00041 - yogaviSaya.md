@@ -4,7 +4,7 @@ Y00041
 
 # Uniform title
 
-Yogaviṣaya
+Yogaviṣaya
 
 # Edition
 

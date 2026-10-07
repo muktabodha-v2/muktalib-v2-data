@@ -4,7 +4,7 @@ Y00014
 
 # Uniform title
 
-Dattātreyayogaśāstra
+Dattātreyayogaśāstra
 
 # Edition
 

@@ -4,7 +4,7 @@ Y00048
 
 # Uniform title
 
-Rājayogasiddhāntarahasyam
+Rājayogasiddhāntarahasyam
 
 # Manuscript
 

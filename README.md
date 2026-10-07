@@ -115,6 +115,16 @@ entries, since the whitelist encodes what is permitted rather than what the
 corpus happens to contain today. The n-gram baseline
 (`reference_ngrams_txt_dev.json`) is not committed.
 
+### Precomposed diacritics in metadata
+
+`make metadata` fails if metadata or curator's-overview files contain decomposed
+Latin diacritics (e.g. `m` + U+0323 instead of `ṃ` U+1E43). To fix:
+
+```bash
+python3 utils/validate_metadata.py --fix-diacritic-composition
+# then review the diff, re-run make metadata
+```
+
 ### Future direction
 
 Because the pipeline can now distinguish Sanskrit from non-Sanskrit content, it is in principle no longer necessary to pre-render four static copies of each text. The long-term goal is to store texts in a single scheme and generate per-scheme ZIP bundles at server startup (then serve from cache), eliminating the four-directory layout entirely. V1 texts will gradually be updated to participate in this flow, as well.

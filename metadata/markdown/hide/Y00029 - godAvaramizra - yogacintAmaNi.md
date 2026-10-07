@@ -4,11 +4,11 @@ Y00029
 
 # Uniform title
 
-Yogacintāmaṇi
+Yogacintāmaṇi
 
 # Author
 
-Godāvaramiśra
+Godāvaramiśra
 
 # Manuscript
 

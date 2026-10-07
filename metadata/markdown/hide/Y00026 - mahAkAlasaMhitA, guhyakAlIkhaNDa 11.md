@@ -8,7 +8,7 @@ Mahākālasaṃhitā, Guhyakālīkhaṇḍa <chapter> 11
 
 # Edition
 
-Kiśoranāth Jhā (Ed.), Allahabad: Gaṅgānāth Jhā Kendrīya Saṃskṛta Vidyāpīṭha, 1976, 1977, 1979.
+Kiśoranāth Jhā (Ed.), Allahabad: Gaṅgānāth Jhā Kendrīya Saṃskṛta Vidyāpīṭha, 1976, 1977, 1979.
 
 # type
 

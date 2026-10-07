@@ -4,7 +4,7 @@ Y00016
 
 # Uniform title
 
-Pampāmāhātmya Aṣṭāṅgayoganirūpaṇam
+Pampāmāhātmya Aṣṭāṅgayoganirūpaṇam
 
 # Edition
 

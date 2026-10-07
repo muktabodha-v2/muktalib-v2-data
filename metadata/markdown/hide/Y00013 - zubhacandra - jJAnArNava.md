@@ -12,7 +12,7 @@ Jñānārṇava
 
 # Edition
 
-Mālavīya, Sudhākara and Mālavīya, Rāmarañjana (Eds.), "Īśvaraproktaṃ Jñānārṇavatantram: Śrīvidyāvivaraṇātmakam", Varanasi: Kṛṣṇadāsa Akādamī, 2001.
+Mālavīya, Sudhākara and Mālavīya, Rāmarañjana (Eds.), "Īśvaraproktaṃ Jñānārṇavatantram: Śrīvidyāvivaraṇātmakam", Varanasi: Kṛṣṇadāsa Akādamī, 2001.
 
 # type
 

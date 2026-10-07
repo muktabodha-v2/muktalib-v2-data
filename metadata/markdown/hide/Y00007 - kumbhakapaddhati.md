@@ -8,7 +8,7 @@ Kumbhakapaddhati
 
 # Edition
 
-Gharote, M. L., & Devnath, P. (Eds.), "Kumbhaka paddhati of Raghuvira: Science of Prānāyāma", Lonavla: Lonavla Yoga Institute, 2000.
+Gharote, M. L., & Devnath, P. (Eds.), "Kumbhaka paddhati of Raghuvira: Science of Prānāyāma", Lonavla: Lonavla Yoga Institute, 2000.
 
 # type
 

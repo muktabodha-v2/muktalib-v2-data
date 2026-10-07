@@ -4,7 +4,7 @@ Y00003
 
 # Uniform title
 
-Amṛtasiddhi
+Amṛtasiddhi
 
 # Edition
 

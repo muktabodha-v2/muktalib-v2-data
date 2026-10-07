@@ -4,11 +4,11 @@ Y00020
 
 # Uniform title
 
-Bṛhadyogiyājñavalkyasmṛti
+Bṛhadyogiyājñavalkyasmṛti
 
 # Edition
 
-Swami Kuvalayananda, Pandit Raghunathashastri Kokaje (Eds.), "Bṛhadyogiyājñavalkyasmṛti: For the first time critically edited with Introduction, Notes, etc.", Lonavla: Kaivalyadhama S.M.Y.M Samiti, 1976.
+Swami Kuvalayananda, Pandit Raghunathashastri Kokaje (Eds.), "Bṛhadyogiyājñavalkyasmṛti: For the first time critically edited with Introduction, Notes, etc.", Lonavla: Kaivalyadhama S.M.Y.M Samiti, 1976.
 
 # type
 

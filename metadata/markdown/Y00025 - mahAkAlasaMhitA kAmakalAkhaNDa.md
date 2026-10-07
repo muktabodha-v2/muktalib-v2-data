@@ -4,7 +4,7 @@ Y00025
 
 # Uniform title
 
-Mahākālasaṃhitā Kāmakalākhaṇḍa
+Mahākālasaṃhitā Kāmakalākhaṇḍa
 
 # Edition
 

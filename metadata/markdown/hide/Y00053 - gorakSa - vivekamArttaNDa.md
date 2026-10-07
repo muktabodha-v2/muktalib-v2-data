@@ -4,7 +4,7 @@ Y00053
 
 # Uniform title
 
-Vivekamārttaṇḍa
+Vivekamārttaṇḍa
 
 # Author
 

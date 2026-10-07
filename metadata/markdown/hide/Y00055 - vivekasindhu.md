@@ -8,7 +8,7 @@ Vivekasindhu
 
 # Edition
 
-M. V. Gokhale (Ed.), Puṇe: Yaśavanta Prakāśana, 1977.
+M. V. Gokhale (Ed.), Puṇe: Yaśavanta Prakāśana, 1977.
 
 # type
 

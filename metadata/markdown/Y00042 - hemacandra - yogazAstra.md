@@ -12,7 +12,7 @@ Hemacandra
 
 # Edition
 
-Olle Qvarnström (Ed.), "A Handbook on the Three Jewels of Jainism: The Yogaśāstra of Hemacandra", Pandit Nathuram Premi Research Series 29. Mumbai: Hindi Granth Karyalay, 2012.
+Olle Qvarnström (Ed.), "A Handbook on the Three Jewels of Jainism: The Yogaśāstra of Hemacandra", Pandit Nathuram Premi Research Series 29. Mumbai: Hindi Granth Karyalay, 2012.
 
 # type
 

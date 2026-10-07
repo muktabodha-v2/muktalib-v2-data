@@ -4,11 +4,11 @@ Y00039
 
 # Uniform title
 
-Yogarasāyana
+Yogarasāyana
 
 # Author
 
-Brahmānanda
+Brahmānanda
 
 # Edition
 
@@ -26,7 +26,7 @@ printed edition
 
 From the Haṭha Yoga Project, input by Ramya Rajagopal.
 Text not proofread.
-Brahmānanda of Puṣkaratīrtha?
+Brahmānanda of Puṣkaratīrtha?
 
 # Traditions
 

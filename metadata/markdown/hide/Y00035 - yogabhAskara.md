@@ -4,7 +4,7 @@ Y00035
 
 # Uniform title
 
-Yogabhāskara
+Yogabhāskara
 
 # Manuscript
 

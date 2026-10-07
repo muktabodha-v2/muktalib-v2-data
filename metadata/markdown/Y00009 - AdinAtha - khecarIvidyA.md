@@ -4,7 +4,7 @@ Y00009
 
 # Uniform title
 
-Khecarīvidyā
+Khecarīvidyā
 
 # Author
 

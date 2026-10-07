@@ -4,7 +4,7 @@ Y00078
 
 # Uniform title
 
-Haṭhasaṃketacandrikā
+Haṭhasaṃketacandrikā
 
 # Author
 

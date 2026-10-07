@@ -8,11 +8,11 @@ Yogarahasya
 
 # Author
 
-Nāthamuni
+Nāthamuni
 
 # Edition
 
-Nāthamuni, and Tirumalai Krishnamacharya (Ed.), "Nāthamuni's Yoga Rahasya", Chennai: Krishnamacharya Yoga Mandiram, 2004.
+Nāthamuni, and Tirumalai Krishnamacharya (Ed.), "Nāthamuni's Yoga Rahasya", Chennai: Krishnamacharya Yoga Mandiram, 2004.
 
 # type
 

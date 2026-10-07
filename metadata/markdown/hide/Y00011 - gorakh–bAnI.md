@@ -8,7 +8,7 @@ Gorakh–bānī
 
 # Edition
 
-Pītāmbaradatta Baṛathvāla (Ed.), Prayāga: Hindī Sāhitya Sammelana, 1946.
+Pītāmbaradatta Baṛathvāla (Ed.), Prayāga: Hindī Sāhitya Sammelana, 1946.
 
 # type
 

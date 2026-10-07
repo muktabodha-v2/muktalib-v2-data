@@ -4,11 +4,11 @@ Y00060
 
 # Uniform title
 
-Śivasaṃhitā
+Śivasaṃhitā
 
 # Edition
 
-James Mallinson (Ed.), "The Śiva Saṃhitā: A Critical Edition and an English Translation". Woodstock, NY: YogaVidya.com, 2007.
+James Mallinson (Ed.), "The Śiva Saṃhitā: A Critical Edition and an English Translation". Woodstock, NY: YogaVidya.com, 2007.
 
 # type
 

@@ -4,11 +4,11 @@ Y00079
 
 # Uniform title
 
-Hamsavilāsa
+Hamsavilāsa
 
 # Edition
 
-Tirtha Trivikrama and Hathibhai Shastri (Eds.), "Haṁsavilāsa of Srī Hamṡamiṭṭhu", Gaekwad's Oriental Series, 81, Baroda: Oriental Institute, 1937.
+Tirtha Trivikrama and Hathibhai Shastri (Eds.), "Haṁsavilāsa of Srī Hamṡamiṭṭhu", Gaekwad's Oriental Series, 81, Baroda: Oriental Institute, 1937.
 
 # type
 

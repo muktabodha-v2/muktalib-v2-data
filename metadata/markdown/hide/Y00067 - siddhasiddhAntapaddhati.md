@@ -8,7 +8,7 @@ Siddhasiddhāntapaddhati
 
 # Edition
 
-M.L. Gharote, G.K. Pai (Eds.), "Siddhasiddhāntapaddhatiḥ: a treatise on the Nātha Philosophy", Lonavla: Lonavla Yoga Institute, 2005.
+M.L. Gharote, G.K. Pai (Eds.), "Siddhasiddhāntapaddhatiḥ: a treatise on the Nātha Philosophy", Lonavla: Lonavla Yoga Institute, 2005.
 
 # type
 

@@ -8,7 +8,7 @@ Y00059
 
 # Edition
 
-Tara Michaël (Ed.), "Le joyau du Śiva-yoga = Śivayogaratna de Jñānaprakāśa", Pondichéry : Institut français d'indologie, 1975. (Series: Publications de l'Institut français d'indologie, no 53.)
+Tara Michaël (Ed.), "Le joyau du Śiva-yoga = Śivayogaratna de Jñānaprakāśa", Pondichéry : Institut français d'indologie, 1975. (Series: Publications de l'Institut français d'indologie, no 53.)
 
 # type
 

@@ -4,7 +4,7 @@ Y00074
 
 # Uniform title
 
-Haṭhapradīpikā
+Haṭhapradīpikā
 
 # Edition
 

@@ -8,7 +8,7 @@ Bṛhadyogasopāna
 
 # Edition
 
-Rāmanareśa Miśra Śāstrī, Khemarāja Śrīkṛṣṇadāsa (Eds.), Bombay: Śrīveṅkateśvara Stīm Press, Saṃvat 1992.
+Rāmanareśa Miśra Śāstrī, Khemarāja Śrīkṛṣṇadāsa (Eds.), Bombay: Śrīveṅkateśvara Stīm Press, Saṃvat 1992.
 
 # type
 

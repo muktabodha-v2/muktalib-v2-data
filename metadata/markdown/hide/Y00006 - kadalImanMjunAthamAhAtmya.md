@@ -4,7 +4,7 @@ Y00006
 
 # Uniform title
 
-Kadalīmañjunāthamāhātmya
+Kadalīmañjunāthamāhātmya
 
 # Edition
 

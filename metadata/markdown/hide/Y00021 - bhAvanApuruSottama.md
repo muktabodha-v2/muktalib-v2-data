@@ -4,11 +4,11 @@ Y00021
 
 # Uniform title
 
-Bhāvanāpuruṣottama
+Bhāvanāpuruṣottama
 
 # Edition
 
-Siromani S. Swaminatha Sastri (Ed.), Tañjāvūr: Sarasvatīmahālaya Nirvāhakasamiti, 1979.
+Siromani S. Swaminatha Sastri (Ed.), Tañjāvūr: Sarasvatīmahālaya Nirvāhakasamiti, 1979.
 
 # type
 

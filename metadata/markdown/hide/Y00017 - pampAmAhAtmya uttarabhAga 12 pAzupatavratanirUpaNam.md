@@ -4,7 +4,7 @@ Y00017
 
 # Uniform title
 
-Pampāmāhātmya Uttarabhāga 12 Pāśupatavratanirūpaṇam
+Pampāmāhātmya Uttarabhāga 12 Pāśupatavratanirūpaṇam
 
 # Edition
 

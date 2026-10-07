@@ -4,7 +4,7 @@ Y00022
 
 # Uniform title
 
-Matsyendrasaṃhitā
+Matsyendrasaṃhitā
 
 # Edition
 

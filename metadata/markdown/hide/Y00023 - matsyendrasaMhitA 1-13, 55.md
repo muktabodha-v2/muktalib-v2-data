@@ -8,7 +8,7 @@ Matsyendrasaṃhitā 1-13, 55
 
 # Edition
 
-Kiss, Csaba (Ed.), “The Yoga of the Matsyendrasaṃhitā: A Critical Edition and Annotated Translation of Chapter 1-13 and 55”, Collection Indologie n° 146 / Haṭha Yoga Series n° 1, Institut Français de Pondichéry / École française d’Extrême-Orient, 2021.
+Kiss, Csaba (Ed.), “The Yoga of the Matsyendrasaṃhitā: A Critical Edition and Annotated Translation of Chapter 1-13 and 55”, Collection Indologie n° 146 / Haṭha Yoga Series n° 1, Institut Français de Pondichéry / École française d’Extrême-Orient, 2021.
 
 # type
 
