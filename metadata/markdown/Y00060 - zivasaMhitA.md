@@ -25,6 +25,8 @@ From the Haṭha Yoga Project, original input by James Mallinson.
 # Traditions
 
 - Yoga
+- Vedānta
+- Kaula General
 
 # What's New Timeframe
 

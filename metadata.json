@@ -14868,11 +14868,14 @@
         "file_size": 85.3,
         "Notes": "From the Haṭha Yoga Project, original input by James Mallinson.",
         "Traditions": [
-            "Yoga"
+            "Yoga",
+            "Vedānta",
+            "Kaula General"
         ],
         "What's New Timeframe": "2026-09-30 - 2027-04-01",
         "filename": "Y00060 - zivasaMhitA.htm",
-        "legacy_catalog_scrape_filename": "Y00060.htm"
+        "legacy_catalog_scrape_filename": "Y00060.htm",
+        "curator_overview": true
     },
     "Y00062": {
         "Catalog number": "Y00062",
