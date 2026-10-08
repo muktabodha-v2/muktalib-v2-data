@@ -21,8 +21,6 @@ manuscript
 # Notes
 
 From the Haṭha Yoga Project, input by HYP team.
-Text not proofread.
-based on manuscript
 
 # Traditions
 
@@ -31,4 +29,3 @@ based on manuscript
 # What's New Timeframe
 
 2026-09-30 - 2027-04-01
-

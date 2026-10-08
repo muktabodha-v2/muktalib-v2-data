@@ -202,3 +202,9 @@ ln -s /path/to/muktalib-v2-data /path/to/muktalib-v2-app/static/data/text_data
 text in `hide/` gets no `metadata.json` record and no `metadata/*.htm` header, and
 the app does not know it exists. To release it, move the `.md` up into
 `metadata/markdown/` and run `make metadata`.
+
+`curators_overviews/markdown/hide/` duplicates this structure for curator's
+overviews: a held-back text's overview lives there, and is likewise skipped by
+`make metadata` until moved up into `curators_overviews/markdown/`. Hide and
+release the two files together — `make metadata` fails on an overview whose
+metadata is still hidden.
