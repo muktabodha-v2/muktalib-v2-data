@@ -31,6 +31,7 @@ complete
 # Traditions
 
 - Yoga
+- Jain
 
 # What's New Timeframe
 

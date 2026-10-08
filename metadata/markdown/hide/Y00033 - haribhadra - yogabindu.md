@@ -30,6 +30,7 @@ Text not proofread.
 # Traditions
 
 - Yoga
+- Jain
 
 # What's New Timeframe
 

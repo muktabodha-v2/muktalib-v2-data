@@ -29,6 +29,7 @@ From the Haṭha Yoga Project, original input by Ramya Rajagopal.
 # Traditions
 
 - Yoga
+- Jain
 
 # What's New Timeframe
 
