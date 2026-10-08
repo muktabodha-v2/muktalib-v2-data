@@ -14777,20 +14777,6 @@
         "legacy_catalog_scrape_filename": "Y00031.htm",
         "Genre": "Stotra"
     },
-    "Y00034": {
-        "Catalog number": "Y00034",
-        "Uniform title": "Yogabīja",
-        "Edition": "Rāmlāl Śrīvāstav (Ed.), \"Yogabīja\". Gorakhpur: Gorakhnāth Mandir, 1982.",
-        "type": "printed edition",
-        "file_size": 23.5,
-        "Notes": "From the Haṭha Yoga Project, original input by James Mallinson.",
-        "Traditions": [
-            "Yoga"
-        ],
-        "What's New Timeframe": "2026-09-30 - 2027-04-01",
-        "filename": "Y00034 - yogabIja.htm",
-        "legacy_catalog_scrape_filename": "Y00034.htm"
-    },
     "Y00038": {
         "Catalog number": "Y00038",
         "Uniform title": "Yogayājñavalkya",
