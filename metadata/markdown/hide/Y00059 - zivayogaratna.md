@@ -6,6 +6,10 @@ Y00059
 
 Śivayogaratna
 
+# Author
+
+Jñānaprakāśa Śālivāṭipuranivāsi
+
 # Edition
 
 Tara Michaël (Ed.), "Le joyau du Śiva-yoga = Śivayogaratna de Jñānaprakāśa", Pondichéry : Institut français d'indologie, 1975. (Series: Publications de l'Institut français d'indologie, no 53.)
@@ -26,6 +30,7 @@ Text proofread.
 # Traditions
 
 - Yoga
+- Late Śaiva Siddhānta
 
 # What's New Timeframe
 

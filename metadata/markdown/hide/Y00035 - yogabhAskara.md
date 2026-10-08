@@ -26,6 +26,7 @@ verses marked with % are from Nowotny's Gorakṣaśataka edition. Where VM has t
 # Traditions
 
 - Yoga
+- Vaiṣṇava General
 
 # What's New Timeframe
 

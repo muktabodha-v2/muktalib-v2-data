@@ -6,6 +6,10 @@ Y00058
 
 Śivayogadīpikā
 
+# Author
+
+Cennasadāśivayogin
+
 # Edition
 
 Gaṇapatarāva Yādavarāva (Ed.),The Anandasrama Sanskrit Series 139, Puṇyākhyapattanam: Ānandāśramaḥ, 1978.
@@ -27,6 +31,7 @@ Mantra-laya-haṭha-rājākhyacaturvidhayogānāṃ vivaraṇam
 # Traditions
 
 - Yoga
+- Vīraśaiva
 
 # What's New Timeframe
 
