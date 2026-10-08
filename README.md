@@ -208,3 +208,8 @@ overviews: a held-back text's overview lives there, and is likewise skipped by
 `make metadata` until moved up into `curators_overviews/markdown/`. Hide and
 release the two files together — `make metadata` fails on an overview whose
 metadata is still hidden.
+
+`content/txt_DEV/hide/` and `content/txt_IAST/hide/` do the same for a text's
+source: `make text_data` and `make validate` only read the top-level `*.txt`
+files. Intermediate XML left over from before a source was hidden is skipped
+too, so no `content/<scheme>/*.htm` is rendered for it.

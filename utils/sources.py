@@ -59,11 +59,22 @@ def iter_xml(root: Path):
     Stale intermediates are build output and invisible in git, so a stem present
     in both would silently render twice, with the last writer winning. Reject it
     the same way a source collision is rejected.
+
+    An intermediate whose source is gone (deleted, renamed, or moved into
+    hide/) is skipped rather than rendered.
     """
+    sources = stems_by_scheme(root)
     seen = {}
     found = []
     for scheme in SOURCE_SCHEMES:
         for path in sorted(xml_dir(root, scheme).glob('*.xml')):
+            if path.stem not in sources[scheme]:
+                print(
+                    f"Skipping stale content/{XML_DIRS[scheme]}/{path.name}: "
+                    f"no source in content/{SOURCE_DIRS[scheme]}/",
+                    file=sys.stderr,
+                )
+                continue
             if path.stem in seen:
                 _fail_xml_collision(path.stem, seen[path.stem], scheme)
             seen[path.stem] = scheme
