@@ -14778,6 +14778,21 @@
         "Genre": "Stotra",
         "curator_overview": true
     },
+    "Y00035": {
+        "Catalog number": "Y00035",
+        "Uniform title": "Yogabhāskara",
+        "Manuscript": "Almira 5, Basta 265, Grant 2269",
+        "type": "manuscript",
+        "file_size": 18.1,
+        "Notes": "From the Haṭha Yoga Project, original input by James Mallinson, Jaipur, 2019-01. Verses marked with % are from Nowotny's Gorakṣaśataka edition. Where VM has the verse, GŚ verse is only given if there is a significant difference. 18th c. estimate in catalogue, seems plausible, maybe older.\n\nCover:\nIn a later, scruffy hand: Yogaśāstraṃ\nthen\n||yogabhāskaro yaṃ||\npatrāṇi\n5",
+        "Traditions": [
+            "Yoga",
+            "Vaiṣṇava General"
+        ],
+        "What's New Timeframe": "2026-09-30 - 2027-04-01",
+        "filename": "Y00035 - yogabhAskara.htm",
+        "legacy_catalog_scrape_filename": "Y00035.htm"
+    },
     "Y00038": {
         "Catalog number": "Y00038",
         "Uniform title": "Yogayājñavalkya",
@@ -14873,6 +14888,38 @@
         "filename": "Y00054 - vivekamukura.htm",
         "legacy_catalog_scrape_filename": "Y00054.htm",
         "curator_overview": true
+    },
+    "Y00058": {
+        "Catalog number": "Y00058",
+        "Uniform title": "Śivayogadīpikā",
+        "Author": "Cennasadāśivayogin",
+        "Edition": "Gaṇapatarāva Yādavarāva (Ed.),The Anandasrama Sanskrit Series 139, Puṇyākhyapattanam: Ānandāśramaḥ, 1978.",
+        "type": "printed edition",
+        "file_size": 44.0,
+        "Notes": "From the Haṭha Yoga Project, original input by Jason Birch. Edition subtitle: Mantra-laya-haṭha-rājākhyacaturvidhayogānāṃ vivaraṇam. Also contains six-verse text Sadāśivabrahmendrapañcaratnam.",
+        "Traditions": [
+            "Yoga",
+            "Vīraśaiva"
+        ],
+        "What's New Timeframe": "2026-09-30 - 2027-04-01",
+        "filename": "Y00058 - zivayogadIpikA.htm",
+        "legacy_catalog_scrape_filename": "Y00058.htm"
+    },
+    "Y00059": {
+        "Catalog number": "Y00059",
+        "Uniform title": "Śivayogaratna",
+        "Author": "Jñānaprakāśa Śālivāṭipuranivāsi",
+        "Edition": "Tara Michaël (Ed.), \"Le joyau du Śiva-yoga = Śivayogaratna de Jñānaprakāśa\", Pondichéry : Institut français d'indologie, 1975. (Series: Publications de l'Institut français d'indologie, no 53.)",
+        "type": "printed edition",
+        "file_size": 34.9,
+        "Notes": "From the Haṭha Yoga Project, original input by Raghavendra R. (from freelancer.com), proofread by Ramya Rajagopal.",
+        "Traditions": [
+            "Yoga",
+            "Late Śaiva Siddhānta"
+        ],
+        "What's New Timeframe": "2026-09-30 - 2027-04-01",
+        "filename": "Y00059 - zivayogaratna.htm",
+        "legacy_catalog_scrape_filename": "Y00059.htm"
     },
     "Y00060": {
         "Catalog number": "Y00060",
