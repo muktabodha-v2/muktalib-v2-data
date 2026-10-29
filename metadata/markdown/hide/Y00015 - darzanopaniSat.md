@@ -8,7 +8,7 @@ Darśanopaniṣat
 
 # Edition
 
-Sastri, Pandit A. Mahadeva (Ed.), "Yoga Upaniṣads with the Commentary of Śrī Upaniṣad-Brahmayogin", Madras: The Adyar Library and Research Centre, 1968.
+Sastri, Pandit A. Mahadeva (Ed.), "Yoga Upanishads with the Commentary of Sri Upanishad-Brahma-Yogin", Madras: The Adyar Library (Theosophical Society), 1920.
 
 # type
 
@@ -20,8 +20,7 @@ printed edition
 
 # Notes
 
-From the Haṭha Yoga Project, input by Ramya Rajagopal.
-Text not proofread.
+From the Haṭha Yoga Project, original input by Ramya Rajagopal.
 
 # Traditions
 

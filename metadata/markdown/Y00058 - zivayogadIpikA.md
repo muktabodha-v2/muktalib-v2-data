@@ -24,9 +24,7 @@ printed edition
 
 # Notes
 
-From the Haṭha Yoga Project, original input by Jason Birch.
-Edition subtitle: Mantra-laya-haṭha-rājākhyacaturvidhayogānāṃ vivaraṇam.
-Also contains six-verse text Sadāśivabrahmendrapañcaratnam.
+From the Haṭha Yoga Project, original input by Jason Birch. Edition subtitle: Mantra-laya-haṭha-rājākhyacaturvidhayogānāṃ vivaraṇam. Also contains six-verse text Sadāśivabrahmendrapañcaratnam.
 
 # Traditions
 

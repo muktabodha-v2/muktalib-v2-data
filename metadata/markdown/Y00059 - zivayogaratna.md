@@ -24,8 +24,7 @@ printed edition
 
 # Notes
 
-From the Haṭha Yoga Project, input by Raghavendra R. (from freelancer.com), proofread by Ramya Rajagopal.
-Text proofread.
+From the Haṭha Yoga Project, original input by Raghavendra R. (from freelancer.com), proofread by Ramya Rajagopal.
 
 # Traditions
 
