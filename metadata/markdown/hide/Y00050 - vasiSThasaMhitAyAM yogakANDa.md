@@ -26,6 +26,7 @@ Text not proofread.
 # Traditions
 
 - Yoga
+- Vaiṣṇava General
 
 # What's New Timeframe
 

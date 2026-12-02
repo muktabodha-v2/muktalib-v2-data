@@ -6,6 +6,10 @@ Y00007
 
 Kumbhakapaddhati
 
+# Author
+
+Raghuvīra
+
 # Edition
 
 Gharote, M. L., & Devnath, P. (Eds.), "Kumbhaka paddhati of Raghuvira: Science of Prānāyāma", Lonavla: Lonavla Yoga Institute, 2000.
@@ -26,6 +30,8 @@ Text not proofread.
 # Traditions
 
 - Yoga
+- Nātha
+- Śāmbhava
 
 # What's New Timeframe
 
