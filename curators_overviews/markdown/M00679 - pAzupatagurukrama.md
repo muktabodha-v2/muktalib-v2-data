@@ -41,4 +41,4 @@ A composite bundle from the Nepalese German Manuscript Project, containing the f
 
 	The next section (folios 40a-44a) begins by presenting a series of visualizations of the Kaula goddesses Yākinī, Hākinī, and Kākinī, incorporating a small extract from the *Jñānārṇavatantra*.
 
-	The text concludes (folios 43a-44b) with an interesting discussion, with few attested parallels, of four internal *liṅga*s (the *paraliṅga*, *itaraliṅga*, *bāṇaliṅga*, and *svayaṃbhuvaliṅga*) correlated to the four states of consciousness (*tuliyāvasthā* \[sic, *turīyāvasthā*\], *jāgravasthā*, *svapnavasthā*, and *suṣuptivasthā*) and four centers in the body (*brahmarandhra*, *bhrūmadhya*, *hṛdaya*, and *mūlādhāra*).
+	The text concludes (folios 43a-44b) with an interesting discussion, with few attested parallels, of four internal *liṅga*s (the *paraliṅga*, *itaraliṅga*, *bāṇaliṅga*, and *svayaṃbhuvaliṅga*) correlated to the four states of consciousness (*tuliyāvasthā* [sic, *turīyāvasthā*], *jāgravasthā*, *svapnavasthā*, and *suṣuptivasthā*) and four centers in the body (*brahmarandhra*, *bhrūmadhya*, *hṛdaya*, and *mūlādhāra*).

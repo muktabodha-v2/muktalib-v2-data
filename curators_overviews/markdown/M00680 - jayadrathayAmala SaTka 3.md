@@ -56,7 +56,7 @@ Chapters by folio range
 
 14. 96b-107a
 
-	As we saw earlier with chapter eight in the context of the Trailokyaḍāmarā tradition, this division dedicated to Matacakreśvarī presents some of what seem to be *Brahmayāmala*\-adjacent kāpālika practices, such as a churning ritual for summoning Mahābhairava, as well as an array of approaches to achieving *siddhi* drawn from a magical milieu that is either considerably older or at the very least conceptually distinct from the world of the classical tantras. This later material includes practices for controlling the weather, protecting crops, managing nāgas, and locating and acquiring treasure, including through capturing a vetāla, turning him into a living gold statue, and then periodically harvesting his limbs to fund one’s lifestyle.
+	As we saw earlier with chapter eight in the context of the Trailokyaḍāmarā tradition, this division dedicated to Matacakreśvarī presents some of what seem to be *Brahmayāmala*-adjacent kāpālika practices, such as a churning ritual for summoning Mahābhairava, as well as an array of approaches to achieving *siddhi* drawn from a magical milieu that is either considerably older or at the very least conceptually distinct from the world of the classical tantras. This later material includes practices for controlling the weather, protecting crops, managing nāgas, and locating and acquiring treasure, including through capturing a vetāla, turning him into a living gold statue, and then periodically harvesting his limbs to fund one’s lifestyle.
 
 15. 107a-117b
 
