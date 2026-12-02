@@ -25,6 +25,7 @@ From the Haṭha Yoga Project, originally input by James Mallinson.
 # Traditions
 
 - Yoga
+- Nātha
 
 # What's New Timeframe
 
