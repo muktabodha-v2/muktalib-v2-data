@@ -226,7 +226,7 @@ Chapters by folio range
 
 55. 157b-159a (Vāgvidhi)
 
-	An extremely important chapter in terms of the prehistory of Śrīvidyā, taken from the *Sammohana* tradition. Vāgeśvarī Kālī’s mantra incorporates the *vāgbhava*, and the extensive imagery equating her with the power of language and with the middle channel in the human body, as well as her *yantra*, resembles that of Śrīvidyā. So does the practice endowing the yogī with the capacity to produce awe and desire in those who see him.
+	An extremely important chapter in terms of the prehistory of Śrīvidyā, taken from the *Sammohana* tradition. Vāgeśvarī Kālī’s mantra incorporates the *vāgbhava*, there is extensive imagery equating her with the power of language and with the middle channel in the human body, and her *yantra* resembles Śrīvidyā’s. So does the practice endowing the yogī with the capacity to produce awe and desire in those who see him.
 
 56. 157b-159a
 
