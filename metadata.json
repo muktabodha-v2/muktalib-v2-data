@@ -14745,20 +14745,6 @@
         "legacy_catalog_scrape_filename": "Y00014.htm",
         "curator_overview": true
     },
-    "Y00015": {
-        "Catalog number": "Y00015",
-        "Uniform title": "Darśanopaniṣat",
-        "Edition": "Sastri, Pandit A. Mahadeva (Ed.), \"Yoga Upanishads with the Commentary of Sri Upanishad-Brahma-Yogin\", Madras: The Adyar Library (Theosophical Society), 1920.",
-        "type": "printed edition",
-        "file_size": 35.0,
-        "Notes": "From the Haṭha Yoga Project, original input by Ramya Rajagopal.",
-        "Traditions": [
-            "Yoga"
-        ],
-        "What's New Timeframe": "2026-09-30 - 2027-04-01",
-        "filename": "Y00015 - darzanopaniSat.htm",
-        "legacy_catalog_scrape_filename": "Y00015.htm"
-    },
     "Y00025": {
         "Catalog number": "Y00025",
         "Uniform title": "Mahākālasaṃhitā Kāmakalākhaṇḍa",
@@ -15001,21 +14987,6 @@
         "filename": "Y00066 - sarvasiddhAntasaGgrahe pataJjalipakSa 10.htm",
         "legacy_catalog_scrape_filename": "Y00066.htm",
         "curator_overview": true
-    },
-    "Y00067": {
-        "Catalog number": "Y00067",
-        "Uniform title": "Siddhasiddhāntapaddhati",
-        "Edition": "M.L. Gharote, G.K. Pai (Eds.), \"Siddhasiddhāntapaddhatiḥ: a treatise on the Nātha Philosophy\", Lonavla: Lonavla Yoga Institute, 2005.",
-        "type": "printed edition",
-        "file_size": 59.6,
-        "Notes": "From the Haṭha Yoga Project, originally input by James Mallinson.",
-        "Traditions": [
-            "Yoga",
-            "Nātha"
-        ],
-        "What's New Timeframe": "2026-09-30 - 2027-04-01",
-        "filename": "Y00067 - siddhasiddhAntapaddhati.htm",
-        "legacy_catalog_scrape_filename": "Y00067.htm"
     },
     "Y00068": {
         "Catalog number": "Y00068",
