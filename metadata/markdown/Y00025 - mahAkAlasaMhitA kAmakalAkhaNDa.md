@@ -33,4 +33,4 @@ The edition itself contains incorrect inter-word spacing, e.g. "atyanta nirmmalÄ
 
 # What's New Timeframe
 
-2026-09-30 - 2027-04-01
+2026-12-03 - 2027-06-03
