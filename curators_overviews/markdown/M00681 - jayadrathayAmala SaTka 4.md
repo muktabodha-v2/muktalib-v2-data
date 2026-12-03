@@ -80,7 +80,7 @@ Chapters by folio range
 
 19. 95b-97a
 
-	A short teaching in the Rāviṇī system about how the goddess Karaṅkiṇī in the form of the even more ferocious goddess with a throat goiter (*galagaṇḍā*) can be propitiated with gruesome sacrifices towards a range of destructive ends.
+	A short teaching in the Rāviṇī system about how the goddess Karaṅkiṇī in the form of the even more ferocious goddess with a throat goiter (*galagantā*) can be propitiated with gruesome sacrifices towards a range of destructive ends.
 
 20. 97b-98a
 
