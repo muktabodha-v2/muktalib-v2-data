@@ -1,4 +1,4 @@
-The *Jayadrathayāmala* is a vast compilation of classical tantric knowledge whose contents range from the sublime to the horrific and back again. Though deliberately compiled in its present form by a single redactor, likely someone whose personal practice was connected with the cult of Kālasaṃkarṣiṇī, it incorporates a wealth of otherwise lost and often extremely archaic traditions. In comparison with the other divisions of the text, Ṣaṭka 4 is a much more focused anthologization, primarily of Kālī-related traditions, most of which explicitly align themselves with either the Rāviṇī tradition or the figure of Karaṅkiṇī, the goddess as skeleton. Many of these are arranged into cohesive *kalpa*s, some spanning a number of chapters, that effectively amount to independent texts.
+The *Jayadrathayāmala* is a vast compilation of classical tantric knowledge whose contents range from the sublime to the horrific and back again. Though deliberately compiled in its present form by a single redactor, likely someone whose personal practice was connected with the cult of Kālasaṃkarṣaṇī, it incorporates a wealth of otherwise lost and often extremely archaic traditions. In comparison with the other divisions of the text, Ṣaṭka 4 is a much more focused anthologization, primarily of Kālī-related traditions, most of which explicitly align themselves with either the Rāviṇī tradition or the figure of Karaṅkiṇī, the goddess as skeleton. Many of these are arranged into cohesive *kalpa*s, some spanning a number of chapters, that effectively amount to independent texts.
 
 From a historical perspective, the Rāviṇī tradition seems to be a highly composite phenomenon with clearly discernible layers that do not acknowledge each other’s contents. The most recent layer centers upon Kālasaṃkarṣiṇī and seeks to reframe her as the real nature behind other figures in the Rāviṇī tradition. Just beneath this is a layer that openly identifies as Kaula and is deeply invested in presentations of non-dual doctrine. Here, Kālasaṃkarṣiṇī, at best, is a minor figure. Beneath this, devoid of any philosophical reflection or the language of these other teachings, are invocations of various forms of Kālī, often towards specific delimited ends. These *vidhi*s themselves seem to be attached to an older layer, focused on the goddess Karaṅkiṇī, that is not only kāpālika in orientation but often also takes Bhairava or Mahākāla as its focus. Beneath this is an even older, plausibly pre-tantric tradition, in which the focal point of worship was Rāvaṇa and the Brahmarākṣasas in his court.
 
@@ -126,11 +126,11 @@ Chapters by folio range
 
 30. 122b-125a (Pūjānirṇaya)
 
-	A series of elliptical teachings about the internal and external consort and the rules for abstaining from contact with non-initiates. The secret installation of the Śākta pilgrimage centers in the body is presented. Then Saṃkarṣaṇī is reintroduced as both the devourer of time and the inner workings of Kuṇḍalinī. We are then given the extraction of the seventeen-syllable mantra. The chapter concludes with brief instruction on the worship of the yoginīs and the lamps.
+	A series of elliptical teachings about the internal and external consort and the rules for abstaining from contact with non-initiates. The secret installation of the Śākta pilgrimage centers in the body is presented. Then Saṃkarṣaṇī is reintroduced as both the devourer of time and the inner workings of the kuṇḍaliṇī. We are then given the extraction of the seventeen-syllable mantra. The chapter concludes with brief instruction on the worship of the yoginīs and the lamps.
 
 31. 125a-127a
 
-	The chapter begins with a discussion of how to prepare the offering vessels while perceiving them to be an expression of pure consciousness. The practitioner is then instructed in the procedure for the worship. This involves the recitation of the *pīṭhastotra* and the preparation of the feast for the tantric hero. During this feast, young girls, practitioners, yogīs, and yoginīs are fed. There is discussion of the different results that emerge when worshipping in different types of places. The practitioner is then taught that the real cremation ground is in the heart, the real tree under which one should sit is the Kuṇḍalinī, and the field of the yoginīs is between the eyebrows. A secret oral teaching is then given about expansion (*vikāsa*) and contraction (*saṃkoca*), which incorporates a number of passages about the nature of reality and the mind alongside a number of gnostic teachings in which worship is accomplished through the cultivation of proper understanding and mental states. Abhinavagupta has incorporated a number of these passages into the *Tantrāloka*.
+	The chapter begins with a discussion of how to prepare the offering vessels while perceiving them to be an expression of pure consciousness. The practitioner is then instructed in the procedure for the worship. This involves the recitation of the *pīṭhastotra* and the preparation of the feast for the tantric hero. During this feast, young girls, practitioners, yogīs, and yoginīs are fed. There is discussion of the different results that emerge when worshipping in different types of places. The practitioner is then taught that the real cremation ground is in the heart, the real tree under which one should sit is the Kuṇḍaliṇī, and the field of the yoginīs is between the eyebrows. A secret oral teaching is then given about expansion (*vikāsa*) and contraction (*saṃkoca*), which incorporates a number of passages about the nature of reality and the mind alongside a number of gnostic teachings in which worship is accomplished through the cultivation of proper understanding and mental states. Abhinavagupta has incorporated a number of these passages into the *Tantrāloka*.
 
 32. 127b-130a
 
@@ -186,7 +186,7 @@ Chapters by folio range
 
 45. 146a-146b (Sarvākarṣakālī)
 
-	A Kālī called Bharūḍī, later equated with Kālasaṃkarṣiṇī “because she causes all things to be attracted (*sarvākarṣakarī*)”, is here worshipped using kāpālika-aligned rites. The objective is attracting and controlling celestial maidens.
+	A Kālī called Bharūḍī, later equated with Kālasaṃkarṣaṇī “because she causes all things to be attracted (*sarvākarṣakarī*)”, is here worshipped using kāpālika-aligned rites. The objective is attracting and controlling celestial maidens.
 
 46. 146b-148a (Jīvākarṣikālī)
 
@@ -276,7 +276,7 @@ Chapters by folio range
 
 67. 187a-195b
 
-	A profoundly important chapter for the history of the Trika. It seems to preserve either part of a text in the tradition of the *Triśirobhairava* or a portion of the *Triśirobhairava* itself. It contains important teachings on Kuṇḍalinī, yoga, and *mudrā*, presented from a non-dual theological perspective, that demand further study.
+	A profoundly important chapter for the history of the Trika. It seems to preserve either part of a text in the tradition of the *Triśirobhairava* or a portion of the *Triśirobhairava* itself. It contains important teachings on Kuṇḍaliṇī, yoga, and *mudrā*, presented from a non-dual theological perspective, that demand further study.
 
 68. 195b-198b (Udyānabhairava)
 
@@ -332,7 +332,7 @@ Chapters by folio range
 
 81. 225a-229a (Mahālakṣmīyāga)
 
-	Further teachings are given on the extraction of mantras into which is integrated a theology of the mantra as Bhairava. The ritual involves the installation of a pantheon of goddesses into eight lotuses corresponding to eight pitchers. This ritual is accompanied by the invocation of Kālasaṃkarṣiṇī, who has become identified with Mahālakṣmī.
+	Further teachings are given on the extraction of mantras into which is integrated a theology of the mantra as Bhairava. The ritual involves the installation of a pantheon of goddesses into eight lotuses corresponding to eight pitchers. This ritual is accompanied by the invocation of Kālasaṃkarṣaṇī, who has become identified with Mahālakṣmī.
 
 82. 229a-232a
 
