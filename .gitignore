@@ -63,6 +63,8 @@ settings.local.json
 
 # generated pipeline output
 content/xml_DEV/
+content/xml_IAST/
 
-# validation baseline, recorded locally via `make validate-update-ngram`
+# validation baselines, recorded locally via `make validate-update-ngram`
 reference_ngrams_txt_dev.json
+reference_ngrams_txt_iast.json

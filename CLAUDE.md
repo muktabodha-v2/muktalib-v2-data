@@ -20,13 +20,25 @@ does *live* client-side transliteration for search/display purposes only, via a
 separate JS library — see `muktalib-v2-app/CLAUDE.md`. That does not affect or involve
 this repo's content files.)
 
+Two of the four also serve as **authoring** schemes: a v2 text's canonical source
+lives in either `content/txt_DEV/` (Devanagari) or `content/txt_IAST/` (IAST),
+never both. Sigil markup is identical in either, stage 1 keeps the two apart
+through their own intermediate directories (`xml_DEV/`, `xml_IAST/`) and records
+the choice on the XML root (`<text scheme="...">`), and stage 2 emits that scheme verbatim
+while transliterating the other three from it — so a canonical source is never
+round-tripped through another scheme and back. A stem appearing in both source
+directories is rejected before anything is written (`utils/sources.py`), because
+both would render to the same `content/<scheme>/<stem>.htm`.
+
 ## Promoting a v1 text to the v2 pipeline
 
 Some catalog numbers (e.g. `I00036`–`I00043`, `M00618`) exist only in the legacy,
 per-scheme `content/DEV|HK|IAST|VH/*.htm` strata (independently scraped from v1, not
 derived from one another — see README "V1 (legacy, static)"). Promoting one of these
 into the v2 pipeline (`txt_DEV` → `utils/render_txt_to_xml.py` → `utils/render_xml_to_html.py`,
-see README "Pipeline") happens in stages. This section covers only the **first,
+see README "Pipeline") happens in stages. Promotion seeds `txt_DEV`
+specifically: the legacy stratum's Devanagari is the input, so `txt_IAST` is a
+choice for *new* texts rather than a promotion target. This section covers only the **first,
 mechanical stage**: seeding the two files the pipeline needs as inputs. It does NOT
 by itself produce sigil-marked source or filled-in metadata — see "Full promotion"
 below for what comes after.
@@ -97,7 +109,7 @@ entry additionally requires, per the README's "Adding or Updating Texts" /
    run `utils/render_md_to_html.py` to regenerate the `metadata/<filename>.htm` header
    fragment.
 4. Run `make text_data` (or `utils/render_txt_to_xml.py` + `utils/render_xml_to_html.py`) to
-   regenerate `xml_DEV/` and all four `content/<scheme>/` HTML outputs from the
+   regenerate `content/xml_DEV/` and all four `content/<scheme>/` HTML outputs from the
    sigil-marked source, replacing the old legacy `.htm` files with pipeline output.
 5. Run `make metadata` (or `utils/render_md_to_json.py`) to sync the reviewed markdown back
    into `metadata.json` and validate it.

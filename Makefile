@@ -1,5 +1,5 @@
 .PHONY: metadata text_data seed-txt seed-txt-add-markup seed-metadata \
-        validate validate-next-error \
+        validate validate-scheme validate-next-error \
         validate-next-file-with-errors validate-ngram \
         validate-update-whitelist validate-update-ngram
 
@@ -9,7 +9,13 @@ metadata:
 	python3 utils/render_curators_overviews.py
 	python3 utils/validate_metadata.py
 
-# content/txt_DEV/*.txt → content/xml_DEV/ → content/DEV/ IAST/ HK/ VH/
+# content/txt_DEV/*.txt  → content/xml_DEV/  ┐
+# content/txt_IAST/*.txt → content/xml_IAST/ ┴→ content/DEV/ IAST/ HK/ VH/
+#
+# A text is authored in exactly ONE source scheme; that scheme's output is a
+# verbatim passthrough and the other three are transliterated from it. Both
+# sources render to the same content/<scheme>/<stem>.htm, so a stem appearing
+# in both directories aborts the run (see utils/sources.py).
 text_data:
 	python3 utils/render_txt_to_xml.py
 	python3 utils/render_xml_to_html.py
@@ -33,32 +39,46 @@ seed-txt-add-markup:
 seed-metadata:
 	python3 utils/seed_markdown_from_metadata.py
 
-# Character-level validation of content/txt_DEV/*.txt.
+# Character-level validation of the canonical sources. Each scheme has its own
+# whitelist, so DEV and IAST are validated in separate passes.
 # Also refreshes "Tamil Percent" in metadata.json on every run.
 validate:
-	python3 utils/validate_txt_dev.py
+	python3 utils/validate_txt.py --scheme DEV
+	python3 utils/validate_txt.py --scheme IAST
+
+# Validate one scheme only: make validate-scheme SCHEME=IAST
+validate-scheme:
+	@test -n "$(SCHEME)" || { echo 'Usage: make validate-scheme SCHEME=DEV|IAST'; exit 1; }
+	python3 utils/validate_txt.py --scheme $(SCHEME)
+
+# The targets below work on ONE scheme at a time, since each has its own
+# whitelist and n-gram baseline. They default to DEV; add SCHEME=IAST to
+# work through the IAST sources instead, e.g.
+#   make validate-next-error SCHEME=IAST
 
 # Stop at the very first error, reporting only that one.
 validate-next-error:
-	python3 utils/validate_txt_dev.py --first-error
+	python3 utils/validate_txt.py --first-error --scheme $(or $(SCHEME),DEV)
 
 # Stop at the first failing text, reporting all of its errors.
 validate-next-file-with-errors:
-	python3 utils/validate_txt_dev.py --first-file-with-errors
+	python3 utils/validate_txt.py --first-file-with-errors --scheme $(or $(SCHEME),DEV)
 
-# Additionally check n-grams against reference_ngrams_txt_dev.json (advisory).
+# Additionally check n-grams against the scheme's baseline (advisory).
 validate-ngram:
-	python3 utils/validate_txt_dev.py --ngram
+	python3 utils/validate_txt.py --ngram --scheme $(or $(SCHEME),DEV)
 
-# Rewrite whitelist_txt_dev.json from the characters used by passing texts.
+# Rewrite a scheme's whitelist from the characters used by passing texts.
 # Optional: the whitelist is normally hand-edited. Review the diff afterwards.
+#   make validate-update-whitelist            # DEV (default)
+#   make validate-update-whitelist SCHEME=IAST
 validate-update-whitelist:
-	python3 utils/validate_txt_dev.py --update-whitelist
+	python3 utils/validate_txt.py --update-whitelist --scheme $(or $(SCHEME),DEV)
 
 # Fold current counts into the n-gram baseline (passing texts only).
 # Run only after addressing outstanding findings.
 validate-update-ngram:
-	python3 utils/validate_txt_dev.py --update-ngram
+	python3 utils/validate_txt.py --update-ngram --scheme $(or $(SCHEME),DEV)
 
 # content/IAST/*.htm → content/DEV/ HK/ VH/
 # DO NOT USE: old data has inherent transliteration problems

@@ -4,7 +4,7 @@ I00050
 
 # Uniform title
 
-Aṣṭottaraśatanāmāni
+Aṣṭottaraśatanāmāni
 
 # Manuscript
 

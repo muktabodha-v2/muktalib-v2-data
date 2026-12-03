@@ -11,8 +11,10 @@ This repository's files were initially scraped from the v1 site, but are becomin
 ```text
 muktalib-v2-data/
 ├── content/
-│   ├── txt_DEV/    # Canonical source: Devanagari plain text with markup sigils
-│   ├── xml_DEV/    # Intermediate: structured XML (ephemeral output of utils/render_txt_to_xml.py)
+│   ├── txt_DEV/    # Canonical source (Devanagari), plain text with markup sigils
+│   ├── txt_IAST/   # Canonical source (IAST), same sigils — alternative to txt_DEV
+│   ├── xml_DEV/    # Intermediate XML from txt_DEV/  (ephemeral output of
+│   ├── xml_IAST/   # Intermediate XML from txt_IAST/   utils/render_txt_to_xml.py)
 │   ├── DEV/        # Devanagari HTML fragments   ↑
 │   ├── HK/         # Harvard-Kyoto HTML fragments  | output of utils/render_xml_to_html.py
 │   ├── IAST/       # IAST HTML fragments            |
@@ -29,9 +31,10 @@ muktalib-v2-data/
 V2 texts flow through a two-stage pipeline:
 
 ```
-txt_DEV/*.txt  →  utils/render_txt_to_xml.py  →  xml_DEV/*.xml
-                                                       ↓
-               DEV/ HK/ IAST/ VH/  ←  utils/render_xml_to_html.py
+txt_DEV/*.txt   →  utils/render_txt_to_xml.py  →  xml_DEV/*.xml   ┐
+txt_IAST/*.txt  →  utils/render_txt_to_xml.py  →  xml_IAST/*.xml  ┤
+                                                                  ↓
+                     DEV/ HK/ IAST/ VH/  ←  utils/render_xml_to_html.py
 ```
 
 Run both stages with:
@@ -42,17 +45,40 @@ make text_data
 
 The XML stage tokenizes source text into Sanskrit runs, English spans (`<<...>>` and `<<<...>>>`), and section markers (`<Title>`). The HTML stage transliterates only the Sanskrit runs and section markers, leaving English spans untouched.
 
-### Validating `txt_DEV` sources
+### Choosing a source scheme
 
-`utils/validate_txt_dev.py` checks `content/txt_DEV/*.txt` for illegal characters
-and character combinations.
+A text is authored in **exactly one** scheme — Devanagari in `txt_DEV/` or IAST
+in `txt_IAST/` — and that file is its canonical source. Sigil markup is
+identical in both, and the tokenizer is scheme-agnostic, so the two share one
+code path. Each source keeps its own intermediate directory — `txt_DEV/` →
+`xml_DEV/`, `txt_IAST/` → `xml_IAST/` — and stage 1 additionally records the
+scheme on the XML root (`<text scheme="IAST">`), so a file is self-describing
+even read on its own. Stage 2 reads both directories, passes each text's own
+scheme through **verbatim**, and transliterates the other three from it. The
+canonical text is therefore never round-tripped through another scheme and back.
+
+Because both sources render to the same `content/<scheme>/<stem>.htm`, a stem
+present in *both* source directories would mean one silently overwriting the
+other. This is rejected outright: `make text_data` and `make validate` abort
+before writing anything, naming the offending stems. Delete whichever copy is
+not canonical. See `utils/sources.py`.
+
+### Validating sources
+
+`utils/validate_txt.py` checks the canonical sources for illegal characters
+and character combinations. Each scheme validates against its own whitelist —
+`whitelist_txt_dev.json` and `whitelist_txt_iast.json` — since what is legal in
+one is meaningless in the other, so the two run as separate passes. A scheme
+with no texts yet is not an error.
 
 ```bash
-make validate                          # character whitelist check (errors, exits non-zero)
+make validate                          # both schemes (errors, exits non-zero)
+make validate-scheme SCHEME=IAST       # one scheme only
 make validate-next-error               # ... stopping at the very first error
 make validate-next-file-with-errors    # ... stopping after the first failing text
 make validate-ngram                    # ... plus n-gram check (advisory)
-make validate-update-whitelist         # rewrite the whitelist from passing texts
+make validate-update-whitelist         # rewrite a whitelist from passing texts
+                                       #   (add SCHEME=IAST for the IAST one)
 make validate-update-ngram             # record n-gram counts from passing texts
 ```
 
@@ -89,9 +115,27 @@ entries, since the whitelist encodes what is permitted rather than what the
 corpus happens to contain today. The n-gram baseline
 (`reference_ngrams_txt_dev.json`) is not committed.
 
+### Precomposed diacritics in metadata
+
+`make metadata` fails if metadata or curator's-overview files contain decomposed
+Latin diacritics (e.g. `m` + U+0323 instead of `ṃ` U+1E43). To fix:
+
+```bash
+python3 utils/validate_metadata.py --fix-diacritic-composition
+# then review the diff, re-run make metadata
+```
+
+It also fails on non-ASCII filenames (e.g. an en dash) under `metadata/`,
+`curators_overviews/` and `content/`; rename those by hand.
+
 ### Future direction
 
 Because the pipeline can now distinguish Sanskrit from non-Sanskrit content, it is in principle no longer necessary to pre-render four static copies of each text. The long-term goal is to store texts in a single scheme and generate per-scheme ZIP bundles at server startup (then serve from cache), eliminating the four-directory layout entirely. V1 texts will gradually be updated to participate in this flow, as well.
+
+Note that this concerns *output* storage and is a separate axis from the two
+*input* schemes above: accepting both `txt_DEV` and `txt_IAST` as authoring
+sources does not multiply the rendered output, since each text still has exactly
+one canonical source and stage 2 already emits the authoring scheme verbatim.
 
 ## Data Components
 
@@ -108,7 +152,7 @@ Central metadata for all texts. Keys are catalog numbers (e.g. `M00001`); values
 
 Two strata:
 
-**V2 (structured, pipeline):** Canonical source in `txt_DEV/`. Run `make text_data` to regenerate all four HTML scheme directories. All new texts should be added here, and they must be prepared according to the transcription policy assumed by pipeline.
+**V2 (structured, pipeline):** Canonical source in `txt_DEV/` (Devanagari) or `txt_IAST/` (IAST) — one or the other, never both. Run `make text_data` to regenerate all four HTML scheme directories. All new texts should be added here, and they must be prepared according to the transcription policy assumed by pipeline.
 
 **V1 (legacy, static):** `DEV/`, `HK/`, `IAST/`, `VH/` were each independently scraped from v1 and are not derived from one another. Not actively maintained due to inherent transliteration inconsistencies in the source data. Therefore, if needed, edit `.htm` files in each scheme directory directly; changes do not propagate between schemes.
 
@@ -144,9 +188,28 @@ ln -s /path/to/muktalib-v2-data /path/to/muktalib-v2-app/static/data/text_data
 ## Adding or Updating Texts
 
 **New text (pipeline):**
-1. Add a `.txt` file to `content/txt_DEV/` (filename in IAST, content in Devanagari with sigil markup).
+1. Add a `.txt` file to `content/txt_DEV/` (content in Devanagari) **or**
+   `content/txt_IAST/` (content in IAST), with sigil markup either way. The
+   filename is always in IAST. Pick one directory — a stem in both is rejected.
 2. Run `make text_data` to regenerate XML and all four scheme HTML directories.
 3. Add the entry to `metadata.json` and add the corresponding header to `metadata/`.
 4. Bump `VERSION`.
 
 **Old-stratum edit:** Edit the `.htm` directly in each of the four scheme directories.
+
+**Holding a text back:** Keep its metadata in `metadata/markdown/hide/` instead of
+`metadata/markdown/`. `make metadata` only reads the top-level `*.md` files, so a
+text in `hide/` gets no `metadata.json` record and no `metadata/*.htm` header, and
+the app does not know it exists. To release it, move the `.md` up into
+`metadata/markdown/` and run `make metadata`.
+
+`curators_overviews/markdown/hide/` duplicates this structure for curator's
+overviews: a held-back text's overview lives there, and is likewise skipped by
+`make metadata` until moved up into `curators_overviews/markdown/`. Hide and
+release the two files together — `make metadata` fails on an overview whose
+metadata is still hidden.
+
+`content/txt_DEV/hide/` and `content/txt_IAST/hide/` do the same for a text's
+source: `make text_data` and `make validate` only read the top-level `*.txt`
+files. Intermediate XML left over from before a source was hidden is skipped
+too, so no `content/<scheme>/*.htm` is rendered for it.

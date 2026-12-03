@@ -4,7 +4,7 @@ I00051
 
 # Uniform title
 
-Kuṇḍasaṃskāravidhi
+Kuṇḍasaṃskāravidhi
 
 # Manuscript
 

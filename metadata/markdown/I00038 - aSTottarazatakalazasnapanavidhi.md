@@ -4,7 +4,7 @@ I00038
 
 # Uniform title
 
-Aṣṭottaraśatakalaśasnāpanavidhi
+Aṣṭottaraśatakalaśasnāpanavidhi
 
 # Manuscript
 

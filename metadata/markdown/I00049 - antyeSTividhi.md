@@ -4,7 +4,7 @@ I00049
 
 # Uniform title
 
-Antyeṣṭividhi
+Antyeṣṭividhi
 
 # Manuscript
 

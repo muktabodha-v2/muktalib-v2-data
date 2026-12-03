@@ -1,0 +1,412 @@
+{
+    "description": "Character inventory accepted by utils/validate_txt.py for IAST sources (content/txt_IAST/). Anything outside this set is reported as an illegal character; the Tamil block is handled separately, per text, via metadata.json. Derived from whitelist_txt_dev.json by transliterating each permitted Devanagari character to IAST, so the two files permit the same corpus. Hand-edit to accept or reject a character, or regenerate with `make validate-update-whitelist SCHEME=IAST`.",
+    "iast": [
+        {
+            "char": "a",
+            "cp": "U+0061",
+            "name": "LATIN SMALL LETTER A"
+        },
+        {
+            "char": "b",
+            "cp": "U+0062",
+            "name": "LATIN SMALL LETTER B"
+        },
+        {
+            "char": "c",
+            "cp": "U+0063",
+            "name": "LATIN SMALL LETTER C"
+        },
+        {
+            "char": "d",
+            "cp": "U+0064",
+            "name": "LATIN SMALL LETTER D"
+        },
+        {
+            "char": "e",
+            "cp": "U+0065",
+            "name": "LATIN SMALL LETTER E"
+        },
+        {
+            "char": "g",
+            "cp": "U+0067",
+            "name": "LATIN SMALL LETTER G"
+        },
+        {
+            "char": "h",
+            "cp": "U+0068",
+            "name": "LATIN SMALL LETTER H"
+        },
+        {
+            "char": "i",
+            "cp": "U+0069",
+            "name": "LATIN SMALL LETTER I"
+        },
+        {
+            "char": "j",
+            "cp": "U+006A",
+            "name": "LATIN SMALL LETTER J"
+        },
+        {
+            "char": "k",
+            "cp": "U+006B",
+            "name": "LATIN SMALL LETTER K"
+        },
+        {
+            "char": "l",
+            "cp": "U+006C",
+            "name": "LATIN SMALL LETTER L"
+        },
+        {
+            "char": "m",
+            "cp": "U+006D",
+            "name": "LATIN SMALL LETTER M"
+        },
+        {
+            "char": "n",
+            "cp": "U+006E",
+            "name": "LATIN SMALL LETTER N"
+        },
+        {
+            "char": "o",
+            "cp": "U+006F",
+            "name": "LATIN SMALL LETTER O"
+        },
+        {
+            "char": "p",
+            "cp": "U+0070",
+            "name": "LATIN SMALL LETTER P"
+        },
+        {
+            "char": "r",
+            "cp": "U+0072",
+            "name": "LATIN SMALL LETTER R"
+        },
+        {
+            "char": "s",
+            "cp": "U+0073",
+            "name": "LATIN SMALL LETTER S"
+        },
+        {
+            "char": "t",
+            "cp": "U+0074",
+            "name": "LATIN SMALL LETTER T"
+        },
+        {
+            "char": "u",
+            "cp": "U+0075",
+            "name": "LATIN SMALL LETTER U"
+        },
+        {
+            "char": "v",
+            "cp": "U+0076",
+            "name": "LATIN SMALL LETTER V"
+        },
+        {
+            "char": "y",
+            "cp": "U+0079",
+            "name": "LATIN SMALL LETTER Y"
+        },
+        {
+            "char": "ñ",
+            "cp": "U+00F1",
+            "name": "LATIN SMALL LETTER N WITH TILDE"
+        },
+        {
+            "char": "ā",
+            "cp": "U+0101",
+            "name": "LATIN SMALL LETTER A WITH MACRON"
+        },
+        {
+            "char": "ī",
+            "cp": "U+012B",
+            "name": "LATIN SMALL LETTER I WITH MACRON"
+        },
+        {
+            "char": "ś",
+            "cp": "U+015B",
+            "name": "LATIN SMALL LETTER S WITH ACUTE"
+        },
+        {
+            "char": "ū",
+            "cp": "U+016B",
+            "name": "LATIN SMALL LETTER U WITH MACRON"
+        },
+        {
+            "char": "̃",
+            "cp": "U+0303",
+            "name": "COMBINING TILDE"
+        },
+        {
+            "char": "ḍ",
+            "cp": "U+1E0D",
+            "name": "LATIN SMALL LETTER D WITH DOT BELOW"
+        },
+        {
+            "char": "ḥ",
+            "cp": "U+1E25",
+            "name": "LATIN SMALL LETTER H WITH DOT BELOW"
+        },
+        {
+            "char": "ḷ",
+            "cp": "U+1E37",
+            "name": "LATIN SMALL LETTER L WITH DOT BELOW"
+        },
+        {
+            "char": "ḹ",
+            "cp": "U+1E39",
+            "name": "LATIN SMALL LETTER L WITH DOT BELOW AND MACRON"
+        },
+        {
+            "char": "ḻ",
+            "cp": "U+1E3B",
+            "name": "LATIN SMALL LETTER L WITH LINE BELOW"
+        },
+        {
+            "char": "ṁ",
+            "cp": "U+1E41",
+            "name": "LATIN SMALL LETTER M WITH DOT ABOVE"
+        },
+        {
+            "char": "ṃ",
+            "cp": "U+1E43",
+            "name": "LATIN SMALL LETTER M WITH DOT BELOW"
+        },
+        {
+            "char": "ṅ",
+            "cp": "U+1E45",
+            "name": "LATIN SMALL LETTER N WITH DOT ABOVE"
+        },
+        {
+            "char": "ṇ",
+            "cp": "U+1E47",
+            "name": "LATIN SMALL LETTER N WITH DOT BELOW"
+        },
+        {
+            "char": "ṛ",
+            "cp": "U+1E5B",
+            "name": "LATIN SMALL LETTER R WITH DOT BELOW"
+        },
+        {
+            "char": "ṝ",
+            "cp": "U+1E5D",
+            "name": "LATIN SMALL LETTER R WITH DOT BELOW AND MACRON"
+        },
+        {
+            "char": "ṣ",
+            "cp": "U+1E63",
+            "name": "LATIN SMALL LETTER S WITH DOT BELOW"
+        },
+        {
+            "char": "ṭ",
+            "cp": "U+1E6D",
+            "name": "LATIN SMALL LETTER T WITH DOT BELOW"
+        }
+    ],
+    "common": [
+        {
+            "char": "\t",
+            "cp": "U+0009",
+            "name": "TAB"
+        },
+        {
+            "char": "\n",
+            "cp": "U+000A",
+            "name": "LINE FEED"
+        },
+        {
+            "char": " ",
+            "cp": "U+0020",
+            "name": "SPACE"
+        },
+        {
+            "char": "!",
+            "cp": "U+0021",
+            "name": "EXCLAMATION MARK"
+        },
+        {
+            "char": "\"",
+            "cp": "U+0022",
+            "name": "QUOTATION MARK"
+        },
+        {
+            "char": "'",
+            "cp": "U+0027",
+            "name": "APOSTROPHE"
+        },
+        {
+            "char": "(",
+            "cp": "U+0028",
+            "name": "LEFT PARENTHESIS"
+        },
+        {
+            "char": ")",
+            "cp": "U+0029",
+            "name": "RIGHT PARENTHESIS"
+        },
+        {
+            "char": "*",
+            "cp": "U+002A",
+            "name": "ASTERISK"
+        },
+        {
+            "char": "+",
+            "cp": "U+002B",
+            "name": "PLUS SIGN"
+        },
+        {
+            "char": ",",
+            "cp": "U+002C",
+            "name": "COMMA"
+        },
+        {
+            "char": "-",
+            "cp": "U+002D",
+            "name": "HYPHEN-MINUS"
+        },
+        {
+            "char": ".",
+            "cp": "U+002E",
+            "name": "FULL STOP"
+        },
+        {
+            "char": "/",
+            "cp": "U+002F",
+            "name": "SOLIDUS"
+        },
+        {
+            "char": "0",
+            "cp": "U+0030",
+            "name": "DIGIT ZERO"
+        },
+        {
+            "char": "1",
+            "cp": "U+0031",
+            "name": "DIGIT ONE"
+        },
+        {
+            "char": "2",
+            "cp": "U+0032",
+            "name": "DIGIT TWO"
+        },
+        {
+            "char": "3",
+            "cp": "U+0033",
+            "name": "DIGIT THREE"
+        },
+        {
+            "char": "4",
+            "cp": "U+0034",
+            "name": "DIGIT FOUR"
+        },
+        {
+            "char": "5",
+            "cp": "U+0035",
+            "name": "DIGIT FIVE"
+        },
+        {
+            "char": "6",
+            "cp": "U+0036",
+            "name": "DIGIT SIX"
+        },
+        {
+            "char": "7",
+            "cp": "U+0037",
+            "name": "DIGIT SEVEN"
+        },
+        {
+            "char": "8",
+            "cp": "U+0038",
+            "name": "DIGIT EIGHT"
+        },
+        {
+            "char": "9",
+            "cp": "U+0039",
+            "name": "DIGIT NINE"
+        },
+        {
+            "char": ":",
+            "cp": "U+003A",
+            "name": "COLON"
+        },
+        {
+            "char": ";",
+            "cp": "U+003B",
+            "name": "SEMICOLON"
+        },
+        {
+            "char": "=",
+            "cp": "U+003D",
+            "name": "EQUALS SIGN"
+        },
+        {
+            "char": "?",
+            "cp": "U+003F",
+            "name": "QUESTION MARK"
+        },
+        {
+            "char": "[",
+            "cp": "U+005B",
+            "name": "LEFT SQUARE BRACKET"
+        },
+        {
+            "char": "]",
+            "cp": "U+005D",
+            "name": "RIGHT SQUARE BRACKET"
+        },
+        {
+            "char": "{",
+            "cp": "U+007B",
+            "name": "LEFT CURLY BRACKET"
+        },
+        {
+            "char": "|",
+            "cp": "U+007C",
+            "name": "VERTICAL LINE"
+        },
+        {
+            "char": "}",
+            "cp": "U+007D",
+            "name": "RIGHT CURLY BRACKET"
+        },
+        {
+            "char": "×",
+            "cp": "U+00D7",
+            "name": "MULTIPLICATION SIGN"
+        },
+        {
+            "char": "–",
+            "cp": "U+2013",
+            "name": "EN DASH"
+        },
+        {
+            "char": "—",
+            "cp": "U+2014",
+            "name": "EM DASH"
+        },
+        {
+            "char": "‘",
+            "cp": "U+2018",
+            "name": "LEFT SINGLE QUOTATION MARK"
+        },
+        {
+            "char": "’",
+            "cp": "U+2019",
+            "name": "RIGHT SINGLE QUOTATION MARK"
+        },
+        {
+            "char": "“",
+            "cp": "U+201C",
+            "name": "LEFT DOUBLE QUOTATION MARK"
+        },
+        {
+            "char": "”",
+            "cp": "U+201D",
+            "name": "RIGHT DOUBLE QUOTATION MARK"
+        },
+        {
+            "char": "…",
+            "cp": "U+2026",
+            "name": "HORIZONTAL ELLIPSIS"
+        }
+    ]
+}
