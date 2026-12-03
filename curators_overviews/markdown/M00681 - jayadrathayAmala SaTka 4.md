@@ -4,7 +4,7 @@ From a historical perspective, the Rāviṇī tradition seems to be a highly com
 
 Other portions of the text seem to be incorporating a range of pre-tantric material on subjects such as magic, the taming of nāgas, and other such mundane ends.
 
-The Ṣaṭka has also incorporated substantial teachings from the *Mādhvakaula* and *Mahālakṣmīmata* and from unnamed Trika tantras within which Kālī worship has been integrated. These sections abound with eerie parallels to the vocabulary and doctrinal positions that have typically been seen as originating within the tradition of the non-dual Śaivism of Kashmir. In the case of the *Mādhvakaula*, it is unambiguous that what we have preserved here is in fact one of the key scriptural sources that lies behind Abhinavagupta’s conception of the Kulaprakriyā. When it comes to our other sources, the direction of influence—were the *Spandakārikā* and *Śivasūtra*s responses to these tantras, or are the tantras responding to them?—is much less clear. Depending on the answer, the whole history of how we think about non-dual Śaiva tantra, especially as an explicitly Kashmirian phenomenon, could well be fundamentally transformed.
+The Ṣaṭka has also incorporated substantial teachings from the *Mādhavakaula* and *Mahālakṣmīmata* and from unnamed Trika tantras within which Kālī worship has been integrated. These sections abound with eerie parallels to the vocabulary and doctrinal positions that have typically been seen as originating within the tradition of the non-dual Śaivism of Kashmir. In the case of the *Mādhavakaula*, it is unambiguous that what we have preserved here is in fact one of the key scriptural sources that lies behind Abhinavagupta’s conception of the Kulaprakriyā. When it comes to our other sources, the direction of influence—were the *Spandakārikā* and *Śivasūtra*s responses to these tantras, or are the tantras responding to them?—is much less clear. Depending on the answer, the whole history of how we think about non-dual Śaiva tantra, especially as an explicitly Kashmirian phenomenon, could well be fundamentally transformed.
 
 Chapters by folio range
 
@@ -102,11 +102,11 @@ Chapters by folio range
 
 	A very short teaching about Kālī as Amareśvarī, her fifteen-syllable mantra and its extraction. This practice enables the practitioner to cheat death or to become the goddess and live for a hundred years.
 
-### *Kālīkula Mādhvakula paddhati*
+### *Kālīkula Mādhavakaula paddhati*
 
 25. 102a-112a
 
-	Running from chapters 25-33, this subsection seems to mark the beginning of the theologically sophisticated and very carefully constructed Kaula teaching that was known to Abhinavagupta under the name of the *Mādhvakaula*. This is the main source from which he derives chapter 29 of the *Tantrāloka*. Both the pantheon and the practices it teaches seem to be related to the portions of the *Mahālakṣmīmata* incorporated into chapters 79-82 of the present Ṣaṭka. After an extended teaching about the real nature of the goddess, the mantra extraction is given. Then, we are given the basic ritual, which is complemented by extensive non-dual meditation and subtle-body practices, followed by fire rituals and some magical practices. This chapter is itself subdivided into seven internal divisions, each of which is associated with its own otherwise obscure goddess. The final division discusses at some length the virtue of fearlessness, the nature of the mind of the non-dual tantric practitioner, and the necessity of companions and assistance.
+	Running from chapters 25-33, this subsection seems to mark the beginning of the theologically sophisticated and very carefully constructed Kaula teaching that was known to Abhinavagupta under the name of the *Mādhavakaula*. This is the main source from which he derives chapter 29 of the *Tantrāloka*. Both the pantheon and the practices it teaches seem to be related to the portions of the *Mahālakṣmīmata* incorporated into chapters 79-82 of the present Ṣaṭka. After an extended teaching about the real nature of the goddess, the mantra extraction is given. Then, we are given the basic ritual, which is complemented by extensive non-dual meditation and subtle-body practices, followed by fire rituals and some magical practices. This chapter is itself subdivided into seven internal divisions, each of which is associated with its own otherwise obscure goddess. The final division discusses at some length the virtue of fearlessness, the nature of the mind of the non-dual tantric practitioner, and the necessity of companions and assistance.
 
 26. 112a-113a
 
@@ -180,7 +180,7 @@ Chapters by folio range
 
 	Associated with the Rāviṇī tradition, here Kālī is venerated to ensure success in battle on behalf of a king. The Aghoravidyā is used to bless the weapons.
 
-44. 144a-145b
+44. 144b-145b
 
 	A short teaching on Melāpakakālī. It presents the secret communion with the yoginīs, which is conducted alongside one’s consort with both partners consuming transgressive substances and then entering into union.
 
@@ -192,7 +192,7 @@ Chapters by folio range
 
 	A Karaṅkiṇī-related tradition involving the veneration of Jīvākarṣikālī, who has the power to extract life from all manner of living beings. These are mostly magical acts involving the making of images, and these materials are likely pre-tantric.
 
-47. 147b-149a (Melāpakālyavidhi)
+47. 148a-149b (Melāpakālyavidhi)
 
 	This chapter, which shares its colophon with chapter 43, seems to teach two traditions with very different goddesses. In the first set of practices, Ekavīrā, who is crystalline and rides Garuḍa, is worshipped with the aim of destroying poison. In the second, a goddess with a bird-like appearance who has the head of a kite is invoked with the aim of summoning hosts of yoginīs who arrive in the form of birds. The yogī is then able to fly off with them and sport as he pleases.
 
@@ -228,7 +228,7 @@ Chapters by folio range
 
 	An extremely important chapter in terms of the prehistory of Śrīvidyā, taken from the *Sammohana* tradition. Vāgeśvarī Kālī’s mantra incorporates the *vāgbhava*, there is extensive imagery equating her with the power of language and with the middle channel in the human body, and her *yantra* resembles Śrīvidyā’s. So does the practice endowing the yogī with the capacity to produce awe and desire in those who see him.
 
-56. 157b-159a
+56. 159a-159b
 
 	Caṇḍaroṣaṇī is a form of Kālī who rides on Narasiṃha and is part of the Karaṅkiṇī tradition. The text briefly alludes to her forty-syllable *vidyā*, presents an elaborate visualization, and tells us that worshipping her protects one against ghosts, vetālas, and yakṣas, while also curing epilepsy.
 
@@ -310,7 +310,7 @@ Chapters by folio range
 
 	The procedures for copying a tantra, which is an elaborate, highly ritualized process. The scribe is only to record at most fifty verses at a time. He is exceptionally well rewarded for his efforts. While the copying is going on, there is an elaborate celebration at the completion of every six chapters. When the book is complete, it is treated like a *mūrti*. After an extensive pantheon worship involving special deities, the tantra is paraded through the streets on a palanquin accompanied by music, female attendants, ornamented bulls, and dancing ascetics bearing tridents. Special Bhairava songs are sung, and the *tāṇḍava* is danced. The scribes are honored with gifts of cows, land, jewels, and gold, and everyone assembled is fed. The value of owning and worshipping the book is then discussed, and we are told that everyone involved in its production has obtained their final birth.
 
-76. 210b-213b
+76. 211a-213b
 
 	A chapter on the proper methods for the recitation of the tantra. There is a substantial discussion of different approaches to the oral commentary including the central roles played by the isolation of individual sūtras and by logical argumentation and rhetoric. The chapter concludes with a discussion of three different categories of flawed students, including the one called the pigeon, who is always speaking and therefore hears none of what the guru has to say.
 
