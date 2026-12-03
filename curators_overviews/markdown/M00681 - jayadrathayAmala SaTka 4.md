@@ -288,7 +288,7 @@ Chapters by folio range
 
 70. 200b-201a (Sālambakramavidhi)
 
-	Chapters 70-72 (chapters 46-48 in the *Kālīkula Mādhavakaula paddhati*'s own numbering, which restarts with chapter 25 above) form a single teaching, divided by chapter-internal colophons. It is on the topic of *Kramajñāna*, which is said to have three divisions: the *sālamba*, the *nirālamba*, and an internal form of knowledge that transcends both. In this teaching, which is derived from a Trika tradition into which the Kālīkrama has begun to be integrated, the domain with support is labeled Śākta. It is said to be the source of the expansion of consciousness that is surrounded by pulsating rays. These rays are then identified with a pantheon of specific, mostly animal-headed goddesses who are to be venerated.
+	Chapters 69-71 form a single teaching, divided by chapter-internal colophons. It is on the topic of *Kramajñāna*, which is said to have three divisions: the *sālamba*, the *nirālamba*, and an internal form of knowledge that transcends both. In this teaching, which is derived from a Trika tradition into which the Kālīkrama has begun to be integrated, the domain with support is labeled Śākta. It is said to be the source of the expansion of consciousness that is surrounded by pulsating rays. These rays are then identified with a pantheon of specific, mostly animal-headed goddesses who are to be venerated.
 
 71. 201a-202a (Nirālambakramapūjāvidhi)
 
