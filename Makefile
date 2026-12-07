@@ -3,7 +3,14 @@
         validate-next-file-with-errors validate-ngram \
         validate-update-whitelist validate-update-ngram
 
+# Add REDO_FILESIZES=1 to first rewrite file_size in every metadata .md file
+# (hide/ included) to match its source txt on disk:
+#   make metadata REDO_FILESIZES=1
+# Without it, a file_size that doesn't match the txt fails validation.
 metadata:
+ifeq ($(REDO_FILESIZES),1)
+	python3 utils/redo_file_sizes.py
+endif
 	python3 utils/render_md_to_json.py
 	python3 utils/render_md_to_html.py
 	python3 utils/render_curators_overviews.py

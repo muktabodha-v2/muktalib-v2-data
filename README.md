@@ -128,6 +128,21 @@ python3 utils/validate_metadata.py --fix-diacritic-composition
 It also fails on non-ASCII filenames (e.g. an en dash) under `metadata/`,
 `curators_overviews/` and `content/`; rename those by hand.
 
+### File sizes in metadata
+
+`make metadata` also fails if a metadata `.md` file's `file_size` doesn't match
+its source txt on disk (`content/txt_DEV/` or `content/txt_IAST/`): bytes / 1000,
+rounded half up to one decimal place. Held-back texts in `metadata/markdown/hide/`
+are checked too (against a txt in either source directory or its `hide/`); one
+with no txt yet is skipped. To rewrite every value from the txt on disk, adding
+the field where it's missing, then carry on with the usual regeneration:
+
+```bash
+make metadata REDO_FILESIZES=1
+```
+
+`python3 utils/redo_file_sizes.py --dry-run` lists what that would change.
+
 ### Future direction
 
 Because the pipeline can now distinguish Sanskrit from non-Sanskrit content, it is in principle no longer necessary to pre-render four static copies of each text. The long-term goal is to store texts in a single scheme and generate per-scheme ZIP bundles at server startup (then serve from cache), eliminating the four-directory layout entirely. V1 texts will gradually be updated to participate in this flow, as well.
