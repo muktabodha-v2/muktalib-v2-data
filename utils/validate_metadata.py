@@ -7,6 +7,7 @@ Validation functions for the metadata pipeline.
 - validate(root): called after render_md_to_json.py writes metadata.json
 - validate_ascii_filenames(root, metadata): called by validate(); rejects non-ASCII filenames
 - validate_precomposed(root): called by validate(); rejects decomposed Latin diacritics
+- validate_file_sizes(root): called by validate(); rejects a file_size that doesn't match the txt on disk
 - fix_precomposed(root): run via --fix-diacritic-composition; rewrites those diacritics as precomposed
 """
 import argparse
@@ -14,7 +15,11 @@ import json
 import re
 import sys
 import unicodedata
+from decimal import Decimal, InvalidOperation
 from pathlib import Path
+
+from sources import SOURCE_DIRS
+from utils import parse_markdown_fields_as_dict
 
 # Files whose Latin text must use precomposed diacritics (ṃ as U+1E43, not
 # m + U+0323): the metadata pipeline's sources and everything it generates.
@@ -129,6 +134,113 @@ def validate_ascii_filenames(root: Path, metadata: dict) -> list:
     return errors
 
 
+# --- file_size ------------------------------------------------------------
+#
+# "file_size" in a metadata .md is the size of the text's canonical source txt
+# (content/txt_DEV/<stem>.txt or content/txt_IAST/<stem>.txt), in decimal KB
+# (1000 bytes, as macOS Finder reports it), with one decimal place, as the
+# existing values and seed_markdown_from_tsv.py already write it.
+#
+# validate_file_sizes() checks every .md against its txt, and
+# redo_file_sizes.py rewrites the values; both use expected_file_size() so the
+# check and the fix always agree. Held-back texts (metadata/markdown/hide/)
+# are checked too, so their values are already right when they are released.
+
+FILE_SIZE_FIELD = "file_size"
+REDO_HINT = "make metadata REDO_FILESIZES=1"
+
+
+def metadata_md_files(root: Path) -> list:
+    """
+    Every metadata .md file whose file_size is checked: the top-level ones
+    that make metadata reads, then the held-back ones in hide/.
+    Returns (path, hidden) pairs.
+    """
+    md_dir = root / "metadata" / "markdown"
+    return ([(p, False) for p in sorted(md_dir.glob("*.md"))]
+            + [(p, True) for p in sorted((md_dir / "hide").glob("*.md"))])
+
+
+def source_txts_for(root: Path, stem: str) -> list:
+    """
+    The canonical source txt(s) for a text: <stem>.txt in content/txt_DEV/ or
+    content/txt_IAST/, or in the hide/ subfolder of either. Normally exactly
+    one exists; none means the text has no source yet, and more than one is
+    an error (the caller reports it).
+    """
+    found = []
+    for dirname in SOURCE_DIRS.values():
+        base = root / "content" / dirname
+        for folder in (base, base / "hide"):
+            path = folder / f"{stem}.txt"
+            if path.is_file():
+                found.append(path)
+    return found
+
+
+def format_tenths(tenths: int) -> str:
+    """Write a whole number of tenths of a KB as e.g. "92.4" (no float rounding)."""
+    return f"{tenths // 10}.{tenths % 10}"
+
+
+def expected_file_size(txt: Path):
+    """
+    What file_size should say for this source txt.
+
+    Its size in bytes divided by 1000 (decimal KB), rounded half up to one
+    decimal place. Returns (value_string, tenths_of_kb, size_in_bytes).
+    Also used by redo_file_sizes.py, so the check and the fix always agree.
+    """
+    size = txt.stat().st_size
+    tenths = int(size / 100 + 0.5)
+    return format_tenths(tenths), tenths, size
+
+
+def validate_file_sizes(root: Path) -> list:
+    """
+    Errors for every metadata .md whose file_size doesn't match its source txt
+    on disk, including held-back texts in hide/. A held-back text with no txt
+    yet is skipped (there is nothing to measure); a released one is an error.
+    Each error gives the expected value; `make metadata REDO_FILESIZES=1`
+    writes it into the .md files.
+    """
+    errors = []
+    for md, hidden in metadata_md_files(root):
+        rel_md = md.relative_to(root)
+        txts = source_txts_for(root, md.stem)
+        if len(txts) > 1:
+            listed = ", ".join(str(t.relative_to(root)) for t in txts)
+            errors.append(f"  {rel_md}: more than one source txt ({listed}), "
+                          f"so file_size can't be checked")
+            continue
+        if not txts:
+            if not hidden:
+                errors.append(f"  {rel_md}: no source txt in content/txt_DEV/ or "
+                              f"content/txt_IAST/, so file_size can't be checked")
+            continue
+
+        txt = txts[0]
+        expected, tenths, size = expected_file_size(txt)
+        where = f"the txt on disk ({txt.relative_to(root)}) is {expected} KB ({size:,} bytes)"
+        record = parse_markdown_fields_as_dict(md.read_text(encoding="utf-8"))
+        if FILE_SIZE_FIELD not in record:
+            errors.append(f"  {rel_md}: no {FILE_SIZE_FIELD} but {where}; "
+                          f"add it (or run {REDO_HINT})")
+            continue
+
+        raw = record[FILE_SIZE_FIELD]
+        try:
+            actual_tenths = Decimal(str(raw).strip()) * 10
+        except InvalidOperation:
+            errors.append(f"  {rel_md}: {FILE_SIZE_FIELD} is {raw!r}, not a number, "
+                          f"but {where}; update it to {expected} (or run {REDO_HINT})")
+            continue
+        if actual_tenths != tenths:
+            errors.append(f"  {rel_md}: {FILE_SIZE_FIELD} says {raw} but {where}; "
+                          f"update it to {expected} (or run {REDO_HINT})")
+    return errors
+
+
 def validate(root: Path) -> bool:
     metadata = json.loads((root / "metadata.json").read_text(encoding="utf-8"))
     tradition_keys = set(json.loads((root / "descriptions" / "tradition_descriptions.json").read_text(encoding="utf-8")).keys())
@@ -149,6 +261,9 @@ def validate(root: Path) -> bool:
     decomposed = validate_precomposed(root)
     errors.extend(decomposed)
 
+    file_sizes = validate_file_sizes(root)
+    errors.extend(file_sizes)
+
     if errors:
         print(f"ERROR: {len(errors)} metadata validation failure(s):")
         for e in errors:
@@ -157,10 +272,14 @@ def validate(root: Path) -> bool:
             print(f"\nTo fix the {len(decomposed)} decomposed diacritic(s), run:\n"
                   f"  python3 utils/validate_metadata.py --fix-diacritic-composition\n"
                   f"then review the diff and re-run `make metadata`.")
+        if file_sizes:
+            print(f"\nTo rewrite the {len(file_sizes)} file_size value(s) from the txt on disk, run:\n"
+                  f"  {REDO_HINT}")
         return False
 
     print(f"Metadata valid: all Traditions and Genre values match description keys; "
-          f"all filenames are ASCII; all diacritics are precomposed.")
+          f"all filenames are ASCII; all diacritics are precomposed; "
+          f"all file_size values match the txt on disk.")
     return True
 
 
