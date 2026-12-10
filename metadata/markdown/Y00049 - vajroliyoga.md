@@ -20,7 +20,7 @@ manuscript
 
 # Notes
 
-From the Haṭha Yoga Project, input by HYP team.
+From the Haṭha Yoga Project, original input by HYP team.
 
 # Traditions
 

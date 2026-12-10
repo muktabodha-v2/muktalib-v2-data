@@ -4,7 +4,7 @@ Y00051
 
 # Uniform title
 
-Vimānārcanākalpa 96
+Vimānārcanākalpa paṭala<s on> yoga
 
 # Edition
 
@@ -22,7 +22,13 @@ printed edition
 
 From the Haṭha Yoga Project, original input by Ramya Rajagopal.
 
-Contains chapter 96 of the Vimānārcanākalpa, on yoga.
+Contains paṭalas 96–100 of the Vimānārcanākalpa, on yoga:
+
+- 96 Yamaniyamāsanaprāṇāyāmavidhi
+- 97 Pratyāhāravidhi
+- 98 Dhāraṇāvidhi
+- 99 Dhyānabhedavidhi
+- 100 Samādhibheda
 
 # Traditions
 
