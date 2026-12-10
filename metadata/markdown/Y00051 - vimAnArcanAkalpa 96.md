@@ -22,13 +22,7 @@ printed edition
 
 From the Haṭha Yoga Project, original input by Ramya Rajagopal.
 
-Contains paṭalas 96–100 of the Vimānārcanākalpa, on yoga:
-
-- 96 Yamaniyamāsanaprāṇāyāmavidhi
-- 97 Pratyāhāravidhi
-- 98 Dhāraṇāvidhi
-- 99 Dhyānabhedavidhi
-- 100 Samādhibheda
+Contains paṭalas 96–100 of the Vimānārcanākalpa, on yoga: 96 Yamaniyamāsanaprāṇāyāmavidhi, 97 Pratyāhāravidhi, 98 Dhāraṇāvidhi, 99 Dhyānabhedavidhi, 100 Samādhibheda.
 
 # Traditions
 
