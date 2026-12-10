@@ -12,7 +12,7 @@ Rājaśekharasūri
 
 # Edition
 
-Kāmeśvaranātha Miśraḥ (Ed.), Varanasi: Caukhambā Saṃskṛta Sīrīja Āphisa, 1979, pp. 71–83.
+Kāmeśvaranātha Miśraḥ (Ed.), "Ṣaḍdarśanasamuccaya". Varanasi: Caukhambā Saṃskṛta Sīrīja Āphisa, 1979, pp. 71–83.
 
 # type
 

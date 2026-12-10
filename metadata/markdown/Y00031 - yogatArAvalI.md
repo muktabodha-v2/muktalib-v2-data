@@ -8,7 +8,7 @@ Yogatārāvalī
 
 # Edition
 
-Original e-text edition unknown. Switched to HYP working edition.
+Haṭha Yoga Project working edition. The printed edition behind the original e-text is unknown.
 
 # type
 
