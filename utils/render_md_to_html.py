@@ -17,6 +17,12 @@ def render_markdown_value(value_text):
     if not value_text:
         return ""
 
+    # Angle brackets in metadata mark untransliterated English (e.g. "paṭala<s on> yoga"),
+    # never HTML, so escape them before markdown sees them; otherwise the browser reads
+    # "<s on>" as a strikethrough tag. Only < and > are escaped (not &), so existing
+    # entities like &rsquo; still pass through.
+    value_text = value_text.replace('<', '&lt;').replace('>', '&gt;')
+
     # We avoid BeautifulSoup here because it decodes HTML entities like &rsquo;
     # markdown.markdown preserves them.
     raw_html = markdown.markdown(value_text)
