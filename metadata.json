@@ -14817,7 +14817,7 @@
         "Edition": "Olle Qvarnström (Ed.), \"A Handbook on the Three Jewels of Jainism: The Yogaśāstra of Hemacandra\", Pandit Nathuram Premi Research Series 29. Mumbai: Hindi Granth Karyalay, 2012.",
         "type": "printed edition",
         "file_size": 129.4,
-        "Notes": "From the Haṭha Yoga Project, input by Olle Qvarnström.",
+        "Notes": "From the Haṭha Yoga Project, original input by Olle Qvarnström.",
         "Traditions": [
             "Yoga",
             "Jain"
@@ -14833,7 +14833,7 @@
         "Manuscript": "MS Wai Prajñāpāṭhaśālā L.No.6-4/399",
         "type": "manuscript",
         "file_size": 6.3,
-        "Notes": "From the Haṭha Yoga Project, input by HYP team.",
+        "Notes": "From the Haṭha Yoga Project, original input by HYP team.",
         "Traditions": [
             "Yoga"
         ],
@@ -14844,11 +14844,11 @@
     },
     "Y00051": {
         "Catalog number": "Y00051",
-        "Uniform title": "Vimānārcanākalpa 96",
+        "Uniform title": "Vimānārcanākalpa paṭala<s on> yoga",
         "Edition": "Prayāgadāsajī, Raghunāthacakravarti Bhaṭṭācārya and Setu Mādhavācārya (Eds.), \"Śrī Vimānārcanākalpaḥ\". Madras: Śrī Veṅkateśvara Mudraṇālaya, 1926, pp. 510–520.",
         "type": "printed edition",
         "file_size": 14.0,
-        "Notes": "From the Haṭha Yoga Project, original input by Ramya Rajagopal.\n\nContains chapter 96 of the Vimānārcanākalpa, on yoga.",
+        "Notes": "From the Haṭha Yoga Project, original input by Ramya Rajagopal.\n\nContains paṭalas 96–100 of the Vimānārcanākalpa, on yoga:\n\n- 96 Yamaniyamāsanaprāṇāyāmavidhi\n- 97 Pratyāhāravidhi\n- 98 Dhāraṇāvidhi\n- 99 Dhyānabhedavidhi\n- 100 Samādhibheda",
         "Traditions": [
             "Yoga",
             "Vaiṣṇava General"
@@ -14943,7 +14943,7 @@
     },
     "Y00068": {
         "Catalog number": "Y00068",
-        "Uniform title": "Siddhasiddhāntasaṃgraha",
+        "Uniform title": "Siddhasiddhāntasaṅgraha",
         "Author": "Balabhadra",
         "Edition": "Gopīnātha Kavirāja (Ed.), \"Siddha Siddhānta Sangraha of Balabhadra\", Princess of Wales Sarasvati Bhavana Texts 13. Benares: Vidya Vilas Press, 1925.",
         "type": "printed edition",
