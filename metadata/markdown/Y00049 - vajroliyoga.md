@@ -8,7 +8,7 @@ Vajroliyoga
 
 # Manuscript
 
-MS Wai Prajñāpāṭhaśālā L.No.6-4/399
+Prajñāpāṭhaśālā, Wai. Ms. L.No. 6-4/399.
 
 # type
 
