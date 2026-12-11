@@ -24,7 +24,7 @@ printed edition
 
 # Notes
 
-From the Haṭha Yoga Project, input by Olle Qvarnström.
+From the Haṭha Yoga Project, original input by Olle Qvarnström.
 
 # Traditions
 

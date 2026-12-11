@@ -8,7 +8,7 @@ Vajroliyoga
 
 # Manuscript
 
-MS Wai Prajñāpāṭhaśālā L.No.6-4/399
+Prajñāpāṭhaśālā, Wai. Ms. L.No. 6-4/399.
 
 # type
 
@@ -20,7 +20,7 @@ manuscript
 
 # Notes
 
-From the Haṭha Yoga Project, input by HYP team.
+From the Haṭha Yoga Project, original input by HYP team.
 
 # Traditions
 

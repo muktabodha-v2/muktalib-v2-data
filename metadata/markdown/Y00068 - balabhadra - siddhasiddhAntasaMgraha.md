@@ -4,7 +4,7 @@ Y00068
 
 # Uniform title
 
-Siddhasiddhāntasaṃgraha
+Siddhasiddhāntasaṅgraha
 
 # Author
 

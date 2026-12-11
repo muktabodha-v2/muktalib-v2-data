@@ -17,6 +17,11 @@ def render_markdown_value(value_text):
     if not value_text:
         return ""
 
+    # Angle brackets in metadata mark untransliterated English (e.g. "paṭala<s on> yoga").
+    # They are markup, not display text and never HTML, so drop the brackets and keep the
+    # text inside ("paṭalas on yoga"); left raw, the browser reads "<s on>" as a tag.
+    value_text = re.sub(r'<([^<>]*)>', r'\1', value_text)
+
     # We avoid BeautifulSoup here because it decodes HTML entities like &rsquo;
     # markdown.markdown preserves them.
     raw_html = markdown.markdown(value_text)
