@@ -147,6 +147,10 @@ Central metadata for all texts. Keys are catalog numbers (e.g. `M00001`); values
 - `Author`, `Commentator`
 - `Traditions` (list), `Genre`
 - `KSTS vols` — Kashmir Series of Texts and Studies volume numbers, if applicable
+- `Source scans` (list) — online scans of the source the e-text was made from, one string each:
+  `confidence | URL | label`, e.g. `high | https://archive.org/details/… | eGangotri, Raghunath Temple ms 4892`.
+  `high`: identifying number (or editor, publisher and year) and title match; `medium`: same work and
+  collection or series, but not all details match or are visible. The app links them on the main page.
 
 ### Content (`content/`)
 

@@ -22,6 +22,11 @@ printed edition
 
 From the Haṭha Yoga Project, original input by Ramya Rajagopal.
 
+# Source scans
+
+- high | https://archive.org/details/in.ernet.dli.2015.311086 | archive.org (DLI), ed. Rangacharya (1909)
+- high | https://archive.org/details/sarva-siddhanta-sangraha-m-rangacharya | archive.org, ed. Rangacharya (1909)
+
 # Traditions
 
 - Yoga

@@ -1712,6 +1712,10 @@
         "legacy_catalog_scrape_filename": "M00001.htm",
         "filename": "M00001 - yAmunAchAryasTAmin - AgamaprAmANya.htm",
         "file_size": 135.2,
+        "Source scans": [
+            "high | https://archive.org/details/BiGf_agama-pramanyam-by-yamuna-acharya-edited-by-m.-m.-rama-mishra-shastri-1937-benaras-rameshwar-ph | eGangotri, 1937 edition",
+            "medium | https://archive.org/details/in.ernet.dli.2015.327808 | archive.org (DLI), 1937 edition"
+        ],
         "Traditions": [
             "Pāñcarātra"
         ]
@@ -1739,6 +1743,9 @@
         "legacy_catalog_scrape_filename": "M00002a.htm",
         "filename": "M00002a - ahirbudhnya saMhita volume 1.htm",
         "file_size": 337.9,
+        "Source scans": [
+            "high | https://archive.org/details/taad_ahirbudhnya-samhita-pancaratra-agama-volume-1-purvardham-edited-with-commen | eGangotri, Adyar ed., vol. 1 (1916)"
+        ],
         "Traditions": [
             "Pāñcarātra"
         ]
@@ -1766,6 +1773,9 @@
         "legacy_catalog_scrape_filename": "M00002b.htm",
         "filename": "M00002b - ahirbudhnya saMhita volume 2.htm",
         "file_size": 298.1,
+        "Source scans": [
+            "high | https://archive.org/details/amoa-ahirbudhnya-samhita-uttarardha-edited-by-devashikh | archive.org, Adyar ed., vol. 2 (1916)"
+        ],
         "Traditions": [
             "Pāñcarātra"
         ]
@@ -1797,6 +1807,10 @@
         "legacy_catalog_scrape_filename": "M00003.htm",
         "filename": "M00003 - matsyendranAtha - akulavIratantra.htm",
         "file_size": 21.8,
+        "Source scans": [
+            "high | https://archive.org/details/in.ernet.dli.2015.280214 | archive.org (DLI), Kaulajñānanirṇaya and minor texts, ed. Bagchi (1934)",
+            "high | https://archive.org/details/dli.ministry.15875 | archive.org (DLI), Kaulajñānanirṇaya and minor texts, ed. Bagchi (1934)"
+        ],
         "Traditions": [
             "Kaula General"
         ]
@@ -1828,6 +1842,10 @@
         "file_size": 8.9,
         "KSTS vols": [
             14
+        ],
+        "Source scans": [
+            "high | https://archive.org/details/zdwn-ksts-13-14-15-aroma-publishing-house_202608 | archive.org, KSTS vols. 13-15 (reprint)",
+            "medium | https://archive.org/details/bhavopahara-bodha-panchadashika-anuttara-prakash-panchashika-ksts-5-of-6-split-t | eGangotri, KSTS vol. 14, split text"
         ],
         "Traditions": [
             "Kaula General"
@@ -1863,6 +1881,9 @@
         "legacy_catalog_scrape_filename": "M00005.htm",
         "filename": "M00005 - sadyojyoti - ASTaprakaraNa bhogakArikA.htm",
         "file_size": 88.0,
+        "Source scans": [
+            "high | https://archive.org/details/gdnx-ratna-trayam-bhoga-karika-nada-karika-moksha-karik | archive.org, Devakottai ed., N. Krishna Śāstrī (1925)"
+        ],
         "Traditions": [
             "Śaiva Siddhānta"
         ]
@@ -1895,6 +1916,9 @@
         "legacy_catalog_scrape_filename": "M00006.htm",
         "filename": "M00006 - sadyojyoti - ASTaprakaraNa mokSakArikA.htm",
         "file_size": 80.6,
+        "Source scans": [
+            "high | https://archive.org/details/gdnx-ratna-trayam-bhoga-karika-nada-karika-moksha-karik | archive.org, Devakottai ed., N. Krishna Śāstrī (1925)"
+        ],
         "Traditions": [
             "Śaiva Siddhānta"
         ]
@@ -1927,6 +1951,9 @@
         "legacy_catalog_scrape_filename": "M00007.htm",
         "filename": "M00007 - rAmakaNTha - ASTaprakaraNa nAdakArikA.htm",
         "file_size": 16.8,
+        "Source scans": [
+            "high | https://archive.org/details/gdnx-ratna-trayam-bhoga-karika-nada-karika-moksha-karik | archive.org, Devakottai ed., N. Krishna Śāstrī (1925)"
+        ],
         "Traditions": [
             "Śaiva Siddhānta"
         ]
@@ -1959,6 +1986,9 @@
         "legacy_catalog_scrape_filename": "M00008.htm",
         "filename": "M00008 - sadyojyoti - ASTaprakaraNa paramokSanirAsakArikA.htm",
         "file_size": 85.6,
+        "Source scans": [
+            "high | https://archive.org/details/gdnx-ratna-trayam-bhoga-karika-nada-karika-moksha-karik | archive.org, Devakottai ed., N. Krishna Śāstrī (1925)"
+        ],
         "Traditions": [
             "Śaiva Siddhānta"
         ]
@@ -1991,6 +2021,9 @@
         "legacy_catalog_scrape_filename": "M00009.htm",
         "filename": "M00009 - zrIkaNTha - ASTaprakaraNa ratnatrayaparIkSA.htm",
         "file_size": 116.0,
+        "Source scans": [
+            "high | https://archive.org/details/gdnx-ratna-trayam-bhoga-karika-nada-karika-moksha-karik | archive.org, Devakottai ed., N. Krishna Śāstrī (1925)"
+        ],
         "Traditions": [
             "Śaiva Siddhānta"
         ]
@@ -2145,6 +2178,9 @@
         "legacy_catalog_scrape_filename": "M00014.htm",
         "filename": "M00014 - zrIvatsa - cidgaganacandrikA.htm",
         "file_size": 51.3,
+        "Source scans": [
+            "high | https://archive.org/details/kczh_tantric-texts-series-20-chidgagana-chandrika-swami-trivikrama-tirtha-1937-calcut | archive.org, Tantrik Texts ed., ed. Trivikrama Tirtha (1937)"
+        ],
         "Traditions": [
             "Kālīkulakrama"
         ],
@@ -2173,6 +2209,9 @@
         "legacy_catalog_scrape_filename": "M00015.htm",
         "filename": "M00015 - raghunandanaprasAda zukla - dIkSAprakAza.htm",
         "file_size": 196.5,
+        "Source scans": [
+            "medium | https://archive.org/details/diksha-prakash-by-maithil-pandit-jivnath.-1934-sanskrit-pustakalaya-kachauri-gali | archive.org, 1934 printing"
+        ],
         "Traditions": [
             "Tantranibandha"
         ]
@@ -2202,6 +2241,10 @@
         "legacy_catalog_scrape_filename": "M00016.htm",
         "filename": "M00016 - IzAnazivagurudeva - IzAnazivagurudevapaddhati volume 1.htm",
         "file_size": 237.3,
+        "Source scans": [
+            "high | https://archive.org/details/bwuf_isanasiva-gurudeva-paddhati-of-isanasiva-gurudeva-vol-1-ed-by-m.-m.-t.-ganapati- | eGangotri, Bharatiya Vidya Prakashan reprint, vol. 1",
+            "medium | https://archive.org/details/TSS069IsanasivagurudevaPaddhatiVol.1TGSastri1920_201809 | archive.org, Trivandrum Sanskrit Series 69 (1920)"
+        ],
         "Traditions": [
             "Tantranibandha"
         ],
@@ -2232,6 +2275,10 @@
         "legacy_catalog_scrape_filename": "M00017.htm",
         "filename": "M00017 - IzAnazivagurudeva - IzAnazivagurudevapaddhati volume 2.htm",
         "file_size": 659.0,
+        "Source scans": [
+            "high | https://archive.org/details/aowx_isanasiva-gurudeva-paddhati-of-isanasiva-gurudeva-vol-2-ed-by-t.-ganapati-shastr | eGangotri, Bharatiya Vidya Prakashan reprint, vol. 2",
+            "medium | https://archive.org/details/TSS072IsanasivagurudevaPaddhatiVol.2TGSastri1921_201809 | archive.org, Trivandrum Sanskrit Series 72 (1921)"
+        ],
         "Traditions": [
             "Tantranibandha"
         ],
@@ -2262,6 +2309,10 @@
         "legacy_catalog_scrape_filename": "M00018.htm",
         "filename": "M00018 - IzAnazivagurudeva - IzAnazivagurudevapaddhati volume 3.htm",
         "file_size": 527.7,
+        "Source scans": [
+            "high | https://archive.org/details/rtnk_isana-shiva-gurudeva-paddhati-kriya-pada-3-by-isana-shiva-gurudeva-mishra-e | eGangotri, vol. 3, Kriyāpāda (1922)",
+            "high | https://archive.org/details/TSS077IsanasivagurudevaPaddhatiVol.3TGSastri1922_201809 | archive.org, Trivandrum Sanskrit Series 77 (1922)"
+        ],
         "Traditions": [
             "Tantranibandha"
         ],
@@ -2297,6 +2348,12 @@
             23,
             33
         ],
+        "Source scans": [
+            "medium | https://archive.org/details/ksu.k1698.ishvarapratyabhi0000maha | archive.org, KSTS vol. 22 (1918)",
+            "medium | https://archive.org/details/yOvO_ishvara-pratyabhigya-of-utpaladev-with-vimarshini-of-abhinav-gupta-by-madhusudan-kaul-1921-ksts | archive.org, KSTS vol. 33 (1921)",
+            "medium | https://archive.org/details/pwwj_the-princess-of-wales-saraswati-bhavana-texts-no.-70-ed-by-m.-d.-shastri-bhaskar | eGangotri, Bhāskarī vol. 1 (1938)",
+            "medium | https://archive.org/details/in.ernet.dli.2015.405305 | archive.org (DLI), Bhāskarī (1938)"
+        ],
         "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ],
@@ -2329,6 +2386,10 @@
         "file_size": 541.7,
         "KSTS vols": [
             60
+        ],
+        "Source scans": [
+            "high | https://archive.org/details/nReU_ishwar-pratyabhijna-vivriti-vimarsh-of-abhinav-gupta-ed-by-madhu-sudan-kaul-1938 | archive.org, KSTS vol. 60 (1938)",
+            "high | https://archive.org/details/in.ernet.dli.2015.326569 | archive.org (DLI), KSTS vol. 60 (1938)"
         ],
         "Traditions": [
             "Non-dual Śaivism of Kashmir"
@@ -2363,6 +2424,10 @@
         "KSTS vols": [
             62
         ],
+        "Source scans": [
+            "high | https://archive.org/details/aYgi_ishwar-pratyabhijna-vivritti-vimarshini-vol-2-ksts | archive.org, KSTS vol. 62",
+            "high | https://archive.org/details/in.ernet.dli.2015.407456 | archive.org (DLI), KSTS vol. 62 (1941)"
+        ],
         "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ],
@@ -2395,6 +2460,10 @@
         "file_size": 717.4,
         "KSTS vols": [
             65
+        ],
+        "Source scans": [
+            "high | https://archive.org/details/IshvaraPratyabhijnaVivritiVimarshiniAbhinavaguptaPart3KashmirSanskrit | archive.org, KSTS vol. 65",
+            "high | https://archive.org/details/in.ernet.dli.2015.368436 | archive.org (DLI), KSTS vol. 65 (1943)"
         ],
         "Traditions": [
             "Non-dual Śaivism of Kashmir"
@@ -2431,6 +2500,10 @@
         "KSTS vols": [
             34
         ],
+        "Source scans": [
+            "high | https://archive.org/details/siddhitrayipraty00utpa | archive.org, KSTS vol. 34 (1921)",
+            "high | https://archive.org/details/ksu.3359.siddhitrayipraty0000pand | archive.org, KSTS vol. 34 (1921)"
+        ],
         "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ],
@@ -2463,6 +2536,10 @@
         "legacy_catalog_scrape_filename": "M00024.htm",
         "filename": "M00024 - matsyendranAtha - jJAnakArikA.htm",
         "file_size": 13.7,
+        "Source scans": [
+            "high | https://archive.org/details/in.ernet.dli.2015.280214 | archive.org (DLI), Kaulajñānanirṇaya and minor texts, ed. Bagchi (1934)",
+            "high | https://archive.org/details/dli.ministry.15875 | archive.org (DLI), Kaulajñānanirṇaya and minor texts, ed. Bagchi (1934)"
+        ],
         "Traditions": [
             "Kaula General"
         ]
@@ -2496,6 +2573,10 @@
         "file_size": 52.0,
         "KSTS vols": [
             12
+        ],
+        "Source scans": [
+            "high | https://archive.org/details/wuaz_kama-kala-vilas-of-punya-nand-with-commentary-by-mukund-ram-shastri-1918-kashmir | eGangotri, KSTS vol. 12 (1918)",
+            "high | https://archive.org/details/ksu.q3340.kamakalavilasofp0000maha | archive.org, KSTS vol. 12 (1918)"
         ],
         "Traditions": [
             "Śrīvidyā"
@@ -2556,6 +2637,10 @@
         "legacy_catalog_scrape_filename": "M00027.htm",
         "filename": "M00027 - matsyendranAtha - kaulajJAnanirNaya.htm",
         "file_size": 93.8,
+        "Source scans": [
+            "high | https://archive.org/details/in.ernet.dli.2015.280214 | archive.org (DLI), Kaulajñānanirṇaya and minor texts, ed. Bagchi (1934)",
+            "high | https://archive.org/details/dli.ministry.15875 | archive.org (DLI), Kaulajñānanirṇaya and minor texts, ed. Bagchi (1934)"
+        ],
         "Traditions": [
             "Kaula General"
         ]
@@ -2585,6 +2670,9 @@
         "legacy_catalog_scrape_filename": "M00028.htm",
         "filename": "M00028 - kaulopaniSad.htm",
         "file_size": 105.0,
+        "Source scans": [
+            "medium | https://archive.org/details/kaulaotherupanis11sitauoft | archive.org, Tantrik Texts 11 (1922)"
+        ],
         "Traditions": [
             "Kaula General"
         ]
@@ -2667,6 +2755,9 @@
         "legacy_catalog_scrape_filename": "M00031.htm",
         "filename": "M00031 - kulArNavatantra.htm",
         "file_size": 267.6,
+        "Source scans": [
+            "medium | https://archive.org/details/jdSi_kularnav-tantra-with-kalyani-hindi-tika-of-chitaranjan-malaviya-by-sudhakar-mala | archive.org, ed. Sudhakar Malaviya"
+        ],
         "Traditions": [
             "Kaula General"
         ]
@@ -2696,6 +2787,10 @@
         "file_size": 20.8,
         "KSTS vols": [
             26
+        ],
+        "Source scans": [
+            "high | https://archive.org/details/in.ernet.dli.2015.311310 | archive.org (DLI), KSTS vol. 26 (1920)",
+            "high | https://archive.org/details/lalleshvarivakyanilalleshvarikss26_202003_22_T | archive.org, KSTS vol. 26"
         ],
         "Traditions": [
             "Non-dual Śaivism of Kashmir"
@@ -2733,6 +2828,10 @@
         "KSTS vols": [
             21
         ],
+        "Source scans": [
+            "high | https://archive.org/details/SP4068MahanayaPrakashaKSTS21 | archive.org, KSTS vol. 21",
+            "high | https://archive.org/details/mahanayaprakasha015696mbp | archive.org, KSTS vol. 21 (1918)"
+        ],
         "Traditions": [
             "Kālīkulakrama"
         ],
@@ -2764,6 +2863,10 @@
         "legacy_catalog_scrape_filename": "M00034.htm",
         "filename": "M00034 - unknown (see catalog record notes) - mahAnayaprakAza.htm",
         "file_size": 72.8,
+        "Source scans": [
+            "high | https://archive.org/details/TheMahanayaPrakashaTrivandrumSanskritSeries | archive.org, Trivandrum Sanskrit Series 130 (1937)",
+            "medium | https://archive.org/details/MahanayaPrakashaTSSKSambaShivaShastri | archive.org, Trivandrum Sanskrit Series, ed. Sāmbaśiva Śāstrī"
+        ],
         "Traditions": [
             "Kālīkulakrama"
         ]
@@ -2796,6 +2899,11 @@
         "file_size": 355.7,
         "KSTS vols": [
             11
+        ],
+        "Source scans": [
+            "high | https://archive.org/details/SP10922MaharthaManjariKSTS11 | archive.org, KSTS vol. 11",
+            "high | https://archive.org/details/maharthamajari00maheuoft | archive.org, KSTS vol. 11 (1918)",
+            "medium | https://archive.org/details/in.ernet.dli.2015.282245 | archive.org (DLI), Trivandrum Sanskrit Series 66 (1919)"
         ],
         "Traditions": [
             "Kālīkulakrama"
@@ -2862,6 +2970,11 @@
         "KSTS vols": [
             50
         ],
+        "Source scans": [
+            "high | https://archive.org/details/Xjjs_mrigendra-tantra-with-commentary-by-narayan-kanth-of-madhusudan-kaul-shastri-193 | archive.org, KSTS vol. 50 (1930)",
+            "high | https://archive.org/details/sreemrgendratant015394mbp | archive.org, KSTS vol. 50 (1930)",
+            "high | https://archive.org/details/azpj_shri-mrigendra-agam-vrtti-bhatta-narayanakantha-deepika-aghorashivacharya-unknow | archive.org, Devakottai series no. 12 (1928)"
+        ],
         "Traditions": [
             "Śaiva Siddhānta"
         ],
@@ -2896,6 +3009,12 @@
         "KSTS vols": [
             46,
             61
+        ],
+        "Source scans": [
+            "high | https://archive.org/details/PrgW_netra-tantra-with-commentary-of-kshemraj-1926-kashmir-sanskrit-texts-series-no.- | archive.org, KSTS vol. 46 (Netra I, 1926)",
+            "high | https://archive.org/details/ksu.q3354.netratantramvolu0000pand.volume.I.no.xlvi | archive.org, KSTS vol. 46 (Netra I, 1926)",
+            "high | https://archive.org/details/jqMj_sri-netra-tantram-ksts-vol.-2-kshemaraj | archive.org, KSTS vol. 61 (Netra II)",
+            "high | https://archive.org/details/in.ernet.dli.2015.352269 | archive.org (DLI), KSTS vol. 61 (Netra II, 1939)"
         ],
         "Traditions": [
             "Śākta General",
@@ -2935,6 +3054,10 @@
         "KSTS vols": [
             45
         ],
+        "Source scans": [
+            "high | https://archive.org/details/nareshvarapariks00sady | archive.org, KSTS vol. 45 (1926)",
+            "high | https://archive.org/details/ksu.001855.nareshvarapariks0000rama | archive.org, KSTS vol. 45 (1926)"
+        ],
         "Traditions": [
             "Śaiva Siddhānta"
         ],
@@ -2965,6 +3088,10 @@
         "legacy_catalog_scrape_filename": "M00040.htm",
         "filename": "M00040 - vedAntadezika - pAJcarAtrarakSA.htm",
         "file_size": 249.7,
+        "Source scans": [
+            "high | https://archive.org/details/abkn_sri-pancaratra-raksa-by-sri-vedanta-desika-edited-by-pandit-m-duraiswami-ai | archive.org, Adyar Library ed. (1942)",
+            "high | https://archive.org/details/aiyangar-m.-duraiswami-venugopalacharya-t.-eds.-1942.-sri-pancharatra-raksha-of- | archive.org, Adyar Library ed. (1942)"
+        ],
         "Traditions": [
             "Pāñcarātra"
         ]
@@ -2997,6 +3124,10 @@
         "file_size": 174.0,
         "KSTS vols": [
             7
+        ],
+        "Source scans": [
+            "high | https://archive.org/details/htBC_paramarth-sara-of-abhinava-gupta-with-commentary-of-yogaraja-1916-kashmir-series | archive.org, KSTS vol. 7 (1916)",
+            "high | https://archive.org/details/ksu.001852.paramarthasaraby0000jaga | archive.org, KSTS vol. 7 (1916)"
         ],
         "Traditions": [
             "Non-dual Śaivism of Kashmir"
@@ -3031,6 +3162,10 @@
         "file_size": 50.6,
         "KSTS vols": [
             68
+        ],
+        "Source scans": [
+            "high | https://archive.org/details/ashw-paratrishika-laghu-virttia-and-paratrishika-vivrit | archive.org, KSTS vols. 68-69",
+            "high | https://archive.org/details/lRlf_para-trishika-laghu-vritti-and-paratrishika-vivriti-67-69-ksts | archive.org, KSTS vols. 68-69"
         ],
         "Traditions": [
             "Non-dual Śaivism of Kashmir"
@@ -3070,6 +3205,10 @@
         "KSTS vols": [
             74
         ],
+        "Source scans": [
+            "high | https://archive.org/details/ParatrishikaTataparyaDipikaAndShaktaVijnanamOfSomanandaKSTS74J.D.Zadoo | archive.org, KSTS vol. 74",
+            "high | https://archive.org/details/paratrishikatatparyadipikashktavijnanamofsomadevakss74_202003_366_q | archive.org, KSTS vol. 74"
+        ],
         "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ],
@@ -3104,6 +3243,10 @@
         "KSTS vols": [
             69
         ],
+        "Source scans": [
+            "high | https://archive.org/details/ashw-paratrishika-laghu-virttia-and-paratrishika-vivrit | archive.org, KSTS vols. 68-69",
+            "high | https://archive.org/details/lRlf_para-trishika-laghu-vritti-and-paratrishika-vivriti-67-69-ksts | archive.org, KSTS vols. 68-69"
+        ],
         "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ],
@@ -3135,6 +3278,10 @@
         "legacy_catalog_scrape_filename": "M00045.htm",
         "filename": "M00045 - purazcaryArNava volume 1.htm",
         "file_size": 430.2,
+        "Source scans": [
+            "high | https://archive.org/details/in.ernet.dli.2015.541559 | archive.org (DLI), vol. 1 (1901)",
+            "high | https://archive.org/details/buur_purascharya-arnava-part-1-by-pt.-murali-dhara-jha-1901-jangamwadi-math-collection | archive.org, vol. 1 (1901)"
+        ],
         "Traditions": [
             "Tantranibandha"
         ],
@@ -3164,6 +3311,9 @@
         "legacy_catalog_scrape_filename": "M00046.htm",
         "filename": "M00046 - purazcaryArNava volume 2.htm",
         "file_size": 568.1,
+        "Source scans": [
+            "high | https://archive.org/details/in.ernet.dli.2015.487362 | archive.org (DLI), vol. 2 (1902)"
+        ],
         "Traditions": [
             "Tantranibandha"
         ],
@@ -3193,6 +3343,9 @@
         "legacy_catalog_scrape_filename": "M00047.htm",
         "filename": "M00047 - purazcaryArNava volume 3.htm",
         "file_size": 723.2,
+        "Source scans": [
+            "high | https://archive.org/details/in.ernet.dli.2015.487364 | archive.org (DLI), vol. 3 (1904)"
+        ],
         "Traditions": [
             "Tantranibandha"
         ],
@@ -3223,6 +3376,10 @@
         "file_size": 19.2,
         "KSTS vols": [
             15
+        ],
+        "Source scans": [
+            "high | https://archive.org/details/in.ernet.dli.2015.311316 | archive.org (DLI), KSTS vol. 15 (1918)",
+            "high | https://archive.org/details/zdwn-ksts-13-14-15-aroma-publishing-house_202608 | archive.org, KSTS vols. 13-15 (reprint)"
         ],
         "Traditions": [
             "Non-dual Śaivism of Kashmir"
@@ -3255,6 +3412,9 @@
         "legacy_catalog_scrape_filename": "M00049.htm",
         "filename": "M00049 - mahAnirvAnatantra.htm",
         "file_size": 775.8,
+        "Source scans": [
+            "medium | https://archive.org/details/spke_tantric-texts-series-13-mahanirvana-tantra-with-commentary-of-hariharananda-bhar | archive.org, Tantrik Texts 13, ed. Avalon (1929)"
+        ],
         "Traditions": [
             "Northeast Indian Tantra"
         ]
@@ -3282,6 +3442,9 @@
         "legacy_catalog_scrape_filename": "M00050.htm",
         "filename": "M00050 - nIlakaNTha - kriyAsAra volume 2.htm",
         "file_size": 833.1,
+        "Source scans": [
+            "high | https://archive.org/details/wKDO_kriyasara-sanskrit-of-nilkantha-shivacharya-vol.-2-5-to-14-upadeshas-ed.-by-s.-n | eGangotri, Mysore ORI ed., vol. 2"
+        ],
         "Traditions": [
             "Vīraśaiva"
         ]
@@ -3336,6 +3499,9 @@
         "legacy_catalog_scrape_filename": "M00052.htm",
         "filename": "M00052 - nityASoDazikArNavatantra with the commentary called setubandha.htm",
         "file_size": 772.7,
+        "Source scans": [
+            "medium | https://archive.org/details/nityashodashikaarnavavamakeshwaratantrasetubandhabhaskararamakashinathshastriagaseanand561908_2_17_R | archive.org, Ānandāśrama 56 (1908)"
+        ],
         "Traditions": [
             "Śrīvidyā"
         ],
@@ -3364,6 +3530,9 @@
         "legacy_catalog_scrape_filename": "M00053.htm",
         "filename": "M00053 - bhaTTAraka sundara - IzvarapratyabhijJAkaumudI.htm",
         "file_size": 248.8,
+        "Source scans": [
+            "high | https://archive.org/details/1089IshvaraPratyabhijnaKaumudiBhattarakaSundarSharadaManuscript | archive.org, Srinagar ms 1089"
+        ],
         "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ]
@@ -3389,6 +3558,10 @@
         "legacy_catalog_scrape_filename": "M00054.htm",
         "filename": "M00054 - devanandanasiMha - zAktapramoda.htm",
         "file_size": 1009.1,
+        "Source scans": [
+            "medium | https://archive.org/details/foee-shakta-pramoda-raja-devanandan-singh-bahadur-raghu | eGangotri, Veṅkaṭeśvara Press (1905)",
+            "medium | https://archive.org/details/zqdz_shri-shakta-pramod-of-rajdev-nandan-singh-bahadur-compiled-by-raghuraj-dube-1893 | eGangotri, Veṅkaṭeśvara Press (1893)"
+        ],
         "Traditions": [
             "Tantranibandha"
         ]
@@ -3419,6 +3592,10 @@
         "legacy_catalog_scrape_filename": "M00055.htm",
         "filename": "M00055 - narasiMhaThakkura - tArAbhaktisudhArNava.htm",
         "file_size": 789.4,
+        "Source scans": [
+            "high | https://archive.org/details/in.ernet.dli.2015.322384 | archive.org (DLI), Tantrik Texts 21 (1940)",
+            "high | https://archive.org/details/cqmn_tantric-texts-series-21-tara-bhakti-sudharnava-panchanan-bhattacharya-1940-calcu | archive.org, Tantrik Texts 21 (1940)"
+        ],
         "Traditions": [
             "Northeast Indian Tantra"
         ]
@@ -3448,6 +3625,10 @@
         "legacy_catalog_scrape_filename": "M00057.htm",
         "filename": "M00057 - lalitaasahasranaama.htm",
         "file_size": 740.0,
+        "Source scans": [
+            "high | https://archive.org/details/lalita-sahasranama-with-saubhagyabhaskara-bhaskaravilasa-kavyam-wls-pansikar-1935-nsp | archive.org, Nirṇaya Sāgar Press (1935)",
+            "high | https://archive.org/details/ynpt_lalita-sahasranama-brahmanda-purana-saubhagya-bhaskara-bhasya-bhaskararaya- | archive.org, Nirṇaya Sāgar Press (1935)"
+        ],
         "Traditions": [
             "Śrīvidyā"
         ],
@@ -3624,6 +3805,9 @@
         "legacy_catalog_scrape_filename": "M00064.htm",
         "filename": "M00064 - yoginiitantra.htm",
         "file_size": 498.7,
+        "Source scans": [
+            "medium | https://archive.org/details/otsn-yogini-tantra-khemraj-publishers | archive.org, ed. Khemaraja Srikrsnadasa"
+        ],
         "Traditions": [
             "Śākta General"
         ]
@@ -3708,6 +3892,10 @@
         "KSTS vols": [
             5
         ],
+        "Source scans": [
+            "high | https://archive.org/details/ajqY_shiva-sutra-vartika-by-bhaskara-ksts-vol.-4-and-5-1916-srinagar-ksts | archive.org, KSTS vols. 4-5 (1916)",
+            "high | https://archive.org/details/in.ernet.dli.2015.243347 | archive.org (DLI), KSTS vols. 4-5 (1916)"
+        ],
         "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ],
@@ -3763,6 +3951,9 @@
         "legacy_catalog_scrape_filename": "M00069.htm",
         "filename": "M00069 - jJAnArNavatantra.htm",
         "file_size": 218.0,
+        "Source scans": [
+            "medium | https://archive.org/details/zzrn-gyanarnava-tantram-sudhakar-malaviya | archive.org, ed. Sudhakar Malaviya"
+        ],
         "Traditions": [
             "Śrīvidyā"
         ]
@@ -3890,6 +4081,9 @@
         "legacy_catalog_scrape_filename": "M00074.htm",
         "filename": "M00074 - rudrayamalatantra uttarakANDa.htm",
         "file_size": 1042.0,
+        "Source scans": [
+            "medium | https://archive.org/details/dwln-rudrayamalam-uttara-tantram-part-ii-dr.-sudhakar-m | archive.org, ed. Sudhakar Malaviya, part 2 (Uttarakāṇḍa)"
+        ],
         "Traditions": [
             "Bhairava Tantras"
         ]
@@ -3917,6 +4111,10 @@
         "legacy_catalog_scrape_filename": "M00075.htm",
         "filename": "M00075 - zivAgrayogin - zaivasiddhAntaparibhASA.htm",
         "file_size": 256.3,
+        "Source scans": [
+            "high | https://archive.org/details/in.ernet.dli.2015.368548 | archive.org (DLI), Mysore ORI ed. (1950)",
+            "high | https://archive.org/details/oUOQ_shaiva-paribhasha-of-yogindra-gyan-shivacharya-ed.-by-rangaswamy-iyengar-1950-se | archive.org, Mysore ORI ed. (1950)"
+        ],
         "Traditions": [
             "Late Śaiva Siddhānta"
         ]
@@ -3945,6 +4143,9 @@
         "legacy_catalog_scrape_filename": "M00076.htm",
         "filename": "M00076 - sAmbapaJcAzikA.htm",
         "file_size": 71.3,
+        "Source scans": [
+            "high | https://archive.org/details/TSS104SambapancasikaKSSastri1930_201809 | archive.org, Trivandrum Sanskrit Series 104 (1930)"
+        ],
         "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ],
@@ -3976,6 +4177,9 @@
         "legacy_catalog_scrape_filename": "M00077.htm",
         "filename": "M00077 - lakSmaNadezikendra - zAradAtilaka.htm",
         "file_size": 2022.9,
+        "Source scans": [
+            "medium | https://archive.org/details/ytnw_tantric-texts-series-16-sarada-tilaka-tantra-part-1-arthur-avalon-1933-calcutta- | archive.org, Tantrik Texts 16-17, ed. Avalon"
+        ],
         "Traditions": [
             "Smārta"
         ]
@@ -4003,6 +4207,9 @@
         "legacy_catalog_scrape_filename": "M00078.htm",
         "filename": "M00078 - umApatizivAcArya - zataratnasaMgraha.htm",
         "file_size": 194.4,
+        "Source scans": [
+            "high | https://archive.org/details/tbip_tantric-texts-series-22-sataratna-sangraha-with-sataratnollekhani-panchanan-sast | archive.org, Tantrik Texts 22 (1944)"
+        ],
         "Traditions": [
             "Late Śaiva Siddhānta"
         ]
@@ -4031,6 +4238,9 @@
         "legacy_catalog_scrape_filename": "M00079.htm",
         "filename": "M00079 - appayadIkSita - zivArcanacandrikA.htm",
         "file_size": 263.1,
+        "Source scans": [
+            "high | https://archive.org/details/TDLd_shiva-archana-chandrika-tamil-by-appayya-dekshitar-1922-kumbakonam-shaivagama-si | eGangotri, Devakottai ed. (1922)"
+        ],
         "Traditions": [
             "Smārta"
         ],
@@ -4062,6 +4272,10 @@
         "file_size": 20.8,
         "KSTS vols": [
             34
+        ],
+        "Source scans": [
+            "high | https://archive.org/details/siddhitrayipraty00utpa | archive.org, KSTS vol. 34 (1921)",
+            "high | https://archive.org/details/ksu.3359.siddhitrayipraty0000pand | archive.org, KSTS vol. 34 (1921)"
         ],
         "Traditions": [
             "Non-dual Śaivism of Kashmir"
@@ -4097,6 +4311,9 @@
         "file_size": 364.3,
         "KSTS vols": [
             54
+        ],
+        "Source scans": [
+            "high | https://archive.org/details/shivadristiofsomanandanathawithvrittiofutpaladevakss54_202003_131_K | archive.org, KSTS vol. 54"
         ],
         "Traditions": [
             "Non-dual Śaivism of Kashmir"
@@ -4158,6 +4375,10 @@
         "KSTS vols": [
             4
         ],
+        "Source scans": [
+            "high | https://archive.org/details/ajqY_shiva-sutra-vartika-by-bhaskara-ksts-vol.-4-and-5-1916-srinagar-ksts | archive.org, KSTS vols. 4-5 (1916)",
+            "high | https://archive.org/details/in.ernet.dli.2015.243347 | archive.org (DLI), KSTS vols. 4-5 (1916)"
+        ],
         "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ],
@@ -4194,6 +4415,10 @@
         "KSTS vols": [
             16
         ],
+        "Source scans": [
+            "high | https://archive.org/details/TheSpandaSandohaOfKshemaraja1917KSTS | archive.org, KSTS vol. 16 (1917)",
+            "high | https://archive.org/details/ksu.k1689.spandasandohaofk0000unse | archive.org, KSTS vol. 16 (1917)"
+        ],
         "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ],
@@ -4222,6 +4447,10 @@
         "legacy_catalog_scrape_filename": "M00085.htm",
         "filename": "M00085 - pUrNAnanda - zrItattvacintAmaNi chapters 01 thru 05.htm",
         "file_size": 306.6,
+        "Source scans": [
+            "medium | https://archive.org/details/in.ernet.dli.2015.368308 | archive.org (DLI), ed. Chintamani Bhattacharya (1937)",
+            "medium | https://archive.org/details/sritattvacintama015451mbp | archive.org, ed. Chintamani Bhattacharya (1937)"
+        ],
         "Traditions": [
             "Śrīvidyā"
         ]
@@ -4248,6 +4477,10 @@
         "legacy_catalog_scrape_filename": "M00086.htm",
         "filename": "M00086 - pUrNAnanda - zrItattvacintAmaNi chapters 06 thru 10.htm",
         "file_size": 222.1,
+        "Source scans": [
+            "medium | https://archive.org/details/in.ernet.dli.2015.368308 | archive.org (DLI), ed. Chintamani Bhattacharya (1937)",
+            "medium | https://archive.org/details/sritattvacintama015451mbp | archive.org, ed. Chintamani Bhattacharya (1937)"
+        ],
         "Traditions": [
             "Śrīvidyā"
         ]
@@ -4274,6 +4507,10 @@
         "legacy_catalog_scrape_filename": "M00087.htm",
         "filename": "M00087 - pUrNAnanda - zrItattvacintAmaNi chapters 11 thru 15.htm",
         "file_size": 386.9,
+        "Source scans": [
+            "medium | https://archive.org/details/in.ernet.dli.2015.368308 | archive.org (DLI), ed. Chintamani Bhattacharya (1937)",
+            "medium | https://archive.org/details/sritattvacintama015451mbp | archive.org, ed. Chintamani Bhattacharya (1937)"
+        ],
         "Traditions": [
             "Śrīvidyā"
         ]
@@ -4300,6 +4537,10 @@
         "legacy_catalog_scrape_filename": "M00088.htm",
         "filename": "M00088 - pUrNAnanda - zrItattvacintAmaNi chapters 16 thru end.htm",
         "file_size": 475.4,
+        "Source scans": [
+            "medium | https://archive.org/details/in.ernet.dli.2015.368308 | archive.org (DLI), ed. Chintamani Bhattacharya (1937)",
+            "medium | https://archive.org/details/sritattvacintama015451mbp | archive.org, ed. Chintamani Bhattacharya (1937)"
+        ],
         "Traditions": [
             "Śrīvidyā"
         ]
@@ -4332,6 +4573,10 @@
         "file_size": 119.3,
         "KSTS vols": [
             10
+        ],
+        "Source scans": [
+            "high | https://archive.org/details/ksu.r3564.stavachintamanio0000kshe | archive.org, KSTS vol. 10 (1918)",
+            "high | https://archive.org/details/in.ernet.dli.2015.281116 | archive.org (DLI), KSTS vol. 10 (1918)"
         ],
         "Traditions": [
             "Non-dual Śaivism of Kashmir"
@@ -4397,6 +4642,15 @@
             53,
             56
         ],
+        "Source scans": [
+            "high | https://archive.org/details/swacchandatantra01ksemuoft | archive.org, KSTS vol. 31 (Svacchanda I, 1921)",
+            "high | https://archive.org/details/ksu.q3324.svacchandatantra0000pand | archive.org, KSTS vol. 38 (Svacchanda II, 1923)",
+            "high | https://archive.org/details/ksu.q3325.svacchandatantra0000pand | archive.org, KSTS vol. 44 (Svacchanda III, 1926)",
+            "high | https://archive.org/details/ksu.qi3323.svacchandatantra0000pand | archive.org, KSTS vol. 48 (Svacchanda IV, 1927)",
+            "high | https://archive.org/details/ksu.q3328.svacchandatantra0000pand | archive.org, KSTS vol. 51 (Svacchanda V-A, 1930)",
+            "high | https://archive.org/details/svacchandatantrakshemarajaed.madhusudankaulshastripart5bkss53_202003_705_D | archive.org, KSTS vol. 53 (Svacchanda V-B)",
+            "high | https://archive.org/details/ksu.q3329.svacchandatantra0000pand | archive.org, KSTS vol. 56 (Svacchanda VI, 1935)"
+        ],
         "Traditions": [
             "Bhairava Tantras"
         ],
@@ -4446,6 +4700,20 @@
             58,
             59
         ],
+        "Source scans": [
+            "high | https://archive.org/details/tantralokaofabhi01abhiuoft | archive.org, KSTS vol. 23 (Tantrāloka I, 1918)",
+            "high | https://archive.org/details/in.gov.ignca.23867 | archive.org, KSTS vol. 28 (Tantrāloka II, 1921)",
+            "high | https://archive.org/details/in.gov.ignca.9067 | archive.org, KSTS vol. 29 (Tantrāloka VI, 1921)",
+            "high | https://archive.org/details/ksu.qi3344.tantralokaofabhi0000pand | archive.org, KSTS vol. 30 (Tantrāloka III, 1921)",
+            "high | https://archive.org/details/TantralokaOfAbhinavaGupta1918Vol.VKSTS | archive.org, KSTS vol. 35 (Tantrāloka V)",
+            "high | https://archive.org/details/in.gov.ignca.23869 | archive.org, KSTS vol. 36 (Tantrāloka IV, 1922)",
+            "high | https://archive.org/details/Tantraloka41KSTS | archive.org, KSTS vol. 41 (Tantrāloka VII)",
+            "high | https://archive.org/details/in.ernet.dli.2015.554009 | archive.org (DLI), KSTS vol. 47 (Tantrāloka VIII, 1926)",
+            "high | https://archive.org/details/ksu.qi3330.tantralokaofabhi0000volume-x | archive.org, KSTS vol. 52 (Tantrāloka X, 1933)",
+            "high | https://archive.org/details/ksu.q3331.tantralokavolume0000raja | archive.org, KSTS vol. 57 (Tantrāloka XI, 1936)",
+            "high | https://archive.org/details/JVxL_tantraloka-vol-xii-ksts-58-abhinava-gupta | archive.org, KSTS vol. 58 (Tantrāloka XII)",
+            "high | https://archive.org/details/TantralokaKSTSSeries59WithProfuseHandWrittenNotesKSTS | archive.org, KSTS vol. 59 (Tantrāloka IX)"
+        ],
         "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ],
@@ -4493,6 +4761,20 @@
             58,
             59
         ],
+        "Source scans": [
+            "high | https://archive.org/details/tantralokaofabhi01abhiuoft | archive.org, KSTS vol. 23 (Tantrāloka I, 1918)",
+            "high | https://archive.org/details/in.gov.ignca.23867 | archive.org, KSTS vol. 28 (Tantrāloka II, 1921)",
+            "high | https://archive.org/details/in.gov.ignca.9067 | archive.org, KSTS vol. 29 (Tantrāloka VI, 1921)",
+            "high | https://archive.org/details/ksu.qi3344.tantralokaofabhi0000pand | archive.org, KSTS vol. 30 (Tantrāloka III, 1921)",
+            "high | https://archive.org/details/TantralokaOfAbhinavaGupta1918Vol.VKSTS | archive.org, KSTS vol. 35 (Tantrāloka V)",
+            "high | https://archive.org/details/in.gov.ignca.23869 | archive.org, KSTS vol. 36 (Tantrāloka IV, 1922)",
+            "high | https://archive.org/details/Tantraloka41KSTS | archive.org, KSTS vol. 41 (Tantrāloka VII)",
+            "high | https://archive.org/details/in.ernet.dli.2015.554009 | archive.org (DLI), KSTS vol. 47 (Tantrāloka VIII, 1926)",
+            "high | https://archive.org/details/ksu.qi3330.tantralokaofabhi0000volume-x | archive.org, KSTS vol. 52 (Tantrāloka X, 1933)",
+            "high | https://archive.org/details/ksu.q3331.tantralokavolume0000raja | archive.org, KSTS vol. 57 (Tantrāloka XI, 1936)",
+            "high | https://archive.org/details/JVxL_tantraloka-vol-xii-ksts-58-abhinava-gupta | archive.org, KSTS vol. 58 (Tantrāloka XII)",
+            "high | https://archive.org/details/TantralokaKSTSSeries59WithProfuseHandWrittenNotesKSTS | archive.org, KSTS vol. 59 (Tantrāloka IX)"
+        ],
         "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ],
@@ -4518,6 +4800,10 @@
         "legacy_catalog_scrape_filename": "M00094.htm",
         "filename": "M00094 - tAratantra.htm",
         "file_size": 34.8,
+        "Source scans": [
+            "high | https://archive.org/details/rhch_tara-tantram-by-a.-k.-mitra-delhi-1983-bani-prakashan | archive.org, Bani Prakashan reprint (1983)",
+            "medium | https://archive.org/details/fppe_tara-tantram-of-girish-chandra-rajshahi-1913-pandit-purandar-kavyatirtha | eGangotri, Varendra Research Society ed. (1913)"
+        ],
         "Traditions": [
             "Northeast Indian Tantra"
         ]
@@ -4543,6 +4829,9 @@
         "legacy_catalog_scrape_filename": "M00095.htm",
         "filename": "M00095 - brahmAnanda - tArArahasya.htm",
         "file_size": 129.0,
+        "Source scans": [
+            "medium | https://archive.org/details/ukfv_tararahasya-jivananda-vidyasagara-1896-jivananda-vidyasagar-calcutta | archive.org, Jivananda Vidyasagara ed., Calcutta (1896)"
+        ],
         "Traditions": [
             "Northeast Indian Tantra"
         ]
@@ -4605,6 +4894,10 @@
         "KSTS vols": [
             66
         ],
+        "Source scans": [
+            "high | https://archive.org/details/SP10979VamakeshvarimataKSTS66 | archive.org, KSTS vol. 66",
+            "high | https://archive.org/details/hpqb-vamakeshwari-matam-with-the-commentary-of-rajanaka | archive.org, KSTS vol. 66"
+        ],
         "Traditions": [
             "Śrīvidyā"
         ],
@@ -4638,6 +4931,10 @@
         "legacy_catalog_scrape_filename": "M00098.htm",
         "filename": "M00098 - bhaskarAya - varivasyArahasya.htm",
         "file_size": 161.8,
+        "Source scans": [
+            "medium | https://archive.org/details/fitm_varivasya-rahasya-by-bhaskararya-makhin-ed-by-s.-subrahmanya-shastri-1934-adyar-sita-ram-shastr | eGangotri, Adyar Library ed. (1934)",
+            "medium | https://archive.org/details/in.ernet.dli.2015.495271 | archive.org (DLI), Adyar Library ed."
+        ],
         "Traditions": [
             "Śrīvidyā"
         ]
@@ -4670,6 +4967,10 @@
         "file_size": 21.4,
         "KSTS vols": [
             39
+        ],
+        "Source scans": [
+            "high | https://archive.org/details/ksu.1818.vatulanathasutra0000pand | archive.org, KSTS vol. 39 (1923)",
+            "high | https://archive.org/details/in.ernet.dli.2015.283842 | archive.org (DLI), KSTS vol. 39 (1923)"
         ],
         "Traditions": [
             "Kālīkulakrama"
@@ -4730,6 +5031,10 @@
         "legacy_catalog_scrape_filename": "M00102.htm",
         "filename": "M00102 - advayatArakopaniSat.htm",
         "file_size": 14.4,
+        "Source scans": [
+            "high | https://archive.org/details/in.ernet.dli.2015.345354 | archive.org (DLI), The Yoga Upaniṣads, Adyar (1920)",
+            "high | https://archive.org/details/Xdck_the-yoga-upanishads-with-the-commentary-of-shri-upanishad-brahma-yogin-edited-by | archive.org, The Yoga Upaniṣads, Adyar (1920)"
+        ],
         "Traditions": [
             "Smārta"
         ],
@@ -4764,6 +5069,10 @@
         "legacy_catalog_scrape_filename": "M00103.htm",
         "filename": "M00103 - amRtabindUpaniSat.htm",
         "file_size": 17.7,
+        "Source scans": [
+            "high | https://archive.org/details/in.ernet.dli.2015.345354 | archive.org (DLI), The Yoga Upaniṣads, Adyar (1920)",
+            "high | https://archive.org/details/Xdck_the-yoga-upanishads-with-the-commentary-of-shri-upanishad-brahma-yogin-edited-by | archive.org, The Yoga Upaniṣads, Adyar (1920)"
+        ],
         "Traditions": [
             "Smārta"
         ],
@@ -4798,6 +5107,10 @@
         "legacy_catalog_scrape_filename": "M00104.htm",
         "filename": "M00104 - amRtanAdopaniSat.htm",
         "file_size": 22.5,
+        "Source scans": [
+            "high | https://archive.org/details/in.ernet.dli.2015.345354 | archive.org (DLI), The Yoga Upaniṣads, Adyar (1920)",
+            "high | https://archive.org/details/Xdck_the-yoga-upanishads-with-the-commentary-of-shri-upanishad-brahma-yogin-edited-by | archive.org, The Yoga Upaniṣads, Adyar (1920)"
+        ],
         "Traditions": [
             "Smārta"
         ],
@@ -4832,6 +5145,10 @@
         "legacy_catalog_scrape_filename": "M00105.htm",
         "filename": "M00105 - brahmavidyopaniSat.htm",
         "file_size": 36.4,
+        "Source scans": [
+            "high | https://archive.org/details/in.ernet.dli.2015.345354 | archive.org (DLI), The Yoga Upaniṣads, Adyar (1920)",
+            "high | https://archive.org/details/Xdck_the-yoga-upanishads-with-the-commentary-of-shri-upanishad-brahma-yogin-edited-by | archive.org, The Yoga Upaniṣads, Adyar (1920)"
+        ],
         "Traditions": [
             "Smārta"
         ],
@@ -4866,6 +5183,10 @@
         "legacy_catalog_scrape_filename": "M00106.htm",
         "filename": "M00106 - dhyAnabindUpaniSat.htm",
         "file_size": 44.7,
+        "Source scans": [
+            "high | https://archive.org/details/in.ernet.dli.2015.345354 | archive.org (DLI), The Yoga Upaniṣads, Adyar (1920)",
+            "high | https://archive.org/details/Xdck_the-yoga-upanishads-with-the-commentary-of-shri-upanishad-brahma-yogin-edited-by | archive.org, The Yoga Upaniṣads, Adyar (1920)"
+        ],
         "Traditions": [
             "Smārta"
         ],
@@ -4900,6 +5221,10 @@
         "legacy_catalog_scrape_filename": "M00107.htm",
         "filename": "M00107 - haMsopaniSat.htm",
         "file_size": 23.3,
+        "Source scans": [
+            "high | https://archive.org/details/in.ernet.dli.2015.345354 | archive.org (DLI), The Yoga Upaniṣads, Adyar (1920)",
+            "high | https://archive.org/details/Xdck_the-yoga-upanishads-with-the-commentary-of-shri-upanishad-brahma-yogin-edited-by | archive.org, The Yoga Upaniṣads, Adyar (1920)"
+        ],
         "Traditions": [
             "Smārta"
         ],
@@ -4934,6 +5259,10 @@
         "legacy_catalog_scrape_filename": "M00108.htm",
         "filename": "M00108 - kSurikopaniSat.htm",
         "file_size": 17.5,
+        "Source scans": [
+            "high | https://archive.org/details/in.ernet.dli.2015.345354 | archive.org (DLI), The Yoga Upaniṣads, Adyar (1920)",
+            "high | https://archive.org/details/Xdck_the-yoga-upanishads-with-the-commentary-of-shri-upanishad-brahma-yogin-edited-by | archive.org, The Yoga Upaniṣads, Adyar (1920)"
+        ],
         "Traditions": [
             "Smārta"
         ],
@@ -4968,6 +5297,10 @@
         "legacy_catalog_scrape_filename": "M00109.htm",
         "filename": "M00109 - mahAvAkyopaniSat.htm",
         "file_size": 13.5,
+        "Source scans": [
+            "high | https://archive.org/details/in.ernet.dli.2015.345354 | archive.org (DLI), The Yoga Upaniṣads, Adyar (1920)",
+            "high | https://archive.org/details/Xdck_the-yoga-upanishads-with-the-commentary-of-shri-upanishad-brahma-yogin-edited-by | archive.org, The Yoga Upaniṣads, Adyar (1920)"
+        ],
         "Traditions": [
             "Smārta"
         ],
@@ -5002,6 +5335,10 @@
         "legacy_catalog_scrape_filename": "M00110.htm",
         "filename": "M00110 - maNDalabrAhmaNopaniSat.htm",
         "file_size": 41.9,
+        "Source scans": [
+            "high | https://archive.org/details/in.ernet.dli.2015.345354 | archive.org (DLI), The Yoga Upaniṣads, Adyar (1920)",
+            "high | https://archive.org/details/Xdck_the-yoga-upanishads-with-the-commentary-of-shri-upanishad-brahma-yogin-edited-by | archive.org, The Yoga Upaniṣads, Adyar (1920)"
+        ],
         "Traditions": [
             "Smārta"
         ],
@@ -5036,6 +5373,10 @@
         "legacy_catalog_scrape_filename": "M00111.htm",
         "filename": "M00111 - nAdabindUpaniSat.htm",
         "file_size": 21.7,
+        "Source scans": [
+            "high | https://archive.org/details/in.ernet.dli.2015.345354 | archive.org (DLI), The Yoga Upaniṣads, Adyar (1920)",
+            "high | https://archive.org/details/Xdck_the-yoga-upanishads-with-the-commentary-of-shri-upanishad-brahma-yogin-edited-by | archive.org, The Yoga Upaniṣads, Adyar (1920)"
+        ],
         "Traditions": [
             "Smārta"
         ],
@@ -5070,6 +5411,10 @@
         "legacy_catalog_scrape_filename": "M00112.htm",
         "filename": "M00112 - pAzupatabrahmopaniSat.htm",
         "file_size": 35.7,
+        "Source scans": [
+            "high | https://archive.org/details/in.ernet.dli.2015.345354 | archive.org (DLI), The Yoga Upaniṣads, Adyar (1920)",
+            "high | https://archive.org/details/Xdck_the-yoga-upanishads-with-the-commentary-of-shri-upanishad-brahma-yogin-edited-by | archive.org, The Yoga Upaniṣads, Adyar (1920)"
+        ],
         "Traditions": [
             "Smārta"
         ],
@@ -5104,6 +5449,10 @@
         "legacy_catalog_scrape_filename": "M00113.htm",
         "filename": "M00113 - zANDilyopaniSat.htm",
         "file_size": 57.0,
+        "Source scans": [
+            "high | https://archive.org/details/in.ernet.dli.2015.345354 | archive.org (DLI), The Yoga Upaniṣads, Adyar (1920)",
+            "high | https://archive.org/details/Xdck_the-yoga-upanishads-with-the-commentary-of-shri-upanishad-brahma-yogin-edited-by | archive.org, The Yoga Upaniṣads, Adyar (1920)"
+        ],
         "Traditions": [
             "Smārta"
         ],
@@ -5138,6 +5487,10 @@
         "legacy_catalog_scrape_filename": "M00114.htm",
         "filename": "M00114 - tejobindUpaniSat.htm",
         "file_size": 97.4,
+        "Source scans": [
+            "high | https://archive.org/details/in.ernet.dli.2015.345354 | archive.org (DLI), The Yoga Upaniṣads, Adyar (1920)",
+            "high | https://archive.org/details/Xdck_the-yoga-upanishads-with-the-commentary-of-shri-upanishad-brahma-yogin-edited-by | archive.org, The Yoga Upaniṣads, Adyar (1920)"
+        ],
         "Traditions": [
             "Smārta"
         ],
@@ -5169,6 +5522,10 @@
         "legacy_catalog_scrape_filename": "M00115.htm",
         "filename": "M00115 - yoginIhRdaya.htm",
         "file_size": 323.8,
+        "Source scans": [
+            "high | https://archive.org/details/in.ernet.dli.2015.284213 | archive.org (DLI), Sarasvatī Bhavana Texts 7, part 1 (1923)",
+            "high | https://archive.org/details/in.ernet.dli.2015.284214 | archive.org (DLI), Sarasvatī Bhavana Texts 7, part 2 (1924)"
+        ],
         "Traditions": [
             "Śrīvidyā"
         ],
@@ -5195,6 +5552,10 @@
         "legacy_catalog_scrape_filename": "M00116.htm",
         "filename": "M00116 - bRhannIlatantra.htm",
         "file_size": 362.2,
+        "Source scans": [
+            "medium | https://archive.org/details/BrhannilaTantraMadhusudanKaul | archive.org, ed. Madhusudan Kaul, Butala reprint (1984)",
+            "medium | https://archive.org/details/brihan-nila-tantra-1938-ramchandra-kak | archive.org, 1938 printing"
+        ],
         "Traditions": [
             "Northeast Indian Tantra"
         ]
@@ -5250,6 +5611,9 @@
         "legacy_catalog_scrape_filename": "M00118.htm",
         "filename": "M00118 - nIlakaNTha - kriyAsAra volume 1.htm",
         "file_size": 334.1,
+        "Source scans": [
+            "high | https://archive.org/details/zINa_kriya-sara-of-sri-nilakanta-shivacharya-vol.-1-1-to-4-upadeshas-ed.-by-r.-rama-s | eGangotri, Mysore ORI ed., vol. 1 (1954)"
+        ],
         "Traditions": [
             "Vīraśaiva"
         ]
@@ -5277,6 +5641,10 @@
         "legacy_catalog_scrape_filename": "M00119.htm",
         "filename": "M00119 - zaktisaMgamatantra tArAkhanda.htm",
         "file_size": 278.1,
+        "Source scans": [
+            "high | https://archive.org/details/in.ernet.dli.2015.485478 | archive.org (DLI), Gaekwad's Oriental Series 91 (1941)",
+            "high | https://archive.org/details/qdkm_saktisangama-tantra-tarakhanda-volume-ii-unknown-benoytosh-bhattacharyya-sa | archive.org, Gaekwad's Oriental Series 91"
+        ],
         "Traditions": [
             "Northeast Indian Tantra"
         ]
@@ -5302,6 +5670,9 @@
         "legacy_catalog_scrape_filename": "M00120.htm",
         "filename": "M00120 - sarvAnanda - sarvollasatantra.htm",
         "file_size": 290.2,
+        "Source scans": [
+            "medium | https://archive.org/details/QAij_sarvollas-tantra-of-sarvanand-nath-by-ram-mohan-chakravarti-and-foreword-by-gopi | archive.org, 1953 printing"
+        ],
         "Traditions": [
             "Northeast Indian Tantra"
         ]
@@ -5332,6 +5703,10 @@
         "legacy_catalog_scrape_filename": "M00121.htm",
         "filename": "M00121 - matsyendranAtha - yogaviSaya.htm",
         "file_size": 6.8,
+        "Source scans": [
+            "high | https://archive.org/details/in.ernet.dli.2015.280214 | archive.org (DLI), Kaulajñānanirṇaya and minor texts, ed. Bagchi (1934)",
+            "high | https://archive.org/details/dli.ministry.15875 | archive.org (DLI), Kaulajñānanirṇaya and minor texts, ed. Bagchi (1934)"
+        ],
         "Traditions": [
             "Kaula General"
         ]
@@ -5359,6 +5734,10 @@
         "legacy_catalog_scrape_filename": "M00122.htm",
         "filename": "M00122 - tantrarAjatantra.htm",
         "file_size": 1537.9,
+        "Source scans": [
+            "medium | https://archive.org/details/ykay_tantric-texts-series-08-tantrarajatantra-part-1-lakshmana-shastri-1919-london-te | archive.org, Tantrik Texts 8, part 1 (1919)",
+            "medium | https://archive.org/details/jelg_tantric-texts-series-12-tantrarajatantra-part-2-arthur-avalon-1926-calcutta-agama-anusandhana-s | archive.org, Tantrik Texts 12, part 2 (1926)"
+        ],
         "Traditions": [
             "Śrīvidyā"
         ],
@@ -5387,6 +5766,10 @@
         "legacy_catalog_scrape_filename": "M00123.htm",
         "filename": "M00123 - jayAkhyasaMhitA.htm",
         "file_size": 616.3,
+        "Source scans": [
+            "medium | https://archive.org/details/krishnamacharya-embar-ed.-1967-1931.-jayakhya-samhita-of-pancharatra-agama-...-critically-edited | archive.org, Gaekwad's Oriental Series 54",
+            "medium | https://archive.org/details/dagl_jayakhya-samhita-edited-by-embar-krishnamacharya-sanskrit-pancharatra-vaish | archive.org, Gaekwad's Oriental Series 54 (1931)"
+        ],
         "Traditions": [
             "Pāñcarātra"
         ]
@@ -5522,6 +5905,10 @@
         "legacy_catalog_scrape_filename": "M00128.htm",
         "filename": "M00128 - zaktisaMgamatantra kAlIkhanda.htm",
         "file_size": 233.0,
+        "Source scans": [
+            "medium | https://archive.org/details/in.ernet.dli.2015.408397 | archive.org (DLI), Gaekwad's Oriental Series 61 (1932)",
+            "medium | https://archive.org/details/sdmh_saktisangama-tantra-volume-1-kali-khanda-edited-by-benoytosh-bhattacharyya- | archive.org, Gaekwad's Oriental Series 61 (1932)"
+        ],
         "Traditions": [
             "Northeast Indian Tantra"
         ]
@@ -5548,6 +5935,10 @@
         "legacy_catalog_scrape_filename": "M00129.htm",
         "filename": "M00129 - zaktisaMgamatantra sundarIkhanda.htm",
         "file_size": 244.6,
+        "Source scans": [
+            "high | https://archive.org/details/in.ernet.dli.2015.281163 | archive.org (DLI), Gaekwad's Oriental Series 104 (1947)",
+            "high | https://archive.org/details/bese_saktisangama-tantra-edited-by-benoytosh-bhattacharyya-volume-iii-1947-baroda-bar | eGangotri, Gaekwad's Oriental Series 104 (1947)"
+        ],
         "Traditions": [
             "Northeast Indian Tantra"
         ]
@@ -5673,6 +6064,9 @@
         "legacy_catalog_scrape_filename": "M00134.htm",
         "filename": "M00134 - brahmAnandagiri - zAktAnandataraGgiNI.htm",
         "file_size": 279.2,
+        "Source scans": [
+            "medium | https://archive.org/details/in.ernet.dli.2015.354582 | archive.org (DLI), ed. Pañcānana Śāstrī (1942)"
+        ],
         "Traditions": [
             "Northeast Indian Tantra"
         ]
@@ -5705,6 +6099,10 @@
         "KSTS vols": [
             13
         ],
+        "Source scans": [
+            "high | https://archive.org/details/RRBC_shat-trimshat-tatva-sandoha-by-rajanaka-ananda-series-no.-13-1918-sri-nagar-ksts | eGangotri, KSTS vol. 13 (1918)",
+            "high | https://archive.org/details/SP4057ShatTrimshatTattvaSandohaKSTS13 | archive.org, KSTS vol. 13"
+        ],
         "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ],
@@ -5736,6 +6134,10 @@
         "file_size": 244.0,
         "KSTS vols": [
             17
+        ],
+        "Source scans": [
+            "high | https://archive.org/details/tantrasaraofabhi00abhiuoft | archive.org, KSTS vol. 17 (1918)",
+            "high | https://archive.org/details/in.ernet.dli.2015.283803 | archive.org (DLI), KSTS vol. 17 (1918)"
         ],
         "Traditions": [
             "Non-dual Śaivism of Kashmir"
@@ -5771,6 +6173,10 @@
         "KSTS vols": [
             18
         ],
+        "Source scans": [
+            "high | https://archive.org/details/SP4054ParaTrimshikaKSTS18 | archive.org, KSTS vol. 18",
+            "high | https://archive.org/details/in.ernet.dli.2015.345295 | archive.org (DLI), KSTS vol. 18 (1918)"
+        ],
         "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ],
@@ -5804,6 +6210,10 @@
         "KSTS vols": [
             19
         ],
+        "Source scans": [
+            "high | https://archive.org/details/ksu.k1788.janmamaranavicha0000 | archive.org, KSTS vol. 19 (1918)",
+            "high | https://archive.org/details/in.ernet.dli.2015.407533 | archive.org (DLI), KSTS vol. 19 (1918)"
+        ],
         "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ],
@@ -5836,6 +6246,10 @@
         "KSTS vols": [
             32
         ],
+        "Source scans": [
+            "high | https://archive.org/details/USWW_malini-vijay-vartika-of-abhinavgupt-by-madhusudan-kaul-shastri-1921-kashmir-seri | eGangotri, KSTS vol. 32 (1921)",
+            "high | https://archive.org/details/srmalinivijayav00abhi | archive.org, KSTS vol. 32 (1921)"
+        ],
         "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ],
@@ -5867,6 +6281,10 @@
         "file_size": 166.8,
         "KSTS vols": [
             37
+        ],
+        "Source scans": [
+            "high | https://archive.org/details/ksu.qi3356.srimalinivijayot0000pand | archive.org, KSTS vol. 37 (1922)",
+            "high | https://archive.org/details/gFaO_malini-vijayottara-tantra-by-pt.-madhushudhan-kaul-shastri-1922-kashmir-sanskrit | archive.org, KSTS vol. 37 (1922)"
         ],
         "Traditions": [
             "Trika"
@@ -5904,6 +6322,10 @@
         "KSTS vols": [
             42
         ],
+        "Source scans": [
+            "high | https://archive.org/details/in.ernet.dli.2015.408398 | archive.org (DLI), KSTS vol. 42 (1925)",
+            "high | https://archive.org/details/SpandaNirnayaWithHandWrittenNotesKSTS | eGangotri, KSTS vol. 42"
+        ],
         "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ],
@@ -5935,6 +6357,10 @@
         "file_size": 318.4,
         "KSTS vols": [
             63
+        ],
+        "Source scans": [
+            "high | https://archive.org/details/xxkt_devinama-vilas-of-sahib-kaul-series-no.-63-1942-srinagar-ksts | eGangotri, KSTS vol. 63 (1942)",
+            "high | https://archive.org/details/in.ernet.dli.2015.326556 | archive.org (DLI), KSTS vol. 63 (1942)"
         ],
         "Traditions": [
             "Non-dual Śaivism of Kashmir"
@@ -5968,6 +6394,10 @@
         "KSTS vols": [
             64
         ],
+        "Source scans": [
+            "high | https://archive.org/details/kPOG_bhagavad-gita-with-the-commentary-of-sarvato-bhadra-by-rajanaka-ramakanta-1943-s | archive.org, KSTS vol. 64 (1943)",
+            "high | https://archive.org/details/BhagawathGitaWithSarvatoBhadraRajankaRamakanthaKashmirSanskritSeries64 | archive.org, KSTS vol. 64"
+        ],
         "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ],
@@ -6000,6 +6430,10 @@
         "KSTS vols": [
             70
         ],
+        "Source scans": [
+            "high | https://archive.org/details/SEoa_uddamareshvara-tantra-ksts-lxx-pandit-jagad-dhar-zadoo | archive.org, KSTS vol. 70",
+            "high | https://archive.org/details/in.ernet.dli.2015.367516 | archive.org (DLI), KSTS vol. 70 (1947)"
+        ],
         "Traditions": [
             "Śākta General"
         ],
@@ -6029,6 +6463,10 @@
         "file_size": 67.5,
         "KSTS vols": [
             72
+        ],
+        "Source scans": [
+            "high | https://archive.org/details/rwjl-prasad-mandanam-j.-d.-zadoo-ksts-72 | archive.org, KSTS vol. 72",
+            "high | https://archive.org/details/in.ernet.dli.2015.326356 | archive.org (DLI), KSTS vol. 72 (1947)"
         ],
         "Traditions": [
             "Pratiṣṭhā"
@@ -6063,6 +6501,10 @@
         "file_size": 35.3,
         "KSTS vols": [
             76
+        ],
+        "Source scans": [
+            "high | https://archive.org/details/aain-bodha-pancha-dashika-and-paramartha-charcha-ksts-7 | archive.org, KSTS vols. 76-77",
+            "high | https://archive.org/details/bodhipanchadashikaabhinavaguptakss76_202003_493_d | archive.org, KSTS vol. 76"
         ],
         "Traditions": [
             "Non-dual Śaivism of Kashmir"
@@ -6215,6 +6657,10 @@
         "legacy_catalog_scrape_filename": "M00195.htm",
         "filename": "M00195 - merutantra.htm",
         "file_size": 1987.8,
+        "Source scans": [
+            "high | https://archive.org/details/kdgy_meru-tantra-shri-shiva-shiva-samvada-upanibaddham-by-unknown-edited-by-ojha | eGangotri, Veṅkaṭeśvara Press (1908)",
+            "high | https://archive.org/details/MeruTantraVenkateshwarPress | archive.org, Veṅkaṭeśvara Press (1908)"
+        ],
         "Traditions": [
             "Śrīvidyā"
         ]
@@ -6394,6 +6840,9 @@
         "legacy_catalog_scrape_filename": "M00202.htm",
         "filename": "M00202 - makuTAgama vIrazaiva rescension.htm",
         "file_size": 63.2,
+        "Source scans": [
+            "high | https://archive.org/details/hyty_mukutagama-with-bhasha-tika-ed.-by-pt.-vrajavallabha-dvivedi-varanasi-1994-shaiv | eGangotri, Shaiva Bharati, Varanasi (1994)"
+        ],
         "Traditions": [
             "Vīraśaiva"
         ]
@@ -6490,6 +6939,10 @@
         "legacy_catalog_scrape_filename": "M00206.htm",
         "filename": "M00206 - lakSmItantra.htm",
         "file_size": 617.5,
+        "Source scans": [
+            "high | https://archive.org/details/in.ernet.dli.2015.495229 | archive.org (DLI), Adyar Library ed. (1959)",
+            "high | https://archive.org/details/in.ernet.dli.2015.326285 | archive.org (DLI), Adyar Library ed. (1959)"
+        ],
         "Traditions": [
             "Pāñcarātra"
         ]
@@ -6517,6 +6970,9 @@
         "legacy_catalog_scrape_filename": "M00207.htm",
         "filename": "M00207 - zivayogizivAcArya - siddhAntazikhAmaNi.htm",
         "file_size": 591.7,
+        "Source scans": [
+            "high | https://archive.org/details/wmzx_shri-siddhanta-shikhamani-of-shivayogi-shivacharya-compiled-by-radhe-shyam-chatu | eGangotri, Shaiva Bharati, Varanasi (2006)"
+        ],
         "Traditions": [
             "Vīraśaiva"
         ],
@@ -6543,6 +6999,9 @@
         "legacy_catalog_scrape_filename": "M00208.htm",
         "filename": "M00208 - karaNAgama.htm",
         "file_size": 103.9,
+        "Source scans": [
+            "medium | https://archive.org/details/juje-karanagama-ed.-ram-chandra-pandey | archive.org, ed. Ram Chandra Pandey"
+        ],
         "Traditions": [
             "Late Śaiva Siddhānta"
         ]
@@ -6700,6 +7159,9 @@
         "legacy_catalog_scrape_filename": "M00214.htm",
         "filename": "M00214 - parazurAmakalpasUtra.htm",
         "file_size": 1282.9,
+        "Source scans": [
+            "high | https://archive.org/details/parashurama-kalpa-sutra-with-rameshvara-commentary-edited-by-a-mahadeva-sastri-s | archive.org, Gaekwad's Oriental Series 22 (1950)"
+        ],
         "Traditions": [
             "Śrīvidyā"
         ],
@@ -6725,6 +7187,9 @@
         "legacy_catalog_scrape_filename": "M00215.htm",
         "filename": "M00215 - parAtrizikAvivRti.htm",
         "file_size": 63.9,
+        "Source scans": [
+            "high | https://resolver.staatsbibliothek-berlin.de/SBB0003614A00000000 | Staatsbibliothek zu Berlin, Hs. or. 11633"
+        ],
         "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ],
@@ -6749,6 +7214,9 @@
         "legacy_catalog_scrape_filename": "M00216.htm",
         "filename": "M00216 - govindakaula - gurustutiratnAvalI.htm",
         "file_size": 13.3,
+        "Source scans": [
+            "high | https://resolver.staatsbibliothek-berlin.de/SBB0001A3E800000000 | Staatsbibliothek zu Berlin, Hs. or. 11126"
+        ],
         "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ],
@@ -6777,6 +7245,9 @@
         "legacy_catalog_scrape_filename": "M00217.htm",
         "filename": "M00217 - zrIvidyAraNyayati - zrIvidyArNavatantra.htm",
         "file_size": 1834.4,
+        "Source scans": [
+            "medium | https://archive.org/details/hEDh_sri-vidyarnava-tantra-part-2-ed.-by-rama-chandra-kak-and-hara-bhatta-shastri-sri | archive.org, ed. Ramachandra Kak and Harabhatta Shastri, part 2 (1937)"
+        ],
         "Traditions": [
             "Śrīvidyā"
         ]
@@ -7040,6 +7511,9 @@
         "legacy_catalog_scrape_filename": "M00229.htm",
         "filename": "M00229 - devanAtha thakkur - mantrakaumudI.htm",
         "file_size": 286.3,
+        "Source scans": [
+            "medium | https://archive.org/details/ldJU_mantra-kaumudi-by-deva-nath-thakur-edited-by-shri-rama-nath-jha-published-by-mit | archive.org, 1960 edition"
+        ],
         "Traditions": [
             "Tantranibandha"
         ]
@@ -7088,6 +7562,9 @@
         "legacy_catalog_scrape_filename": "M00231.htm",
         "filename": "M00231 - jJAnAnandaparamahaMsa - kaulAvalInirNaya.htm",
         "file_size": 481.2,
+        "Source scans": [
+            "high | https://archive.org/details/CUkB_kaulavali-nirnaya-tantrik-texts-vol.-xiv-arthur-avalon | archive.org, Tantrik Texts 14, ed. Avalon"
+        ],
         "Traditions": [
             "Kaula General"
         ]
@@ -7140,6 +7617,9 @@
         "legacy_catalog_scrape_filename": "M00233.htm",
         "filename": "M00233 - IzAnazivagurudeva - IzAnazivagurudevapaddhati volume 4.htm",
         "file_size": 555.5,
+        "Source scans": [
+            "medium | https://archive.org/details/TSS083IsanasivagurudevaPaddhatiVol.4TGSastri1925_201809 | archive.org, Trivandrum Sanskrit Series 83 (1925)"
+        ],
         "Traditions": [
             "Tantranibandha"
         ],
@@ -7211,6 +7691,9 @@
         "legacy_catalog_scrape_filename": "M00236.htm",
         "filename": "M00236 - karpUrAdistotra.htm",
         "file_size": 69.2,
+        "Source scans": [
+            "medium | https://archive.org/details/xrxe_tantric-texts-series-09-karpuradi-stotra-vimalananda-swami-1953-calcutta-agama-anusandhana-sami | archive.org, Tantrik Texts 9 (1953)"
+        ],
         "Traditions": [
             "Kālīkulakrama"
         ],
@@ -7260,6 +7743,10 @@
         "legacy_catalog_scrape_filename": "M00238.htm",
         "filename": "M00238 - kRSNarAja vodeyar - zrItattvanidhiH.htm",
         "file_size": 797.6,
+        "Source scans": [
+            "medium | https://archive.org/details/ShriTattvaNidhiVenkateshwarPress | archive.org, Veṅkaṭeśvara Press",
+            "medium | https://archive.org/details/RsWG_shri-tattva-nidhi-by-krishna-raja-wadayar-1901-bombay-kshemaraj-publishers | eGangotri, Veṅkaṭeśvara Press (1901)"
+        ],
         "Traditions": [
             "Tantranibandha"
         ]
@@ -7284,6 +7771,10 @@
         "legacy_catalog_scrape_filename": "M00239.htm",
         "filename": "M00239 - kAmaratnatantra.htm",
         "file_size": 240.6,
+        "Source scans": [
+            "high | https://archive.org/details/dli.ministry.03463 | archive.org (DLI), Assam Government Press (1928)",
+            "high | https://archive.org/details/kamaratnatantrae00goswuoft | archive.org, Assam Government Press (1928)"
+        ],
         "Traditions": [
             "Śrīvidyā"
         ]
@@ -7413,6 +7904,9 @@
         "legacy_catalog_scrape_filename": "M00244.htm",
         "filename": "M00244 - bhagavadgItA.htm",
         "file_size": 223.5,
+        "Source scans": [
+            "high | https://archive.org/details/BhagavataGitaWithAbhinavaGuptaCommentary1933SwamiLakshmanRaina | archive.org, 1933 edition by Lakshman Raina"
+        ],
         "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ],
@@ -7491,6 +7985,9 @@
         "legacy_catalog_scrape_filename": "M00247.htm",
         "filename": "M00247 - uddhArakoza.htm",
         "file_size": 85.0,
+        "Source scans": [
+            "high | https://archive.org/details/in.ernet.dli.2015.279912 | archive.org (DLI), ed. Taki and Shodo (1938)"
+        ],
         "Traditions": [
             "Tantranibandha"
         ]
@@ -7793,6 +8290,9 @@
         "legacy_catalog_scrape_filename": "M00259.htm",
         "filename": "M00259 - pauSkara saMhitA.htm",
         "file_size": 800.8,
+        "Source scans": [
+            "high | https://archive.org/details/in.ernet.dli.2015.281185 | archive.org (DLI), ed. Yatiraja Sampathkumara Ramanuja Muni"
+        ],
         "Traditions": [
             "Pāñcarātra"
         ]
@@ -7819,6 +8319,9 @@
         "legacy_catalog_scrape_filename": "M00260.htm",
         "filename": "M00260 - jagaddhara bhaTTa - stutikusumAJjali.htm",
         "file_size": 616.3,
+        "Source scans": [
+            "medium | https://archive.org/details/nSxL_stuti-kusumanjali-of-jagaddhar-bhat-with-trans.-by-prem-vallabh-tripathi-1939-indian-press-limi | eGangotri, 1939 edition"
+        ],
         "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ],
@@ -8326,6 +8829,10 @@
         "KSTS vols": [
             12
         ],
+        "Source scans": [
+            "high | https://archive.org/details/wuaz_kama-kala-vilas-of-punya-nand-with-commentary-by-mukund-ram-shastri-1918-kashmir | eGangotri, KSTS vol. 12 (1918)",
+            "high | https://archive.org/details/ksu.q3340.kamakalavilasofp0000maha | archive.org, KSTS vol. 12 (1918)"
+        ],
         "Traditions": [
             "Śrīvidyā"
         ]
@@ -8448,6 +8955,9 @@
         "legacy_catalog_scrape_filename": "M00287.htm",
         "filename": "M00287 - kAkacaNDezvarImata.htm",
         "file_size": 86.7,
+        "Source scans": [
+            "high | https://archive.org/details/kakacandesvarimata-ngmpp-microfilm-a-211-8 | archive.org, NGMPP reel A 211/8"
+        ],
         "Traditions": [
             "Śākta General"
         ]
@@ -8677,6 +9187,10 @@
         "legacy_catalog_scrape_filename": "M00296.htm",
         "filename": "M00296 - darzanopaniSat.htm",
         "file_size": 38.3,
+        "Source scans": [
+            "high | https://archive.org/details/in.ernet.dli.2015.345354 | archive.org (DLI), The Yoga Upaniṣads, Adyar (1920)",
+            "high | https://archive.org/details/Xdck_the-yoga-upanishads-with-the-commentary-of-shri-upanishad-brahma-yogin-edited-by | archive.org, The Yoga Upaniṣads, Adyar (1920)"
+        ],
         "Traditions": [
             "Smārta"
         ],
@@ -8711,6 +9225,10 @@
         "legacy_catalog_scrape_filename": "M00297.htm",
         "filename": "M00297 - trizikhibrAhmaNopaniSat.htm",
         "file_size": 49.9,
+        "Source scans": [
+            "high | https://archive.org/details/in.ernet.dli.2015.345354 | archive.org (DLI), The Yoga Upaniṣads, Adyar (1920)",
+            "high | https://archive.org/details/Xdck_the-yoga-upanishads-with-the-commentary-of-shri-upanishad-brahma-yogin-edited-by | archive.org, The Yoga Upaniṣads, Adyar (1920)"
+        ],
         "Traditions": [
             "Smārta"
         ],
@@ -8745,6 +9263,10 @@
         "legacy_catalog_scrape_filename": "M00298.htm",
         "filename": "M00298 - vArAhopaniSat.htm",
         "file_size": 70.7,
+        "Source scans": [
+            "high | https://archive.org/details/in.ernet.dli.2015.345354 | archive.org (DLI), The Yoga Upaniṣads, Adyar (1920)",
+            "high | https://archive.org/details/Xdck_the-yoga-upanishads-with-the-commentary-of-shri-upanishad-brahma-yogin-edited-by | archive.org, The Yoga Upaniṣads, Adyar (1920)"
+        ],
         "Traditions": [
             "Smārta"
         ],
@@ -8779,6 +9301,10 @@
         "legacy_catalog_scrape_filename": "M00299.htm",
         "filename": "M00299 - yogacUDAmaNyupaniSat.htm",
         "file_size": 37.2,
+        "Source scans": [
+            "high | https://archive.org/details/in.ernet.dli.2015.345354 | archive.org (DLI), The Yoga Upaniṣads, Adyar (1920)",
+            "high | https://archive.org/details/Xdck_the-yoga-upanishads-with-the-commentary-of-shri-upanishad-brahma-yogin-edited-by | archive.org, The Yoga Upaniṣads, Adyar (1920)"
+        ],
         "Traditions": [
             "Smārta"
         ],
@@ -8813,6 +9339,10 @@
         "legacy_catalog_scrape_filename": "M00300.htm",
         "filename": "M00300 - yogakuNDalyupaniSat.htm",
         "file_size": 39.3,
+        "Source scans": [
+            "high | https://archive.org/details/in.ernet.dli.2015.345354 | archive.org (DLI), The Yoga Upaniṣads, Adyar (1920)",
+            "high | https://archive.org/details/Xdck_the-yoga-upanishads-with-the-commentary-of-shri-upanishad-brahma-yogin-edited-by | archive.org, The Yoga Upaniṣads, Adyar (1920)"
+        ],
         "Traditions": [
             "Smārta"
         ],
@@ -8847,6 +9377,10 @@
         "legacy_catalog_scrape_filename": "M00301.htm",
         "filename": "M00301 - yogazikhopaniSat.htm",
         "file_size": 98.8,
+        "Source scans": [
+            "high | https://archive.org/details/in.ernet.dli.2015.345354 | archive.org (DLI), The Yoga Upaniṣads, Adyar (1920)",
+            "high | https://archive.org/details/Xdck_the-yoga-upanishads-with-the-commentary-of-shri-upanishad-brahma-yogin-edited-by | archive.org, The Yoga Upaniṣads, Adyar (1920)"
+        ],
         "Traditions": [
             "Smārta"
         ],
@@ -8881,6 +9415,10 @@
         "legacy_catalog_scrape_filename": "M00302.htm",
         "filename": "M00302 - yogatattvopaniSat.htm",
         "file_size": 36.2,
+        "Source scans": [
+            "high | https://archive.org/details/in.ernet.dli.2015.345354 | archive.org (DLI), The Yoga Upaniṣads, Adyar (1920)",
+            "high | https://archive.org/details/Xdck_the-yoga-upanishads-with-the-commentary-of-shri-upanishad-brahma-yogin-edited-by | archive.org, The Yoga Upaniṣads, Adyar (1920)"
+        ],
         "Traditions": [
             "Smārta"
         ],
@@ -8992,6 +9530,11 @@
         "KSTS vols": [
             90
         ],
+        "Source scans": [
+            "high | https://archive.org/details/LaghuStavaCharchaStavaKSTS90Pt.HarabhattShastri | archive.org, KSTS vol. 90",
+            "high | https://archive.org/details/yydi-laghustava-and-carcastava-commentary-by-harabhatta | eGangotri, KSTS vol. 90 (1963)",
+            "high | https://archive.org/details/pancastavamalalausatvacarcastavacommmetaryharbhattadinanathyachshastrikss90_202003_742_d | archive.org, KSTS vol. 90"
+        ],
         "Traditions": [
             "Śrīvidyā"
         ],
@@ -9023,6 +9566,11 @@
         "file_size": 101.2,
         "KSTS vols": [
             90
+        ],
+        "Source scans": [
+            "high | https://archive.org/details/LaghuStavaCharchaStavaKSTS90Pt.HarabhattShastri | archive.org, KSTS vol. 90",
+            "high | https://archive.org/details/yydi-laghustava-and-carcastava-commentary-by-harabhatta | eGangotri, KSTS vol. 90 (1963)",
+            "high | https://archive.org/details/pancastavamalalausatvacarcastavacommmetaryharbhattadinanathyachshastrikss90_202003_742_d | archive.org, KSTS vol. 90"
         ],
         "Traditions": [
             "Śrīvidyā"
@@ -9080,6 +9628,9 @@
         "legacy_catalog_scrape_filename": "M00309.htm",
         "filename": "M00309 - pRthavIdharAcArya - bhuvanezvarImahAstotra.htm",
         "file_size": 339.4,
+        "Source scans": [
+            "high | https://archive.org/details/hXvN_bhuvaneshwari-maha-stotram-book-54-rajasthan-puratan-grantha-mala | archive.org, Rajasthan Oriental Series 54"
+        ],
         "Traditions": [
             "Śrīvidyā"
         ],
@@ -9108,6 +9659,10 @@
         "legacy_catalog_scrape_filename": "M00310.htm",
         "filename": "M00310 - devIrahasya.htm",
         "file_size": 891.4,
+        "Source scans": [
+            "high | https://archive.org/details/in.ernet.dli.2015.313570 | archive.org (DLI), 1941 edition",
+            "high | https://archive.org/details/in.ernet.dli.2015.407153 | archive.org (DLI), 1941 edition"
+        ],
         "Traditions": [
             "Non-dual Śaivism of Kashmir",
             "Local Goddesses"
@@ -9630,6 +10185,10 @@
         "legacy_catalog_scrape_filename": "M00332.htm",
         "filename": "M00332 - lakSmItantra.htm",
         "file_size": 608.9,
+        "Source scans": [
+            "high | https://archive.org/details/in.ernet.dli.2015.495229 | archive.org (DLI), Adyar Library ed. (1959)",
+            "high | https://archive.org/details/in.ernet.dli.2015.326285 | archive.org (DLI), Adyar Library ed. (1959)"
+        ],
         "Traditions": [
             "Pāñcarātra"
         ]
@@ -9655,6 +10214,9 @@
         "legacy_catalog_scrape_filename": "M00333.htm",
         "filename": "M00333 - nandikezvara - liGgadhAraNacandrikA.htm",
         "file_size": 303.7,
+        "Source scans": [
+            "high | https://archive.org/details/Gcne_linga-dharana-chandrika-sanskrit-of-nanda-kishore-with-sharannamika-commentary-1 | eGangotri, Medical Hall, Benares (1905)"
+        ],
         "Traditions": [
             "Vīraśaiva"
         ]
@@ -9680,6 +10242,10 @@
         "legacy_catalog_scrape_filename": "M00334.htm",
         "filename": "M00334 - saMnyAsa upaniSads.htm",
         "file_size": 406.8,
+        "Source scans": [
+            "high | https://archive.org/details/in.ernet.dli.2015.283732 | archive.org (DLI), Adyar Library ed. (1929)",
+            "high | https://archive.org/details/in.ernet.dli.2015.326639 | archive.org (DLI), Adyar Library ed. (1929)"
+        ],
         "Traditions": [
             "Smārta"
         ],
@@ -9707,6 +10273,9 @@
         "legacy_catalog_scrape_filename": "M00335.htm",
         "filename": "M00335 - valmiki - yogavAsiSTha part 1 with commentary tAtparyaprakAza.htm",
         "file_size": 364.0,
+        "Source scans": [
+            "medium | https://archive.org/details/in.ernet.dli.2015.292186 | archive.org (DLI), Nirṇaya Sāgar Press, vol. 2 (1918)"
+        ],
         "Traditions": [
             "Vedānta"
         ]
@@ -9733,6 +10302,9 @@
         "legacy_catalog_scrape_filename": "M00336.htm",
         "filename": "M00336 - valmiki - yogavAsiSTha part 2 with commentary tAtparyaprakAza.htm",
         "file_size": 237.9,
+        "Source scans": [
+            "medium | https://archive.org/details/in.ernet.dli.2015.292186 | archive.org (DLI), Nirṇaya Sāgar Press, vol. 2 (1918)"
+        ],
         "Traditions": [
             "Vedānta"
         ]
@@ -9759,6 +10331,9 @@
         "legacy_catalog_scrape_filename": "M00337.htm",
         "filename": "M00337 - valmiki - yogavAsiSTha part 3 with commentary tAtparyaprakAza.htm",
         "file_size": 1543.5,
+        "Source scans": [
+            "medium | https://archive.org/details/in.ernet.dli.2015.292186 | archive.org (DLI), Nirṇaya Sāgar Press, vol. 2 (1918)"
+        ],
         "Traditions": [
             "Vedānta"
         ]
@@ -9785,6 +10360,9 @@
         "legacy_catalog_scrape_filename": "M00338.htm",
         "filename": "M00338 - valmiki - yogavAsiSTha part 4 with commentary tAtparyaprakAza.htm",
         "file_size": 716.2,
+        "Source scans": [
+            "medium | https://archive.org/details/in.ernet.dli.2015.292186 | archive.org (DLI), Nirṇaya Sāgar Press, vol. 2 (1918)"
+        ],
         "Traditions": [
             "Vedānta"
         ]
@@ -9811,6 +10389,9 @@
         "legacy_catalog_scrape_filename": "M00339.htm",
         "filename": "M00339 - valmiki - yogavAsiSTha part 5 with commentary tAtparyaprakAza.htm",
         "file_size": 1177.0,
+        "Source scans": [
+            "medium | https://archive.org/details/in.ernet.dli.2015.292186 | archive.org (DLI), Nirṇaya Sāgar Press, vol. 2 (1918)"
+        ],
         "Traditions": [
             "Vedānta"
         ]
@@ -9836,6 +10417,9 @@
         "legacy_catalog_scrape_filename": "M00340.htm",
         "filename": "M00340 - lakSmInArAyaNa gosTAmI - durgArcanaSRti.htm",
         "file_size": 588.0,
+        "Source scans": [
+            "medium | https://archive.org/details/KRI241SarvangDurgarchanSritiHAgra1939LakshmiNarayanGoswami | eGangotri, 1939 printing"
+        ],
         "Traditions": [
             "Śākta General"
         ]
@@ -9862,6 +10446,10 @@
         "legacy_catalog_scrape_filename": "M00341.htm",
         "filename": "M00341 - svatantrAnandanatha - mAtRkAcakraviveka.htm",
         "file_size": 234.4,
+        "Source scans": [
+            "high | https://archive.org/details/in.ernet.dli.2015.281063 | archive.org (DLI), Sarasvatī Bhavana Texts (1934)",
+            "high | https://archive.org/details/the-matrika-chakra-viveka-sarasvati-bhavana-granthmala-no.-50-year-1934-sampurna | archive.org, Sarasvatī Bhavana Texts (1934)"
+        ],
         "Traditions": [
             "Śrīvidyā"
         ]
@@ -9886,6 +10474,10 @@
         "legacy_catalog_scrape_filename": "M00342.htm",
         "filename": "M00342 - bhattacharya benoytosh - sAdhanamAlA vol. 1.htm",
         "file_size": 460.7,
+        "Source scans": [
+            "high | https://archive.org/details/in.ernet.dli.2015.344679 | archive.org (DLI), Gaekwad's Oriental Series 26 (1925)",
+            "high | https://archive.org/details/in.ernet.dli.2015.282751 | archive.org (DLI), Gaekwad's Oriental Series 26 (1925)"
+        ],
         "Traditions": [
             "Pratiṣṭhā"
         ]
@@ -9910,6 +10502,10 @@
         "legacy_catalog_scrape_filename": "M00343.htm",
         "filename": "M00343 - bhattacharya benoytosh - sAdhanamAlA vol. 2.htm",
         "file_size": 340.4,
+        "Source scans": [
+            "high | https://archive.org/details/in.ernet.dli.2015.46889 | archive.org (DLI), Gaekwad's Oriental Series 41 (1928)",
+            "high | https://archive.org/details/in.ernet.dli.2015.325359 | archive.org (DLI), Gaekwad's Oriental Series 41 (1928)"
+        ],
         "Traditions": [
             "Pratiṣṭhā"
         ]
@@ -9935,6 +10531,9 @@
         "legacy_catalog_scrape_filename": "M00344.htm",
         "filename": "M00344 - hAritAyana - tripurArahasya jJAnakhaNDa.htm",
         "file_size": 766.2,
+        "Source scans": [
+            "medium | https://archive.org/details/TripuraRahasyamJnanaKhandaGopinathKaviraj | archive.org, 2nd ed., ed. Gopinath Kaviraj"
+        ],
         "Traditions": [
             "Śrīvidyā"
         ]
@@ -9961,6 +10560,9 @@
         "legacy_catalog_scrape_filename": "M00345.htm",
         "filename": "M00345 - valmiki - yogavAsiSTha part 6 with commentary tAtparyaprakAza.htm",
         "file_size": 4273.5,
+        "Source scans": [
+            "medium | https://archive.org/details/in.ernet.dli.2015.292186 | archive.org (DLI), Nirṇaya Sāgar Press, vol. 2 (1918)"
+        ],
         "Traditions": [
             "Vedānta"
         ]
@@ -9989,6 +10591,9 @@
         "legacy_catalog_scrape_filename": "M00346.htm",
         "filename": "M00346 - zrIpati - zrIkarabhAsya.htm",
         "file_size": 1650.3,
+        "Source scans": [
+            "high | https://archive.org/details/TheSrikaraBhashyaOfSripatiPanditacharyaVol.IIC.HayavadanaRao | archive.org, vol. 2, ed. Hayavadana Rao (1936)"
+        ],
         "Traditions": [
             "Vīraśaiva"
         ]
@@ -10017,6 +10622,10 @@
         "file_size": 76.2,
         "KSTS vols": [
             9
+        ],
+        "Source scans": [
+            "high | https://archive.org/details/VijnanaBhairavaVol891918KSTS | archive.org, KSTS vols. 8-9 (1918)",
+            "high | https://archive.org/details/SP10920VijnanaBhairavaKSTS8And9 | archive.org, KSTS vols. 8-9"
         ],
         "Traditions": [
             "Non-dual Śaivism of Kashmir"
@@ -10047,6 +10656,10 @@
         "legacy_catalog_scrape_filename": "M00348.htm",
         "filename": "M00348 - utpaladeva - zivastotravalI.htm",
         "file_size": 230.4,
+        "Source scans": [
+            "high | https://archive.org/details/Sivastotravali1902ChowkhambaSanskritSeries | archive.org, Chowkhamba Sanskrit Series (1902)",
+            "high | https://archive.org/details/KRI237ShivaStotravaliOfUtpalSeries511902ChowkhambaSanskritSeries | archive.org, Chowkhamba Sanskrit Series (1902)"
+        ],
         "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ],
@@ -10081,6 +10694,10 @@
         "KSTS vols": [
             1
         ],
+        "Source scans": [
+            "high | https://archive.org/details/Xyiq_shiv-sutra-vimarshini-vol.-1-year-1911-ksts | archive.org, KSTS vol. 1 (1911)",
+            "high | https://archive.org/details/in.ernet.dli.2015.405310 | archive.org (DLI), KSTS vol. 1 (1911)"
+        ],
         "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ],
@@ -10114,6 +10731,10 @@
         "KSTS vols": [
             3
         ],
+        "Source scans": [
+            "high | https://archive.org/details/in.ernet.dli.2015.282894 | archive.org (DLI), KSTS vol. 3",
+            "high | https://archive.org/details/SP4060PratyabhijnaHridayaKSTS3 | archive.org, KSTS vol. 3"
+        ],
         "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ],
@@ -10140,6 +10761,9 @@
         "legacy_catalog_scrape_filename": "M00351.htm",
         "filename": "M00351 - laghuyogavAsiSTha with commentary vAsiSThacandrikA.htm",
         "file_size": 1318.5,
+        "Source scans": [
+            "medium | https://archive.org/details/LaghuYogaVasishthaVasudevaSharmaPanasikara | archive.org, ed. Vasudeva Sharma Panasikara"
+        ],
         "Traditions": [
             "Vedānta"
         ],
@@ -10173,6 +10797,10 @@
         "KSTS vols": [
             6
         ],
+        "Source scans": [
+            "high | https://archive.org/details/india.history.resource.71556 | archive.org, KSTS vol. 6 (1913)",
+            "high | https://archive.org/details/thespandakarikas00vasuuoft | archive.org, KSTS vol. 6 (1913)"
+        ],
         "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ],
@@ -10199,6 +10827,9 @@
         "legacy_catalog_scrape_filename": "M00353.htm",
         "filename": "M00353 - aniruddhasaMhitA.htm",
         "file_size": 215.7,
+        "Source scans": [
+            "high | https://archive.org/details/aniruddhasamhita | archive.org, ed. A. Sreenivasa Iyengar (1956)"
+        ],
         "Traditions": [
             "Pāñcarātra"
         ]
@@ -10224,6 +10855,9 @@
         "legacy_catalog_scrape_filename": "M00355.htm",
         "filename": "M00355 - laghubhaTTAraka - laghustuti with commentary by rAgavAnanda.htm",
         "file_size": 87.0,
+        "Source scans": [
+            "medium | https://archive.org/details/LaghuStutiAnantaShayanSanskritSeries601917TGanapatiShatri | eGangotri, Trivandrum Sanskrit Series 60 (1917)"
+        ],
         "Traditions": [
             "Śrīvidyā"
         ],
@@ -10251,6 +10885,10 @@
         "legacy_catalog_scrape_filename": "M00357.htm",
         "filename": "M00357 - parAnanda muni - parAnandasUtra.htm",
         "file_size": 229.8,
+        "Source scans": [
+            "high | https://archive.org/details/in.ernet.dli.2015.311011 | archive.org (DLI), Gaekwad's Oriental Series 56 (1931)",
+            "high | https://archive.org/details/djce_paranand-sutra-ed-by-tri-vikrama-tirtha-gaekwads-oriental-series-vol.-56-1931-ba | eGangotri, Gaekwad's Oriental Series 56 (1931)"
+        ],
         "Traditions": [
             "Śākta General"
         ]
@@ -10275,6 +10913,9 @@
         "legacy_catalog_scrape_filename": "M00358.htm",
         "filename": "M00358 - alias krodhabhaTTAraka - parazambhumahimnastava.htm",
         "file_size": 42.3,
+        "Source scans": [
+            "high | https://archive.org/details/icgi-parashambhu-mahimna-stava-by-durvasa-sanskrit-stot | eGangotri, 1946 edition"
+        ],
         "Traditions": [
             "Kubjikā"
         ],
@@ -10303,6 +10944,9 @@
         "legacy_catalog_scrape_filename": "M00359.htm",
         "filename": "M00359 - nATyazAstram vol. 1.htm",
         "file_size": 681.7,
+        "Source scans": [
+            "high | https://archive.org/details/natyasastravol1362edabhinavabharatiabhinavaguptaramakrishnakaviramaswamisastrik.s.baroda | archive.org, Gaekwad's Oriental Series 36, 2nd ed. (1956)"
+        ],
         "Traditions": [
             "Literary Works"
         ]
@@ -10328,6 +10972,10 @@
         "legacy_catalog_scrape_filename": "M00360.htm",
         "filename": "M00360 - guhyasamAjatantra.htm",
         "file_size": 225.2,
+        "Source scans": [
+            "high | https://archive.org/details/in.ernet.dli.2015.311013 | archive.org (DLI), Gaekwad's Oriental Series 53 (1931)",
+            "high | https://archive.org/details/in.ernet.dli.2015.408403 | archive.org (DLI), Gaekwad's Oriental Series 53 (1931)"
+        ],
         "Traditions": [
             "Mantranaya/Vajrayāna"
         ]
@@ -10355,6 +11003,10 @@
         "legacy_catalog_scrape_filename": "M00361.htm",
         "filename": "M00361 - nATyazAstram vol. 2.htm",
         "file_size": 656.1,
+        "Source scans": [
+            "high | https://archive.org/details/in.ernet.dli.2015.368408 | archive.org (DLI), Gaekwad's Oriental Series 68 (1934)",
+            "high | https://archive.org/details/in.ernet.dli.2015.210713 | archive.org (DLI), Gaekwad's Oriental Series 68 (1934)"
+        ],
         "Traditions": [
             "Literary Works"
         ]
@@ -10382,6 +11034,9 @@
         "legacy_catalog_scrape_filename": "M00362.htm",
         "filename": "M00362 - nATyazAstram vol. 3.htm",
         "file_size": 446.9,
+        "Source scans": [
+            "medium | https://archive.org/details/in.ernet.dli.2015.326319 | archive.org (DLI), Gaekwad's Oriental Series 124 (1954)"
+        ],
         "Traditions": [
             "Literary Works"
         ]
@@ -10406,6 +11061,10 @@
         "legacy_catalog_scrape_filename": "M00363.htm",
         "filename": "M00363 - AryamaJjuzrImUlakalpam part 1.htm",
         "file_size": 436.4,
+        "Source scans": [
+            "high | https://archive.org/details/in.ernet.dli.2015.282991 | archive.org (DLI), Trivandrum Sanskrit Series 70 (1920)",
+            "high | https://archive.org/details/TSS070AryamanjusrimulakalpaPart1TGSastri1920_201809 | archive.org, Trivandrum Sanskrit Series 70 (1920)"
+        ],
         "Traditions": [
             "Mantranaya/Vajrayāna"
         ]
@@ -10431,6 +11090,9 @@
         "legacy_catalog_scrape_filename": "M00364.htm",
         "filename": "M00364 - AryamaJjuzrImUlakalpam part 2.htm",
         "file_size": 503.1,
+        "Source scans": [
+            "high | https://archive.org/details/TSS076AryamanjusrimulakalpaPart2TGSastri1922_201809 | archive.org, Trivandrum Sanskrit Series 76 (1922)"
+        ],
         "Traditions": [
             "Mantranaya/Vajrayāna"
         ]
@@ -10456,6 +11118,9 @@
         "legacy_catalog_scrape_filename": "M00365.htm",
         "filename": "M00365 - AryamaJjuzrImUlakalpam part 3.htm",
         "file_size": 334.1,
+        "Source scans": [
+            "high | https://archive.org/details/TSS084AryamanjusrimulakalpaPart3TGSastri1925_201809 | archive.org, Trivandrum Sanskrit Series 84 (1925)"
+        ],
         "Traditions": [
             "Mantranaya/Vajrayāna"
         ]
@@ -10481,6 +11146,9 @@
         "legacy_catalog_scrape_filename": "M00366.htm",
         "filename": "M00366 - tantrAbhidhAna.htm",
         "file_size": 285.8,
+        "Source scans": [
+            "medium | https://archive.org/details/cefj_tantrik-texts-vol-i-tantrabhidhana-by-arthur-avalon-edited-by-panchanana-bhattac | eGangotri, Tantrik Texts 1"
+        ],
         "Traditions": [
             "Tantranibandha"
         ]
@@ -10556,6 +11224,10 @@
         "legacy_catalog_scrape_filename": "M00402.htm",
         "filename": "M00402 - kulacUDAmaNi nigama.htm",
         "file_size": 61.6,
+        "Source scans": [
+            "high | https://archive.org/details/kulachudamanitan00giri | archive.org, Tantrik Texts 4 (1915)",
+            "high | https://archive.org/details/clsj_tantric-texts-series-04-kulachudamani-tantra-girish-chandra-vedantatirtha-1915-g | archive.org, Tantrik Texts 4 (1915)"
+        ],
         "Traditions": [
             "Kālīkulakrama"
         ]
@@ -10699,6 +11371,9 @@
         "legacy_catalog_scrape_filename": "M00409.htm",
         "filename": "M00409 - parAtriMzikAvivaraNa.htm",
         "file_size": 287.6,
+        "Source scans": [
+            "high | https://archive.org/details/SP4054ParaTrimshikaKSTS18 | archive.org, KSTS vol. 18"
+        ],
         "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ],
@@ -11038,6 +11713,10 @@
         "KSTS vols": [
             34
         ],
+        "Source scans": [
+            "high | https://archive.org/details/siddhitrayipraty00utpa | archive.org, KSTS vol. 34 (1921)",
+            "high | https://archive.org/details/ksu.3359.siddhitrayipraty0000pand | archive.org, KSTS vol. 34 (1921)"
+        ],
         "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ],
@@ -11114,6 +11793,9 @@
         "legacy_catalog_scrape_filename": "M00505.htm",
         "filename": "M00505 - abhinavagupta - bhairavastava.htm",
         "file_size": 1.7,
+        "Source scans": [
+            "high | https://archive.org/details/NityaKarmaVidhi1917BalKrishnaKaulAndKeshavaBhatta | archive.org, Nityakarmavidhi (1917), appendix"
+        ],
         "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ],
@@ -11160,6 +11842,9 @@
         "legacy_catalog_scrape_filename": "M00507.htm",
         "filename": "M00507 - devIpUjA.htm",
         "file_size": 54.3,
+        "Source scans": [
+            "high | https://archive.org/details/DeviPujaKeshavBhattKashmiri | archive.org, ed. Keśava Bhaṭṭa (1927)"
+        ],
         "Traditions": [
             "Śākta General"
         ]
@@ -11186,6 +11871,9 @@
         "legacy_catalog_scrape_filename": "M00508.htm",
         "filename": "M00508 - bhAsarvajJa - gaNakArikA.htm",
         "file_size": 117.8,
+        "Source scans": [
+            "high | https://archive.org/details/GanaKarika1920GaekwadOrientalSeries | eGangotri, Gaekwad's Oriental Series 15 (1920)"
+        ],
         "Traditions": [
             "Śaiva General"
         ]
@@ -11236,6 +11924,10 @@
         "legacy_catalog_scrape_filename": "M00510.htm",
         "filename": "M00510 - advayavajra - advayavajrasaMgraha.htm",
         "file_size": 86.1,
+        "Source scans": [
+            "high | https://archive.org/details/in.ernet.dli.2015.104260 | archive.org (DLI), Gaekwad's Oriental Series 40 (1927)",
+            "high | https://archive.org/details/SGjL_advaya-vajra-samgraha-edited-by-b.-bhattacharya-gaekwads-oriental-series-40-1927 | archive.org, Gaekwad's Oriental Series 40 (1927)"
+        ],
         "Traditions": [
             "Mantranaya/Vajrayāna"
         ]
@@ -11307,6 +11999,10 @@
         "legacy_catalog_scrape_filename": "M00513.htm",
         "filename": "M00513 - matsyendranAtha - kulAnanda.htm",
         "file_size": 9.8,
+        "Source scans": [
+            "high | https://archive.org/details/in.ernet.dli.2015.280214 | archive.org (DLI), Kaulajñānanirṇaya and minor texts, ed. Bagchi (1934)",
+            "high | https://archive.org/details/dli.ministry.15875 | archive.org (DLI), Kaulajñānanirṇaya and minor texts, ed. Bagchi (1934)"
+        ],
         "Traditions": [
             "Kaula General"
         ]
@@ -11397,6 +12093,9 @@
         "legacy_catalog_scrape_filename": "M00517.htm",
         "filename": "M00517 - AdinAtha - anuttaraprakAzapaJcAzikA.htm",
         "file_size": 8.4,
+        "Source scans": [
+            "medium | https://archive.org/details/zdwn-ksts-13-14-15-aroma-publishing-house_202608 | archive.org, KSTS vols. 13-15 (reprint)"
+        ],
         "Traditions": [
             "Kaula General"
         ],
@@ -11470,6 +12169,9 @@
         "legacy_catalog_scrape_filename": "M00522.htm",
         "filename": "M00522 - gorakSanAtha attributed to - gorakSazataka.htm",
         "file_size": 15.1,
+        "Source scans": [
+            "medium | https://archive.org/details/in.ernet.dli.2015.170504 | archive.org (DLI), Briggs, Gorakhnath and the Kanphata Yogis (1938)"
+        ],
         "Traditions": [
             "Yoga"
         ]
@@ -11592,6 +12294,9 @@
         "legacy_catalog_scrape_filename": "M00527.htm",
         "filename": "M00527 - laugAkSi - nityakarmavidhi.htm",
         "file_size": 91.9,
+        "Source scans": [
+            "high | https://archive.org/details/NityaKarmaVidhi1917BalKrishnaKaulAndKeshavaBhatta | archive.org, Nityakarmavidhi (1917)"
+        ],
         "Traditions": [
             "Smārta"
         ]
@@ -11718,6 +12423,9 @@
         "legacy_catalog_scrape_filename": "M00532.htm",
         "filename": "M00532 - bhagavatutpala - spandapradIpikA.htm",
         "file_size": 87.7,
+        "Source scans": [
+            "medium | https://archive.org/details/SpandapradipikaACommentaryOnTheSpandakarikaByUtpalMarkDyczkowski | archive.org, ed. Dyczkowski"
+        ],
         "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ]
@@ -11793,6 +12501,9 @@
         "legacy_catalog_scrape_filename": "M00535.htm",
         "filename": "M00535 - virUpAkSapaNcazikA.htm",
         "file_size": 55.8,
+        "Source scans": [
+            "high | https://archive.org/details/TSS009VirupakshaPanchasikaTGSastri1910_201809 | archive.org, Trivandrum Sanskrit Series 9 (1910)"
+        ],
         "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ],
@@ -12733,6 +13444,9 @@
         "legacy_catalog_scrape_filename": "M00575.htm",
         "filename": "M00575 - bhAvacUDAmaNi.htm",
         "file_size": 296.2,
+        "Source scans": [
+            "high | https://archive.org/details/BhavaChudamaniAlmira24Shelf15291DevanagariVidyaKantha | eGangotri, Raghunath Temple ms 5291"
+        ],
         "Traditions": [
             "Pratiṣṭhā"
         ]
@@ -12779,6 +13493,9 @@
         "legacy_catalog_scrape_filename": "M00577.htm",
         "filename": "M00577 - saubhAgyaratnAkara.htm",
         "file_size": 424.9,
+        "Source scans": [
+            "high | https://archive.org/details/SaubhagyaRatnakarVidhyanandnathDiscipleSacchidanandNath4892Alm22Shlf2DevanagariTantra | eGangotri, Raghunath Temple ms 4892"
+        ],
         "Traditions": [
             "Śrīvidyā"
         ],
@@ -12847,6 +13564,9 @@
         "legacy_catalog_scrape_filename": "M00602.htm",
         "filename": "M00602 - kaivalyasAra.htm",
         "file_size": 133.0,
+        "Source scans": [
+            "high | https://archive.org/details/zSJa_kaivalya-sara-by-rangacharya-shastri-1907-solapur-veera-shaiva-lingi-brahmana-granthavli | eGangotri, Solapur (1907)"
+        ],
         "Traditions": [
             "Vīraśaiva"
         ]
@@ -12970,6 +13690,9 @@
         "legacy_catalog_scrape_filename": "M00607.htm",
         "filename": "M00607 - zivAdvaitimaJjarI.htm",
         "file_size": 136.1,
+        "Source scans": [
+            "high | https://archive.org/details/FRlm_shivadvaita-manjari-of-shri-sva-prabhananda-and-shaiva-siddhanta-dipika-of-shri- | archive.org, 1909 edition"
+        ],
         "Traditions": [
             "Vīraśaiva"
         ]
@@ -13018,6 +13741,9 @@
         "legacy_catalog_scrape_filename": "M00609.htm",
         "filename": "M00609 - vIrazaivAcArapradIpikA.htm",
         "file_size": 342.9,
+        "Source scans": [
+            "medium | https://archive.org/details/YvqE_vir-shaivachar-pradipika-by-mallikarjun-shastri-marathi-1905-jangamwadi-math-colection | archive.org, Marathi edition (1905)"
+        ],
         "Traditions": [
             "Vīraśaiva"
         ],
@@ -13066,6 +13792,9 @@
         "legacy_catalog_scrape_filename": "M00611.htm",
         "filename": "M00611 - maritoNTadArya - vIrazaivAnandacandrikA.htm",
         "file_size": 891.4,
+        "Source scans": [
+            "high | https://archive.org/details/Ynev_vira-shaivananda-chandrika-by-shriman-niranjana-maritontadarya-first-edition-193 | archive.org, 1936 edition"
+        ],
         "Traditions": [
             "Vīraśaiva"
         ]
@@ -13112,6 +13841,9 @@
         "legacy_catalog_scrape_filename": "M00613.htm",
         "filename": "M00613 - vIratantra.htm",
         "file_size": 28.9,
+        "Source scans": [
+            "medium | https://archive.org/details/veer-tantra-sanskrit-manuscript-jangamwadi-math-collection | eGangotri, Jangamwadi Math manuscript"
+        ],
         "Traditions": [
             "Vīraśaiva"
         ]
@@ -13161,6 +13893,9 @@
         "legacy_catalog_scrape_filename": "M00615.htm",
         "filename": "M00615 - anAdivIrazaivasaGgraha.htm",
         "file_size": 129.6,
+        "Source scans": [
+            "medium | https://archive.org/details/LWqT_anadi-vir-shaiva-sangrah-part-2-by-mallikarjun-shastri-marathi-1906-shridatta-prasad | archive.org, part 2, Marathi (1906)"
+        ],
         "Traditions": [
             "Vīraśaiva"
         ]
@@ -13186,6 +13921,9 @@
         "legacy_catalog_scrape_filename": "M00616.htm",
         "filename": "M00616 - haradatta attributed to - hariharatAratamya.htm",
         "file_size": 20.4,
+        "Source scans": [
+            "high | https://archive.org/details/LkhP_hari-hara-taratamyam-by-mallikarjuna-shastri-1904-solapur-shri-siddheswar-chapakhanyat | eGangotri, Solapur (1904)"
+        ],
         "Traditions": [
             "Śaiva General"
         ]
@@ -13352,6 +14090,9 @@
         "legacy_catalog_scrape_filename": "M00623.htm",
         "filename": "M00623 - bagalAmukhIpaJcAGgam.htm",
         "file_size": 55.8,
+        "Source scans": [
+            "high | https://archive.org/details/BagulaMukhiPanchangamAlm27Shlf16025DevanagariTantra | eGangotri, Raghunath Temple ms 6025"
+        ],
         "Traditions": [
             "Śākta General"
         ]
@@ -13397,6 +14138,9 @@
         "legacy_catalog_scrape_filename": "M00625.htm",
         "filename": "M00625 - dakSiNAmUrtisaMhitA.htm",
         "file_size": 182.8,
+        "Source scans": [
+            "high | https://archive.org/details/DakshinaMurtiSamhitaAlm27Shlf16022DevanagariTantra | eGangotri, Raghunath Temple ms 6022 (1633 Ka)"
+        ],
         "Traditions": [
             "Śrīvidyā"
         ]
@@ -13486,6 +14230,9 @@
         "legacy_catalog_scrape_filename": "M00629.htm",
         "filename": "M00629 - parAmbArcanacandrikA.htm",
         "file_size": 125.5,
+        "Source scans": [
+            "high | https://archive.org/details/1322UPSSParambarchanaChandrikaDevanagari | eGangotri, UPSS Lucknow ms 1322"
+        ],
         "Traditions": [
             "Śrīvidyā"
         ]
@@ -13509,6 +14256,9 @@
         "legacy_catalog_scrape_filename": "M00630.htm",
         "filename": "M00630 - bhuvanezvarI paJcAGgam rudrayAmale.htm",
         "file_size": 45.2,
+        "Source scans": [
+            "high | https://archive.org/details/BhuvaneshwariPanchanaInRudraYamalTantra3887Alm18Shlf3SharadaTantra | eGangotri, Raghunath Temple ms 3887"
+        ],
         "Traditions": [
             "Śākta General"
         ]
@@ -13603,6 +14353,9 @@
         "legacy_catalog_scrape_filename": "M00634.htm",
         "filename": "M00634 - mAtRkAtantra.htm",
         "file_size": 31.4,
+        "Source scans": [
+            "medium | https://archive.org/details/MatrikaTantraSharadaRSktSJammuNo72 | eGangotri, Rashtriya Sanskrit Sansthan, Jammu no. 72"
+        ],
         "Traditions": [
             "Śākta General"
         ]
@@ -13739,6 +14492,9 @@
         "legacy_catalog_scrape_filename": "M00640.htm",
         "filename": "M00640 - UrdhvAmnAya.htm",
         "file_size": 66.1,
+        "Source scans": [
+            "high | https://archive.org/details/Urdhvamnaya4894Alm22Shlf2DevanagariTantra | eGangotri, Raghunath Temple ms 4894"
+        ],
         "Traditions": [
             "Kaula General"
         ]
@@ -13803,6 +14559,9 @@
         "legacy_catalog_scrape_filename": "M00643.htm",
         "filename": "M00643 - sAvaratantramantrasaMgraha.htm",
         "file_size": 52.0,
+        "Source scans": [
+            "high | https://archive.org/details/5144SabarTantraMantraSangrahaUPSSTantra | eGangotri, UPSS Lucknow ms 5144"
+        ],
         "Traditions": [
             "Śākta General"
         ]
@@ -13825,6 +14584,9 @@
         "legacy_catalog_scrape_filename": "M00644.htm",
         "filename": "M00644 - mRtitatvAnusandhAndarzanam.htm",
         "file_size": 43.2,
+        "Source scans": [
+            "high | https://archive.org/details/436MritiTattvanusandhanDarshanDAMSharadaPaper | eGangotri, Dogra Art Museum ms 436"
+        ],
         "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ]
@@ -13870,6 +14632,9 @@
         "legacy_catalog_scrape_filename": "M00646.htm",
         "filename": "M00646 - gandharvatantra.htm",
         "file_size": 501.7,
+        "Source scans": [
+            "high | https://archive.org/details/GandharvaTantra | archive.org, ed. Ramachandra Kak and Harabhatta Shastri (1934)"
+        ],
         "Traditions": [
             "Northeast Indian Tantra"
         ]
@@ -13980,6 +14745,9 @@
         "legacy_catalog_scrape_filename": "M00651.htm",
         "filename": "M00651 - zivanirvANa.htm",
         "file_size": 98.3,
+        "Source scans": [
+            "high | https://archive.org/details/476ShivaNirvanaShaiviTantraDAMSharadaPaper | eGangotri, Dogra Art Museum ms 476"
+        ],
         "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ]
@@ -14023,6 +14791,9 @@
         "legacy_catalog_scrape_filename": "M00653.htm",
         "filename": "M00653 - govinda kaula - zrIgurustutiratnAvalI.htm",
         "file_size": 10.8,
+        "Source scans": [
+            "high | https://archive.org/details/ShriGuruStutiRatnavaliGovindKaulDiscipleOfSahibKaul57671307KaAlmira26Shlf1DevanagariTantra | eGangotri, Raghunath Temple ms 1307 Ka"
+        ],
         "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ]
@@ -14068,6 +14839,9 @@
         "legacy_catalog_scrape_filename": "M00655.htm",
         "filename": "M00655 - tatvazodhanam.htm",
         "file_size": 12.4,
+        "Source scans": [
+            "high | https://archive.org/details/2042UPSSTattvaShodhanaDevanagari | eGangotri, UPSS Lucknow ms 2042"
+        ],
         "Traditions": [
             "Śrīvidyā"
         ]
@@ -14135,6 +14909,9 @@
         "legacy_catalog_scrape_filename": "M00658.htm",
         "filename": "M00658 - utpaladeva - ajaDapramAtRsiddhiH.htm",
         "file_size": 14.3,
+        "Source scans": [
+            "high | https://archive.org/details/siddhitrayipraty00utpa | archive.org, KSTS vol. 34 (1921)"
+        ],
         "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ],
@@ -14158,6 +14935,9 @@
         "legacy_catalog_scrape_filename": "M00659.htm",
         "filename": "M00659 - AgamakalpalatA.htm",
         "file_size": 918.0,
+        "Source scans": [
+            "high | https://archive.org/details/AgamaKalpalataYadunathSharma4914Alm22Shlf3DevanagariTantra | eGangotri, Raghunath Temple ms 4914"
+        ],
         "Traditions": [
             "Tantranibandha"
         ],
@@ -14183,6 +14963,9 @@
         "legacy_catalog_scrape_filename": "M00660.htm",
         "filename": "M00660 - utpaladeva - IzvarasiddhiH.htm",
         "file_size": 39.1,
+        "Source scans": [
+            "high | https://archive.org/details/siddhitrayipraty00utpa | archive.org, KSTS vol. 34 (1921)"
+        ],
         "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ],
@@ -14234,6 +15017,9 @@
         "legacy_catalog_scrape_filename": "M00662.htm",
         "filename": "M00662 - mAtRkAbhedatantra.htm",
         "file_size": 170.8,
+        "Source scans": [
+            "high | https://archive.org/details/mopy-matrika-bheda-tantra-1933-chintamani-bhattacharya | archive.org, 1933 edition"
+        ],
         "Traditions": [
             "Śākta General"
         ]
@@ -14257,6 +15043,9 @@
         "legacy_catalog_scrape_filename": "M00663.htm",
         "filename": "M00663 - bhaTTanArAyaNakaNTha - mRgendravRtti.htm",
         "file_size": 327.7,
+        "Source scans": [
+            "high | https://archive.org/details/MrigendraVrittiBhattNarayanKantha4387Alm20Shlf4DevanagariTantra | eGangotri, Raghunath Temple ms 4387"
+        ],
         "Traditions": [
             "Śaiva Siddhānta"
         ]
@@ -14329,6 +15118,9 @@
         "legacy_catalog_scrape_filename": "M00666.htm",
         "filename": "M00666 - zivarahasya part 1.htm",
         "file_size": 514.8,
+        "Source scans": [
+            "high | https://archive.org/details/KKsh_shri-shiva-rahasyakhya-maha-itihas-vol-1-by-ganesh-shastri-and-sundaresvara-shas | archive.org, vol. 1, ed. Sundaresvara Shastri"
+        ],
         "Traditions": [
             "Śaiva General"
         ]
@@ -14375,6 +15167,9 @@
         "legacy_catalog_scrape_filename": "M00668.htm",
         "filename": "M00668 - mahezvarAcArya - svAtantryadIpikA.htm",
         "file_size": 54.3,
+        "Source scans": [
+            "high | https://archive.org/details/SwatantryaDeepikaMansaRamMonghaAlm5593DevanagariTantra | eGangotri, Raghunath Temple ms 5593 (1127 k)"
+        ],
         "Traditions": [
             "Non-dual Śaivism of Kashmir"
         ]
@@ -14402,6 +15197,9 @@
         "legacy_catalog_scrape_filename": "M00669.htm",
         "filename": "M00669 - nAgabhaTTa - tripurAsArasamuccaya.htm",
         "file_size": 179.5,
+        "Source scans": [
+            "high | https://archive.org/details/in.ernet.dli.2015.345058 | archive.org (DLI), 2nd ed. (1897)"
+        ],
         "Traditions": [
             "Śrīvidyā"
         ]
@@ -14448,6 +15246,9 @@
         "legacy_catalog_scrape_filename": "M00671.htm",
         "filename": "M00671 - kedArakalpa.htm",
         "file_size": 234.8,
+        "Source scans": [
+            "high | https://archive.org/details/KedarKalpa1907ByJwalaPrasadMishraVenkateshwarPress | eGangotri, Veṅkaṭeśvara Press (1907)"
+        ],
         "Traditions": [
             "Śaiva General"
         ]

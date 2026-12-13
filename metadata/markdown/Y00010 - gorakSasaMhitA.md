@@ -22,6 +22,11 @@ printed edition
 
 From the Haṭha Yoga Project, original input by Ramya Rajagopal.
 
+# Source scans
+
+- high | https://archive.org/details/chwP_goraksha-samhita-part-1-by-janardan-pandey-1976-sarasvati-bhavan-granth-mala-no. | eGangotri, ed. Janardan Pandey (1976)
+- medium | https://archive.org/details/GorakshaSamhitaIJanardanPandey | archive.org, ed. Janardan Pandey, part 1
+
 # Traditions
 
 - Yoga

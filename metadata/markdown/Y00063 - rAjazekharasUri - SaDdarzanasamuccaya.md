@@ -26,6 +26,10 @@ printed edition
 
 From the Haṭha Yoga Project, original input by Ramya Rajagopal.
 
+# Source scans
+
+- high | https://archive.org/details/ShadDarshanSamuchchayaKameshwarNathMishra | archive.org, Chowkhamba, ed. Kāmeśvaranātha Miśra (1979)
+
 # Traditions
 
 - Yoga

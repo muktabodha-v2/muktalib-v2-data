@@ -24,6 +24,11 @@ From the Haṭha Yoga Project, original input by James Mallinson, EFEO, Pondiche
 
 Attributed to Mīnanātha in Mallik's edition.
 
+# Source scans
+
+- high | https://archive.org/details/SiddhaSiddhantaPaddhatiAndOtherWorksOfTheNathaYogis1954 | archive.org, ed. Mallik (1954)
+- high | https://archive.org/details/Siddha.Siddhanta.Paddhati.and.Other.Works.of.the.Natha.Yogis | archive.org, ed. Mallik
+
 # Traditions
 
 - Yoga

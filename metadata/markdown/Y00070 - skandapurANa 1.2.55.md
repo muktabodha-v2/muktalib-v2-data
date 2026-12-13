@@ -22,6 +22,10 @@ printed edition
 
 From the Haṭha Yoga Project, original input by Ramya Rajagopal.
 
+# Source scans
+
+- high | https://archive.org/details/qxzi_the-skanda-mahapuranam-part-1-1986-delhi-nag-publishers | eGangotri, Nag Publishers, vol. 1
+
 # Traditions
 
 - Yoga

@@ -39,6 +39,10 @@ Revision 0: May 28, 2026
 
 India
 
+# Source scans
+
+- high | https://archive.org/details/vir-shaivachar-kaustubha-sanskrit-manuscript-jangamwadi-math-collection | eGangotri, Jangamwadi Math manuscript
+
 # Traditions
 
 - Vīraśaiva

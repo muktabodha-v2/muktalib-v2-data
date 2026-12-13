@@ -22,6 +22,10 @@ printed edition
 
 From the Haṭha Yoga Project, original input by Jason Birch.
 
+# Source scans
+
+- high | https://archive.org/details/Divanji1954 | archive.org, ed. Divanji (1954)
+
 # Traditions
 
 - Yoga
